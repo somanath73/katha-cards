@@ -4,7 +4,7 @@
 // build-questions.mjs). Each subtitle names the dish's state so that the deck's
 // search box finds a state's dishes.
 // Run: node scripts/seed-traditional-foods.mjs
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -157,6 +157,9 @@ const C = [
 
 if (C.length !== 100) throw new Error(`Expected 100 cards, got ${C.length}`)
 
+// A card with a photo in art/ (put there by scripts/fetch-wiki-images.mjs) keeps
+// its image field, the same rule scripts/update-cards-images.mjs applies, so
+// re-running this seed never drops the photos.
 const cards = C.map(([id, title, subtitle, type, emblem, palette, description], i) => ({
   id,
   order: i + 1,
@@ -166,6 +169,7 @@ const cards = C.map(([id, title, subtitle, type, emblem, palette, description], 
   emblem,
   palette,
   description,
+  ...(existsSync(join(outDir, 'art', `${id}.webp`)) ? { image: `art/${id}.webp` } : {}),
 }))
 
 mkdirSync(join(outDir, 'questions'), { recursive: true })
