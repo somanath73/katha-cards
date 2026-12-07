@@ -1,0 +1,1015 @@
+{
+  "category": "temples",
+  "name": "Temples of India",
+  "questionsPerCard": 30,
+  "types": {
+    "north": "North",
+    "west": "West",
+    "central": "Central",
+    "east": "East",
+    "northeast": "Northeast",
+    "south": "South"
+  },
+  "cards": [
+    {
+      "id": "kedarnath",
+      "order": 1,
+      "title": "Kedarnath Temple",
+      "subtitle": "The Himalayan Jyotirlinga",
+      "type": "north",
+      "emblem": "mountain",
+      "palette": "ocean",
+      "description": "The stone Shiva shrine at about 3,580 metres in Uttarakhand's Garhwal Himalaya, one of the twelve jyotirlingas and part of the Chota Char Dham, open only from spring to autumn."
+    },
+    {
+      "id": "badrinath",
+      "order": 2,
+      "title": "Badrinath Temple",
+      "subtitle": "Vishnu's Himalayan Abode",
+      "type": "north",
+      "emblem": "conch",
+      "palette": "dawn",
+      "description": "The brightly painted temple of Badrinarayan beside the Alaknanda in Uttarakhand, one of the four Char Dham, which Adi Shankaracharya is credited with reviving."
+    },
+    {
+      "id": "gangotri",
+      "order": 3,
+      "title": "Gangotri Temple",
+      "subtitle": "Where Ganga Came to Earth",
+      "type": "north",
+      "emblem": "river",
+      "palette": "ocean",
+      "description": "The white temple of Goddess Ganga in Uttarkashi, built in the early 19th century by the Gorkha general Amar Singh Thapa, near the river's glacial source at Gaumukh."
+    },
+    {
+      "id": "yamunotri",
+      "order": 4,
+      "title": "Yamunotri Temple",
+      "subtitle": "Source of the Yamuna",
+      "type": "north",
+      "emblem": "river",
+      "palette": "forest",
+      "description": "The shrine of Goddess Yamuna in the Garhwal Himalaya, the traditional first stop of the Chota Char Dham yatra, where pilgrims cook rice in the hot spring called Surya Kund."
+    },
+    {
+      "id": "tungnath",
+      "order": 5,
+      "title": "Tungnath Temple",
+      "subtitle": "The Highest Shiva Temple",
+      "type": "north",
+      "emblem": "mountain",
+      "palette": "dusk",
+      "description": "The Panch Kedar shrine at about 3,680 metres in Rudraprayag district, regarded as the highest Shiva temple in the world, on the trail to Chandrashila peak."
+    },
+    {
+      "id": "vaishno-devi",
+      "order": 6,
+      "title": "Vaishno Devi",
+      "subtitle": "The Cave Shrine of Trikuta",
+      "type": "north",
+      "emblem": "mountain",
+      "palette": "flame",
+      "description": "The cave shrine in the Trikuta hills above Katra in Jammu, where the goddess is worshipped as three natural rock forms called pindis, reached by a climb of about 13 kilometres."
+    },
+    {
+      "id": "amarnath",
+      "order": 7,
+      "title": "Amarnath Cave Temple",
+      "subtitle": "The Lingam of Ice",
+      "type": "north",
+      "emblem": "mountain",
+      "palette": "ocean",
+      "description": "The Himalayan cave shrine in Kashmir at about 3,888 metres, where an ice stalagmite revered as a Shiva lingam forms each summer and draws the annual Amarnath Yatra."
+    },
+    {
+      "id": "martand-sun-temple",
+      "order": 8,
+      "title": "Martand Sun Temple",
+      "subtitle": "Kashmir's Temple of the Sun",
+      "type": "north",
+      "emblem": "sun",
+      "palette": "dawn",
+      "description": "The grand 8th-century temple to Surya near Anantnag, built by the Karkota king Lalitaditya Muktapida and now a majestic ruin on a plateau above the Kashmir Valley."
+    },
+    {
+      "id": "jwala-ji",
+      "order": 9,
+      "title": "Jwala Ji Temple",
+      "subtitle": "The Eternal Flame",
+      "type": "north",
+      "emblem": "fire",
+      "palette": "flame",
+      "description": "The Shakti Peetha at Jwalamukhi in Himachal's Kangra district, where the goddess is worshipped not as an idol but as natural flames issuing from the rock."
+    },
+    {
+      "id": "hidimba-devi-temple",
+      "order": 10,
+      "title": "Hidimba Devi Temple",
+      "subtitle": "The Forest Pagoda of Manali",
+      "type": "north",
+      "emblem": "tree",
+      "palette": "forest",
+      "description": "The four-tiered wooden pagoda temple in a cedar forest at Manali, built in 1553 by Raja Bahadur Singh and dedicated to Hidimba, the wife of Bhima."
+    },
+    {
+      "id": "harmandir-sahib",
+      "order": 11,
+      "title": "Golden Temple",
+      "subtitle": "Sri Harmandir Sahib",
+      "type": "north",
+      "emblem": "lotus",
+      "palette": "dawn",
+      "description": "The holiest shrine of Sikhism at Amritsar, its gilded sanctum rising from the Amrit Sarovar, home to the Guru Granth Sahib and one of the world's largest free community kitchens."
+    },
+    {
+      "id": "akshardham-delhi",
+      "order": 12,
+      "title": "Swaminarayan Akshardham",
+      "subtitle": "Delhi's Modern Marvel",
+      "type": "north",
+      "emblem": "temple",
+      "palette": "dawn",
+      "description": "The vast pink-sandstone and marble temple complex beside the Yamuna in New Delhi, opened by the BAPS organisation in 2005 and built without structural steel."
+    },
+    {
+      "id": "laxminarayan-temple-delhi",
+      "order": 13,
+      "title": "Laxminarayan Temple",
+      "subtitle": "The Birla Mandir of Delhi",
+      "type": "north",
+      "emblem": "temple",
+      "palette": "flame",
+      "description": "The Birla Mandir of New Delhi, dedicated to Lakshmi and Narayana and inaugurated in 1939 by Mahatma Gandhi on condition that people of every caste could enter."
+    },
+    {
+      "id": "kashi-vishwanath-temple",
+      "order": 14,
+      "title": "Kashi Vishwanath Temple",
+      "subtitle": "Lord of the Universe",
+      "type": "north",
+      "emblem": "trident",
+      "palette": "royal",
+      "description": "The jyotirlinga temple of Shiva beside the Ganga in Varanasi, rebuilt in 1780 by Ahilyabai Holkar, its spires later plated in gold given by Maharaja Ranjit Singh."
+    },
+    {
+      "id": "ram-mandir-ayodhya",
+      "order": 15,
+      "title": "Ram Mandir, Ayodhya",
+      "subtitle": "The Temple of Ram Lalla",
+      "type": "north",
+      "emblem": "bow",
+      "palette": "dawn",
+      "description": "The Nagara-style sandstone temple at Ayodhya, the city revered as Rama's birthplace, where the image of the child Ram Lalla was consecrated in January 2024."
+    },
+    {
+      "id": "krishna-janmasthan",
+      "order": 16,
+      "title": "Krishna Janmasthan",
+      "subtitle": "Krishna's Birthplace",
+      "type": "north",
+      "emblem": "flute",
+      "palette": "royal",
+      "description": "The temple complex at Mathura built around the prison cell where, by tradition, Krishna was born to Devaki and Vasudeva."
+    },
+    {
+      "id": "banke-bihari",
+      "order": 17,
+      "title": "Banke Bihari Temple",
+      "subtitle": "The Beloved of Vrindavan",
+      "type": "north",
+      "emblem": "flute",
+      "palette": "dusk",
+      "description": "The much-loved Krishna temple of Vrindavan, built in 1864, whose deity is tied to the saint-musician Swami Haridas and is shown to devotees in brief glimpses behind a curtain."
+    },
+    {
+      "id": "brahma-temple-pushkar",
+      "order": 18,
+      "title": "Brahma Temple, Pushkar",
+      "subtitle": "The Creator's Rare Shrine",
+      "type": "west",
+      "emblem": "lotus",
+      "palette": "flame",
+      "description": "The red-spired temple beside Pushkar Lake in Rajasthan, among the very few temples in the world dedicated to Brahma; the present structure dates to the 14th century."
+    },
+    {
+      "id": "karni-mata",
+      "order": 19,
+      "title": "Karni Mata Temple",
+      "subtitle": "The Temple of Rats",
+      "type": "west",
+      "emblem": "temple",
+      "palette": "dawn",
+      "description": "The shrine at Deshnoke near Bikaner where thousands of rats, called kabas, are fed and protected as holy, and sighting a white one is thought especially lucky."
+    },
+    {
+      "id": "shrinathji-nathdwara",
+      "order": 20,
+      "title": "Shrinathji Temple",
+      "subtitle": "The Haveli of Nathdwara",
+      "type": "west",
+      "emblem": "flute",
+      "palette": "royal",
+      "description": "The 17th-century haveli-temple at Nathdwara in Rajasthan, chief seat of the Pushtimarg sect, housing the image of Krishna as a child lifting Mount Govardhan."
+    },
+    {
+      "id": "dilwara-jain-temples",
+      "order": 21,
+      "title": "Dilwara Temples",
+      "subtitle": "Marble Lacework of Mount Abu",
+      "type": "west",
+      "emblem": "lotus",
+      "palette": "dawn",
+      "description": "The group of Jain temples on Mount Abu, the earliest built in 1031, famed for ceilings and pillars of astonishingly fine white-marble carving."
+    },
+    {
+      "id": "ranakpur-jain-temple",
+      "order": 22,
+      "title": "Ranakpur Jain Temple",
+      "subtitle": "The Temple of 1,444 Pillars",
+      "type": "west",
+      "emblem": "temple",
+      "palette": "forest",
+      "description": "The 15th-century marble Chaumukha temple of Adinatha in Rajasthan's Aravalli hills, upheld by 1,444 pillars said to be carved no two alike."
+    },
+    {
+      "id": "khatu-shyam",
+      "order": 23,
+      "title": "Khatu Shyam Temple",
+      "subtitle": "Barbarika's Shrine",
+      "type": "west",
+      "emblem": "arrow",
+      "palette": "flame",
+      "description": "The popular shrine in Rajasthan's Sikar district to Barbarika, grandson of Bhima, worshipped as Shyam after he offered his head to Krishna before the Kurukshetra war."
+    },
+    {
+      "id": "somnath",
+      "order": 24,
+      "title": "Somnath Temple",
+      "subtitle": "The First Jyotirlinga",
+      "type": "west",
+      "emblem": "moon",
+      "palette": "ocean",
+      "description": "The seashore temple at Prabhas Patan in Gujarat, first of the twelve jyotirlingas, destroyed and rebuilt many times; the present temple was consecrated in 1951."
+    },
+    {
+      "id": "dwarka-dwarkadhish",
+      "order": 25,
+      "title": "Dwarkadhish Temple",
+      "subtitle": "The Jagat Mandir",
+      "type": "west",
+      "emblem": "chakra",
+      "palette": "ocean",
+      "description": "The five-storeyed temple of Krishna as King of Dwarka on Gujarat's western tip, one of the Char Dham, where the flag on the spire is changed several times a day."
+    },
+    {
+      "id": "nageshwar",
+      "order": 26,
+      "title": "Nageshwar Jyotirlinga",
+      "subtitle": "Lord of the Serpents",
+      "type": "west",
+      "emblem": "serpent",
+      "palette": "forest",
+      "description": "The jyotirlinga shrine near Dwarka in Gujarat, linked with the legend of the demon Daruka and marked by a towering seated statue of Shiva."
+    },
+    {
+      "id": "ambaji",
+      "order": 27,
+      "title": "Ambaji Temple",
+      "subtitle": "The Shrine Without an Idol",
+      "type": "west",
+      "emblem": "eye",
+      "palette": "flame",
+      "description": "The Shakti Peetha in the Aravalli hills of north Gujarat, where Goddess Amba is worshipped as a sacred Shri Visa Yantra rather than as an image."
+    },
+    {
+      "id": "sun-temple-modhera",
+      "order": 28,
+      "title": "Modhera Sun Temple",
+      "subtitle": "Sunrise in Stone",
+      "type": "west",
+      "emblem": "sun",
+      "palette": "dawn",
+      "description": "The 11th-century temple to Surya built under the Chaulukya king Bhima I in Gujarat, with a great stepped tank and a sanctum aligned to the equinox sunrise."
+    },
+    {
+      "id": "palitana",
+      "order": 29,
+      "title": "Palitana Temples",
+      "subtitle": "The Temple City of Shatrunjaya",
+      "type": "west",
+      "emblem": "mountain",
+      "palette": "dawn",
+      "description": "The Jain temple-city on Shatrunjaya hill in Gujarat, hundreds of marble shrines sacred to Adinatha, reached by climbing more than 3,000 steps."
+    },
+    {
+      "id": "mahakaleshwar",
+      "order": 30,
+      "title": "Mahakaleshwar Temple",
+      "subtitle": "Lord of Time",
+      "type": "central",
+      "emblem": "trident",
+      "palette": "dusk",
+      "description": "The jyotirlinga temple of Ujjain on the Shipra, famed for its south-facing lingam and the pre-dawn Bhasma Aarti performed with sacred ash."
+    },
+    {
+      "id": "omkareshwar",
+      "order": 31,
+      "title": "Omkareshwar Temple",
+      "subtitle": "The Om-Shaped Island",
+      "type": "central",
+      "emblem": "river",
+      "palette": "forest",
+      "description": "The jyotirlinga shrine on Mandhata island in the Narmada in Madhya Pradesh, an island whose outline is said to resemble the sacred syllable Om."
+    },
+    {
+      "id": "kandariya-mahadeva",
+      "order": 32,
+      "title": "Kandariya Mahadeva",
+      "subtitle": "The Summit of Khajuraho",
+      "type": "central",
+      "emblem": "temple",
+      "palette": "dusk",
+      "description": "The largest and loftiest temple at Khajuraho, built by the Chandela king Vidyadhara in the 11th century, its clustered spires rising like the peaks of Mount Kailasa."
+    },
+    {
+      "id": "ram-raja-orchha",
+      "order": 33,
+      "title": "Ram Raja Temple",
+      "subtitle": "Where Rama Is King",
+      "type": "central",
+      "emblem": "throne",
+      "palette": "royal",
+      "description": "The palace-temple at Orchha in Madhya Pradesh where Rama is worshipped as a reigning king and honoured each day with an armed police salute."
+    },
+    {
+      "id": "chausath-yogini-mitaoli",
+      "order": 34,
+      "title": "Chausath Yogini Temple",
+      "subtitle": "The Circle of Sixty-Four",
+      "type": "central",
+      "emblem": "chakra",
+      "palette": "dusk",
+      "description": "The circular hilltop temple at Mitaoli near Morena, built in the 11th century by the Kachchhapaghata king Devapala, ringed by sixty-four small shrines."
+    },
+    {
+      "id": "danteshwari",
+      "order": 35,
+      "title": "Danteshwari Temple",
+      "subtitle": "Goddess of Bastar",
+      "type": "central",
+      "emblem": "sword",
+      "palette": "forest",
+      "description": "The 14th-century Shakti Peetha at Dantewada in Chhattisgarh, where a tooth of Sati is said to have fallen; its goddess presides over the famous Bastar Dussehra."
+    },
+    {
+      "id": "trimbakeshwar",
+      "order": 36,
+      "title": "Trimbakeshwar Temple",
+      "subtitle": "Source of the Godavari",
+      "type": "west",
+      "emblem": "trident",
+      "palette": "dusk",
+      "description": "The black-stone jyotirlinga temple near Nashik at the source of the Godavari, rebuilt by Peshwa Balaji Baji Rao, its lingam bearing three faces for Brahma, Vishnu and Shiva."
+    },
+    {
+      "id": "bhimashankar",
+      "order": 37,
+      "title": "Bhimashankar Temple",
+      "subtitle": "The Jyotirlinga of the Sahyadris",
+      "type": "west",
+      "emblem": "tree",
+      "palette": "forest",
+      "description": "The jyotirlinga shrine in the forested Sahyadri hills near Pune, at the source of the Bhima river, set in a wildlife sanctuary known for the Indian giant squirrel."
+    },
+    {
+      "id": "grishneshwar",
+      "order": 38,
+      "title": "Grishneshwar Temple",
+      "subtitle": "The Twelfth Jyotirlinga",
+      "type": "west",
+      "emblem": "trident",
+      "palette": "flame",
+      "description": "The red-stone jyotirlinga temple beside the Ellora Caves in Maharashtra, traditionally counted last of the twelve, rebuilt in the 18th century by Ahilyabai Holkar."
+    },
+    {
+      "id": "kailasa-temple-ellora",
+      "order": 39,
+      "title": "Kailasa Temple, Ellora",
+      "subtitle": "The Mountain Carved Downward",
+      "type": "west",
+      "emblem": "mountain",
+      "palette": "dusk",
+      "description": "Cave 16 at Ellora, a colossal temple to Shiva cut from the top down out of a single basalt cliff in the 8th century under the Rashtrakuta king Krishna I."
+    },
+    {
+      "id": "siddhivinayak",
+      "order": 40,
+      "title": "Siddhivinayak Temple",
+      "subtitle": "Mumbai's Granter of Wishes",
+      "type": "west",
+      "emblem": "elephant",
+      "palette": "flame",
+      "description": "The Ganesha temple at Prabhadevi in Mumbai, founded in 1801, whose idol has its trunk turned to the right; among the richest and busiest shrines in the city."
+    },
+    {
+      "id": "shirdi-sai-baba",
+      "order": 41,
+      "title": "Sai Baba Temple, Shirdi",
+      "subtitle": "The Samadhi Mandir",
+      "type": "west",
+      "emblem": "lamp",
+      "palette": "dawn",
+      "description": "The shrine at Shirdi in Maharashtra built around the tomb of Sai Baba, who died in 1918 and is revered by followers of many faiths."
+    },
+    {
+      "id": "mahalakshmi-kolhapur",
+      "order": 42,
+      "title": "Mahalakshmi Temple, Kolhapur",
+      "subtitle": "Ambabai of Kolhapur",
+      "type": "west",
+      "emblem": "lotus",
+      "palette": "royal",
+      "description": "The ancient black-stone temple of the goddess Ambabai at Kolhapur, begun under the Chalukyas, where the setting sun's rays reach the idol in the Kirnotsav festival."
+    },
+    {
+      "id": "vitthal-pandharpur",
+      "order": 43,
+      "title": "Vitthal Temple, Pandharpur",
+      "subtitle": "The Heart of the Wari",
+      "type": "west",
+      "emblem": "river",
+      "palette": "ocean",
+      "description": "The temple of Vithoba on the Bhima at Pandharpur, goal of the great Wari foot-pilgrimage in which Warkaris carry the palanquins of the saints Dnyaneshwar and Tukaram."
+    },
+    {
+      "id": "shani-shingnapur",
+      "order": 44,
+      "title": "Shani Shingnapur",
+      "subtitle": "The Village Without Doors",
+      "type": "west",
+      "emblem": "star",
+      "palette": "dusk",
+      "description": "The open-air shrine of Shani in Maharashtra, a black stone standing on a platform under the sky, in a village famed for houses built without doors."
+    },
+    {
+      "id": "mangeshi",
+      "order": 45,
+      "title": "Shri Mangeshi Temple",
+      "subtitle": "Goa's Shrine of Shiva",
+      "type": "west",
+      "emblem": "lamp",
+      "palette": "ocean",
+      "description": "The temple of Shiva as Mangesh at Priol in Goa, moved inland from Kushasthali in the 16th century and known for its seven-storey lamp tower."
+    },
+    {
+      "id": "puri-jagannath",
+      "order": 46,
+      "title": "Jagannath Temple, Puri",
+      "subtitle": "Lord of the Universe",
+      "type": "east",
+      "emblem": "chariot",
+      "palette": "flame",
+      "description": "The 12th-century temple at Puri begun by the Eastern Ganga king Anantavarman Chodaganga, one of the Char Dham, whose wooden deities ride out in the Rath Yatra."
+    },
+    {
+      "id": "konark-surya-temple",
+      "order": 47,
+      "title": "Konark Sun Temple",
+      "subtitle": "The Black Pagoda",
+      "type": "east",
+      "emblem": "sun",
+      "palette": "dawn",
+      "description": "The 13th-century temple to Surya on Odisha's coast, built by Narasimhadeva I as a colossal stone chariot with twenty-four carved wheels."
+    },
+    {
+      "id": "lingaraj-bhubaneswar",
+      "order": 48,
+      "title": "Lingaraja Temple",
+      "subtitle": "King of the Lingams",
+      "type": "east",
+      "emblem": "trident",
+      "palette": "dusk",
+      "description": "The 11th-century Kalinga-style temple that towers over Bhubaneswar, where Shiva is worshipped as Harihara, a form uniting him with Vishnu."
+    },
+    {
+      "id": "mukteshwar",
+      "order": 49,
+      "title": "Mukteshvara Temple",
+      "subtitle": "The Gem of Odisha",
+      "type": "east",
+      "emblem": "temple",
+      "palette": "dawn",
+      "description": "The small 10th-century temple in Bhubaneswar, celebrated as the gem of Odishan architecture for its exquisitely carved arched gateway, or torana."
+    },
+    {
+      "id": "dakshineswar-kali",
+      "order": 50,
+      "title": "Dakshineswar Kali Temple",
+      "subtitle": "Rani Rashmoni's Temple",
+      "type": "east",
+      "emblem": "temple",
+      "palette": "royal",
+      "description": "The nine-spired temple on the Hooghly near Kolkata, built in 1855 by Rani Rashmoni, where Ramakrishna Paramahamsa served as priest of Kali as Bhavatarini."
+    },
+    {
+      "id": "kalighat",
+      "order": 51,
+      "title": "Kalighat Kali Temple",
+      "subtitle": "The Shakti Peetha of Kolkata",
+      "type": "east",
+      "emblem": "sword",
+      "palette": "flame",
+      "description": "The Shakti Peetha in Kolkata where the toes of Sati's right foot are said to have fallen; the present temple dates to 1809 and gave its name to Kalighat painting."
+    },
+    {
+      "id": "belur-math",
+      "order": 52,
+      "title": "Belur Math",
+      "subtitle": "A Temple of Many Faiths",
+      "type": "east",
+      "emblem": "lotus",
+      "palette": "ocean",
+      "description": "The headquarters of the Ramakrishna Math and Mission on the Hooghly, founded by Swami Vivekananda, its temple blending Hindu, Christian and Islamic motifs."
+    },
+    {
+      "id": "bishnupur-terracotta",
+      "order": 53,
+      "title": "Bishnupur Temples",
+      "subtitle": "Stories in Terracotta",
+      "type": "east",
+      "emblem": "scroll",
+      "palette": "flame",
+      "description": "The 17th- and 18th-century brick temples of the Malla kings at Bishnupur in West Bengal, sheathed in terracotta panels of the epics and roofed like Bengal huts."
+    },
+    {
+      "id": "mahabodhi-bodh-gaya",
+      "order": 54,
+      "title": "Mahabodhi Temple",
+      "subtitle": "Where the Buddha Awoke",
+      "type": "east",
+      "emblem": "tree",
+      "palette": "forest",
+      "description": "The great brick temple at Bodh Gaya in Bihar beside the Bodhi tree, marking the spot where Siddhartha Gautama attained enlightenment; a UNESCO World Heritage Site."
+    },
+    {
+      "id": "vishnupad-gaya",
+      "order": 55,
+      "title": "Vishnupad Temple",
+      "subtitle": "The Footprint of Vishnu",
+      "type": "east",
+      "emblem": "conch",
+      "palette": "dawn",
+      "description": "The temple on the Phalgu at Gaya enshrining a footprint of Vishnu in rock, rebuilt in 1787 by Ahilyabai Holkar; pilgrims come here to offer pind daan for their ancestors."
+    },
+    {
+      "id": "baidyanath-dham",
+      "order": 56,
+      "title": "Baidyanath Dham",
+      "subtitle": "The Divine Physician",
+      "type": "east",
+      "emblem": "vessel",
+      "palette": "flame",
+      "description": "The jyotirlinga temple at Deoghar in Jharkhand, to which kanwariyas walk about 100 kilometres each Shravan carrying Ganga water from Sultanganj."
+    },
+    {
+      "id": "kamakhya",
+      "order": 57,
+      "title": "Kamakhya Temple",
+      "subtitle": "The Shakti Peetha of Nilachal",
+      "type": "northeast",
+      "emblem": "lotus",
+      "palette": "flame",
+      "description": "The hilltop temple of the goddess on Nilachal Hill in Guwahati, a foremost Shakti Peetha with no idol in its sanctum, famed for the annual Ambubachi Mela."
+    },
+    {
+      "id": "tripura-sundari",
+      "order": 58,
+      "title": "Tripura Sundari Temple",
+      "subtitle": "Matabari",
+      "type": "northeast",
+      "emblem": "temple",
+      "palette": "flame",
+      "description": "The Shakti Peetha at Udaipur in Tripura, built in 1501 by Maharaja Dhanya Manikya on a tortoise-shaped hillock and so also called Kurma Peeth."
+    },
+    {
+      "id": "govindajee-imphal",
+      "order": 59,
+      "title": "Shree Govindajee Temple",
+      "subtitle": "The Royal Temple of Manipur",
+      "type": "northeast",
+      "emblem": "flute",
+      "palette": "dawn",
+      "description": "The twin-domed Vaishnava temple beside the royal palace in Imphal, built in 1846 under Maharaja Nara Singh and a centre of Manipuri Ras Lila."
+    },
+    {
+      "id": "nartiang-durga",
+      "order": 60,
+      "title": "Nartiang Durga Temple",
+      "subtitle": "The Jaintia Shakti Peetha",
+      "type": "northeast",
+      "emblem": "sword",
+      "palette": "forest",
+      "description": "The centuries-old temple in Meghalaya's Jaintia Hills, a Shakti Peetha once patronised by the Jaintia kings, where Durga Pooja blends Hindu and local Jaintia custom."
+    },
+    {
+      "id": "siddheshwar-dham-namchi",
+      "order": 61,
+      "title": "Char Dham, Namchi",
+      "subtitle": "Siddheshwar Dham",
+      "type": "northeast",
+      "emblem": "mountain",
+      "palette": "ocean",
+      "description": "The hilltop pilgrimage complex at Solophok in Sikkim, opened in 2011, where a giant seated Shiva is ringed by replicas of the twelve jyotirlingas and the four dhams."
+    },
+    {
+      "id": "virupaksha-hampi",
+      "order": 62,
+      "title": "Virupaksha Temple",
+      "subtitle": "The Living Temple of Hampi",
+      "type": "south",
+      "emblem": "trident",
+      "palette": "dawn",
+      "description": "The Shiva temple on the Tungabhadra at Hampi, in worship since at least the 7th century and enlarged by the Vijayanagara kings, with a towering nine-tiered gopuram."
+    },
+    {
+      "id": "vitthala-temple-hampi",
+      "order": 63,
+      "title": "Vijaya Vitthala Temple",
+      "subtitle": "The Stone Chariot",
+      "type": "south",
+      "emblem": "chariot",
+      "palette": "flame",
+      "description": "The Vijayanagara showpiece at Hampi, renowned for its stone chariot shrine and the 'musical' pillars of its great hall."
+    },
+    {
+      "id": "belur-chennakeshava",
+      "order": 64,
+      "title": "Chennakeshava Temple, Belur",
+      "subtitle": "The Hoysala Jewel",
+      "type": "south",
+      "emblem": "conch",
+      "palette": "forest",
+      "description": "The temple to Vishnu at Belur commissioned in 1117 by the Hoysala king Vishnuvardhana, covered in intricate soapstone sculpture including its famous bracket figures."
+    },
+    {
+      "id": "durga-temple-aihole",
+      "order": 65,
+      "title": "Durga Temple, Aihole",
+      "subtitle": "A Cradle of Temple Design",
+      "type": "south",
+      "emblem": "shield",
+      "palette": "dawn",
+      "description": "The 7th–8th-century Chalukya temple at Aihole in Karnataka, noted for its rounded apsidal plan; its name comes from a nearby fort (durg), not from the goddess."
+    },
+    {
+      "id": "udupi-krishna",
+      "order": 66,
+      "title": "Udupi Sri Krishna Temple",
+      "subtitle": "The Window of Kanaka",
+      "type": "south",
+      "emblem": "flute",
+      "palette": "ocean",
+      "description": "The 13th-century temple founded by the philosopher Madhvacharya on the Karnataka coast, where Krishna is viewed through a nine-holed window and eight mathas share the worship."
+    },
+    {
+      "id": "dharmasthala",
+      "order": 67,
+      "title": "Dharmasthala Temple",
+      "subtitle": "The Abode of Dharma",
+      "type": "south",
+      "emblem": "bowl",
+      "palette": "forest",
+      "description": "The Manjunatha temple in coastal Karnataka where Shiva is served by Vaishnava priests under hereditary Jain trustees, the Heggades, and every pilgrim is fed free."
+    },
+    {
+      "id": "murudeshwar",
+      "order": 68,
+      "title": "Murudeshwar Temple",
+      "subtitle": "Shiva by the Sea",
+      "type": "south",
+      "emblem": "trident",
+      "palette": "ocean",
+      "description": "The seaside Shiva temple on Kanduka Hill in Karnataka, known for its 20-storey gopuram and one of the tallest statues of Shiva in the world."
+    },
+    {
+      "id": "chamundeshwari",
+      "order": 69,
+      "title": "Chamundeshwari Temple",
+      "subtitle": "Guardian of Mysuru",
+      "type": "south",
+      "emblem": "sword",
+      "palette": "flame",
+      "description": "The hilltop temple above Mysuru to the goddess who slew the buffalo-demon Mahishasura, patron deity of the Wodeyar kings, reached past a giant monolithic Nandi."
+    },
+    {
+      "id": "sringeri-sharada",
+      "order": 70,
+      "title": "Sringeri Sharada Peetham",
+      "subtitle": "Shankara's Southern Seat",
+      "type": "south",
+      "emblem": "scroll",
+      "palette": "forest",
+      "description": "The monastery and Sharada temple on the Tunga river in Karnataka, the southern seat among the four mathas founded by Adi Shankaracharya, beside the ornate Vidyashankara temple."
+    },
+    {
+      "id": "shravanabelagola",
+      "order": 71,
+      "title": "Shravanabelagola",
+      "subtitle": "The Monolith of Bahubali",
+      "type": "south",
+      "emblem": "star",
+      "palette": "dawn",
+      "description": "The Jain hill shrine in Karnataka crowned by a 57-foot monolith of Bahubali, raised around 981 by the Ganga minister Chavundaraya and anointed once every twelve years."
+    },
+    {
+      "id": "tirumala-venkateswara",
+      "order": 72,
+      "title": "Tirumala Venkateswara Temple",
+      "subtitle": "The Lord of Seven Hills",
+      "type": "south",
+      "emblem": "conch",
+      "palette": "dawn",
+      "description": "The hill temple of Venkateswara above Tirupati in Andhra Pradesh, among the most visited and richest shrines on earth, famed for its laddu prasadam and offerings of hair."
+    },
+    {
+      "id": "srisailam-mallikarjuna",
+      "order": 73,
+      "title": "Mallikarjuna, Srisailam",
+      "subtitle": "Jyotirlinga and Shakti Peetha",
+      "type": "south",
+      "emblem": "trident",
+      "palette": "forest",
+      "description": "The temple in the Nallamala hills above the Krishna river, revered both as one of the twelve jyotirlingas and, in its Bhramaramba shrine, as a Shakti Peetha."
+    },
+    {
+      "id": "srikalahasti",
+      "order": 74,
+      "title": "Srikalahasti Temple",
+      "subtitle": "The Shrine of the Wind",
+      "type": "south",
+      "emblem": "serpent",
+      "palette": "dusk",
+      "description": "The Shiva temple on the Swarnamukhi river near Tirupati, the Pancha Bhoota shrine of air, named for a spider, a serpent and an elephant said to have worshipped here."
+    },
+    {
+      "id": "kanaka-durga",
+      "order": 75,
+      "title": "Kanaka Durga Temple",
+      "subtitle": "The Goddess of Indrakeeladri",
+      "type": "south",
+      "emblem": "lotus",
+      "palette": "flame",
+      "description": "The temple of Durga on Indrakeeladri hill above the Krishna at Vijayawada, where Arjuna is said to have won the Pashupata weapon and Dasara is the great festival."
+    },
+    {
+      "id": "simhachalam",
+      "order": 76,
+      "title": "Simhachalam Temple",
+      "subtitle": "The Sandalwood-Clad Lord",
+      "type": "south",
+      "emblem": "chakra",
+      "palette": "forest",
+      "description": "The hill temple near Visakhapatnam to Varaha Lakshmi Narasimha, whose image stays covered in sandalwood paste all year and is revealed only on Akshaya Tritiya."
+    },
+    {
+      "id": "lepakshi-veerabhadra",
+      "order": 77,
+      "title": "Veerabhadra Temple, Lepakshi",
+      "subtitle": "The Hanging Pillar",
+      "type": "south",
+      "emblem": "temple",
+      "palette": "dawn",
+      "description": "The 16th-century Vijayanagara temple in Andhra Pradesh famed for a pillar that barely touches the floor, vivid ceiling murals and a huge monolithic Nandi nearby."
+    },
+    {
+      "id": "yadadri",
+      "order": 78,
+      "title": "Yadadri Temple",
+      "subtitle": "The Hill of Narasimha",
+      "type": "south",
+      "emblem": "mountain",
+      "palette": "dawn",
+      "description": "The hill shrine of Lakshmi Narasimha at Yadagirigutta in Telangana, a cave temple rebuilt on a grand scale in black granite and reopened in 2022."
+    },
+    {
+      "id": "bhadrachalam",
+      "order": 79,
+      "title": "Bhadrachalam Temple",
+      "subtitle": "Rama on the Godavari",
+      "type": "south",
+      "emblem": "bow",
+      "palette": "ocean",
+      "description": "The temple of Sita and Rama on the Godavari in Telangana, built in the 17th century by the devotee Kancherla Gopanna, remembered as Bhakta Ramadasu."
+    },
+    {
+      "id": "ramappa-rudreshwara",
+      "order": 80,
+      "title": "Ramappa Temple",
+      "subtitle": "Named for Its Sculptor",
+      "type": "south",
+      "emblem": "temple",
+      "palette": "dusk",
+      "description": "The Kakatiya temple of 1213 at Palampet in Telangana, named after its sculptor Ramappa and roofed with bricks light enough to float; a UNESCO World Heritage Site since 2021."
+    },
+    {
+      "id": "thousand-pillar-temple",
+      "order": 81,
+      "title": "Thousand Pillar Temple",
+      "subtitle": "The Kakatiya Trikuta",
+      "type": "south",
+      "emblem": "sun",
+      "palette": "flame",
+      "description": "The star-shaped temple at Hanamkonda built in 1163 by the Kakatiya king Rudra Deva, with three shrines to Shiva, Vishnu and Surya."
+    },
+    {
+      "id": "madurai-meenakshi",
+      "order": 82,
+      "title": "Meenakshi Amman Temple",
+      "subtitle": "The City of Towers",
+      "type": "south",
+      "emblem": "temple",
+      "palette": "flame",
+      "description": "The vast temple at the heart of Madurai to the goddess Meenakshi and her consort Sundareswarar, ringed by fourteen gopurams crowded with painted sculpture."
+    },
+    {
+      "id": "brihadisvara-thanjavur",
+      "order": 83,
+      "title": "Brihadisvara Temple",
+      "subtitle": "The Big Temple of Thanjavur",
+      "type": "south",
+      "emblem": "crown",
+      "palette": "dawn",
+      "description": "The granite masterpiece at Thanjavur completed by Rajaraja Chola I in 1010, its vimana soaring some 66 metres and crowned by a capstone said to weigh about 80 tonnes."
+    },
+    {
+      "id": "srirangam",
+      "order": 84,
+      "title": "Ranganathaswamy Temple",
+      "subtitle": "The Island Shrine of Srirangam",
+      "type": "south",
+      "emblem": "serpent",
+      "palette": "ocean",
+      "description": "The temple-town on an island in the Kaveri, foremost of the 108 Divya Desams and among the largest working temple complexes in the world, with 21 gopurams."
+    },
+    {
+      "id": "chidambaram-nataraja",
+      "order": 85,
+      "title": "Nataraja Temple, Chidambaram",
+      "subtitle": "The Cosmic Dance",
+      "type": "south",
+      "emblem": "fire",
+      "palette": "dusk",
+      "description": "The Tamil Nadu temple of Shiva as Nataraja, Lord of Dance — the Pancha Bhoota shrine of space, with a gold-roofed hall and the famed 'secret of Chidambaram'."
+    },
+    {
+      "id": "arunachaleswarar",
+      "order": 86,
+      "title": "Arunachalesvara Temple",
+      "subtitle": "The Hill of Fire",
+      "type": "south",
+      "emblem": "fire",
+      "palette": "flame",
+      "description": "The temple at the foot of Arunachala hill in Tiruvannamalai, the Pancha Bhoota shrine of fire, where a great beacon is lit on the summit at Karthigai Deepam."
+    },
+    {
+      "id": "ekambareswarar",
+      "order": 87,
+      "title": "Ekambareswarar Temple",
+      "subtitle": "The Lingam of Earth",
+      "type": "south",
+      "emblem": "tree",
+      "palette": "forest",
+      "description": "The great Shiva temple of Kanchipuram, the Pancha Bhoota shrine of earth, where an ancient mango tree is tied to the legend of Parvati's penance."
+    },
+    {
+      "id": "kanchi-kamakshi",
+      "order": 88,
+      "title": "Kamakshi Amman Temple",
+      "subtitle": "The Goddess of Kanchi",
+      "type": "south",
+      "emblem": "lotus",
+      "palette": "royal",
+      "description": "The temple of the goddess Kamakshi at Kanchipuram, where she sits in the lotus posture and Adi Shankaracharya is said to have installed the Sri Chakra."
+    },
+    {
+      "id": "jambukeswarar",
+      "order": 89,
+      "title": "Jambukeswarar Temple",
+      "subtitle": "The Lingam in Water",
+      "type": "south",
+      "emblem": "river",
+      "palette": "ocean",
+      "description": "The Shiva temple at Thiruvanaikaval near Tiruchirappalli, the Pancha Bhoota shrine of water, whose sanctum holds an underground spring."
+    },
+    {
+      "id": "rameswaram",
+      "order": 90,
+      "title": "Ramanathaswamy Temple",
+      "subtitle": "The Corridors of Rameswaram",
+      "type": "south",
+      "emblem": "bow",
+      "palette": "ocean",
+      "description": "The island jyotirlinga temple in Tamil Nadu where Rama is said to have worshipped Shiva, one of the Char Dham, famed for its long pillared corridors and twenty-two holy wells."
+    },
+    {
+      "id": "palani-murugan",
+      "order": 91,
+      "title": "Palani Murugan Temple",
+      "subtitle": "The Hill of the Young Ascetic",
+      "type": "south",
+      "emblem": "spear",
+      "palette": "dawn",
+      "description": "The hill temple in Tamil Nadu, one of the six abodes of Murugan, where the god stands as a young ascetic with a staff; its idol is credited to the siddha Bogar."
+    },
+    {
+      "id": "kapaleeshwarar",
+      "order": 92,
+      "title": "Kapaleeshwarar Temple",
+      "subtitle": "The Pride of Mylapore",
+      "type": "south",
+      "emblem": "trident",
+      "palette": "flame",
+      "description": "The Dravidian temple to Shiva at Mylapore in Chennai, where Parvati is said to have worshipped him in the form of a peahen, which gave the neighbourhood its name."
+    },
+    {
+      "id": "shore-temple-mamallapuram",
+      "order": 93,
+      "title": "Shore Temple",
+      "subtitle": "The Pallava Temple by the Sea",
+      "type": "south",
+      "emblem": "conch",
+      "palette": "ocean",
+      "description": "The 8th-century granite temple on the Bay of Bengal at Mamallapuram, built under the Pallava king Narasimhavarman II, among South India's oldest structural stone temples."
+    },
+    {
+      "id": "kanyakumari-amman",
+      "order": 94,
+      "title": "Kumari Amman Temple",
+      "subtitle": "The Goddess at Land's End",
+      "type": "south",
+      "emblem": "star",
+      "palette": "ocean",
+      "description": "The temple of the maiden goddess Kanya Kumari at India's southern tip, where three seas meet, famed for the legend of her brilliant diamond nose-ring."
+    },
+    {
+      "id": "anantha-padmanabhaswamy",
+      "order": 95,
+      "title": "Padmanabhaswamy Temple",
+      "subtitle": "The Lord on the Serpent",
+      "type": "south",
+      "emblem": "serpent",
+      "palette": "royal",
+      "description": "The Thiruvananthapuram temple of Vishnu reclining on the serpent Ananta, long tied to the Travancore royal family, whose vaults revealed vast treasure in 2011."
+    },
+    {
+      "id": "sabarimala",
+      "order": 96,
+      "title": "Sabarimala",
+      "subtitle": "The Hill Shrine of Ayyappa",
+      "type": "south",
+      "emblem": "mountain",
+      "palette": "forest",
+      "description": "The forest shrine of Ayyappa in Kerala's Western Ghats, reached after a 41-day vow, where pilgrims carrying the irumudi bundle climb eighteen holy steps."
+    },
+    {
+      "id": "guruvayur",
+      "order": 97,
+      "title": "Guruvayur Temple",
+      "subtitle": "The Dwarka of the South",
+      "type": "south",
+      "emblem": "elephant",
+      "palette": "dawn",
+      "description": "The beloved Krishna temple in Kerala's Thrissur district, called the Dwarka of the South, known for its temple elephants and for the thousands of weddings held there."
+    },
+    {
+      "id": "vadakkunnathan",
+      "order": 98,
+      "title": "Vadakkunnathan Temple",
+      "subtitle": "The Heart of Thrissur Pooram",
+      "type": "south",
+      "emblem": "temple",
+      "palette": "flame",
+      "description": "The ancient Shiva temple at the centre of Thrissur, a classic of Kerala's wooden architecture, whose grounds host the spectacular Thrissur Pooram."
+    },
+    {
+      "id": "attukal-bhagavathy",
+      "order": 99,
+      "title": "Attukal Bhagavathy Temple",
+      "subtitle": "The Festival of a Million Hearths",
+      "type": "south",
+      "emblem": "vessel",
+      "palette": "flame",
+      "description": "The Thiruvananthapuram temple where vast crowds of women cook rice in earthen pots at Attukal Pongala, counted among the largest gatherings of women on earth."
+    },
+    {
+      "id": "manakula-vinayagar",
+      "order": 100,
+      "title": "Manakula Vinayagar Temple",
+      "subtitle": "The Ganesha of Puducherry",
+      "type": "south",
+      "emblem": "elephant",
+      "palette": "dawn",
+      "description": "The Ganesha temple in Puducherry's old French quarter, which predates French rule and is known for its golden chariot."
+    }
+  ]
+}

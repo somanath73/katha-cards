@@ -1,0 +1,245 @@
+{
+  "cardId": "ranakpur-jain-temple",
+  "questions": [
+    {
+      "id": "ranakpur-jain-temple-q01",
+      "difficulty": "easy",
+      "q": "The Ranakpur Jain Temple is famed for how many carved pillars?",
+      "options": ["999", "1,111", "1,008", "1,444"],
+      "answer": 3,
+      "explanation": "Ranakpur's halls rest on 1,444 marble pillars, and tradition says no two are carved exactly alike."
+    },
+    {
+      "id": "ranakpur-jain-temple-q02",
+      "difficulty": "easy",
+      "q": "In which state is the Ranakpur Jain Temple?",
+      "options": ["Madhya Pradesh", "Karnataka", "Rajasthan", "Gujarat"],
+      "answer": 2,
+      "explanation": "Ranakpur lies in a valley of the Aravalli hills in Rajasthan, between Udaipur and Jodhpur."
+    },
+    {
+      "id": "ranakpur-jain-temple-q03",
+      "difficulty": "easy",
+      "q": "The main shrine at Ranakpur is dedicated to which tirthankara?",
+      "options": ["Neminatha", "Adinatha", "Parshvanatha", "Mahavira"],
+      "answer": 1,
+      "explanation": "The Chaumukha temple honours Adinatha, the first tirthankara, whose image faces all four directions."
+    },
+    {
+      "id": "ranakpur-jain-temple-q04",
+      "difficulty": "easy",
+      "q": "Ranakpur takes its name from which Rajput ruler, patron of the temple?",
+      "options": ["Rao Jodha", "Maharana Pratap", "Rana Kumbha", "Rana Sanga"],
+      "answer": 2,
+      "explanation": "Rana Kumbha granted the land, and the town that grew up around the temple was named after him."
+    },
+    {
+      "id": "ranakpur-jain-temple-q05",
+      "difficulty": "easy",
+      "q": "Who is traditionally credited with building the Ranakpur Jain Temple?",
+      "options": ["Vastupala", "Vimal Shah", "Bhama Shah", "Dharna Shah"],
+      "answer": 3,
+      "explanation": "Dharna Shah, a Jain minister of Rana Kumbha, began the temple in the 15th century."
+    },
+    {
+      "id": "ranakpur-jain-temple-q06",
+      "difficulty": "easy",
+      "q": "In which century was the Ranakpur Jain Temple begun?",
+      "options": ["13th century", "17th century", "11th century", "15th century"],
+      "answer": 3,
+      "explanation": "Work began in the late 1430s under Rana Kumbha and is said to have continued for about fifty years."
+    },
+    {
+      "id": "ranakpur-jain-temple-q07",
+      "difficulty": "easy",
+      "q": "From which stone is the Ranakpur Jain Temple built?",
+      "options": ["Granite", "Laterite", "Red sandstone", "Marble"],
+      "answer": 3,
+      "explanation": "The temple is built of pale marble, which glows with changing tones as daylight moves through its halls."
+    },
+    {
+      "id": "ranakpur-jain-temple-q08",
+      "difficulty": "easy",
+      "q": "In which hills does the Ranakpur Jain Temple stand?",
+      "options": ["Vindhya", "Nilgiri", "Aravalli", "Satpura"],
+      "answer": 2,
+      "explanation": "Ranakpur sits in a forested valley on the western side of the Aravalli range."
+    },
+    {
+      "id": "ranakpur-jain-temple-q09",
+      "difficulty": "easy",
+      "q": "Ranakpur's Chaumukha temple holds images of Adinatha facing how many directions?",
+      "options": ["Ten", "Two", "Four", "Eight"],
+      "answer": 2,
+      "explanation": "Chaumukha means four-faced: four images of Adinatha face the four cardinal directions from the central sanctum."
+    },
+    {
+      "id": "ranakpur-jain-temple-q10",
+      "difficulty": "easy",
+      "q": "The ruler who patronised the Ranakpur temple governed which Rajput kingdom?",
+      "options": ["Amber", "Marwar", "Bikaner", "Mewar"],
+      "answer": 3,
+      "explanation": "Rana Kumbha was the ruler of Mewar, then centred on Chittorgarh, and one of its great builders."
+    },
+    {
+      "id": "ranakpur-jain-temple-q11",
+      "difficulty": "medium",
+      "q": "What is traditionally said about the 1,444 pillars of the Ranakpur temple?",
+      "options": ["No two are carved alike", "Each was gifted by a king", "All were cut from one rock", "Each holds a sacred relic"],
+      "answer": 0,
+      "explanation": "The pillars are said to differ from one another in their carving, adding to the temple's fame."
+    },
+    {
+      "id": "ranakpur-jain-temple-q12",
+      "difficulty": "medium",
+      "q": "To which branch of Jainism does the Ranakpur temple belong?",
+      "options": ["Terapanthi", "Sthanakvasi", "Digambara", "Svetambara"],
+      "answer": 3,
+      "explanation": "Ranakpur is a Svetambara temple; Sthanakvasis and Terapanthis are Svetambara streams that do not worship images."
+    },
+    {
+      "id": "ranakpur-jain-temple-q13",
+      "difficulty": "medium",
+      "q": "Adinatha, the presiding deity at Ranakpur, is also known by which name?",
+      "options": ["Ajitanatha", "Abhinandananatha", "Sambhavanatha", "Rishabhanatha"],
+      "answer": 3,
+      "explanation": "Adinatha, the first tirthankara, is also called Rishabhanatha or Rishabhadeva; the other three are the second to fourth tirthankaras."
+    },
+    {
+      "id": "ranakpur-jain-temple-q14",
+      "difficulty": "medium",
+      "q": "Dharna Shah, who built the Ranakpur temple, served Rana Kumbha in what role?",
+      "options": ["Minister", "Court poet", "Royal priest", "Army general"],
+      "answer": 0,
+      "explanation": "Dharna Shah was a Jain minister at Rana Kumbha's court, who sought the king's support for his temple."
+    },
+    {
+      "id": "ranakpur-jain-temple-q15",
+      "difficulty": "medium",
+      "q": "Rana Kumbha, patron of Ranakpur, raised which victory tower at Chittorgarh?",
+      "options": ["Vijay Stambha", "Fateh Burj", "Chand Minar", "Kirti Stambha"],
+      "answer": 0,
+      "explanation": "Kumbha built the nine-storeyed Vijay Stambha; the older Kirti Stambha at Chittor is a Jain tower built by a merchant."
+    },
+    {
+      "id": "ranakpur-jain-temple-q16",
+      "difficulty": "medium",
+      "q": "Rana Kumbha, patron of Ranakpur, belonged to which Rajput clan?",
+      "options": ["Chauhan", "Sisodia", "Kachhwaha", "Rathore"],
+      "answer": 1,
+      "explanation": "The Sisodias ruled Mewar; the Rathores ruled Marwar and the Kachhwahas Amber."
+    },
+    {
+      "id": "ranakpur-jain-temple-q17",
+      "difficulty": "medium",
+      "q": "Ranakpur lies on the road between Udaipur and which other Rajasthan city?",
+      "options": ["Bikaner", "Jodhpur", "Jaipur", "Kota"],
+      "answer": 1,
+      "explanation": "Ranakpur is a popular stop on the route between Udaipur and Jodhpur through the Aravalli hills."
+    },
+    {
+      "id": "ranakpur-jain-temple-q18",
+      "difficulty": "medium",
+      "q": "Which great hill fort, built by the same ruler who patronised Ranakpur, stands close by?",
+      "options": ["Mehrangarh", "Amber Fort", "Kumbhalgarh", "Jaisalmer Fort"],
+      "answer": 2,
+      "explanation": "Rana Kumbha built Kumbhalgarh, with its famously long walls, a short drive from Ranakpur."
+    },
+    {
+      "id": "ranakpur-jain-temple-q19",
+      "difficulty": "medium",
+      "q": "In which district of Rajasthan is the Ranakpur Jain Temple?",
+      "options": ["Pali", "Rajsamand", "Udaipur", "Sirohi"],
+      "answer": 0,
+      "explanation": "Ranakpur lies in Pali district near the town of Sadri, on the western slopes of the Aravallis."
+    },
+    {
+      "id": "ranakpur-jain-temple-q20",
+      "difficulty": "medium",
+      "q": "Rana Kumbha, patron of Ranakpur, ruled from which capital?",
+      "options": ["Jodhpur", "Chittorgarh", "Udaipur", "Bundi"],
+      "answer": 1,
+      "explanation": "Kumbha ruled Mewar from Chittorgarh; Udaipur was founded later, in the 16th century, by Udai Singh II."
+    },
+    {
+      "id": "ranakpur-jain-temple-q21",
+      "difficulty": "medium",
+      "q": "A celebrated marble panel at Ranakpur shows which tirthankara sheltered by a mass of serpent hoods?",
+      "options": ["Shantinatha", "Mahavira", "Parshvanatha", "Neminatha"],
+      "answer": 2,
+      "explanation": "The Parshvanatha panel, with a tangle of serpents and their hoods carved from one slab, is among Ranakpur's most admired works."
+    },
+    {
+      "id": "ranakpur-jain-temple-q22",
+      "difficulty": "medium",
+      "q": "By tradition, the Ranakpur temple follows a dream of the Nalinigulma, which is what?",
+      "options": ["A celestial vimana", "A heavenly river", "A sacred lotus lake", "A jewelled mountain"],
+      "answer": 0,
+      "explanation": "Dharna Shah is said to have dreamt of the Nalinigulma vimana, a celestial palace-vehicle, and built his temple in its image."
+    },
+    {
+      "id": "ranakpur-jain-temple-q23",
+      "difficulty": "hard",
+      "q": "Which architect is traditionally credited with designing the Ranakpur temple?",
+      "options": ["Prabhashankar Sompura", "Depaka", "Jaita", "Chandrakant Sompura"],
+      "answer": 1,
+      "explanation": "The design is credited to the architect Depaka; Jaita carved Chittor's Vijay Stambha, and the Sompuras are modern temple-builders."
+    },
+    {
+      "id": "ranakpur-jain-temple-q24",
+      "difficulty": "hard",
+      "q": "The Ranakpur temple's full name pairs Chaturmukha with whose name?",
+      "options": ["Dharna's", "Adinatha's", "Depaka's", "Kumbha's"],
+      "answer": 0,
+      "explanation": "The temple is known as the Chaturmukha Dharana Vihara, joining its four-faced plan with the name of its builder Dharna Shah."
+    },
+    {
+      "id": "ranakpur-jain-temple-q25",
+      "difficulty": "hard",
+      "q": "Ranakpur's four-faced image recalls a tirthankara preaching in which divine assembly hall?",
+      "options": ["Sudharma", "Samavasarana", "Mahamandapa", "Ranga mandapa"],
+      "answer": 1,
+      "explanation": "In the samavasarana a tirthankara is seen preaching from all four sides, the idea behind four-faced Chaumukha images."
+    },
+    {
+      "id": "ranakpur-jain-temple-q26",
+      "difficulty": "hard",
+      "q": "Rana Kumbha, patron of Ranakpur, wrote the Rasikapriya, a commentary on which poem?",
+      "options": ["Kumarasambhava", "Raghuvamsha", "Gita Govinda", "Meghaduta"],
+      "answer": 2,
+      "explanation": "Kumbha was a scholar as well as a builder, and his Rasikapriya comments on Jayadeva's Gita Govinda."
+    },
+    {
+      "id": "ranakpur-jain-temple-q27",
+      "difficulty": "hard",
+      "q": "In Jain tradition, Adinatha of Ranakpur was the son of King Nabhi and which queen?",
+      "options": ["Marudevi", "Trishala", "Shivadevi", "Vama"],
+      "answer": 0,
+      "explanation": "Marudevi was Adinatha's mother; Trishala was Mahavira's, Vama Parshvanatha's and Shivadevi Neminatha's."
+    },
+    {
+      "id": "ranakpur-jain-temple-q28",
+      "difficulty": "hard",
+      "q": "By Jain tradition, on which mountain did Adinatha, Ranakpur's presiding deity, attain liberation?",
+      "options": ["Sammed Shikhar", "Ashtapada", "Girnar", "Shatrunjaya"],
+      "answer": 1,
+      "explanation": "Jain tradition places Adinatha's nirvana on Mount Ashtapada, often identified with Kailash in the Himalaya."
+    },
+    {
+      "id": "ranakpur-jain-temple-q29",
+      "difficulty": "hard",
+      "q": "Bahubali, a son of Adinatha (Ranakpur's deity), is honoured by a giant statue at which Karnataka site?",
+      "options": ["Shravanabelagola", "Pattadakal", "Hampi", "Badami"],
+      "answer": 0,
+      "explanation": "The 10th-century monolith of Bahubali, or Gommateshwara, stands on Vindhyagiri hill at Shravanabelagola."
+    },
+    {
+      "id": "ranakpur-jain-temple-q30",
+      "difficulty": "hard",
+      "q": "Beside the Jain temples at Ranakpur stands an older temple to which Hindu god?",
+      "options": ["Indra", "Surya", "Kartikeya", "Kubera"],
+      "answer": 1,
+      "explanation": "Ranakpur's Sun temple, carved with horses and chariots fitting the sun god, stands a short walk from the Jain complex."
+    }
+  ]
+}

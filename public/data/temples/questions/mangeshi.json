@@ -1,0 +1,245 @@
+{
+  "cardId": "mangeshi",
+  "questions": [
+    {
+      "id": "mangeshi-q01",
+      "difficulty": "easy",
+      "q": "In which state is the Shri Mangeshi Temple?",
+      "options": ["Karnataka", "Maharashtra", "Goa", "Kerala"],
+      "answer": 2,
+      "explanation": "The Mangeshi Temple stands at Priol in Goa and is one of the best-known Hindu temples in the state."
+    },
+    {
+      "id": "mangeshi-q02",
+      "difficulty": "easy",
+      "q": "Mangesh, the deity of the Shri Mangeshi Temple, is a form of which god?",
+      "options": ["Vishnu", "Shiva", "Surya", "Ganesha"],
+      "answer": 1,
+      "explanation": "Mangesh is Shiva, worshipped as a linga, and the temple is among Goa's most important Shiva shrines."
+    },
+    {
+      "id": "mangeshi-q03",
+      "difficulty": "easy",
+      "q": "What seven-storey structure is a landmark of the Shri Mangeshi Temple?",
+      "options": ["A flagstaff", "A bell tower", "A gopuram", "A lamp tower"],
+      "answer": 3,
+      "explanation": "The white deepastambha, a lamp tower of seven storeys, is lit with oil lamps on festive nights and is a symbol of Goan temples."
+    },
+    {
+      "id": "mangeshi-q04",
+      "difficulty": "easy",
+      "q": "Why was the Mangesh linga moved inland from its original site in the 16th century?",
+      "options": ["After an earthquake", "After a great flood", "To protect it from the Portuguese", "To follow a royal capital"],
+      "answer": 2,
+      "explanation": "As temples in Portuguese-held Salcete were being destroyed, devotees carried the linga across the river to safer territory."
+    },
+    {
+      "id": "mangeshi-q05",
+      "difficulty": "easy",
+      "q": "Which singer's family took its surname from the Goan village of the Shri Mangeshi Temple?",
+      "options": ["Lata Mangeshkar", "Shobha Gurtu", "Suresh Wadkar", "Kishori Amonkar"],
+      "answer": 0,
+      "explanation": "The family adopted the name Mangeshkar in honour of their home village in Goa and its god, Mangesh."
+    },
+    {
+      "id": "mangeshi-q06",
+      "difficulty": "easy",
+      "q": "According to the legend of Mangeshi, Shiva frightened Parvati in the form of which animal?",
+      "options": ["A tiger", "A lion", "A serpent", "An elephant"],
+      "answer": 0,
+      "explanation": "By legend Shiva took the form of a tiger to tease Parvati, and her frightened cry to him gave the deity his name."
+    },
+    {
+      "id": "mangeshi-q07",
+      "difficulty": "easy",
+      "q": "Which night festival of Shiva is a major celebration at the Shri Mangeshi Temple?",
+      "options": ["Holi", "Diwali", "Janmashtami", "Mahashivratri"],
+      "answer": 3,
+      "explanation": "Mahashivratri brings large crowds to Mangeshi, where devotees keep vigil and worship Shiva through the night."
+    },
+    {
+      "id": "mangeshi-q08",
+      "difficulty": "easy",
+      "q": "In what form is Mangesh worshipped in the sanctum of the Shri Mangeshi Temple?",
+      "options": ["A seated stone idol", "A linga", "A painted wooden image", "A Nataraja bronze"],
+      "answer": 1,
+      "explanation": "Mangesh is a Shiva linga, the same sacred emblem said to have been carried from the temple's original site."
+    },
+    {
+      "id": "mangeshi-q09",
+      "difficulty": "easy",
+      "q": "In which century was the Mangesh linga moved from its original site to Priol?",
+      "options": ["18th century", "14th century", "16th century", "12th century"],
+      "answer": 2,
+      "explanation": "The move came in the 16th century, during the early years of Portuguese rule in coastal Goa."
+    },
+    {
+      "id": "mangeshi-q10",
+      "difficulty": "easy",
+      "q": "In which Goan taluka, famous for its many temples, does the Shri Mangeshi Temple stand?",
+      "options": ["Ponda", "Bardez", "Canacona", "Salcete"],
+      "answer": 0,
+      "explanation": "Ponda taluka holds many of Goa's great temples, several of them moved there from coastal Salcete in the 16th century."
+    },
+    {
+      "id": "mangeshi-q11",
+      "difficulty": "medium",
+      "q": "What was the name of the Mangesh linga's original site before it was moved to Priol?",
+      "options": ["Gopakapattana", "Gomantak", "Kushasthali", "Chandrapur"],
+      "answer": 2,
+      "explanation": "The linga was first worshipped at Kushasthali; Gomantak is an old name for Goa, and Chandrapur and Gopakapattana were old capitals."
+    },
+    {
+      "id": "mangeshi-q12",
+      "difficulty": "medium",
+      "q": "Which river did the Mangesh linga cross on its way from Kushasthali to Priol?",
+      "options": ["Sal", "Mandovi", "Chapora", "Zuari"],
+      "answer": 3,
+      "explanation": "Devotees carried the linga across the Zuari from Salcete to the lands around Ponda, beyond Portuguese control at the time."
+    },
+    {
+      "id": "mangeshi-q13",
+      "difficulty": "medium",
+      "q": "In which village does the Shri Mangeshi Temple stand today?",
+      "options": ["Priol", "Bandora", "Cortalim", "Kavlem"],
+      "answer": 0,
+      "explanation": "The temple is at Mangeshi in Priol, Ponda taluka, a few kilometres from the goddess temples of Kavlem and Mardol."
+    },
+    {
+      "id": "mangeshi-q14",
+      "difficulty": "medium",
+      "q": "The Shri Mangeshi Temple is the family deity of many families of which community?",
+      "options": ["Karhade Brahmins", "Gaud Saraswat Brahmins", "Deshastha Brahmins", "Chitpavan Brahmins"],
+      "answer": 1,
+      "explanation": "Mangesh is a kuladevata of many Gaud Saraswat families, who return to Mangeshi for family rites and festivals."
+    },
+    {
+      "id": "mangeshi-q15",
+      "difficulty": "medium",
+      "q": "According to legend, Parvati's frightened cry gave Mangesh his name by calling Shiva lord of what?",
+      "options": ["The Ganga", "The dance", "The beasts", "The mountains"],
+      "answer": 3,
+      "explanation": "Parvati is said to have cried \"Trahi mam Girisha\", save me, lord of the mountains, and \"mam Girisha\" became Mangirish or Mangesh."
+    },
+    {
+      "id": "mangeshi-q16",
+      "difficulty": "medium",
+      "q": "Which goddess's major temple stands at Kavlem, close to the Shri Mangeshi Temple?",
+      "options": ["Bhagavati", "Shantadurga", "Kamakshi", "Mahalasa"],
+      "answer": 1,
+      "explanation": "The Shantadurga temple at Kavlem is one of Goa's largest, and like Mangeshi it was moved inland in the 16th century."
+    },
+    {
+      "id": "mangeshi-q17",
+      "difficulty": "medium",
+      "q": "Mahalasa Narayani, whose temple at Mardol stands near Mangeshi, is a form of which avatar of Vishnu?",
+      "options": ["Narasimha", "Mohini", "Vamana", "Matsya"],
+      "answer": 1,
+      "explanation": "Mahalasa is worshipped as Mohini, the enchantress form of Vishnu, and is another family deity of many Saraswat families."
+    },
+    {
+      "id": "mangeshi-q18",
+      "difficulty": "medium",
+      "q": "According to tradition, the goddess of the Kavlem temple near Mangeshi brought peace between which two gods?",
+      "options": ["Indra and Agni", "Brahma and Shiva", "Surya and Chandra", "Shiva and Vishnu"],
+      "answer": 3,
+      "explanation": "Her name Shantadurga, the peaceful Durga, comes from the legend that she calmed a fierce battle between Shiva and Vishnu."
+    },
+    {
+      "id": "mangeshi-q19",
+      "difficulty": "medium",
+      "q": "Gaud Saraswat Brahmins, devotees of Mangesh, traditionally trace their origin to the banks of which river?",
+      "options": ["Sindhu", "Saraswati", "Godavari", "Narmada"],
+      "answer": 1,
+      "explanation": "The Saraswats take their name from the ancient Saraswati river, from whose banks their ancestors are said to have come."
+    },
+    {
+      "id": "mangeshi-q20",
+      "difficulty": "medium",
+      "q": "According to legend, Goa, home of Mangeshi, was reclaimed from the sea by which avatar of Vishnu?",
+      "options": ["Rama", "Parashurama", "Matsya", "Vamana"],
+      "answer": 1,
+      "explanation": "By legend Parashurama shot an arrow into the sea and the waters drew back to form the Konkan coast, including Goa."
+    },
+    {
+      "id": "mangeshi-q21",
+      "difficulty": "medium",
+      "q": "On which day of the week is Mangesh traditionally taken out in a palanquin procession at Mangeshi?",
+      "options": ["Monday", "Friday", "Saturday", "Thursday"],
+      "answer": 0,
+      "explanation": "Monday is Shiva's day, and the weekly palkhi of Mangesh around the temple courtyard is a regular sight for visitors."
+    },
+    {
+      "id": "mangeshi-q22",
+      "difficulty": "medium",
+      "q": "Which singer and stage actor, father of Lata Mangeshkar, took the surname Mangeshkar?",
+      "options": ["Vasantrao Deshpande", "Dinanath Mangeshkar", "Bal Gandharva", "Hridaynath Mangeshkar"],
+      "answer": 1,
+      "explanation": "Dinanath, a celebrated Marathi stage singer with Goan roots, adopted the name Mangeshkar, which his children made famous."
+    },
+    {
+      "id": "mangeshi-q23",
+      "difficulty": "hard",
+      "q": "Kushasthali, the original site of the Mangesh linga, is identified with which present-day Goan village?",
+      "options": ["Colva", "Verna", "Cortalim", "Loutolim"],
+      "answer": 2,
+      "explanation": "Kushasthali is today's Cortalim, on the south bank of the Zuari, where the shrine stood before the 16th-century move."
+    },
+    {
+      "id": "mangeshi-q24",
+      "difficulty": "hard",
+      "q": "In which Ponda village, near Mangeshi, stands the old Shiva temple of Shri Nagesh?",
+      "options": ["Bandora", "Kavlem", "Mardol", "Shiroda"],
+      "answer": 0,
+      "explanation": "The Nagesh temple at Bandora, also called Bandivade, is another old Shiva shrine in the temple country around Mangeshi."
+    },
+    {
+      "id": "mangeshi-q25",
+      "difficulty": "hard",
+      "q": "Like Mangesh, which deity was moved from Margao to a new temple at Zambaulim?",
+      "options": ["Saptakoteshwar", "Mahalakshmi", "Ramnath", "Damodar"],
+      "answer": 3,
+      "explanation": "Damodar, a form of Shiva, was taken from Margao to Zambaulim in the 16th century, much as Mangesh went to Priol."
+    },
+    {
+      "id": "mangeshi-q26",
+      "difficulty": "hard",
+      "q": "Which Maratha ruler rebuilt Goa's Saptakoteshwar Temple at Narve?",
+      "options": ["Shivaji", "Sambhaji", "Baji Rao I", "Shahu"],
+      "answer": 0,
+      "explanation": "Shivaji had the Saptakoteshwar temple rebuilt in the 17th century, a sign of the Maratha interest in Goa's old shrines."
+    },
+    {
+      "id": "mangeshi-q27",
+      "difficulty": "hard",
+      "q": "Goan temples such as Mangeshi are run by a body of hereditary members called what?",
+      "options": ["Sarpanchs", "Pujaris", "Mahajans", "Panchas"],
+      "answer": 2,
+      "explanation": "The mahajans, member families of the temple, manage its affairs under rules that were codified during Portuguese rule."
+    },
+    {
+      "id": "mangeshi-q28",
+      "difficulty": "hard",
+      "q": "The Ramnath temple near Mangeshi was moved from which Salcete village in the 16th century?",
+      "options": ["Cortalim", "Colva", "Verna", "Loutolim"],
+      "answer": 3,
+      "explanation": "Ramnath was taken from Loutolim to Ramnathi in Ponda, one of several deities carried inland from Salcete in that period."
+    },
+    {
+      "id": "mangeshi-q29",
+      "difficulty": "hard",
+      "q": "The goddess Mahalasa, now worshipped at Mardol near Mangeshi, was moved there from which village?",
+      "options": ["Cortalim", "Loutolim", "Verna", "Margao"],
+      "answer": 2,
+      "explanation": "Mahalasa's original temple was at Verna in Salcete; she was moved to Mardol, a short walk from Mangeshi, in the 16th century."
+    },
+    {
+      "id": "mangeshi-q30",
+      "difficulty": "hard",
+      "q": "The goddess Kamakshi, another Goan deity moved inland in the 16th century, now has her temple at which village?",
+      "options": ["Shiroda", "Mardol", "Zambaulim", "Kavlem"],
+      "answer": 0,
+      "explanation": "Kamakshi was brought from Raia in Salcete to Shiroda, joining the cluster of relocated shrines in and around Ponda."
+    }
+  ]
+}

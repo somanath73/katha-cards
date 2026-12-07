@@ -1,0 +1,245 @@
+{
+  "cardId": "palitana",
+  "questions": [
+    {
+      "id": "palitana-q01",
+      "difficulty": "easy",
+      "q": "On which hill do the Palitana Temples stand?",
+      "options": ["Taranga", "Pavagadh", "Shatrunjaya", "Girnar"],
+      "answer": 2,
+      "explanation": "Palitana's temple-city crowns Shatrunjaya hill, one of the holiest places of the Jain faith."
+    },
+    {
+      "id": "palitana-q02",
+      "difficulty": "easy",
+      "q": "The Palitana Temples are sacred to followers of which faith?",
+      "options": ["Zoroastrianism", "Jainism", "Buddhism", "Sikhism"],
+      "answer": 1,
+      "explanation": "Palitana is among the most sacred Jain pilgrimages, its hilltop covered with hundreds of shrines."
+    },
+    {
+      "id": "palitana-q03",
+      "difficulty": "easy",
+      "q": "Roughly how many steps lead up to the Palitana Temples?",
+      "options": ["More than 3,000", "About 1,000", "About 300", "More than 10,000"],
+      "answer": 0,
+      "explanation": "Pilgrims climb more than 3,000 stone steps to reach the temples on the summit, usually starting before dawn."
+    },
+    {
+      "id": "palitana-q04",
+      "difficulty": "easy",
+      "q": "In which state are the Palitana Temples?",
+      "options": ["Rajasthan", "Maharashtra", "Gujarat", "Madhya Pradesh"],
+      "answer": 2,
+      "explanation": "Palitana is a town in the Saurashtra region of Gujarat, at the foot of its sacred temple hill."
+    },
+    {
+      "id": "palitana-q05",
+      "difficulty": "easy",
+      "q": "The Palitana Temples are above all sacred to which tirthankara?",
+      "options": ["Neminatha", "Adinatha", "Mahavira", "Parshvanatha"],
+      "answer": 1,
+      "explanation": "The hill is especially holy to Adinatha, the first tirthankara, whose temple is the chief shrine on the summit."
+    },
+    {
+      "id": "palitana-q06",
+      "difficulty": "easy",
+      "q": "From which stone are most of the Palitana Temples built?",
+      "options": ["Granite", "Marble", "Laterite", "Brick"],
+      "answer": 1,
+      "explanation": "Hundreds of carved marble shrines cover the twin ridges of the hilltop."
+    },
+    {
+      "id": "palitana-q07",
+      "difficulty": "easy",
+      "q": "Pilgrims unable to climb to the Palitana Temples may be carried up in what?",
+      "options": ["A bullock cart", "A doli", "A horse carriage", "A camel saddle"],
+      "answer": 1,
+      "explanation": "Doli bearers carry pilgrims up the long stairway in a cloth or cane seat slung from poles."
+    },
+    {
+      "id": "palitana-q08",
+      "difficulty": "easy",
+      "q": "The name of Palitana's sacred hill means victory over what?",
+      "options": ["Hunger", "Death", "Darkness", "Enemies"],
+      "answer": 3,
+      "explanation": "Shatrunjaya means conqueror of enemies, understood in the Jain sense as victory over inner foes like anger and greed."
+    },
+    {
+      "id": "palitana-q09",
+      "difficulty": "easy",
+      "q": "Adinatha, chief deity of the Palitana Temples, is which tirthankara in the Jain line?",
+      "options": ["The tenth", "The twenty-fourth", "The twenty-second", "The first"],
+      "answer": 3,
+      "explanation": "Adinatha, also called Rishabhanatha, is the first of the twenty-four tirthankaras of the present age."
+    },
+    {
+      "id": "palitana-q10",
+      "difficulty": "easy",
+      "q": "In which district of Gujarat are the Palitana Temples?",
+      "options": ["Rajkot", "Amreli", "Junagadh", "Bhavnagar"],
+      "answer": 3,
+      "explanation": "Palitana lies in Bhavnagar district, about 50 km from the city of Bhavnagar."
+    },
+    {
+      "id": "palitana-q11",
+      "difficulty": "medium",
+      "q": "By custom, who may stay overnight among the hilltop temples of Palitana?",
+      "options": ["Only temple priests", "Only monks", "No one", "Only the trustees"],
+      "answer": 2,
+      "explanation": "The hilltop is held to be the abode of the divine, so by custom everyone, priests included, comes down before nightfall."
+    },
+    {
+      "id": "palitana-q12",
+      "difficulty": "medium",
+      "q": "During which season is Palitana's temple hill closed to pilgrims?",
+      "options": ["Deep winter", "The monsoon", "The Navratri days", "High summer"],
+      "answer": 1,
+      "explanation": "The hill closes during the four monsoon months of chaturmas, when Jain monks and nuns stay in one place."
+    },
+    {
+      "id": "palitana-q13",
+      "difficulty": "medium",
+      "q": "On which full moon does Palitana's temple hill reopen after the monsoon, drawing huge crowds?",
+      "options": ["Guru Purnima", "Buddha Purnima", "Sharad Purnima", "Kartik Purnima"],
+      "answer": 3,
+      "explanation": "The yatra resumes on Kartik Purnima, when thousands of pilgrims climb the hill on its first day open."
+    },
+    {
+      "id": "palitana-q14",
+      "difficulty": "medium",
+      "q": "Which river flows below Palitana's temple hill?",
+      "options": ["Mahi", "Bhadar", "Shetrunji", "Sabarmati"],
+      "answer": 2,
+      "explanation": "The Shetrunji river, sharing its name with the hill, flows past Palitana towards the Gulf of Khambhat."
+    },
+    {
+      "id": "palitana-q15",
+      "difficulty": "medium",
+      "q": "What are the walled clusters of temples on Palitana's hill called?",
+      "options": ["Akharas", "Pols", "Tuks", "Basadis"],
+      "answer": 2,
+      "explanation": "The shrines stand in fortified enclosures called tuks; basadi is the Karnataka word for a Jain temple."
+    },
+    {
+      "id": "palitana-q16",
+      "difficulty": "medium",
+      "q": "By Jain tradition, which chief disciple of Adinatha attained liberation on Palitana's hill?",
+      "options": ["Pundarika", "Sudharma", "Jambu", "Gautama"],
+      "answer": 0,
+      "explanation": "Pundarika, Adinatha's chief disciple, is said to have attained moksha here; Gautama and Sudharma were Mahavira's disciples."
+    },
+    {
+      "id": "palitana-q17",
+      "difficulty": "medium",
+      "q": "Which other Gujarat mountain, near Junagadh, is a great Jain pilgrimage sacred to Neminatha?",
+      "options": ["Chotila", "Girnar", "Taranga", "Pavagadh"],
+      "answer": 1,
+      "explanation": "Girnar, where Neminatha is believed to have attained liberation, is often paired with Palitana in Jain pilgrimage."
+    },
+    {
+      "id": "palitana-q18",
+      "difficulty": "medium",
+      "q": "To which branch of Jainism do the Palitana Temples chiefly belong?",
+      "options": ["Digambara", "Svetambara", "Yapaniya", "Kanji Panth"],
+      "answer": 1,
+      "explanation": "Palitana is the foremost tirtha of the Svetambara Jains, whose temples cover the hilltop."
+    },
+    {
+      "id": "palitana-q19",
+      "difficulty": "medium",
+      "q": "Palitana's hill is also revered as Siddhachal, recalling what?",
+      "options": ["Souls attaining liberation there", "A victory in battle", "A spring of healing water", "A king's coronation"],
+      "answer": 0,
+      "explanation": "Siddhas are liberated souls; Jain tradition holds that countless souls attained liberation on this hill."
+    },
+    {
+      "id": "palitana-q20",
+      "difficulty": "medium",
+      "q": "Which core Jain principle shapes the strictly vegetarian customs of Palitana's pilgrims?",
+      "options": ["Asteya", "Satya", "Aparigraha", "Ahimsa"],
+      "answer": 3,
+      "explanation": "Ahimsa, non-violence to all living beings, underlies the Jain diet; aparigraha is non-possession."
+    },
+    {
+      "id": "palitana-q21",
+      "difficulty": "medium",
+      "q": "Which Jain festival of fasting and forgiveness falls while Palitana's hill is closed for the monsoon?",
+      "options": ["Paryushana", "Mahavir Jayanti", "Kartik Purnima", "Akshaya Tritiya"],
+      "answer": 0,
+      "explanation": "Paryushana, ending in the asking of forgiveness, falls in the monsoon months around Bhadrapada."
+    },
+    {
+      "id": "palitana-q22",
+      "difficulty": "medium",
+      "q": "Adinatha, chief deity at Palitana, is often recognised in images by which feature?",
+      "options": ["A crown of peacock feathers", "A canopy of serpent hoods", "A lotus held in each hand", "Locks of hair on his shoulders"],
+      "answer": 3,
+      "explanation": "Adinatha's images often show locks of hair falling to his shoulders; a serpent canopy marks Parshvanatha."
+    },
+    {
+      "id": "palitana-q23",
+      "difficulty": "hard",
+      "q": "A shrine to which Muslim saint stands on Palitana's temple hill?",
+      "options": ["Haji Ali", "Salim Chishti", "Angar Pir", "Shah Alam"],
+      "answer": 2,
+      "explanation": "The shrine of Angar Pir on the summit is visited by people of many faiths, an old local tradition."
+    },
+    {
+      "id": "palitana-q24",
+      "difficulty": "hard",
+      "q": "Which Jain trust manages the temples on Palitana's hill?",
+      "options": ["Anandji Kalyanji Pedhi", "Shri Mahavir Jain Vidyalaya", "Bharatiya Jnanpith", "Jain Vishva Bharati"],
+      "answer": 0,
+      "explanation": "The Seth Anandji Kalyanji Pedhi, one of the oldest Jain trusts, has long managed the Palitana tirtha."
+    },
+    {
+      "id": "palitana-q25",
+      "difficulty": "hard",
+      "q": "How many times do pilgrims climb Palitana's hill in the devout Navanu Yatra?",
+      "options": ["Ninety-nine", "Twenty-four", "One hundred and eight", "Eight"],
+      "answer": 0,
+      "explanation": "Navanu means ninety-nine; devout pilgrims climb the hill ninety-nine times over a season."
+    },
+    {
+      "id": "palitana-q26",
+      "difficulty": "hard",
+      "q": "Which Rajput dynasty ruled the former princely state of Palitana?",
+      "options": ["Jadeja", "Chudasama", "Gohil", "Jhala"],
+      "answer": 2,
+      "explanation": "Palitana was ruled by Gohil Rajputs, like nearby Bhavnagar; the Jadejas ruled Kutch."
+    },
+    {
+      "id": "palitana-q27",
+      "difficulty": "hard",
+      "q": "The Jain temple on Taranga hill in Gujarat, built by Kumarapala, honours which tirthankara?",
+      "options": ["Adinatha", "Ajitanatha", "Neminatha", "Shantinatha"],
+      "answer": 1,
+      "explanation": "Kumarapala, the Chaulukya patron of Jainism, built the Taranga temple to Ajitanatha, the second tirthankara."
+    },
+    {
+      "id": "palitana-q28",
+      "difficulty": "hard",
+      "q": "According to Jain tradition, which son of Adinatha built the first temple on Palitana's hill?",
+      "options": ["Bharata", "Pundarika", "Marichi", "Bahubali"],
+      "answer": 0,
+      "explanation": "Jain tradition says Bharata, the first chakravartin, raised the first shrine here, which was renewed many times over the ages."
+    },
+    {
+      "id": "palitana-q29",
+      "difficulty": "hard",
+      "q": "Palitana's temples belong to which stream of the Svetambara Jains, the one that worships images?",
+      "options": ["Murtipujaka", "Sthanakvasi", "Taran Panth", "Terapanthi"],
+      "answer": 0,
+      "explanation": "Murtipujaka Svetambaras worship images in temples; Sthanakvasis and Terapanthis do not."
+    },
+    {
+      "id": "palitana-q30",
+      "difficulty": "hard",
+      "q": "Which Jain hill in Jharkhand, where twenty tirthankaras are believed to have attained moksha, ranks with Palitana?",
+      "options": ["Shravanabelagola", "Pawapuri", "Rajgir", "Sammed Shikhar"],
+      "answer": 3,
+      "explanation": "Sammed Shikhar, or Parasnath hill, is the place of liberation of twenty of the twenty-four tirthankaras."
+    }
+  ]
+}
