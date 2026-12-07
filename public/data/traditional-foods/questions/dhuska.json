@@ -1,0 +1,245 @@
+{
+  "cardId": "dhuska",
+  "questions": [
+    {
+      "id": "dhuska-q01",
+      "difficulty": "easy",
+      "q": "Dhuska is a famous fried snack of which state?",
+      "options": ["Rajasthan", "Jharkhand", "Punjab", "Kerala"],
+      "answer": 1,
+      "explanation": "Dhuska is a speciality of Jharkhand, sold hot at roadside stalls and made at home."
+    },
+    {
+      "id": "dhuska-q02",
+      "difficulty": "easy",
+      "q": "Which two ingredients are ground together to make the batter for dhuska?",
+      "options": ["Ragi and urad dal", "Maize and toor dal", "Rice and chana dal", "Wheat and moong dal"],
+      "answer": 2,
+      "explanation": "Soaked rice and chana dal are ground into a thick batter, which is then fried."
+    },
+    {
+      "id": "dhuska-q03",
+      "difficulty": "easy",
+      "q": "Which curry is the classic partner of hot dhuska?",
+      "options": ["Rasam", "Kadhi", "Sambar", "Ghugni"],
+      "answer": 3,
+      "explanation": "Dhuska is traditionally eaten with ghugni, a spiced curry of dried peas or chickpeas."
+    },
+    {
+      "id": "dhuska-q04",
+      "difficulty": "easy",
+      "q": "How is dhuska cooked?",
+      "options": ["Baked", "Dry-roasted", "Deep-fried", "Steamed"],
+      "answer": 2,
+      "explanation": "The batter is fried in hot oil until the outside turns golden and crisp."
+    },
+    {
+      "id": "dhuska-q05",
+      "difficulty": "easy",
+      "q": "Which vegetable curry is also commonly served with hot dhuska?",
+      "options": ["Olan", "Poriyal", "Avial", "Potato curry"],
+      "answer": 3,
+      "explanation": "Besides ghugni, a simple spiced potato curry is a popular partner for dhuska."
+    },
+    {
+      "id": "dhuska-q06",
+      "difficulty": "easy",
+      "q": "Plain dhuska, made from a batter of rice and dal, is what kind of dish?",
+      "options": ["Fish-based", "Mutton-based", "Egg-based", "Vegetarian"],
+      "answer": 3,
+      "explanation": "The batter contains only rice, dal and seasonings, so dhuska itself is vegetarian."
+    },
+    {
+      "id": "dhuska-q07",
+      "difficulty": "easy",
+      "q": "When is dhuska most commonly eaten in Jharkhand?",
+      "options": ["As a cooling summer drink", "As breakfast or a snack", "As a dessert after dinner", "As a sweet for weddings only"],
+      "answer": 1,
+      "explanation": "Hot dhuska with ghugni or potato curry is a favourite breakfast and teatime snack at Jharkhand's roadside stalls."
+    },
+    {
+      "id": "dhuska-q08",
+      "difficulty": "easy",
+      "q": "Handia, a traditional drink of Jharkhand's tribal communities, is made by fermenting which grain?",
+      "options": ["Bajra", "Wheat", "Rice", "Barley"],
+      "answer": 2,
+      "explanation": "Handia is a mildly alcoholic fermented rice drink of tribal Jharkhand, made with a starter."
+    },
+    {
+      "id": "dhuska-q09",
+      "difficulty": "easy",
+      "q": "What shape does a dhuska take when its batter is fried?",
+      "options": ["A small round, puffed disc", "A square, flat slab", "A hollow, crisp tube", "A long, thin spiral"],
+      "answer": 0,
+      "explanation": "A ladle of thick batter puffs in hot oil into a round, golden disc, crisp outside and soft within."
+    },
+    {
+      "id": "dhuska-q10",
+      "difficulty": "easy",
+      "q": "Which fresh ingredient gives dhuska batter its heat?",
+      "options": ["Vanilla", "Green chillies", "Cardamom", "Saffron"],
+      "answer": 1,
+      "explanation": "Green chillies are ground or chopped into the batter, often with ginger, to make dhuska spicy."
+    },
+    {
+      "id": "dhuska-q11",
+      "difficulty": "medium",
+      "q": "Chana dal, used in dhuska, is the split form of which legume?",
+      "options": ["Black chickpea", "Green gram", "Pigeon pea", "Red lentil"],
+      "answer": 0,
+      "explanation": "Chana dal is made by splitting and skinning the desi black chickpea, kala chana."
+    },
+    {
+      "id": "dhuska-q12",
+      "difficulty": "medium",
+      "q": "Dhuska is fried in which deep, round-bottomed pan?",
+      "options": ["Kadhai", "Appe pan", "Tawa", "Handi"],
+      "answer": 0,
+      "explanation": "The kadhai, a deep wok-like pan, holds enough hot oil to fry dhuska evenly."
+    },
+    {
+      "id": "dhuska-q13",
+      "difficulty": "medium",
+      "q": "What is done to the rice and chana dal before they become dhuska batter?",
+      "options": ["Steamed, then mashed", "Roasted, then powdered", "Soaked, then ground", "Boiled, then kneaded"],
+      "answer": 2,
+      "explanation": "The rice and dal are soaked for hours and then ground to a thick batter."
+    },
+    {
+      "id": "dhuska-q14",
+      "difficulty": "medium",
+      "q": "What is the ideal texture of a freshly fried dhuska?",
+      "options": ["Crisp outside, soft inside", "Brittle and dry throughout", "Soft and syrupy throughout", "Chewy and rubbery"],
+      "answer": 0,
+      "explanation": "Deep-frying gives dhuska a crisp golden shell around a soft, spongy centre."
+    },
+    {
+      "id": "dhuska-q15",
+      "difficulty": "medium",
+      "q": "Which South Indian fried snack, also made from a ground dal batter, is a cousin of dhuska?",
+      "options": ["Appam", "Vada", "Idiyappam", "Puttu"],
+      "answer": 1,
+      "explanation": "Like a medu vada, dhuska is a savoury fritter of soaked, ground dal, though dhuska also has rice in its batter."
+    },
+    {
+      "id": "dhuska-q16",
+      "difficulty": "medium",
+      "q": "Gujarat's dhokla is also made from a ground batter of rice and chana dal. How is it cooked?",
+      "options": ["Steamed", "Roasted on coals", "Baked in clay", "Deep-fried"],
+      "answer": 0,
+      "explanation": "Dhokla is fermented and steamed, whereas dhuska is deep-fried."
+    },
+    {
+      "id": "dhuska-q17",
+      "difficulty": "medium",
+      "q": "Chilka roti, a thin pancake of Jharkhand, is made from a batter of which grain?",
+      "options": ["Rice", "Wheat", "Bajra", "Maize"],
+      "answer": 0,
+      "explanation": "Chilka roti is a thin rice-based pancake, often eaten with ghugni or a chutney."
+    },
+    {
+      "id": "dhuska-q18",
+      "difficulty": "medium",
+      "q": "Dhuska is a well-known street breakfast in which city, Jharkhand's capital?",
+      "options": ["Raipur", "Bhubaneswar", "Patna", "Ranchi"],
+      "answer": 3,
+      "explanation": "Plates of dhuska and ghugni are a familiar sight at Ranchi's breakfast stalls."
+    },
+    {
+      "id": "dhuska-q19",
+      "difficulty": "medium",
+      "q": "Like dhuska, which South Indian pancake is made from a batter of soaked, ground rice and dal?",
+      "options": ["Pathiri", "Dosa", "Appam", "Neer dosa"],
+      "answer": 1,
+      "explanation": "Dosa batter grinds rice with urad dal, while dhuska grinds rice with chana dal and is deep-fried rather than griddled."
+    },
+    {
+      "id": "dhuska-q20",
+      "difficulty": "medium",
+      "q": "What name do Jharkhand and nearby states give to rice-flour dumplings, steamed or fried, with sweet or savoury fillings?",
+      "options": ["Pitha", "Appam", "Modak", "Kozhukattai"],
+      "answer": 0,
+      "explanation": "Pitha are made across eastern India, especially around Makar Sankranti in winter."
+    },
+    {
+      "id": "dhuska-q21",
+      "difficulty": "medium",
+      "q": "At Jharkhand's roadside stalls, dhuska is often served on plates stitched from which tree's leaves?",
+      "options": ["Teak", "Sal", "Neem", "Banyan"],
+      "answer": 1,
+      "explanation": "Sal leaves are stitched into plates and bowls, called pattal and dona, on which dhuska and ghugni are served."
+    },
+    {
+      "id": "dhuska-q22",
+      "difficulty": "medium",
+      "q": "In which oil is dhuska traditionally deep-fried in Jharkhand?",
+      "options": ["Mustard oil", "Olive oil", "Sesame oil", "Coconut oil"],
+      "answer": 0,
+      "explanation": "Mustard oil, the classic cooking fat of eastern India, gives fried dhuska its pungent edge."
+    },
+    {
+      "id": "dhuska-q23",
+      "difficulty": "hard",
+      "q": "At which festival of Bihar and Jharkhand is thekua the best-known offering?",
+      "options": ["Teej", "Lohri", "Chhath", "Karwa Chauth"],
+      "answer": 2,
+      "explanation": "Thekua, a crisp fried sweet of wheat flour and jaggery, is the signature prasad of Chhath."
+    },
+    {
+      "id": "dhuska-q24",
+      "difficulty": "hard",
+      "q": "Handia, the rice drink of Jharkhand, is fermented with a herbal starter called what?",
+      "options": ["Koji", "Marcha", "Ranu", "Hamei"],
+      "answer": 2,
+      "explanation": "Ranu, sun-dried rice ground with many herbs and shaped into tablets, is mixed into boiled rice to ferment handia."
+    },
+    {
+      "id": "dhuska-q25",
+      "difficulty": "hard",
+      "q": "Arsa, a festive fried sweet of Jharkhand, is made from rice flour and which sweetener?",
+      "options": ["Dates", "Condensed milk", "Honey", "Jaggery"],
+      "answer": 3,
+      "explanation": "Arsa rounds are made of rice flour and jaggery and deep-fried, a festival sweet in eastern India."
+    },
+    {
+      "id": "dhuska-q26",
+      "difficulty": "hard",
+      "q": "Besides roasted gram, which grain is also roasted and ground to make sattu?",
+      "options": ["Oats", "Rice", "Barley", "Millet"],
+      "answer": 2,
+      "explanation": "Sattu is made from roasted gram or roasted barley, and is used in drinks, litti and parathas."
+    },
+    {
+      "id": "dhuska-q27",
+      "difficulty": "hard",
+      "q": "Madua roti, a flatbread of Jharkhand's villages, is made from the flour of which grain?",
+      "options": ["Sorghum", "Finger millet", "Pearl millet", "Barley"],
+      "answer": 1,
+      "explanation": "Madua is the local name for finger millet, or ragi, whose flour makes a dark, earthy roti in Jharkhand."
+    },
+    {
+      "id": "dhuska-q28",
+      "difficulty": "hard",
+      "q": "Which Andhra snack of deep-fried dosa-batter balls is a southern cousin of dhuska?",
+      "options": ["Bobbatlu", "Punugulu", "Pulihora", "Pesarattu"],
+      "answer": 1,
+      "explanation": "Punugulu are small fritters fried from leftover dosa or idli batter, much as dhuska is fried from rice and dal batter."
+    },
+    {
+      "id": "dhuska-q29",
+      "difficulty": "hard",
+      "q": "Dal pitha, a Bihar and Jharkhand favourite, is a steamed rice-flour parcel stuffed with what?",
+      "options": ["Mashed potato", "Sweet coconut", "Khoya", "Spiced chana dal"],
+      "answer": 3,
+      "explanation": "Dal pitha has a rice-flour wrapper and a savoury filling of spiced ground chana dal."
+    },
+    {
+      "id": "dhuska-q30",
+      "difficulty": "hard",
+      "q": "Whose sweet flowers are collected by tribal families in Jharkhand and eaten, cooked or fermented?",
+      "options": ["The neem", "The gulmohar", "The tamarind", "The mahua tree"],
+      "answer": 3,
+      "explanation": "Mahua flowers are eaten dried or cooked, and are also fermented into a traditional drink."
+    }
+  ]
+}

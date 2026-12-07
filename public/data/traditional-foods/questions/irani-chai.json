@@ -1,0 +1,245 @@
+{
+  "cardId": "irani-chai",
+  "questions": [
+    {
+      "id": "irani-chai-q01",
+      "difficulty": "easy",
+      "q": "Irani chai is the famous cafe tea of which Indian city?",
+      "options": ["Jaipur", "Hyderabad", "Kolkata", "Chennai"],
+      "answer": 1,
+      "explanation": "Irani chai is the signature drink of the Irani cafes of Hyderabad, which are old gathering places in the city."
+    },
+    {
+      "id": "irani-chai-q02",
+      "difficulty": "easy",
+      "q": "Irani chai is made by adding a strong decoction to what?",
+      "options": ["Chilled buttermilk", "Spiced almond milk", "Hot jaggery syrup", "Thick sweetened milk"],
+      "answer": 3,
+      "explanation": "The strong tea decoction is mixed with thick, sweetened milk, giving the drink its creamy body."
+    },
+    {
+      "id": "irani-chai-q03",
+      "difficulty": "easy",
+      "q": "Which crumbly biscuit is the classic partner of Irani chai?",
+      "options": ["Jim Jam", "Parle-G", "Osmania biscuit", "Nankhatai"],
+      "answer": 2,
+      "explanation": "Osmania biscuits, mildly sweet and salty, are dipped in the tea."
+    },
+    {
+      "id": "irani-chai-q04",
+      "difficulty": "easy",
+      "q": "The Irani cafes of Hyderabad were started by immigrants from which country?",
+      "options": ["Iraq", "Iran", "Afghanistan", "Turkey"],
+      "answer": 1,
+      "explanation": "Irani means from Iran, and cafes opened by Iranian immigrants gave the tea its name."
+    },
+    {
+      "id": "irani-chai-q05",
+      "difficulty": "easy",
+      "q": "Irani chai is the famous tea of which state?",
+      "options": ["Andhra Pradesh", "Tamil Nadu", "Telangana", "Karnataka"],
+      "answer": 2,
+      "explanation": "Hyderabad is the capital of Telangana, and its Irani cafes are central to the city's tea culture."
+    },
+    {
+      "id": "irani-chai-q06",
+      "difficulty": "easy",
+      "q": "What is the Hindi-Urdu word chai?",
+      "options": ["Tea", "Milk", "Sugar", "Coffee"],
+      "answer": 0,
+      "explanation": "Chai is the Hindi and Urdu word for tea."
+    },
+    {
+      "id": "irani-chai-q07",
+      "difficulty": "easy",
+      "q": "Which soft bun, split and spread with butter, is a classic at Irani cafes?",
+      "options": ["Bun maska", "Vada pav", "Misal pav", "Pav bhaji"],
+      "answer": 0,
+      "explanation": "Bun maska is a soft bun with a thick layer of butter, often dunked in the tea."
+    },
+    {
+      "id": "irani-chai-q08",
+      "difficulty": "easy",
+      "q": "Which savoury pastry, stuffed with minced meat, is sold at Irani cafes?",
+      "options": ["Punjabi samosa", "Keema samosa", "Aloo samosa", "Paneer puff"],
+      "answer": 1,
+      "explanation": "Keema samosa is filled with spiced minced meat, so it is not vegetarian."
+    },
+    {
+      "id": "irani-chai-q09",
+      "difficulty": "easy",
+      "q": "What is the decoction in tea making?",
+      "options": ["A spice powder", "A strongly brewed tea liquid", "A sweet syrup", "A cold milk base"],
+      "answer": 1,
+      "explanation": "The decoction is tea boiled strong, which is then mixed with milk and sugar."
+    },
+    {
+      "id": "irani-chai-q10",
+      "difficulty": "easy",
+      "q": "What is the taste of Irani chai?",
+      "options": ["Sweet and milky", "Bitter and black", "Salty and sour", "Sour and tangy"],
+      "answer": 0,
+      "explanation": "Irani chai is milky, creamy and sweet, unlike a black tea."
+    },
+    {
+      "id": "irani-chai-q11",
+      "difficulty": "medium",
+      "q": "How would you describe the taste of an Osmania biscuit?",
+      "options": ["Mildly sweet with a hint of salt", "Hot with spices", "Very bitter", "Sharply sour"],
+      "answer": 0,
+      "explanation": "The biscuit balances sweetness with a little salt, which suits dipping in sweet tea."
+    },
+    {
+      "id": "irani-chai-q12",
+      "difficulty": "medium",
+      "q": "What does a Hyderabadi order of paani kam chai ask for?",
+      "options": ["Tea served iced", "Tea with extra spice", "Tea without sugar", "Tea made with less water"],
+      "answer": 3,
+      "explanation": "Paani kam, less water, asks for a strong, extra-milky Irani chai."
+    },
+    {
+      "id": "irani-chai-q13",
+      "difficulty": "medium",
+      "q": "Which Mumbai term refers to a half glass of tea?",
+      "options": ["Tapri chai", "Kadak chai", "Cutting chai", "Dum chai"],
+      "answer": 2,
+      "explanation": "Cutting chai is a small half-glass serving of tea, a Mumbai street institution."
+    },
+    {
+      "id": "irani-chai-q14",
+      "difficulty": "medium",
+      "q": "Sulaimani, a black tea with lemon and spices, is a speciality of which region?",
+      "options": ["Assam valley", "Malabar in Kerala", "Nilgiri hills", "Konkan in Goa"],
+      "answer": 1,
+      "explanation": "Sulaimani is a clear, spiced black tea with lemon, associated with the Muslim kitchens of Malabar."
+    },
+    {
+      "id": "irani-chai-q15",
+      "difficulty": "medium",
+      "q": "Kashmiri noon chai, a pink milk tea, is seasoned with what in place of sugar?",
+      "options": ["Salt", "Pepper", "Cumin", "Cardamom"],
+      "answer": 0,
+      "explanation": "Noon chai is a pink milk tea made with salt rather than sugar."
+    },
+    {
+      "id": "irani-chai-q16",
+      "difficulty": "medium",
+      "q": "Kahwa, the Kashmiri tea, is flavoured with saffron and which nuts?",
+      "options": ["Walnuts", "Peanuts", "Cashews", "Almonds"],
+      "answer": 3,
+      "explanation": "Kahwa is green tea scented with saffron and spices, often served with sliced almonds."
+    },
+    {
+      "id": "irani-chai-q17",
+      "difficulty": "medium",
+      "q": "Which two spices are most commonly added to masala chai?",
+      "options": ["Fennel and ajwain", "Ginger and cardamom", "Nutmeg and mace", "Cumin and carom"],
+      "answer": 1,
+      "explanation": "Ginger and cardamom are the two most common flavourings of masala chai."
+    },
+    {
+      "id": "irani-chai-q18",
+      "difficulty": "medium",
+      "q": "Lukhmi, a Hyderabadi snack, is a square pastry stuffed with what?",
+      "options": ["Lentil paste", "Sweet coconut", "Spiced potato", "Spiced minced meat"],
+      "answer": 3,
+      "explanation": "Lukhmi is a crisp, flaky pastry filled with spiced mince, a favourite beside Hyderabad's tea."
+    },
+    {
+      "id": "irani-chai-q19",
+      "difficulty": "medium",
+      "q": "In Mumbai and Pune Irani cafes, mawa cake is made with what?",
+      "options": ["Grated carrot", "Mashed banana", "Milk solids", "Ground almonds"],
+      "answer": 2,
+      "explanation": "Mawa, or khoya, is milk cooked down to solids, giving the cake its rich, crumbly texture."
+    },
+    {
+      "id": "irani-chai-q20",
+      "difficulty": "medium",
+      "q": "Which Hyderabadi dessert of stewed dried apricots is served at weddings?",
+      "options": ["Shahi tukda", "Double ka meetha", "Phirni", "Qubani ka meetha"],
+      "answer": 3,
+      "explanation": "Qubani ka meetha is dried apricots stewed to a compote and served with cream or custard."
+    },
+    {
+      "id": "irani-chai-q21",
+      "difficulty": "medium",
+      "q": "What do the letters CTC in tea stand for?",
+      "options": ["Crush, tear, curl", "Clean, tray, cure", "Chop, tea, cool", "Cut, tie, cook"],
+      "answer": 0,
+      "explanation": "CTC tea is processed into small, hard pellets that brew a strong, dark liquor, common in chai."
+    },
+    {
+      "id": "irani-chai-q22",
+      "difficulty": "medium",
+      "q": "Which north-eastern state is famed for its strong black tea?",
+      "options": ["Sikkim", "Assam", "Tripura", "Nagaland"],
+      "answer": 1,
+      "explanation": "Assam tea is robust and malty, and the usual base of milky chai."
+    },
+    {
+      "id": "irani-chai-q23",
+      "difficulty": "hard",
+      "q": "In which state are the gardens of Darjeeling tea?",
+      "options": ["West Bengal", "Assam", "Sikkim", "Himachal Pradesh"],
+      "answer": 0,
+      "explanation": "Darjeeling tea grows on the hill slopes of northern West Bengal."
+    },
+    {
+      "id": "irani-chai-q24",
+      "difficulty": "hard",
+      "q": "In which state do the Nilgiri hills produce tea?",
+      "options": ["Assam", "Karnataka", "Tamil Nadu", "Kerala"],
+      "answer": 2,
+      "explanation": "The Nilgiris of Tamil Nadu produce a fragrant tea."
+    },
+    {
+      "id": "irani-chai-q25",
+      "difficulty": "hard",
+      "q": "What is the botanical name of the tea plant?",
+      "options": ["Coffea arabica", "Piper nigrum", "Elettaria cardamomum", "Camellia sinensis"],
+      "answer": 3,
+      "explanation": "All true teas, green, black and oolong, come from Camellia sinensis."
+    },
+    {
+      "id": "irani-chai-q26",
+      "difficulty": "hard",
+      "q": "Laung is the Hindi-Urdu name for which spice?",
+      "options": ["Clove", "Cardamom", "Nutmeg", "Cinnamon"],
+      "answer": 0,
+      "explanation": "Laung is clove, a spice that is often added to spiced tea."
+    },
+    {
+      "id": "irani-chai-q27",
+      "difficulty": "hard",
+      "q": "Dalchini is the Hindi-Urdu name for which spice?",
+      "options": ["Mace", "Clove", "Star anise", "Cinnamon"],
+      "answer": 3,
+      "explanation": "Dalchini is cinnamon, the sweet bark that scents masala chai and sweets."
+    },
+    {
+      "id": "irani-chai-q28",
+      "difficulty": "hard",
+      "q": "The word pav, as in pav bhaji, comes from which language?",
+      "options": ["French", "Portuguese", "Persian", "Arabic"],
+      "answer": 1,
+      "explanation": "Pav comes from the Portuguese pao, meaning bread."
+    },
+    {
+      "id": "irani-chai-q29",
+      "difficulty": "hard",
+      "q": "Khari, often dunked in tea, is a biscuit of what kind of pastry?",
+      "options": ["Filo", "Shortcrust", "Puff pastry", "Choux"],
+      "answer": 2,
+      "explanation": "Khari is a crisp, flaky salted biscuit made from layered puff pastry."
+    },
+    {
+      "id": "irani-chai-q30",
+      "difficulty": "hard",
+      "q": "In Hyderabad's Irani cafes, what is a pauna of chai?",
+      "options": ["A cup with no milk", "A cup with lemon", "A three-quarter cup", "A double cup"],
+      "answer": 2,
+      "explanation": "Pauna means three-quarters, and a pauna chai is a cup filled about three-quarters full."
+    }
+  ]
+}

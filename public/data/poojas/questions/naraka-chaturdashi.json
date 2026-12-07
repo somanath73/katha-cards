@@ -1,0 +1,245 @@
+{
+  "cardId": "naraka-chaturdashi",
+  "questions": [
+    {
+      "id": "naraka-chaturdashi-q01",
+      "difficulty": "easy",
+      "q": "Which deity is said to have slain the demon Narakasura, the event behind Naraka Chaturdashi?",
+      "options": ["Krishna", "Indra", "Rama", "Hanuman"],
+      "answer": 0,
+      "explanation": "Krishna, with his wife Satyabhama, is said to have killed Narakasura and freed his captives."
+    },
+    {
+      "id": "naraka-chaturdashi-q02",
+      "difficulty": "easy",
+      "q": "At what time of day is the ritual oil bath of Naraka Chaturdashi traditionally taken?",
+      "options": ["At midnight", "At sunset", "Before sunrise", "At noon"],
+      "answer": 2,
+      "explanation": "The abhyanga snana is taken in the pre-dawn darkness, and many families light lamps afterwards."
+    },
+    {
+      "id": "naraka-chaturdashi-q03",
+      "difficulty": "easy",
+      "q": "In North India, Naraka Chaturdashi is popularly called which small version of Diwali?",
+      "options": ["Chhoti Holi", "Choti Diwali", "Badi Diwali", "Dev Diwali"],
+      "answer": 1,
+      "explanation": "Choti Diwali, meaning little Diwali, comes the day before the main night of Lakshmi Pooja."
+    },
+    {
+      "id": "naraka-chaturdashi-q04",
+      "difficulty": "easy",
+      "q": "Which main Diwali pooja is held the day after Naraka Chaturdashi?",
+      "options": ["Lakshmi Pooja", "Dhanteras", "Govardhan Pooja", "Bhai Dooj"],
+      "answer": 0,
+      "explanation": "Naraka Chaturdashi is followed by the new-moon night of Lakshmi Pooja in the usual run of Diwali days."
+    },
+    {
+      "id": "naraka-chaturdashi-q05",
+      "difficulty": "easy",
+      "q": "What fragrant paste, of gram flour and turmeric, is rubbed on the body before the Diwali bath?",
+      "options": ["Alta", "Ubtan", "Kajal", "Chandan"],
+      "answer": 1,
+      "explanation": "Ubtan, also called utna, is rubbed on before bathing as part of the beauty rites of the day."
+    },
+    {
+      "id": "naraka-chaturdashi-q06",
+      "difficulty": "easy",
+      "q": "Which of Krishna's wives is said to have fought alongside him against Narakasura?",
+      "options": ["Rukmini", "Radha", "Satyabhama", "Jambavati"],
+      "answer": 2,
+      "explanation": "By tradition Satyabhama rode with Krishna and played a key part in the battle with Narakasura."
+    },
+    {
+      "id": "naraka-chaturdashi-q07",
+      "difficulty": "easy",
+      "q": "Naraka Chaturdashi is part of which festival?",
+      "options": ["Onam", "Navaratri", "Diwali", "Pongal"],
+      "answer": 2,
+      "explanation": "Naraka Chaturdashi is the second day of the five-day Diwali sequence in the usual reckoning."
+    },
+    {
+      "id": "naraka-chaturdashi-q08",
+      "difficulty": "easy",
+      "q": "In the festival's name, what does naraka mean?",
+      "options": ["Hell", "Fire", "Darkness", "Sin"],
+      "answer": 0,
+      "explanation": "Naraka means hell, and Narakasura is the demon whose name evokes it."
+    },
+    {
+      "id": "naraka-chaturdashi-q09",
+      "difficulty": "easy",
+      "q": "After the dawn bath, which small clay oil lamps do families light at home?",
+      "options": ["Conch shells", "Marigold garlands", "Brass bells", "Diyas"],
+      "answer": 3,
+      "explanation": "Diyas are lit in the dark before sunrise, so the day begins with light, as the story ends with Narakasura's fall."
+    },
+    {
+      "id": "naraka-chaturdashi-q10",
+      "difficulty": "easy",
+      "q": "Naraka Chaturdashi is observed on which lunar day of the dark fortnight?",
+      "options": ["Chaturdashi", "Ekadashi", "Dashami", "Saptami"],
+      "answer": 0,
+      "explanation": "Chaturdashi, the fourteenth lunar day, falls the day before the new moon of Diwali."
+    },
+    {
+      "id": "naraka-chaturdashi-q11",
+      "difficulty": "medium",
+      "q": "Narakasura is traditionally the king of which ancient realm, linked with modern Assam?",
+      "options": ["Kosala", "Anga", "Pragjyotisha", "Magadha"],
+      "answer": 2,
+      "explanation": "Pragjyotisha, later called Kamarupa, is the kingdom Narakasura is said to have ruled."
+    },
+    {
+      "id": "naraka-chaturdashi-q12",
+      "difficulty": "medium",
+      "q": "By tradition, about how many captive women did Krishna free after Narakasura's defeat?",
+      "options": ["Sixteen hundred", "Sixty thousand", "Six thousand", "Sixteen thousand"],
+      "answer": 3,
+      "explanation": "The Puranas speak of sixteen thousand captives held by Narakasura, whom Krishna freed."
+    },
+    {
+      "id": "naraka-chaturdashi-q13",
+      "difficulty": "medium",
+      "q": "By the Puranic story, Narakasura was a son of Vishnu and which goddess?",
+      "options": ["Bhudevi", "Saraswati", "Parvati", "Lakshmi"],
+      "answer": 0,
+      "explanation": "Narakasura is said to be the son of Bhudevi, the earth goddess, which is why Satyabhama, her counterpart, takes part in his fall."
+    },
+    {
+      "id": "naraka-chaturdashi-q14",
+      "difficulty": "medium",
+      "q": "In Tamil Nadu, the Deepavali pre-dawn oil bath is popularly called what?",
+      "options": ["Kasi Yatra", "Yamuna Snanam", "Tirtha Yatra", "Ganga Snanam"],
+      "answer": 3,
+      "explanation": "Tamil families take the oil bath at dawn and call it Ganga Snanam, as if bathing in the Ganga."
+    },
+    {
+      "id": "naraka-chaturdashi-q15",
+      "difficulty": "medium",
+      "q": "In Gujarat, Naraka Chaturdashi is known by which name?",
+      "options": ["Kali Chaudas", "Vaikuntha Chaudas", "Narasimha Chaudas", "Anant Chaudas"],
+      "answer": 0,
+      "explanation": "Kali Chaudas is linked in Gujarat with worship of the goddess Kali and with rites against evil."
+    },
+    {
+      "id": "naraka-chaturdashi-q16",
+      "difficulty": "medium",
+      "q": "In Bengal, the evening of Naraka Chaturdashi is known by which name that mentions spirits?",
+      "options": ["Bhoot Chaturdashi", "Jamai Shashthi", "Poila Boishakh", "Nabanna"],
+      "answer": 0,
+      "explanation": "Bhoot Chaturdashi is observed the day before Kali Pooja, with lamps lit to keep away ghosts and spirits."
+    },
+    {
+      "id": "naraka-chaturdashi-q17",
+      "difficulty": "medium",
+      "q": "According to the Bhagavata story, on which mount did Krishna and Satyabhama fly to Narakasura's fortress?",
+      "options": ["Garuda", "Ulooka", "Hamsa", "Mayura"],
+      "answer": 0,
+      "explanation": "Krishna and Satyabhama rode the eagle Garuda, Vishnu's own vahana, to the fortress of Pragjyotishapura."
+    },
+    {
+      "id": "naraka-chaturdashi-q18",
+      "difficulty": "medium",
+      "q": "Narakasura seized the earrings of which goddess, mother of the gods?",
+      "options": ["Shachi", "Diti", "Saraswati", "Aditi"],
+      "answer": 3,
+      "explanation": "The Puranic story says he took the earrings of Aditi and the umbrella of Varuna, prompting Indra to seek Krishna's help."
+    },
+    {
+      "id": "naraka-chaturdashi-q19",
+      "difficulty": "medium",
+      "q": "In Goa, what is made and burned before dawn on Naraka Chaturdashi?",
+      "options": ["Effigies of Kamsa", "Effigies of Ravana", "Effigies of Narakasura", "Effigies of Holika"],
+      "answer": 2,
+      "explanation": "Goan towns make large Narakasura effigies, set alight in the early hours, in a custom with its own competitions."
+    },
+    {
+      "id": "naraka-chaturdashi-q20",
+      "difficulty": "medium",
+      "q": "Counting Dhanteras as the first day, which day of the Diwali sequence is Naraka Chaturdashi?",
+      "options": ["The fourth", "The second", "The third", "The first"],
+      "answer": 1,
+      "explanation": "Naraka Chaturdashi comes second, between Dhanteras and Lakshmi Pooja, in the usual five-day sequence."
+    },
+    {
+      "id": "naraka-chaturdashi-q21",
+      "difficulty": "medium",
+      "q": "In North India, Naraka Chaturdashi is also called which name linked with beauty?",
+      "options": ["Soubhagya Chaturdashi", "Roop Chaturdashi", "Rang Chaturdashi", "Sundar Chaturdashi"],
+      "answer": 1,
+      "explanation": "Roop Chaturdashi refers to bathing and beautifying oneself on this day."
+    },
+    {
+      "id": "naraka-chaturdashi-q22",
+      "difficulty": "medium",
+      "q": "From which city did Krishna set out to fight Narakasura?",
+      "options": ["Mathura", "Dwarka", "Hastinapura", "Ayodhya"],
+      "answer": 1,
+      "explanation": "Krishna rode from his city of Dwarka to the fortress of Pragjyotishapura to fight Narakasura."
+    },
+    {
+      "id": "naraka-chaturdashi-q23",
+      "difficulty": "hard",
+      "q": "Pragjyotishapura, Narakasura's capital by tradition, is linked with which modern city?",
+      "options": ["Dibrugarh", "Guwahati", "Jorhat", "Silchar"],
+      "answer": 1,
+      "explanation": "Pragjyotishapura is traditionally identified with the area of Guwahati in Assam."
+    },
+    {
+      "id": "naraka-chaturdashi-q24",
+      "difficulty": "hard",
+      "q": "In the Puranic story, in which form did Vishnu father Narakasura with Bhudevi?",
+      "options": ["Narasimha", "Varaha", "Matsya", "Kurma"],
+      "answer": 1,
+      "explanation": "Narakasura is said to be born to Varaha, Vishnu's boar form who raised the earth from the waters, and to Bhudevi."
+    },
+    {
+      "id": "naraka-chaturdashi-q25",
+      "difficulty": "hard",
+      "q": "On his way to Narakasura's city, Krishna killed the demon Mura, earning which epithet?",
+      "options": ["Madhusudana", "Janardana", "Keshava", "Murari"],
+      "answer": 3,
+      "explanation": "Murari means foe of Mura, and Krishna slew him before attacking Narakasura's fortress."
+    },
+    {
+      "id": "naraka-chaturdashi-q26",
+      "difficulty": "hard",
+      "q": "Satyabhama, who is said to have joined the fight with Narakasura, was a daughter of which Yadava?",
+      "options": ["Vasudeva", "Satrajit", "Kritavarma", "Akrura"],
+      "answer": 1,
+      "explanation": "Satrajit, owner of the Syamantaka jewel, gave his daughter Satyabhama in marriage to Krishna."
+    },
+    {
+      "id": "naraka-chaturdashi-q27",
+      "difficulty": "hard",
+      "q": "Which Purana, linked with Kamarupa, tells of Narakasura as an early king of that land?",
+      "options": ["Skanda Purana", "Agni Purana", "Garuda Purana", "Kalika Purana"],
+      "answer": 3,
+      "explanation": "The Kalika Purana, linked with Kamarupa, gives Narakasura an important place in the region's tradition."
+    },
+    {
+      "id": "naraka-chaturdashi-q28",
+      "difficulty": "hard",
+      "q": "Which son of Narakasura, king of Pragjyotisha, fought in the Kurukshetra war?",
+      "options": ["Shishupala", "Jarasandha", "Bhagadatta", "Shalya"],
+      "answer": 2,
+      "explanation": "Bhagadatta, king of Pragjyotisha, fought for the Kauravas at Kurukshetra and is mentioned as Narakasura's son."
+    },
+    {
+      "id": "naraka-chaturdashi-q29",
+      "difficulty": "hard",
+      "q": "Which demon king, a devotee of Vishnu, is remembered on Bali Pratipada, the day after Diwali's new moon?",
+      "options": ["Bana", "Ravana", "Bali", "Hiranyakashipu"],
+      "answer": 2,
+      "explanation": "Bali Pratipada recalls King Bali, whom Vishnu as Vamana sent down to the netherworld."
+    },
+    {
+      "id": "naraka-chaturdashi-q30",
+      "difficulty": "hard",
+      "q": "In Ayurveda, what does abhyanga mean?",
+      "options": ["Fasting", "Herbal steam", "Nasal cleansing", "Oil massage"],
+      "answer": 3,
+      "explanation": "Abhyanga is the Ayurvedic practice of massaging the body with warm oil, and the bath of Naraka Chaturdashi follows it."
+    }
+  ]
+}

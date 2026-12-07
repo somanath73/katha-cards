@@ -1,0 +1,245 @@
+{
+  "cardId": "rahu-kala",
+  "questions": [
+    {
+      "id": "rahu-kala-q01",
+      "difficulty": "easy",
+      "q": "Which shadow planet is said to rule Rahu Kala?",
+      "options": ["Rahu", "Ketu", "Mangala", "Shani"],
+      "answer": 0,
+      "explanation": "Rahu Kala, or Rahu Kalam, is the daily period ruled by Rahu, a shadow planet in Hindu astrology, and it is avoided for beginnings."
+    },
+    {
+      "id": "rahu-kala-q02",
+      "difficulty": "easy",
+      "q": "Roughly how long does Rahu Kala last each day?",
+      "options": ["About fifteen minutes", "About ninety minutes", "About six hours", "About three hours"],
+      "answer": 1,
+      "explanation": "Rahu Kala is an eighth of the daytime, which comes to about an hour and a half when the day is twelve hours long."
+    },
+    {
+      "id": "rahu-kala-q03",
+      "difficulty": "easy",
+      "q": "What do many people avoid starting during Rahu Kala?",
+      "options": ["Evening meals", "Bathing rites", "New ventures and ceremonies", "Morning prayers"],
+      "answer": 2,
+      "explanation": "By custom, new undertakings such as journeys, purchases and rites are not begun in Rahu Kala, though work already under way may continue."
+    },
+    {
+      "id": "rahu-kala-q04",
+      "difficulty": "easy",
+      "q": "In which part of India is Rahu Kala most widely observed?",
+      "options": ["Kashmir", "South India", "North-East India", "Rajasthan"],
+      "answer": 1,
+      "explanation": "Printed daily in Tamil, Telugu, Kannada and Malayalam calendars, Rahu Kala is followed with special care in the South."
+    },
+    {
+      "id": "rahu-kala-q05",
+      "difficulty": "easy",
+      "q": "Does Rahu Kala fall at the same hour every day of the week?",
+      "options": ["Yes, always at sunrise", "No, it shifts with the weekday", "No, it falls only on Saturdays", "Yes, always at noon"],
+      "answer": 1,
+      "explanation": "Rahu Kala is a different eighth of the daytime on each weekday, so almanacs print its time for each day."
+    },
+    {
+      "id": "rahu-kala-q06",
+      "difficulty": "easy",
+      "q": "Rahu Kala falls within which part of the day?",
+      "options": ["Between sunset and midnight", "Between sunrise and sunset", "Before dawn", "Only at midnight"],
+      "answer": 1,
+      "explanation": "The daytime from sunrise to sunset is divided into eight parts, and one of them is Rahu Kala."
+    },
+    {
+      "id": "rahu-kala-q07",
+      "difficulty": "easy",
+      "q": "Rahu and Ketu are known by which description in Hindu astrology?",
+      "options": ["Shadow planets", "Fixed stars", "Seasonal planets", "Sacred rivers"],
+      "answer": 0,
+      "explanation": "Rahu and Ketu are chhaya grahas, shadow planets, linked with eclipses and the Moon's path."
+    },
+    {
+      "id": "rahu-kala-q08",
+      "difficulty": "easy",
+      "q": "In the Navagraha group, how many grahas are worshipped together?",
+      "options": ["Twelve", "Twenty-seven", "Seven", "Nine"],
+      "answer": 3,
+      "explanation": "The Navagraha are nine: Surya, Chandra, Mangala, Budha, Guru, Shukra, Shani, Rahu and Ketu."
+    },
+    {
+      "id": "rahu-kala-q09",
+      "difficulty": "easy",
+      "q": "Eclipses are linked in tradition with which planet that is said to swallow the Sun or Moon?",
+      "options": ["Brihaspati", "Shukra", "Budha", "Rahu"],
+      "answer": 3,
+      "explanation": "By the legend, Rahu's severed head swallows the Sun and Moon at eclipses, though they escape through the cut throat."
+    },
+    {
+      "id": "rahu-kala-q10",
+      "difficulty": "easy",
+      "q": "How is Rahu Kala known in Tamil?",
+      "options": ["Rahu Muhurtham", "Rahu Thithi", "Rahu Vaaram", "Rahu Kalam"],
+      "answer": 3,
+      "explanation": "Kalam means time, so Rahu Kalam is Rahu's time, a standard line in every Tamil calendar."
+    },
+    {
+      "id": "rahu-kala-q11",
+      "difficulty": "medium",
+      "q": "What fraction of the daytime is Rahu Kala?",
+      "options": ["One-eighth", "One-fourth", "One-sixth", "One-twelfth"],
+      "answer": 0,
+      "explanation": "The day from sunrise to sunset is split into eight equal parts and Rahu rules one, for a different part on each weekday."
+    },
+    {
+      "id": "rahu-kala-q12",
+      "difficulty": "medium",
+      "q": "According to legend, who cut off the head of the demon Rahu?",
+      "options": ["Shiva as Bhairava", "Vishnu as Mohini", "Indra with the Vajra", "Durga as Mahishasuramardini"],
+      "answer": 1,
+      "explanation": "At the churning of the ocean, Vishnu in the form of Mohini severed the head of the demon Svarbhanu, who had drunk the nectar."
+    },
+    {
+      "id": "rahu-kala-q13",
+      "difficulty": "medium",
+      "q": "What had the demon Svarbhanu stolen a share of before his head was cut off?",
+      "options": ["The Sudarshana chakra", "The Parijata tree", "The Kaustubha jewel", "Amrita, the nectar of immortality"],
+      "answer": 3,
+      "explanation": "Having drunk a little amrita, he did not die, and his head became Rahu while his body became Ketu."
+    },
+    {
+      "id": "rahu-kala-q14",
+      "difficulty": "medium",
+      "q": "Which part of the demon became Ketu in the legend?",
+      "options": ["The crown", "The head", "The body", "The weapon"],
+      "answer": 2,
+      "explanation": "The head took the name Rahu and the headless body became Ketu, the two shadow planets."
+    },
+    {
+      "id": "rahu-kala-q15",
+      "difficulty": "medium",
+      "q": "Which Tamil Nadu temple near Kumbakonam is the Rahu shrine of the Navagraha temples?",
+      "options": ["Vaitheeswaran Koil", "Alangudi", "Thirunageswaram", "Suryanar Koil"],
+      "answer": 2,
+      "explanation": "The Naganathaswamy Temple at Thirunageswaram is the Navagraha temple for Rahu, with Rahu Kala poojas performed there."
+    },
+    {
+      "id": "rahu-kala-q16",
+      "difficulty": "medium",
+      "q": "In which state is Srikalahasti, famed for Rahu-Ketu dosha rituals?",
+      "options": ["Tamil Nadu", "Karnataka", "Andhra Pradesh", "Kerala"],
+      "answer": 2,
+      "explanation": "Srikalahasti in Andhra Pradesh is a Shiva temple where Rahu-Ketu poojas are widely performed."
+    },
+    {
+      "id": "rahu-kala-q17",
+      "difficulty": "medium",
+      "q": "Which goddess is traditionally worshipped with lamps during Rahu Kala, particularly by women?",
+      "options": ["Saraswati", "Durga", "Gayatri", "Annapurna"],
+      "answer": 1,
+      "explanation": "In many homes of South India, lamps are lit to Durga in Rahu Kala, especially on Tuesdays and Fridays, by custom."
+    },
+    {
+      "id": "rahu-kala-q18",
+      "difficulty": "medium",
+      "q": "With a 6 am to 6 pm day, when does Rahu Kala fall on Monday?",
+      "options": ["7.30 to 9.00 am", "12.00 to 1.30 pm", "9.00 to 10.30 am", "4.30 to 6.00 pm"],
+      "answer": 0,
+      "explanation": "Monday's Rahu Kala is the second part of the day, from 7.30 to 9.00 in the morning on a standard 6 to 6 day."
+    },
+    {
+      "id": "rahu-kala-q19",
+      "difficulty": "medium",
+      "q": "With a 6 am to 6 pm day, when does Rahu Kala fall on Sunday?",
+      "options": ["4.30 to 6.00 pm", "7.30 to 9.00 am", "1.30 to 3.00 pm", "12.00 to 1.30 pm"],
+      "answer": 0,
+      "explanation": "Sunday's Rahu Kala is the last eighth of the daytime, the late afternoon before sunset."
+    },
+    {
+      "id": "rahu-kala-q20",
+      "difficulty": "medium",
+      "q": "Which gemstone is traditionally linked with Rahu?",
+      "options": ["Emerald", "Pearl", "Hessonite", "Ruby"],
+      "answer": 2,
+      "explanation": "Hessonite garnet, called gomed or gomedhaka, is the gemstone assigned to Rahu in Hindu astrology."
+    },
+    {
+      "id": "rahu-kala-q21",
+      "difficulty": "medium",
+      "q": "Which other daily period do South Indian calendars list beside Rahu Kalam and Yamagandam?",
+      "options": ["Gulika Kalam", "Godhuli Bela", "Abhijit Muhurta", "Brahma Muhurta"],
+      "answer": 0,
+      "explanation": "Gulika Kalam is the third of the daily periods, along with Rahu Kalam and Yamagandam, that many almanacs mark as unfavourable."
+    },
+    {
+      "id": "rahu-kala-q22",
+      "difficulty": "medium",
+      "q": "In Rahu Kala, what does the Sanskrit word kala mean here?",
+      "options": ["Colour", "Shadow", "Art", "Time"],
+      "answer": 3,
+      "explanation": "Kala means time or period here, so Rahu Kala is Rahu's period of the day, though kala can also mean art in other settings."
+    },
+    {
+      "id": "rahu-kala-q23",
+      "difficulty": "hard",
+      "q": "Who was the mother of Rahu in the traditional account?",
+      "options": ["Kadru", "Aditi", "Simhika", "Diti"],
+      "answer": 2,
+      "explanation": "In the Puranas Svarbhanu, Rahu, is described as the son of Simhika and the Danava Viprachitti."
+    },
+    {
+      "id": "rahu-kala-q24",
+      "difficulty": "hard",
+      "q": "With a 6 am to 6 pm day, when does Rahu Kala fall on Wednesday?",
+      "options": ["7.30 to 9.00 am", "9.00 to 10.30 am", "12.00 to 1.30 pm", "3.00 to 4.30 pm"],
+      "answer": 2,
+      "explanation": "Wednesday's Rahu Kala is the fifth part of the day, centred about midday and a little after."
+    },
+    {
+      "id": "rahu-kala-q25",
+      "difficulty": "hard",
+      "q": "With a 6 am to 6 pm day, when does Rahu Kala fall on Tuesday?",
+      "options": ["10.30 am to 12.00 noon", "7.30 to 9.00 am", "9.00 to 10.30 am", "3.00 to 4.30 pm"],
+      "answer": 3,
+      "explanation": "Tuesday's Rahu Kala is the seventh part of the daytime, in the afternoon."
+    },
+    {
+      "id": "rahu-kala-q26",
+      "difficulty": "hard",
+      "q": "What does Rahu denote in astronomical terms in Indian astrology?",
+      "options": ["A comet's tail", "The Moon's ascending node", "Mars's moon", "The Sun's midpoint"],
+      "answer": 1,
+      "explanation": "Rahu is the north or ascending node of the Moon's path and Ketu the south node, the two points at which eclipses occur."
+    },
+    {
+      "id": "rahu-kala-q27",
+      "difficulty": "hard",
+      "q": "With a 6 am to 6 pm day, when does Rahu Kala fall on Friday?",
+      "options": ["4.30 to 6.00 pm", "3.00 to 4.30 pm", "7.30 to 9.00 am", "10.30 am to 12.00 noon"],
+      "answer": 3,
+      "explanation": "Friday's Rahu Kala is the fourth part of the day, ending at noon."
+    },
+    {
+      "id": "rahu-kala-q28",
+      "difficulty": "hard",
+      "q": "Srikalahasti is the Pancha Bhoota Sthalam for which element?",
+      "options": ["Water", "Air", "Earth", "Fire"],
+      "answer": 1,
+      "explanation": "Srikalahasti is the Vayu or air shrine among the five elemental Shiva temples, its flame said to flicker though the sanctum has no breeze."
+    },
+    {
+      "id": "rahu-kala-q29",
+      "difficulty": "hard",
+      "q": "Which ritual, aimed at the ill effects of Rahu and Ketu, is performed at Srikalahasti?",
+      "options": ["Kala Sarpa Dosha Nivarana", "Annaprashana", "Upanayana", "Griha Pravesh"],
+      "answer": 0,
+      "explanation": "Rahu-Ketu rites such as Kala Sarpa Dosha Nivarana are performed by custom at shrines like Srikalahasti and Thirunageswaram."
+    },
+    {
+      "id": "rahu-kala-q30",
+      "difficulty": "hard",
+      "q": "Thirunageswaram's Naganathaswamy Temple is mainly dedicated to which deity?",
+      "options": ["Shiva", "Vishnu", "Ganesha", "Murugan"],
+      "answer": 0,
+      "explanation": "The temple is a Shiva temple, with Rahu worshipped in a special shrine within it."
+    }
+  ]
+}

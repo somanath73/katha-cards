@@ -1,0 +1,245 @@
+{
+  "cardId": "japa",
+  "questions": [
+    {
+      "id": "japa-q01",
+      "difficulty": "easy",
+      "q": "What is japa?",
+      "options": ["Offering a lamp to the deity", "Repeating a mantra or divine name", "Circling a shrine", "Bathing an image"],
+      "answer": 1,
+      "explanation": "Japa is the meditative repetition of a mantra or name of the divine, often counted on a mala."
+    },
+    {
+      "id": "japa-q02",
+      "difficulty": "easy",
+      "q": "How many beads does a traditional japa mala usually have?",
+      "options": ["54", "100", "108", "64"],
+      "answer": 2,
+      "explanation": "A japa mala traditionally has 108 beads, plus one larger head bead, so one round counts 108 repetitions."
+    },
+    {
+      "id": "japa-q03",
+      "difficulty": "easy",
+      "q": "What is the string of beads used to count japa called?",
+      "options": ["Mala", "Mudra", "Danda", "Yantra"],
+      "answer": 0,
+      "explanation": "The mala, also called japa mala or smarani, is held in the hand and turned bead by bead as the mantra is repeated."
+    },
+    {
+      "id": "japa-q04",
+      "difficulty": "easy",
+      "q": "Japa repeated silently in the mind is called what?",
+      "options": ["Upamshu", "Manasika", "Vachika", "Likhita"],
+      "answer": 1,
+      "explanation": "Manasika japa, from manas meaning mind, makes no sound at all and happens only in the thoughts."
+    },
+    {
+      "id": "japa-q05",
+      "difficulty": "easy",
+      "q": "Om Namah Shivaya is a mantra of devotion to which deity?",
+      "options": ["Ganesha", "Vishnu", "Surya", "Shiva"],
+      "answer": 3,
+      "explanation": "Om Namah Shivaya is the five-syllable mantra of Shiva, among the most widely repeated in japa."
+    },
+    {
+      "id": "japa-q06",
+      "difficulty": "easy",
+      "q": "Mala beads made from the seeds of which tree are favoured by devotees of Shiva?",
+      "options": ["Neem", "Sandalwood", "Tulsi", "Rudraksha"],
+      "answer": 3,
+      "explanation": "Rudraksha seeds are said to be linked with Rudra, a name of Shiva, and are strung into malas and worn as necklaces."
+    },
+    {
+      "id": "japa-q07",
+      "difficulty": "easy",
+      "q": "Which sacred plant's wood is traditionally made into malas favoured by Vaishnavas?",
+      "options": ["Banyan", "Tulsi", "Peepal", "Bilva"],
+      "answer": 1,
+      "explanation": "Tulsi malas are especially associated with devotees of Vishnu and Krishna."
+    },
+    {
+      "id": "japa-q08",
+      "difficulty": "easy",
+      "q": "Japa spoken aloud is called what?",
+      "options": ["Manasika", "Vachika", "Upamshu", "Ajapa"],
+      "answer": 1,
+      "explanation": "Vachika japa, from vach meaning speech, is the audible form, the first of the three modes."
+    },
+    {
+      "id": "japa-q09",
+      "difficulty": "easy",
+      "q": "The Hare Krishna maha-mantra names Krishna and which other deity?",
+      "options": ["Rama", "Shiva", "Narasimha", "Hanuman"],
+      "answer": 0,
+      "explanation": "The maha-mantra repeats the names Hare, Krishna and Rama, and is commonly chanted on a 108-bead mala."
+    },
+    {
+      "id": "japa-q10",
+      "difficulty": "easy",
+      "q": "Which goddess is shown in her images holding a rosary of beads, a veena and a book?",
+      "options": ["Durga", "Parvati", "Lakshmi", "Saraswati"],
+      "answer": 3,
+      "explanation": "Saraswati's rosary, the akshamala, suggests the repetition and study that lead to knowledge."
+    },
+    {
+      "id": "japa-q11",
+      "difficulty": "medium",
+      "q": "Japa performed in a whisper, with the lips moving but hardly audible, is called what?",
+      "options": ["Ajapa", "Upamshu", "Manasika", "Vachika"],
+      "answer": 1,
+      "explanation": "Upamshu is the middle of the three modes of japa, between the audible vachika and the silent manasika."
+    },
+    {
+      "id": "japa-q12",
+      "difficulty": "medium",
+      "q": "In the ranking given in the Manusmriti, which kind of japa is held the most potent?",
+      "options": ["Upamshu", "Manasika", "Vachika", "Ajapa"],
+      "answer": 1,
+      "explanation": "Manusmriti 2.85 rates whispered japa a hundred times, and mental japa a thousand times, better than the prescribed sacrifices."
+    },
+    {
+      "id": "japa-q13",
+      "difficulty": "medium",
+      "q": "What is the larger central bead of a mala, which is not crossed over while counting, called?",
+      "options": ["Meru", "Shikhara", "Kendra", "Bindu"],
+      "answer": 0,
+      "explanation": "On reaching the meru, also called sumeru, the person turns the mala around and counts back the other way."
+    },
+    {
+      "id": "japa-q14",
+      "difficulty": "medium",
+      "q": "In the Bhagavad Gita, Krishna says that among sacrifices he is which one?",
+      "options": ["Ashvamedha", "Rajasuya", "Japa yajna", "Agnihotra"],
+      "answer": 2,
+      "explanation": "Gita 10.25 says Krishna is the japa yajna among sacrifices, the sacrifice of silent repetition."
+    },
+    {
+      "id": "japa-q15",
+      "difficulty": "medium",
+      "q": "Which Bengal saint popularised the congregational chanting of the Hare Krishna maha-mantra?",
+      "options": ["Chaitanya Mahaprabhu", "Kabir", "Vallabhacharya", "Ramakrishna"],
+      "answer": 0,
+      "explanation": "Chaitanya Mahaprabhu, of 15th and 16th century Bengal, spread nama sankirtana of the maha-mantra."
+    },
+    {
+      "id": "japa-q16",
+      "difficulty": "medium",
+      "q": "According to the legend, which sage began as the bandit Ratnakara and first repeated the name of Rama in reverse as mara?",
+      "options": ["Agastya", "Vyasa", "Vishvamitra", "Valmiki"],
+      "answer": 3,
+      "explanation": "Ratnakara, told to chant the name, could only manage mara mara, which became Rama, and he grew into the sage Valmiki."
+    },
+    {
+      "id": "japa-q17",
+      "difficulty": "medium",
+      "q": "What does the mantra soham, linked with the natural breath, mean?",
+      "options": ["Glory to the Guru", "Peace to all", "I am That", "Salutations to Shiva"],
+      "answer": 2,
+      "explanation": "So'ham, I am That, is repeated in time with the breath in the Hamsa mantra tradition."
+    },
+    {
+      "id": "japa-q18",
+      "difficulty": "medium",
+      "q": "Writing a mantra again and again, rather than speaking it, is called what?",
+      "options": ["Likhita japa", "Ajapa japa", "Manasika japa", "Upamshu japa"],
+      "answer": 0,
+      "explanation": "Likhita japa uses the pen instead of the voice, and is often done with the name of Rama."
+    },
+    {
+      "id": "japa-q19",
+      "difficulty": "medium",
+      "q": "The word rudraksha is traditionally explained as the eye of which deity?",
+      "options": ["Rudra", "Varuna", "Brahma", "Indra"],
+      "answer": 0,
+      "explanation": "Rudra-aksha means eye of Rudra, a name of Shiva, and legend links the seeds with his tears."
+    },
+    {
+      "id": "japa-q20",
+      "difficulty": "medium",
+      "q": "What is the mantra given to a disciple by a guru at initiation called?",
+      "options": ["Shanti path", "Mangala mantra", "Diksha mantra", "Gayatri chant"],
+      "answer": 2,
+      "explanation": "The diksha mantra is received from the guru at initiation, and the disciple usually repeats it in daily japa."
+    },
+    {
+      "id": "japa-q21",
+      "difficulty": "medium",
+      "q": "Sphatika malas are made of which material?",
+      "options": ["River pearl", "Turquoise", "Coral", "Clear quartz crystal"],
+      "answer": 3,
+      "explanation": "Sphatika, the Sanskrit word for clear quartz crystal, gives its name to the white crystal malas used in japa."
+    },
+    {
+      "id": "japa-q22",
+      "difficulty": "medium",
+      "q": "Ajapa japa, the repetition that goes on with the breath, takes its name from a word meaning what?",
+      "options": ["Written", "Not repeated", "Whispered", "Silent forever"],
+      "answer": 1,
+      "explanation": "Ajapa means not repeated, because the mantra is said to repeat itself effortlessly with each breath."
+    },
+    {
+      "id": "japa-q23",
+      "difficulty": "hard",
+      "q": "In which chapter of Patanjali's Yoga Sutras is the repetition of Om with reflection on its meaning taught?",
+      "options": ["Kaivalya Pada", "Sadhana Pada", "Samadhi Pada", "Vibhuti Pada"],
+      "answer": 2,
+      "explanation": "Yoga Sutra 1.28, in the first chapter, the Samadhi Pada, says that Om is repeated with reflection on its meaning."
+    },
+    {
+      "id": "japa-q24",
+      "difficulty": "hard",
+      "q": "How is the word mantra traditionally explained in Sanskrit?",
+      "options": ["That which ends the rite", "That which is spoken aloud", "That which protects the one who reflects", "That which pleases the gods"],
+      "answer": 2,
+      "explanation": "The traditional explanation takes man from manana, reflection, and tra from trayate, protects."
+    },
+    {
+      "id": "japa-q25",
+      "difficulty": "hard",
+      "q": "Initiated devotees of ISKCON commit to chanting how many rounds of the maha-mantra a day?",
+      "options": ["Eight", "Twenty-one", "Twelve", "Sixteen"],
+      "answer": 3,
+      "explanation": "Each round is one pass of the 108-bead mala, so sixteen rounds make the daily standard of ISKCON devotees."
+    },
+    {
+      "id": "japa-q26",
+      "difficulty": "hard",
+      "q": "In the Bhagavad Gita 8.13, which one-syllable utterance is uttered by one who remembers Krishna at death?",
+      "options": ["Om", "Hari", "Shri", "Hum"],
+      "answer": 0,
+      "explanation": "Gita 8.13 speaks of uttering the one-syllable Brahman, Om, while remembering Krishna at the time of departure."
+    },
+    {
+      "id": "japa-q27",
+      "difficulty": "hard",
+      "q": "Why is Om Namo Narayanaya called the ashtakshara mantra?",
+      "options": ["It is chanted eight times", "It has eight syllables", "It has eight words", "It honours eight deities"],
+      "answer": 1,
+      "explanation": "Ashta means eight, and Om Na-mo Na-ra-ya-na-ya has eight syllables, a mantra especially dear to Vaishnavas."
+    },
+    {
+      "id": "japa-q28",
+      "difficulty": "hard",
+      "q": "Which mantra, with twelve syllables, is called the dvadashakshara mantra?",
+      "options": ["Om Namah Shivaya", "Om Namo Narayanaya", "Hare Rama Hare Krishna", "Om Namo Bhagavate Vasudevaya"],
+      "answer": 3,
+      "explanation": "Om Namo Bhagavate Vasudevaya has twelve syllables, and dvadasha means twelve."
+    },
+    {
+      "id": "japa-q29",
+      "difficulty": "hard",
+      "q": "Who is traditionally regarded as the seer, or rishi, of the Gayatri mantra?",
+      "options": ["Agastya", "Bharadvaja", "Vishvamitra", "Vasishtha"],
+      "answer": 2,
+      "explanation": "Rigveda 3.62.10 is credited to Vishvamitra, and the Gayatri is among the most widely repeated mantras in japa."
+    },
+    {
+      "id": "japa-q30",
+      "difficulty": "hard",
+      "q": "Which short Upanishad analyses Om into the sounds a, u and m?",
+      "options": ["Mandukya Upanishad", "Katha Upanishad", "Kena Upanishad", "Isha Upanishad"],
+      "answer": 0,
+      "explanation": "The Mandukya Upanishad takes the three sounds of Om, and the silence after, as the four states of consciousness."
+    }
+  ]
+}

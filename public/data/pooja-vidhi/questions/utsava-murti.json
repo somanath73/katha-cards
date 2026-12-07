@@ -1,0 +1,245 @@
+{
+  "cardId": "utsava-murti",
+  "questions": [
+    {
+      "id": "utsava-murti-q01",
+      "difficulty": "easy",
+      "q": "What is the fixed main image in a temple's sanctum called, as opposed to its festival image?",
+      "options": ["Mula murti", "Bhoga murti", "Snana murti", "Utsava murti"],
+      "answer": 0,
+      "explanation": "The mula murti is installed in the sanctum and does not move, while the utsava murti is carried out in procession."
+    },
+    {
+      "id": "utsava-murti-q02",
+      "difficulty": "easy",
+      "q": "The word utsava in utsava murti means what?",
+      "options": ["Ornament", "Foundation", "Festival", "Offering"],
+      "answer": 2,
+      "explanation": "Utsava means festival, so an utsava murti is the image of a deity used at festivals."
+    },
+    {
+      "id": "utsava-murti-q03",
+      "difficulty": "easy",
+      "q": "Which metal alloy is most associated with traditional utsava murtis of South India?",
+      "options": ["Lead", "Aluminium", "Iron", "Bronze"],
+      "answer": 3,
+      "explanation": "South Indian festival images are typically cast in bronze or panchaloha alloys, which suit being carried out and decorated."
+    },
+    {
+      "id": "utsava-murti-q04",
+      "difficulty": "easy",
+      "q": "In temple festivals, what is a vahana?",
+      "options": ["A deity's mount", "A processional drum", "A flower garland", "A sacred umbrella"],
+      "answer": 0,
+      "explanation": "A vahana is the mount or vehicle of a deity, and utsava murtis are carried on different vahanas on successive festival days."
+    },
+    {
+      "id": "utsava-murti-q05",
+      "difficulty": "easy",
+      "q": "Which bird is the vahana of Vishnu, on which his utsava murti is carried in procession?",
+      "options": ["Garuda", "Swan", "Owl", "Peacock"],
+      "answer": 0,
+      "explanation": "Garuda, the king of birds, is Vishnu's mount, and Garuda Seva is a highlight of Vaishnava festivals."
+    },
+    {
+      "id": "utsava-murti-q06",
+      "difficulty": "easy",
+      "q": "Which bull is the vahana of Shiva in temple processions?",
+      "options": ["Kamadhenu", "Airavata", "Nandi", "Uchchaihshravas"],
+      "answer": 2,
+      "explanation": "Nandi, the sacred bull, carries Shiva's utsava murti in processions at Shaiva temples."
+    },
+    {
+      "id": "utsava-murti-q07",
+      "difficulty": "easy",
+      "q": "Which bird is the vahana of Kartikeya, or Murugan?",
+      "options": ["Peacock", "Parrot", "Swan", "Garuda"],
+      "answer": 0,
+      "explanation": "Murugan rides a peacock, called Paravani in Tamil tradition."
+    },
+    {
+      "id": "utsava-murti-q08",
+      "difficulty": "easy",
+      "q": "At Puri's Rath Yatra, Jagannath and Balabhadra travel with which sister?",
+      "options": ["Lakshmi", "Subhadra", "Radha", "Parvati"],
+      "answer": 1,
+      "explanation": "The three deities ride three separate, huge wooden chariots pulled by devotees during the Rath Yatra."
+    },
+    {
+      "id": "utsava-murti-q09",
+      "difficulty": "easy",
+      "q": "Which large festival conveyance, pulled by devotees through the streets, carries utsava murtis in South India?",
+      "options": ["Elephant", "Chariot", "Bullock cart", "Boat"],
+      "answer": 1,
+      "explanation": "Temple chariots, called ther in Tamil and ratha in Sanskrit, are hauled by devotees in festivals."
+    },
+    {
+      "id": "utsava-murti-q10",
+      "difficulty": "easy",
+      "q": "Which animal is the vahana of Ganesha?",
+      "options": ["Elephant", "Mouse", "Tiger", "Lion"],
+      "answer": 1,
+      "explanation": "Ganesha's small vahana, the mouse, symbolises mastery of the smallest obstacles."
+    },
+    {
+      "id": "utsava-murti-q11",
+      "difficulty": "medium",
+      "q": "Which utsava murti represents Venkateswara in processions at Tirumala?",
+      "options": ["Malayappa Swami", "Govindaraja", "Bhoga Srinivasa", "Kalyana Venkateswara"],
+      "answer": 0,
+      "explanation": "Malayappa Swami, with his consorts Sridevi and Bhudevi, is the festival image taken out in procession at Tirumala."
+    },
+    {
+      "id": "utsava-murti-q12",
+      "difficulty": "medium",
+      "q": "Which Madurai festival re-enacts the wedding of Meenakshi and Sundareswarar?",
+      "options": ["Panguni Uthiram", "Karthigai Deepam", "Chithirai festival", "Thai Poosam"],
+      "answer": 2,
+      "explanation": "The Chithirai festival, in the Tamil month of Chithirai, celebrates the divine wedding with processions of utsava murtis."
+    },
+    {
+      "id": "utsava-murti-q13",
+      "difficulty": "medium",
+      "q": "Which technique is used to cast traditional bronze utsava murtis?",
+      "options": ["Die casting", "Slip casting", "Sand casting", "Lost-wax casting"],
+      "answer": 3,
+      "explanation": "The lost-wax method, in which a wax model is replaced by molten metal, has been used for Chola bronzes for centuries."
+    },
+    {
+      "id": "utsava-murti-q14",
+      "difficulty": "medium",
+      "q": "Which town near Kumbakonam is famed for hereditary sthapatis who cast bronze images?",
+      "options": ["Thanjavur", "Mahabalipuram", "Kanchipuram", "Swamimalai"],
+      "answer": 3,
+      "explanation": "Swamimalai in Tamil Nadu is known for its families of sthapatis, who follow traditional shilpa shastra rules."
+    },
+    {
+      "id": "utsava-murti-q15",
+      "difficulty": "medium",
+      "q": "What is the name of Jagannath's chariot at the Puri Rath Yatra?",
+      "options": ["Pushpaka", "Darpadalana", "Taladhwaja", "Nandighosa"],
+      "answer": 3,
+      "explanation": "Nandighosa is Jagannath's chariot, one of the three great wooden chariots built anew each year."
+    },
+    {
+      "id": "utsava-murti-q16",
+      "difficulty": "medium",
+      "q": "Where do the deities travel to on the Puri Rath Yatra, staying there for several days?",
+      "options": ["Sakshigopal Temple", "Gundicha Temple", "Lingaraja Temple", "Konark Temple"],
+      "answer": 1,
+      "explanation": "The deities ride from the Jagannath Temple to the Gundicha Temple, and return in the Bahuda Yatra."
+    },
+    {
+      "id": "utsava-murti-q17",
+      "difficulty": "medium",
+      "q": "What is the big annual temple festival, lasting several days with a procession each day, called?",
+      "options": ["Vasantotsavam", "Kalyanotsavam", "Dolotsavam", "Brahmotsavam"],
+      "answer": 3,
+      "explanation": "Brahmotsavam, the Brahma festival, features daily procession on a new vahana and ends with a chariot ride."
+    },
+    {
+      "id": "utsava-murti-q18",
+      "difficulty": "medium",
+      "q": "At Tirumala, the streets circling the temple used for processions are called what?",
+      "options": ["Rajaveedhi", "Prakara streets", "Gopura streets", "Mada streets"],
+      "answer": 3,
+      "explanation": "The four mada streets surround the Tirumala temple and are where the processions travel."
+    },
+    {
+      "id": "utsava-murti-q19",
+      "difficulty": "medium",
+      "q": "In which Hindu month is the Rath Yatra of Puri held?",
+      "options": ["Ashadha", "Shravana", "Kartika", "Chaitra"],
+      "answer": 0,
+      "explanation": "The Rath Yatra falls on the second day of the bright fortnight of Ashadha."
+    },
+    {
+      "id": "utsava-murti-q20",
+      "difficulty": "medium",
+      "q": "The Somaskanda form of Shiva shows Shiva with Uma and which child?",
+      "options": ["Bhairava", "Skanda", "Ganesha", "Ayyappa"],
+      "answer": 1,
+      "explanation": "Somaskanda murtis are popular as utsava images in Tamil Shaiva temples, as at Tiruvarur."
+    },
+    {
+      "id": "utsava-murti-q21",
+      "difficulty": "medium",
+      "q": "In Madurai's Chithirai festival, which form of Vishnu, brother of Meenakshi in tradition, rides to the Vaigai river?",
+      "options": ["Kallazhagar", "Ranganatha", "Varadaraja", "Venkateswara"],
+      "answer": 0,
+      "explanation": "Kallazhagar travels from his hill temple to the Vaigai, recalling his arrival for his sister's wedding."
+    },
+    {
+      "id": "utsava-murti-q22",
+      "difficulty": "medium",
+      "q": "The Arupathu Moovar festival at Mylapore's Kapaleeshwarar Temple carries images of which 63 saints in procession?",
+      "options": ["The Siddhars", "The Alvars", "The Nayanmars", "The Acharyas"],
+      "answer": 2,
+      "explanation": "The sixty-three Shaiva saints, the Nayanmars, are carried through the streets in the Tamil month of Panguni."
+    },
+    {
+      "id": "utsava-murti-q23",
+      "difficulty": "hard",
+      "q": "In Vaikhanasa Agama usage, the fixed main image is called what?",
+      "options": ["Bali bera", "Dhruva bera", "Utsava bera", "Kautuka bera"],
+      "answer": 1,
+      "explanation": "Dhruva means fixed; in Tirumala, Venkateswara in the sanctum is the dhruva bera."
+    },
+    {
+      "id": "utsava-murti-q24",
+      "difficulty": "hard",
+      "q": "In Vaikhanasa Agama usage, which bera is used for the daily rites in place of the main image?",
+      "options": ["Snapana bera", "Utsava bera", "Kautuka bera", "Dhruva bera"],
+      "answer": 2,
+      "explanation": "The kautuka bera stands in for the dhruva bera in daily rituals, among five kinds of bera."
+    },
+    {
+      "id": "utsava-murti-q25",
+      "difficulty": "hard",
+      "q": "Which Madurai tank hosts the Teppam float festival, in which utsava murtis are taken out on a decorated raft?",
+      "options": ["Swami Pushkarini", "Mariamman Teppakulam", "Potramarai Kulam", "Sivaganga Tank"],
+      "answer": 1,
+      "explanation": "The Mariamman Teppakulam in Madurai is the site of the Teppam float festival."
+    },
+    {
+      "id": "utsava-murti-q26",
+      "difficulty": "hard",
+      "q": "What bathes in the temple tank on the last day of Tirumala's Brahmotsavam?",
+      "options": ["The Sudarshana Chakra", "The golden chariot", "The sandal paste", "The Garuda image"],
+      "answer": 0,
+      "explanation": "Chakra Snanam sends the Sudarshana Chakra to the Swami Pushkarini at the festival's close."
+    },
+    {
+      "id": "utsava-murti-q27",
+      "difficulty": "hard",
+      "q": "The sowing of grains in pots to begin a temple festival is called what?",
+      "options": ["Dhvajarohana", "Kumbhabhisheka", "Ankurarpana", "Vahana seva"],
+      "answer": 2,
+      "explanation": "Ankurarpana, a sprouting of seeds, marks the start of Agamic festivals."
+    },
+    {
+      "id": "utsava-murti-q28",
+      "difficulty": "hard",
+      "q": "Which ritual formally begins a Brahmotsavam by raising a flag on the temple flagstaff?",
+      "options": ["Rathotsava", "Ankurarpana", "Chakra snanam", "Dhvajarohana"],
+      "answer": 3,
+      "explanation": "The flag, bearing the deity's emblem such as Garuda or Nandi, is raised on the dhvajastambha to mark the start."
+    },
+    {
+      "id": "utsava-murti-q29",
+      "difficulty": "hard",
+      "q": "What is the festival image of Ranganatha at Srirangam known as?",
+      "options": ["Varadaraja", "Periya Perumal", "Namperumal", "Kallazhagar"],
+      "answer": 2,
+      "explanation": "Namperumal is the utsavar, while the reclining mula murti is Periya Perumal."
+    },
+    {
+      "id": "utsava-murti-q30",
+      "difficulty": "hard",
+      "q": "Which wind instrument, with the thavil drum, typically leads temple processions in Tamil Nadu?",
+      "options": ["Bansuri", "Nadaswaram", "Shehnai", "Pungi"],
+      "answer": 1,
+      "explanation": "Nadaswaram and thavil are the traditional temple instruments that accompany processions."
+    }
+  ]
+}

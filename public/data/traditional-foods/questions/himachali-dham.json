@@ -1,0 +1,245 @@
+{
+  "cardId": "himachali-dham",
+  "questions": [
+    {
+      "id": "himachali-dham-q01",
+      "difficulty": "easy",
+      "q": "Dham is the festive midday meal of which Indian state?",
+      "options": ["Punjab", "Uttarakhand", "Haryana", "Himachal Pradesh"],
+      "answer": 3,
+      "explanation": "Dham is the traditional feast of Himachal Pradesh, served at weddings, festivals and other celebrations."
+    },
+    {
+      "id": "himachali-dham-q02",
+      "difficulty": "easy",
+      "q": "What are the hereditary cooks who prepare dham called?",
+      "options": ["Khansamas", "Wazas", "Botis", "Halwais"],
+      "answer": 2,
+      "explanation": "Botis, traditionally Brahmin cooks, pass the craft down in their families and cook dham in the open."
+    },
+    {
+      "id": "himachali-dham-q03",
+      "difficulty": "easy",
+      "q": "On what is dham traditionally served?",
+      "options": ["Leaf plates", "Brass bowls", "Steel thalis", "Copper platters"],
+      "answer": 0,
+      "explanation": "Dham is served on plates stitched from leaves, which are discarded after the meal."
+    },
+    {
+      "id": "himachali-dham-q04",
+      "difficulty": "easy",
+      "q": "How do guests traditionally sit to eat dham?",
+      "options": ["On high stools", "At long tables", "In rows on the floor", "Standing in groups"],
+      "answer": 2,
+      "explanation": "Guests sit cross-legged on the floor in rows while the botis serve each dish in turn."
+    },
+    {
+      "id": "himachali-dham-q05",
+      "difficulty": "easy",
+      "q": "Which staple is the base of the dham meal?",
+      "options": ["Rice", "Wheat roti", "Millet", "Ragi"],
+      "answer": 0,
+      "explanation": "Rice is served first and forms the base of dham, with dals and curries ladled over it."
+    },
+    {
+      "id": "himachali-dham-q06",
+      "difficulty": "easy",
+      "q": "Which yoghurt-based gravy, usually with chickpeas, is the signature of dham?",
+      "options": ["Madra", "Raita", "Korma", "Kadhi"],
+      "answer": 0,
+      "explanation": "Madra is a gravy in which chickpeas are cooked slowly in spiced yoghurt."
+    },
+    {
+      "id": "himachali-dham-q07",
+      "difficulty": "easy",
+      "q": "At what time of day is dham traditionally eaten?",
+      "options": ["Breakfast", "Midday", "Dawn", "Midnight"],
+      "answer": 1,
+      "explanation": "Dham is a ceremonial midday meal, cooked fresh and served in the early afternoon."
+    },
+    {
+      "id": "himachali-dham-q08",
+      "difficulty": "easy",
+      "q": "Dham is most often made for which kind of occasion?",
+      "options": ["Fast-breaking", "Weddings and festivals", "Monsoon picnics", "Daily lunch"],
+      "answer": 1,
+      "explanation": "Dham is cooked for celebrations such as weddings and festivals, and for community events."
+    },
+    {
+      "id": "himachali-dham-q09",
+      "difficulty": "easy",
+      "q": "The traditional boti-cooked dham is which kind of meal?",
+      "options": ["Mutton-based", "Chicken-based", "Vegetarian", "Fish-based"],
+      "answer": 2,
+      "explanation": "The classic Brahmin-cooked dham is vegetarian, built around rice, pulses and yoghurt-based gravies."
+    },
+    {
+      "id": "himachali-dham-q10",
+      "difficulty": "easy",
+      "q": "How is dham traditionally eaten?",
+      "options": ["With the hands", "With spoons", "With forks", "With chopsticks"],
+      "answer": 0,
+      "explanation": "Guests eat dham with their hands from the leaf plates, as in most Indian feasts."
+    },
+    {
+      "id": "himachali-dham-q11",
+      "difficulty": "medium",
+      "q": "Which two alliums are traditionally left out of boti-cooked dham?",
+      "options": ["Leek and chives", "Onion and garlic", "Shallot and scallion", "Ginger and turmeric"],
+      "answer": 1,
+      "explanation": "Dham is traditionally cooked without onion and garlic, relying on spices and asafoetida for flavour."
+    },
+    {
+      "id": "himachali-dham-q12",
+      "difficulty": "medium",
+      "q": "Which pungent resin is a common seasoning in dham dishes?",
+      "options": ["Tamarind", "Kokum", "Saffron", "Asafoetida"],
+      "answer": 3,
+      "explanation": "Asafoetida, or hing, gives dham dals and gravies their savoury depth in place of onion and garlic."
+    },
+    {
+      "id": "himachali-dham-q13",
+      "difficulty": "medium",
+      "q": "Which oil is used in dham dishes like teliya maah?",
+      "options": ["Palm oil", "Coconut oil", "Olive oil", "Mustard oil"],
+      "answer": 3,
+      "explanation": "Mustard oil is the cooking medium of Himachali cuisine, and teliya maah is black gram cooked in it."
+    },
+    {
+      "id": "himachali-dham-q14",
+      "difficulty": "medium",
+      "q": "Which sweet rice dish, cooked with sugar and dry fruits, is part of a dham?",
+      "options": ["Meetha bhaat", "Payasam", "Rasgulla", "Gulab jamun"],
+      "answer": 0,
+      "explanation": "Meetha bhaat, sweet rice with sugar and dry fruits, is the sweet course of a Himachali dham."
+    },
+    {
+      "id": "himachali-dham-q15",
+      "difficulty": "medium",
+      "q": "Lingdu, a hill vegetable of Himachal, is the young shoot of which plant?",
+      "options": ["A palm", "A banana", "A fern", "A bamboo"],
+      "answer": 2,
+      "explanation": "Lingdu, or lingad, is the curled fiddlehead shoot of a wild fern, cooked as a vegetable in the hills."
+    },
+    {
+      "id": "himachali-dham-q16",
+      "difficulty": "medium",
+      "q": "Teliya maah in a dham is made from which pulse?",
+      "options": ["Red lentil", "Black gram", "Chickpea", "Pigeon pea"],
+      "answer": 1,
+      "explanation": "Maah means black gram, or urad, and teliya maah is that dal cooked in mustard oil."
+    },
+    {
+      "id": "himachali-dham-q17",
+      "difficulty": "medium",
+      "q": "Sepu vadi, found in some dham spreads, is a dish of what?",
+      "options": ["Lentil dumplings in gravy", "Rice balls", "Fried fish", "Sweet puffs"],
+      "answer": 0,
+      "explanation": "Sepu vadi is made from dumplings of ground dal, cooked in a gravy with yoghurt or spinach."
+    },
+    {
+      "id": "himachali-dham-q18",
+      "difficulty": "medium",
+      "q": "Which sweet-and-sour dish, soured with amchur or tamarind, is served at a dham?",
+      "options": ["Khatta", "Madra", "Sepu vadi", "Teliya maah"],
+      "answer": 0,
+      "explanation": "Khatta is a sour dish made with amchur or tamarind and jaggery, served to balance the rich dishes."
+    },
+    {
+      "id": "himachali-dham-q19",
+      "difficulty": "medium",
+      "q": "What are the stitched leaf plates of a dham called?",
+      "options": ["Thalis", "Pattals", "Donas", "Dishas"],
+      "answer": 1,
+      "explanation": "Pattals are plates stitched from leaves, used at feasts across the Himalayan foothills."
+    },
+    {
+      "id": "himachali-dham-q20",
+      "difficulty": "medium",
+      "q": "The Kangri dham is named after which Himachal district?",
+      "options": ["Kullu", "Kangra", "Mandi", "Solan"],
+      "answer": 1,
+      "explanation": "Kangra's dham, or Kangri dham, is the best-known regional style, with rice, dals and madra."
+    },
+    {
+      "id": "himachali-dham-q21",
+      "difficulty": "medium",
+      "q": "Which Kullu fried bread is stuffed with black gram paste?",
+      "options": ["Babru", "Siddu", "Bhatura", "Kulcha"],
+      "answer": 0,
+      "explanation": "Babru is a fried bread of Himachal Pradesh, stuffed with a spiced black gram paste."
+    },
+    {
+      "id": "himachali-dham-q22",
+      "difficulty": "medium",
+      "q": "Which Himachal district gives its name to the Mandyali style of dham?",
+      "options": ["Solan", "Mandi", "Kullu", "Shimla"],
+      "answer": 1,
+      "explanation": "Mandyali dham is the style of Mandi, known among other dishes for its sepu vadi."
+    },
+    {
+      "id": "himachali-dham-q23",
+      "difficulty": "hard",
+      "q": "Rajma madra, found in Chamba, is a madra made with which bean?",
+      "options": ["Soybeans", "Black-eyed peas", "Kidney beans", "Broad beans"],
+      "answer": 2,
+      "explanation": "Rajma madra swaps chickpeas for red kidney beans cooked in the same yoghurt gravy."
+    },
+    {
+      "id": "himachali-dham-q24",
+      "difficulty": "hard",
+      "q": "Chamba chukh is a fiery condiment made from which main ingredient?",
+      "options": ["Raw mango", "Red chilli", "Turnip", "Ginger"],
+      "answer": 1,
+      "explanation": "Chamba chukh is a hot paste of chillies with citrus and mustard oil, eaten with dham and other meals."
+    },
+    {
+      "id": "himachali-dham-q25",
+      "difficulty": "hard",
+      "q": "In Himachali, maah refers to which pulse?",
+      "options": ["Masoor", "Moong", "Arhar", "Urad"],
+      "answer": 3,
+      "explanation": "Maah is black gram, also called urad, a pulse beloved in the hills."
+    },
+    {
+      "id": "himachali-dham-q26",
+      "difficulty": "hard",
+      "q": "What is the row in which guests sit at a community feast called?",
+      "options": ["Darbar", "Chaupal", "Mandap", "Pangat"],
+      "answer": 3,
+      "explanation": "Pangat is the line of seated guests at a community meal, served by volunteers or cooks."
+    },
+    {
+      "id": "himachali-dham-q27",
+      "difficulty": "hard",
+      "q": "Gucchi, a prized mushroom of the Himalayan hills, is known in English as what?",
+      "options": ["Truffle", "Chanterelle", "Morel", "Shiitake"],
+      "answer": 2,
+      "explanation": "Gucchi is the morel mushroom, collected in the hills and dried for use in rich gravies."
+    },
+    {
+      "id": "himachali-dham-q28",
+      "difficulty": "hard",
+      "q": "Chilgoza, prized pine nuts, are famously gathered in which Himachal district?",
+      "options": ["Chamba", "Una", "Bilaspur", "Kinnaur"],
+      "answer": 3,
+      "explanation": "Chilgoza pine nuts grow in the dry forests of Kinnaur and are a costly Himalayan delicacy."
+    },
+    {
+      "id": "himachali-dham-q29",
+      "difficulty": "hard",
+      "q": "Which steamed wheat bread, stuffed with poppy seeds or walnuts, is a Himachal speciality?",
+      "options": ["Khambir", "Bhatura", "Siddu", "Babru"],
+      "answer": 2,
+      "explanation": "Siddu is a yeast-leavened bread steamed until soft and eaten hot with ghee."
+    },
+    {
+      "id": "himachali-dham-q30",
+      "difficulty": "hard",
+      "q": "Amchur, used to give the tang in khatta, is made from which dried fruit?",
+      "options": ["Tamarind", "Lemon", "Kokum", "Raw mango"],
+      "answer": 3,
+      "explanation": "Amchur is powder of sun-dried green mango, a souring spice of northern India."
+    }
+  ]
+}

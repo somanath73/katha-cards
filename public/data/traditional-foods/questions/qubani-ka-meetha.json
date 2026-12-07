@@ -1,0 +1,245 @@
+{
+  "cardId": "qubani-ka-meetha",
+  "questions": [
+    {
+      "id": "qubani-ka-meetha-q01",
+      "difficulty": "easy",
+      "q": "Qubani ka meetha is a classic dessert of which city?",
+      "options": ["Lucknow", "Hyderabad", "Delhi", "Bhopal"],
+      "answer": 1,
+      "explanation": "Qubani ka meetha is a traditional sweet of Hyderabad, served at its feasts."
+    },
+    {
+      "id": "qubani-ka-meetha-q02",
+      "difficulty": "easy",
+      "q": "Which fruit is the main ingredient of qubani ka meetha?",
+      "options": ["Raisins", "Dates", "Dried apricots", "Dried figs"],
+      "answer": 2,
+      "explanation": "Dried apricots, called qubani or khubani, are stewed until soft to make the dessert."
+    },
+    {
+      "id": "qubani-ka-meetha-q03",
+      "difficulty": "easy",
+      "q": "At which kind of celebration is qubani ka meetha a classic dessert?",
+      "options": ["A Pongal harvest", "A Holi morning", "A Navaratri fast", "A wedding feast"],
+      "answer": 3,
+      "explanation": "Qubani ka meetha is a classic final course at Hyderabadi wedding feasts."
+    },
+    {
+      "id": "qubani-ka-meetha-q04",
+      "difficulty": "easy",
+      "q": "What does meetha mean in the name qubani ka meetha?",
+      "options": ["Syrup", "Sweet", "Seed", "Soup"],
+      "answer": 1,
+      "explanation": "Meetha means sweet, so the name means apricot sweet."
+    },
+    {
+      "id": "qubani-ka-meetha-q05",
+      "difficulty": "easy",
+      "q": "With what is qubani ka meetha traditionally served?",
+      "options": ["Lemon or onion", "Cream or custard", "Curd or raita", "Pickle or papad"],
+      "answer": 1,
+      "explanation": "Cool cream or custard on top balances the tart sweetness of the apricots."
+    },
+    {
+      "id": "qubani-ka-meetha-q06",
+      "difficulty": "easy",
+      "q": "Qubani ka meetha belongs to the cuisine of which state?",
+      "options": ["Kerala", "Odisha", "Telangana", "Punjab"],
+      "answer": 2,
+      "explanation": "Hyderabad is the capital of Telangana, and its Hyderabadi cuisine includes this dessert."
+    },
+    {
+      "id": "qubani-ka-meetha-q07",
+      "difficulty": "easy",
+      "q": "How are the dried apricots prepared before cooking?",
+      "options": ["Soaked in water", "Roasted dry", "Boiled in milk", "Fried in ghee"],
+      "answer": 0,
+      "explanation": "Soaking, often overnight, softens the dried fruit so that it cooks down into a pulp."
+    },
+    {
+      "id": "qubani-ka-meetha-q08",
+      "difficulty": "easy",
+      "q": "In a Hyderabadi feast, what course is qubani ka meetha?",
+      "options": ["Starter", "Salad", "Dessert", "Soup"],
+      "answer": 2,
+      "explanation": "It is served at the very end of the meal, as the sweet finish."
+    },
+    {
+      "id": "qubani-ka-meetha-q09",
+      "difficulty": "easy",
+      "q": "Which best describes the texture of qubani ka meetha?",
+      "options": ["A soft, thick compote", "A dry crumble", "A crisp wafer", "A clear jelly"],
+      "answer": 0,
+      "explanation": "The apricots are stewed down to a thick, soft compote."
+    },
+    {
+      "id": "qubani-ka-meetha-q10",
+      "difficulty": "easy",
+      "q": "The apricot belongs to which type of fruit?",
+      "options": ["A melon", "A stone fruit", "A berry", "A citrus fruit"],
+      "answer": 1,
+      "explanation": "Like plums and peaches, the apricot has a hard stone at its centre."
+    },
+    {
+      "id": "qubani-ka-meetha-q11",
+      "difficulty": "medium",
+      "q": "What is traditionally placed on top of qubani ka meetha?",
+      "options": ["The skin of the fruit", "The flower", "The dried leaves", "The kernel from the stone"],
+      "answer": 3,
+      "explanation": "The stones are cracked open and the kernels are set on top of the sweet."
+    },
+    {
+      "id": "qubani-ka-meetha-q12",
+      "difficulty": "medium",
+      "q": "In which dish are slices of fried bread soaked in sweet milk?",
+      "options": ["Double ka meetha", "Kheer", "Phirni", "Sheer khurma"],
+      "answer": 0,
+      "explanation": "Double ka meetha, another Hyderabadi wedding sweet, is made from fried bread and sweetened milk."
+    },
+    {
+      "id": "qubani-ka-meetha-q13",
+      "difficulty": "medium",
+      "q": "Which Hindi-Urdu word means cream, often served on qubani ka meetha?",
+      "options": ["Malai", "Khoya", "Paneer", "Rabri"],
+      "answer": 0,
+      "explanation": "Malai is the thick cream that rises on boiled milk."
+    },
+    {
+      "id": "qubani-ka-meetha-q14",
+      "difficulty": "medium",
+      "q": "In what are the soaked apricots usually simmered for qubani ka meetha?",
+      "options": ["Their soaking water, with sugar", "Milk, with saffron", "Coconut milk, with cardamom", "Ghee, with jaggery"],
+      "answer": 0,
+      "explanation": "The apricots are cooked down in their own soaking water with sugar until thick and jammy."
+    },
+    {
+      "id": "qubani-ka-meetha-q15",
+      "difficulty": "medium",
+      "q": "A compote is fruit cooked slowly in what?",
+      "options": ["Buttermilk", "Vinegar", "Ghee", "Sugar syrup"],
+      "answer": 3,
+      "explanation": "A compote is fruit stewed gently in sugar syrup, and qubani ka meetha is a Hyderabadi version."
+    },
+    {
+      "id": "qubani-ka-meetha-q16",
+      "difficulty": "medium",
+      "q": "Which Himalayan region is famous for its apricot orchards?",
+      "options": ["Konkan", "Coorg", "Kutch", "Ladakh"],
+      "answer": 3,
+      "explanation": "Ladakh's valleys produce sweet apricots that are eaten fresh and dried."
+    },
+    {
+      "id": "qubani-ka-meetha-q17",
+      "difficulty": "medium",
+      "q": "What does the Persian word dastarkhwan mean?",
+      "options": ["A cooking pot", "A kitchen", "A dining spread", "A feast day"],
+      "answer": 2,
+      "explanation": "Dastarkhwan is the cloth or spread on which a meal is laid out, and Hyderabadi feasts are served on it."
+    },
+    {
+      "id": "qubani-ka-meetha-q18",
+      "difficulty": "medium",
+      "q": "How does qubani ka meetha taste?",
+      "options": ["Sweet with a fruity tang", "Hot and peppery", "Salty and smoky", "Bitter and nutty"],
+      "answer": 0,
+      "explanation": "The dried apricots keep a gentle tartness that balances the sugar."
+    },
+    {
+      "id": "qubani-ka-meetha-q19",
+      "difficulty": "medium",
+      "q": "Which Ramzan stew of meat and wheat is a famous speciality of Hyderabad?",
+      "options": ["Nihari", "Paya", "Korma", "Haleem"],
+      "answer": 3,
+      "explanation": "Haleem is slow-cooked and pounded to a paste, and eaten above all in Ramzan."
+    },
+    {
+      "id": "qubani-ka-meetha-q20",
+      "difficulty": "medium",
+      "q": "What colour is the finished qubani ka meetha?",
+      "options": ["Bright pink", "Pale green", "Deep amber-orange", "Snow white"],
+      "answer": 2,
+      "explanation": "The stewed apricots turn a rich amber-orange, set off by the white cream."
+    },
+    {
+      "id": "qubani-ka-meetha-q21",
+      "difficulty": "medium",
+      "q": "Which fragrant pods are crushed to scent many Indian sweets?",
+      "options": ["Nutmeg", "Cardamom", "Cloves", "Cinnamon"],
+      "answer": 1,
+      "explanation": "Cardamom pods are crushed to perfume many Indian sweets and desserts."
+    },
+    {
+      "id": "qubani-ka-meetha-q22",
+      "difficulty": "medium",
+      "q": "Which Hindi-Urdu word means dried fruit and nuts?",
+      "options": ["Mukhwas", "Mithai", "Masala", "Mewa"],
+      "answer": 3,
+      "explanation": "Mewa means dried fruits and nuts, which are a part of many Indian sweets."
+    },
+    {
+      "id": "qubani-ka-meetha-q23",
+      "difficulty": "hard",
+      "q": "The kernel of the apricot stone is often compared in taste to which nut?",
+      "options": ["Cashew", "Almond", "Pistachio", "Walnut"],
+      "answer": 1,
+      "explanation": "The apricot kernel has a flavour like bitter almond, since it belongs to the same genus as almonds."
+    },
+    {
+      "id": "qubani-ka-meetha-q24",
+      "difficulty": "hard",
+      "q": "When apricot kernels are not to hand, which nut is commonly used to garnish qubani ka meetha instead?",
+      "options": ["Blanched almonds", "Macadamia nuts", "Pine nuts", "Roasted peanuts"],
+      "answer": 0,
+      "explanation": "Blanched almonds, close in taste to apricot kernels, are the usual stand-in on top of the dessert."
+    },
+    {
+      "id": "qubani-ka-meetha-q25",
+      "difficulty": "hard",
+      "q": "Aloo bukhara is the Hindi-Urdu name for which dried fruit?",
+      "options": ["Peach", "Plum", "Fig", "Apricot"],
+      "answer": 1,
+      "explanation": "Aloo bukhara means plum of Bukhara and is the plum used in many northern dishes."
+    },
+    {
+      "id": "qubani-ka-meetha-q26",
+      "difficulty": "hard",
+      "q": "In Hindi-Urdu, which fruit is called anjeer?",
+      "options": ["Grape", "Date", "Fig", "Pomegranate"],
+      "answer": 2,
+      "explanation": "Anjeer is fig, often eaten dried alongside apricots."
+    },
+    {
+      "id": "qubani-ka-meetha-q27",
+      "difficulty": "hard",
+      "q": "In Hindi-Urdu, which nut is called akhrot?",
+      "options": ["Walnut", "Pistachio", "Almond", "Cashew"],
+      "answer": 0,
+      "explanation": "Akhrot is walnut, much used in the sweets and savouries of northern India."
+    },
+    {
+      "id": "qubani-ka-meetha-q28",
+      "difficulty": "hard",
+      "q": "Rabri is made by boiling milk down until it becomes what?",
+      "options": ["Dry and powdery", "Clear and light", "Thick, with layers of cream", "Sour and curdled"],
+      "answer": 2,
+      "explanation": "Rabri is milk simmered for hours until it forms a thick, creamy mass."
+    },
+    {
+      "id": "qubani-ka-meetha-q29",
+      "difficulty": "hard",
+      "q": "Payasam is the South Indian name for which kind of dessert?",
+      "options": ["Fried bread", "Milk pudding", "Fruit jelly", "Steamed cake"],
+      "answer": 1,
+      "explanation": "Payasam is a milk pudding with rice or vermicelli, akin to the northern kheer."
+    },
+    {
+      "id": "qubani-ka-meetha-q30",
+      "difficulty": "hard",
+      "q": "Which frozen Indian dessert is made from slowly reduced milk, set in moulds?",
+      "options": ["Gelato", "Sorbet", "Sundae", "Kulfi"],
+      "answer": 3,
+      "explanation": "Kulfi is made of slowly reduced milk, frozen in cone-shaped moulds, and is often flavoured with cardamom or pistachio."
+    }
+  ]
+}

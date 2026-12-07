@@ -1,0 +1,245 @@
+{
+  "cardId": "mundan",
+  "questions": [
+    {
+      "id": "mundan-q01",
+      "difficulty": "easy",
+      "q": "Mundan is the ceremony of what?",
+      "options": ["A child's first meal", "A child's naming", "A child's first haircut", "A child's first school day"],
+      "answer": 2,
+      "explanation": "Mundan, the chudakarana, is the first shaving of a child's head, observed in many Hindu families."
+    },
+    {
+      "id": "mundan-q02",
+      "difficulty": "easy",
+      "q": "At what age is mundan traditionally performed?",
+      "options": ["In the seventh year", "In the first or third year", "At the age of twelve", "Within the first week"],
+      "answer": 1,
+      "explanation": "Texts such as the Manusmriti name the first or third year, though many families choose a convenient year."
+    },
+    {
+      "id": "mundan-q03",
+      "difficulty": "easy",
+      "q": "Which hill shrine is renowned for the hair offered by its pilgrims?",
+      "options": ["Tirumala Venkateswara temple", "Vaishno Devi shrine", "Amarnath cave", "Kedarnath temple"],
+      "answer": 0,
+      "explanation": "At Tirumala, pilgrims in vast numbers offer their hair to Lord Venkateswara, including children at their first haircut."
+    },
+    {
+      "id": "mundan-q04",
+      "difficulty": "easy",
+      "q": "What is the Sanskrit name of the mundan samskara?",
+      "options": ["Karnavedha", "Namakarana", "Annaprashana", "Chudakarana"],
+      "answer": 3,
+      "explanation": "Chudakarana, also called chaula, means the making of the chuda, the tuft of hair."
+    },
+    {
+      "id": "mundan-q05",
+      "difficulty": "easy",
+      "q": "Who usually shaves the child's head at the mundan?",
+      "options": ["The family priest", "A barber", "The child's mother", "The village headman"],
+      "answer": 1,
+      "explanation": "The barber does the shaving while the priest chants and the family looks on."
+    },
+    {
+      "id": "mundan-q06",
+      "difficulty": "easy",
+      "q": "In the word mundan, which part of the body does mund refer to?",
+      "options": ["The hand", "The head", "The hair", "The ear"],
+      "answer": 1,
+      "explanation": "Mund means the head, and mundan is the shaving of the head."
+    },
+    {
+      "id": "mundan-q07",
+      "difficulty": "easy",
+      "q": "The shaving at mundan is seen as removing the hair the child was born with, symbolising what?",
+      "options": ["A fresh start", "A farewell to home", "A vow of silence", "A change of name"],
+      "answer": 0,
+      "explanation": "The first hair is seen as belonging to the womb, so its removal is a sign of fresh beginnings."
+    },
+    {
+      "id": "mundan-q08",
+      "difficulty": "easy",
+      "q": "Many North Indian families bring children for mundan to Haridwar, on the banks of which river?",
+      "options": ["The Ganga", "The Godavari", "The Yamuna", "The Narmada"],
+      "answer": 0,
+      "explanation": "Haridwar's ghats on the Ganga are a favourite place for a child's mundan, and the shorn hair is often offered to the river."
+    },
+    {
+      "id": "mundan-q09",
+      "difficulty": "easy",
+      "q": "Offering one's hair at a temple is traditionally seen as giving up what?",
+      "options": ["Wealth", "Hunger", "Sleep", "Pride"],
+      "answer": 3,
+      "explanation": "Hair is a mark of vanity, so offering it to the deity is seen as surrendering pride."
+    },
+    {
+      "id": "mundan-q10",
+      "difficulty": "easy",
+      "q": "Lord Venkateswara of Tirumala, who receives hair offerings, is regarded as a form of which deity?",
+      "options": ["Ganesha", "Surya", "Shiva", "Vishnu"],
+      "answer": 3,
+      "explanation": "Venkateswara, also called Balaji and Srinivasa, is worshipped as a form of Vishnu."
+    },
+    {
+      "id": "mundan-q11",
+      "difficulty": "medium",
+      "q": "Which samskara comes just before Chudakarana in the usual list of sixteen?",
+      "options": ["Namakarana", "Karnavedha", "Upanayana", "Annaprashana"],
+      "answer": 3,
+      "explanation": "Annaprashana, the first feeding of rice, comes before Chudakarana in the standard order."
+    },
+    {
+      "id": "mundan-q12",
+      "difficulty": "medium",
+      "q": "Which samskara usually follows Chudakarana in the list, the piercing of the ears?",
+      "options": ["Samavartana", "Vivaha", "Karnavedha", "Annaprashana"],
+      "answer": 2,
+      "explanation": "Karnavedha follows Chudakarana as the ninth rite in the traditional order."
+    },
+    {
+      "id": "mundan-q13",
+      "difficulty": "medium",
+      "q": "In Chudakarana, what does the word chuda mean?",
+      "options": ["A tuft of hair", "A razor", "A ceremonial fire", "A sacred thread"],
+      "answer": 0,
+      "explanation": "Chuda means a crest or tuft of hair, and the rite is the making or arranging of the tuft."
+    },
+    {
+      "id": "mundan-q14",
+      "difficulty": "medium",
+      "q": "What is the tuft of hair left at the crown of the head after the shave, in traditional custom, called?",
+      "options": ["Shikha", "Tilaka", "Yajnopavita", "Jata"],
+      "answer": 0,
+      "explanation": "The shikha, also called choti, is the lock kept on the crown after the head is shaved."
+    },
+    {
+      "id": "mundan-q15",
+      "difficulty": "medium",
+      "q": "Palani, a hill temple renowned for hair offerings in Tamil Nadu, is dedicated to which deity?",
+      "options": ["Murugan", "Ganesha", "Shiva", "Vishnu"],
+      "answer": 0,
+      "explanation": "Palani is a major hill shrine of Murugan, where many devotees offer their hair."
+    },
+    {
+      "id": "mundan-q16",
+      "difficulty": "medium",
+      "q": "In Tamil, the phrase mudi kanikkai refers to the offering of what?",
+      "options": ["Flowers", "Milk", "Hair", "Coconuts"],
+      "answer": 2,
+      "explanation": "Mudi is hair and kanikkai is an offering, so mudi kanikkai is a tonsure offering made at a temple."
+    },
+    {
+      "id": "mundan-q17",
+      "difficulty": "medium",
+      "q": "Which half of the year, marked by the sun's northward course, is preferred in tradition for Chudakarana?",
+      "options": ["Chaturmasya", "Adhika masa", "Dakshinayana", "Uttarayana"],
+      "answer": 3,
+      "explanation": "The Grihya Sutras prefer the sun's northward course, Uttarayana, for auspicious samskaras like Chudakarana."
+    },
+    {
+      "id": "mundan-q18",
+      "difficulty": "medium",
+      "q": "By what other old name is the mundan samskara known?",
+      "options": ["Vedarambha", "Jatakarma", "Chaula", "Nishkramana"],
+      "answer": 2,
+      "explanation": "Chaula or choula is the old name for the tonsure rite, close to mundan, its present-day name."
+    },
+    {
+      "id": "mundan-q19",
+      "difficulty": "medium",
+      "q": "Which deity is traditionally worshipped first, to remove obstacles, at the start of most Hindu rites such as mundan?",
+      "options": ["Hanuman", "Kartikeya", "Ganesha", "Indra"],
+      "answer": 2,
+      "explanation": "Ganesha, lord of beginnings, is invoked at the start of most family rituals."
+    },
+    {
+      "id": "mundan-q20",
+      "difficulty": "medium",
+      "q": "Which later samskara also begins with the boy's head being shaved, leaving the shikha?",
+      "options": ["Simantonnayana", "Namakarana", "Vivaha", "Upanayana"],
+      "answer": 3,
+      "explanation": "The thread ceremony, upanayana, includes a shaving of the head, with only the tuft left."
+    },
+    {
+      "id": "mundan-q21",
+      "difficulty": "medium",
+      "q": "Which later samskara marks a youth's first shave of the beard?",
+      "options": ["Vedarambha", "Keshanta", "Chudakarana", "Samavartana"],
+      "answer": 1,
+      "explanation": "Keshanta, the end of the hair, is traditionally observed around the sixteenth year."
+    },
+    {
+      "id": "mundan-q22",
+      "difficulty": "medium",
+      "q": "In Tamil, a head shaved as a temple offering is called mottai; what does mottai mean?",
+      "options": ["Covered", "Garlanded", "Anointed", "Shaven or bald"],
+      "answer": 3,
+      "explanation": "Mottai is the Tamil word for a bald or shaven head, as seen on pilgrims at Tamil temples."
+    },
+    {
+      "id": "mundan-q23",
+      "difficulty": "hard",
+      "q": "What is the hair offered by pilgrims at Tirumala called in Telugu?",
+      "options": ["Tulabharam", "Talaneelalu", "Angapradakshinam", "Kavadi"],
+      "answer": 1,
+      "explanation": "Talaneelalu is the offering of hair, one of the most widespread acts of devotion at Tirumala."
+    },
+    {
+      "id": "mundan-q24",
+      "difficulty": "hard",
+      "q": "According to a Tirumala legend, which Gandharva princess offered her hair to Venkateswara?",
+      "options": ["Bhudevi", "Neela Devi", "Alamelu", "Padmavati"],
+      "answer": 1,
+      "explanation": "By legend Neela Devi gave her hair to the Lord, and pilgrims' hair is said to be offered in her memory as talaneelalu."
+    },
+    {
+      "id": "mundan-q25",
+      "difficulty": "hard",
+      "q": "Tirumala stands among the hills of which range?",
+      "options": ["Velikonda", "Nallamala", "Seshachalam", "Palkonda"],
+      "answer": 2,
+      "explanation": "Tirumala lies in the Seshachalam range of the Eastern Ghats, whose seven peaks are called Saptagiri."
+    },
+    {
+      "id": "mundan-q26",
+      "difficulty": "hard",
+      "q": "At Palani, Murugan is worshipped as Dhandayudhapani, bearing which object?",
+      "options": ["A trident", "A bow", "A staff", "A lance"],
+      "answer": 2,
+      "explanation": "Dhandayudhapani means the one who holds a staff, the form of Murugan as an ascetic boy at Palani."
+    },
+    {
+      "id": "mundan-q27",
+      "difficulty": "hard",
+      "q": "The old custom of Veni daan, at Prayagraj, is the offering of what?",
+      "options": ["A garland", "A braid of hair", "A coconut", "A lamp"],
+      "answer": 1,
+      "explanation": "At the Triveni Sangam, women have traditionally offered a braid of hair as part of their pilgrimage."
+    },
+    {
+      "id": "mundan-q28",
+      "difficulty": "hard",
+      "q": "Which prasadam of the Palani temple is a mixture of five ingredients?",
+      "options": ["Panchamirtham", "Puliyodarai", "Laddu", "Pongal"],
+      "answer": 0,
+      "explanation": "Panchamirtham, made of banana, jaggery, ghee, honey and cardamom, is the well-known prasadam of Palani."
+    },
+    {
+      "id": "mundan-q29",
+      "difficulty": "hard",
+      "q": "At Tirumala, the halls where devotees' heads are shaved are known by what name?",
+      "options": ["Kalyana Katta", "Pushkarini", "Annadanam", "Mantapam"],
+      "answer": 0,
+      "explanation": "Kalyana Katta is the tonsure centre of the temple, where barbers shave the heads of waiting pilgrims."
+    },
+    {
+      "id": "mundan-q30",
+      "difficulty": "hard",
+      "q": "In Telugu, the word mokku, associated with Tirumala hair offerings, means what?",
+      "options": ["A fast", "A vow", "A blessing", "A garland"],
+      "answer": 1,
+      "explanation": "A mokku is a vow made to the deity, and offering hair is a common way of fulfilling it."
+    }
+  ]
+}

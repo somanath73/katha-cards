@@ -1,0 +1,245 @@
+{
+  "cardId": "darshan",
+  "questions": [
+    {
+      "id": "darshan-q01",
+      "difficulty": "easy",
+      "q": "What does the word darshan literally mean?",
+      "options": ["Offering", "Bathing", "Prayer", "Sight"],
+      "answer": 3,
+      "explanation": "Darshan means seeing or sight, and going for darshan means going to behold the deity in a temple."
+    },
+    {
+      "id": "darshan-q02",
+      "difficulty": "easy",
+      "q": "In Hindu temple worship, darshan is understood as seeing the deity and also what?",
+      "options": ["Being bathed in the tank", "Being seen by the deity", "Being marked with ash", "Being fed by the priest"],
+      "answer": 1,
+      "explanation": "Darshan is a two-way exchange: the devotee beholds the deity and is believed to receive the deity's gaze and blessing in return."
+    },
+    {
+      "id": "darshan-q03",
+      "difficulty": "easy",
+      "q": "Besides a deity, the word darshan is also used for meeting whom?",
+      "options": ["A distant relative", "A business partner", "A saint or spiritual teacher", "A government official"],
+      "answer": 2,
+      "explanation": "Devotees speak of having the darshan of a saint or guru, as being in the presence of a holy person is itself counted a blessing."
+    },
+    {
+      "id": "darshan-q04",
+      "difficulty": "easy",
+      "q": "Pilgrims queue for darshan of Lord Venkateswara at which hill shrine?",
+      "options": ["Srisailam", "Palani", "Sabarimala", "Tirumala"],
+      "answer": 3,
+      "explanation": "The Venkateswara Temple at Tirumala, above Tirupati in Andhra Pradesh, draws vast crowds waiting for a few moments of darshan."
+    },
+    {
+      "id": "darshan-q05",
+      "difficulty": "easy",
+      "q": "At which festival do crowds in Puri take darshan of Jagannath riding his chariot?",
+      "options": ["Pongal", "Onam", "Kumbh Mela", "Rath Yatra"],
+      "answer": 3,
+      "explanation": "At Rath Yatra Jagannath, Balabhadra and Subhadra are drawn through Puri on huge chariots, giving darshan to all on the street."
+    },
+    {
+      "id": "darshan-q06",
+      "difficulty": "easy",
+      "q": "In the Bhagavad Gita, Arjuna is granted darshan of what?",
+      "options": ["Krishna's cosmic form", "Shiva's cosmic dance", "Vishnu asleep on Shesha", "Durga slaying Mahisha"],
+      "answer": 0,
+      "explanation": "In the Gita's eleventh chapter Krishna reveals his Vishvarupa, the cosmic form holding all worlds, to Arjuna."
+    },
+    {
+      "id": "darshan-q07",
+      "difficulty": "easy",
+      "q": "After the arati at darshan, what do devotees customarily do with the lamp's flame?",
+      "options": ["Blow it out together and bow", "Carry it home to light the stove", "Pass their palms over it and touch their eyes", "Drop flowers into it and step back"],
+      "answer": 2,
+      "explanation": "Cupping the hands over the arati flame and drawing them to the eyes and head is a widespread way of receiving its blessing."
+    },
+    {
+      "id": "darshan-q08",
+      "difficulty": "easy",
+      "q": "Darshan of the main deity is taken at the temple's innermost shrine, called what?",
+      "options": ["Mandapa", "Garbhagriha", "Dhvajastambha", "Gopuram"],
+      "answer": 1,
+      "explanation": "The garbhagriha, the womb chamber, holds the main image, and devotees stand at its threshold for darshan."
+    },
+    {
+      "id": "darshan-q09",
+      "difficulty": "easy",
+      "q": "Which boy devotee was granted Vishnu's darshan after fierce penance and became the pole star?",
+      "options": ["Nachiketa", "Prahlada", "Dhruva", "Markandeya"],
+      "answer": 2,
+      "explanation": "In the Puranic story, the child Dhruva's penance won him the vision of Vishnu, who made him the fixed pole star."
+    },
+    {
+      "id": "darshan-q10",
+      "difficulty": "easy",
+      "q": "Which Kerala-born spiritual teacher is known for giving darshan in the form of a hug?",
+      "options": ["Anandamayi Ma", "Mata Amritanandamayi", "Sarada Devi", "Mirabai"],
+      "answer": 1,
+      "explanation": "Mata Amritanandamayi, known as Amma, is famous for embracing visitors, a form of darshan she has given to vast numbers."
+    },
+    {
+      "id": "darshan-q11",
+      "difficulty": "medium",
+      "q": "From which Sanskrit root, meaning to see, does the word darshan come?",
+      "options": ["Bhuj", "Drish", "Vid", "Shru"],
+      "answer": 1,
+      "explanation": "Darshana comes from the root drish, to see, which also gives drishti, sight or gaze."
+    },
+    {
+      "id": "darshan-q12",
+      "difficulty": "medium",
+      "q": "In Indian philosophy, the word darshana also names what?",
+      "options": ["A school of philosophy", "A temple festival", "A form of fast", "A book of law"],
+      "answer": 0,
+      "explanation": "The classical systems of thought, such as Nyaya and Vedanta, are called darshanas, ways of seeing reality."
+    },
+    {
+      "id": "darshan-q13",
+      "difficulty": "medium",
+      "q": "What did Krishna give Arjuna so that he could behold the cosmic form?",
+      "options": ["A sacred conch", "A golden lamp", "A divine eye", "A magic mirror"],
+      "answer": 2,
+      "explanation": "Krishna tells Arjuna he cannot see the form with ordinary eyes and grants him divya chakshu, a divine eye."
+    },
+    {
+      "id": "darshan-q14",
+      "difficulty": "medium",
+      "q": "In the Mahabharata, who was given divine sight by Vyasa to describe the Kurukshetra war to Dhritarashtra?",
+      "options": ["Sanjaya", "Vidura", "Yuyutsu", "Kripa"],
+      "answer": 0,
+      "explanation": "Vyasa granted Sanjaya divine vision, and his narration to the blind king frames the Bhagavad Gita."
+    },
+    {
+      "id": "darshan-q15",
+      "difficulty": "medium",
+      "q": "Which dawn hymn is sung at Tirumala to wake Venkateswara before the day's rituals?",
+      "options": ["Suprabhatam", "Saundarya Lahari", "Shiva Tandava Stotra", "Lalita Sahasranama"],
+      "answer": 0,
+      "explanation": "The Venkatesa Suprabhatam, opening with Kausalya supraja Rama, is sung before dawn at the sanctum door."
+    },
+    {
+      "id": "darshan-q16",
+      "difficulty": "medium",
+      "q": "In Braj and Rajasthan Vaishnava temples, a timed viewing of the adorned deity is often called what?",
+      "options": ["Jhanki", "Jhula", "Jatra", "Jagran"],
+      "answer": 0,
+      "explanation": "A jhanki is a glimpse of the deity, opened at set times through the day, each with its own dress and offering."
+    },
+    {
+      "id": "darshan-q17",
+      "difficulty": "medium",
+      "q": "At which Vrindavan temple is a curtain drawn across the deity every few minutes during darshan?",
+      "options": ["Prem Mandir", "ISKCON Krishna Balaram", "Banke Bihari", "Govind Dev"],
+      "answer": 2,
+      "explanation": "At the Banke Bihari Temple the curtain is repeatedly drawn and opened, by tradition so that no devotee is overwhelmed by the deity's gaze."
+    },
+    {
+      "id": "darshan-q18",
+      "difficulty": "medium",
+      "q": "At which hill shrine do pilgrims gather in mid-January for darshan of the Makara Jyothi?",
+      "options": ["Palani", "Tirumala", "Guruvayur", "Sabarimala"],
+      "answer": 3,
+      "explanation": "At Makaravilakku, around Makar Sankranti, pilgrims at the Ayyappa shrine of Sabarimala watch for the light on the hill opposite."
+    },
+    {
+      "id": "darshan-q19",
+      "difficulty": "medium",
+      "q": "Which gesture of joined palms do devotees commonly make at darshan?",
+      "options": ["Anjali mudra", "Varada mudra", "Jnana mudra", "Abhaya mudra"],
+      "answer": 0,
+      "explanation": "In the anjali mudra the palms are pressed together, the same gesture as namaste, offered before the deity."
+    },
+    {
+      "id": "darshan-q20",
+      "difficulty": "medium",
+      "q": "Which sage of Tiruvannamalai was known for giving darshan largely in silence?",
+      "options": ["Sri Aurobindo", "Ramakrishna Paramahamsa", "Ramana Maharshi", "Swami Sivananda"],
+      "answer": 2,
+      "explanation": "Visitors sat in the presence of Ramana Maharshi at his ashram below Arunachala, where much of his teaching was given in silence."
+    },
+    {
+      "id": "darshan-q21",
+      "difficulty": "medium",
+      "q": "In what form do pilgrims take darshan of the goddess inside the Vaishno Devi cave?",
+      "options": ["Three natural rock pindis", "A painted cloth banner", "A silver mask on a pillar", "A golden standing image"],
+      "answer": 0,
+      "explanation": "The goddess is worshipped as three pindis, rock forms identified with Mahakali, Mahalakshmi and Mahasaraswati."
+    },
+    {
+      "id": "darshan-q22",
+      "difficulty": "medium",
+      "q": "Which aged devotee in the Ramayana waited years in her hermitage for Rama's darshan?",
+      "options": ["Ahalya", "Trijata", "Mandodari", "Shabari"],
+      "answer": 3,
+      "explanation": "Shabari waited for Rama on her guru's word and, when he came, welcomed him with fruit she had gathered."
+    },
+    {
+      "id": "darshan-q23",
+      "difficulty": "hard",
+      "q": "After Snana Purnima, during which period are the Puri deities withheld from public darshan?",
+      "options": ["Anavasara", "Pitru Paksha", "Kharmas", "Chaturmas"],
+      "answer": 0,
+      "explanation": "By tradition the deities fall ill after their great bath, and for about a fortnight of Anavasara they rest out of sight before Rath Yatra."
+    },
+    {
+      "id": "darshan-q24",
+      "difficulty": "hard",
+      "q": "At Nathdwara, the Pushtimarg shrine of Shrinathji, which is the first darshan of the day?",
+      "options": ["Shringar", "Shayan", "Rajbhog", "Mangala"],
+      "answer": 3,
+      "explanation": "The day at Nathdwara has eight darshans, opening with Mangala before dawn and closing with Shayan at night."
+    },
+    {
+      "id": "darshan-q25",
+      "difficulty": "hard",
+      "q": "What is the title of the Gita chapter in which Arjuna beholds Krishna's universal form?",
+      "options": ["Karma Yoga", "Vishvarupa Darshana Yoga", "Bhakti Yoga", "Jnana Vijnana Yoga"],
+      "answer": 1,
+      "explanation": "The eleventh chapter is named for the darshan of the Vishvarupa, the vision of the universal form."
+    },
+    {
+      "id": "darshan-q26",
+      "difficulty": "hard",
+      "q": "In Kerala temples such as Guruvayur, the first darshan at dawn, before the old flowers are removed, is called what?",
+      "options": ["Usha pooja", "Athazha pooja", "Pantheeradi pooja", "Nirmalya darshanam"],
+      "answer": 3,
+      "explanation": "At Nirmalya darshanam devotees see the deity still wearing the previous night's flowers and garlands, before the morning bath."
+    },
+    {
+      "id": "darshan-q27",
+      "difficulty": "hard",
+      "q": "Which American scholar wrote the well-known study Darshan: Seeing the Divine Image in India?",
+      "options": ["Stella Kramrisch", "Diana L. Eck", "Heinrich Zimmer", "Wendy Doniger"],
+      "answer": 1,
+      "explanation": "Diana Eck's short book, first published in 1981, explained the idea of seeing and being seen by the deity to a wide readership."
+    },
+    {
+      "id": "darshan-q28",
+      "difficulty": "hard",
+      "q": "Which of these is one of the six classical orthodox darshanas?",
+      "options": ["Ajivika", "Nyaya", "Charvaka", "Madhyamaka"],
+      "answer": 1,
+      "explanation": "The six are Nyaya, Vaisheshika, Samkhya, Yoga, Mimamsa and Vedanta; Charvaka, Ajivika and Madhyamaka lie outside them."
+    },
+    {
+      "id": "darshan-q29",
+      "difficulty": "hard",
+      "q": "At Udupi, the window through which Krishna is said to have turned to give darshan is named after which poet-saint?",
+      "options": ["Vyasatirtha", "Kanakadasa", "Vadiraja", "Purandara Dasa"],
+      "answer": 1,
+      "explanation": "By legend Krishna turned to face Kanakadasa, who stood outside, and the window there is known as Kanakana Kindi."
+    },
+    {
+      "id": "darshan-q30",
+      "difficulty": "hard",
+      "q": "According to legend, at Tirupunkur which figure moved aside so that the saint Nandanar could see Shiva?",
+      "options": ["Murugan", "Ganesha", "Nandi", "Chandikeshvara"],
+      "answer": 2,
+      "explanation": "The bull Nandi, set before the sanctum, is said to have shifted aside to give Nandanar darshan, and the image there stands off-centre."
+    }
+  ]
+}

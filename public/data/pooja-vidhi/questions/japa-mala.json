@@ -1,0 +1,245 @@
+{
+  "cardId": "japa-mala",
+  "questions": [
+    {
+      "id": "japa-mala-q01",
+      "difficulty": "easy",
+      "q": "How many ordinary beads does the traditional Hindu japa mala have?",
+      "options": ["64", "118", "108", "100"],
+      "answer": 2,
+      "explanation": "The usual mala has 108 beads, plus one larger bead, called the meru, from which each round begins and ends."
+    },
+    {
+      "id": "japa-mala-q02",
+      "difficulty": "easy",
+      "q": "On reaching the large head bead of the mala, what does the chanter traditionally do?",
+      "options": ["Puts the mala down", "Turns the mala and goes back", "Crosses it and carries on", "Starts again from the first bead"],
+      "answer": 1,
+      "explanation": "By custom the finger never crosses the head bead; after a round the chanter reverses direction and counts back."
+    },
+    {
+      "id": "japa-mala-q03",
+      "difficulty": "easy",
+      "q": "What does the Sanskrit word 'japa' mean?",
+      "options": ["Bathing of an image", "Circling of a shrine", "Offering of flowers", "Repetition of a mantra or name"],
+      "answer": 3,
+      "explanation": "Japa is the quiet repetition of a mantra or a divine name, and the mala is the counting aid for it."
+    },
+    {
+      "id": "japa-mala-q04",
+      "difficulty": "easy",
+      "q": "Devotees of Shiva commonly use a japa mala made from which beads?",
+      "options": ["Pearl", "Rudraksha", "Coral", "Tulsi"],
+      "answer": 1,
+      "explanation": "Rudraksha is the classic mala for Shiva worship, often used to repeat Om Namah Shivaya."
+    },
+    {
+      "id": "japa-mala-q05",
+      "difficulty": "easy",
+      "q": "Vaishnavas, devotees of Vishnu and Krishna, favour a mala of beads made from which sacred plant?",
+      "options": ["Peepal", "Tulsi", "Neem", "Bilva"],
+      "answer": 1,
+      "explanation": "Tulsi malas, often with Krishna or Rama names chanted on them, are dear to Vaishnava devotees."
+    },
+    {
+      "id": "japa-mala-q06",
+      "difficulty": "easy",
+      "q": "Which sacred syllable, written as a symbol, is the most widely chanted on a mala?",
+      "options": ["Aim", "Shrim", "Om", "Hum"],
+      "answer": 2,
+      "explanation": "Om, the pranava, is the root sound of Hindu mantras and begins a great many of them."
+    },
+    {
+      "id": "japa-mala-q07",
+      "difficulty": "easy",
+      "q": "Which two divine names are repeated in the Hare Krishna maha mantra?",
+      "options": ["Shiva and Parvati", "Vishnu and Lakshmi", "Krishna and Rama", "Brahma and Saraswati"],
+      "answer": 2,
+      "explanation": "The maha mantra repeats Hare, Krishna and Rama, and is chanted on beads by Gaudiya Vaishnava devotees."
+    },
+    {
+      "id": "japa-mala-q08",
+      "difficulty": "easy",
+      "q": "What is the larger bead at which a mala starts and ends called?",
+      "options": ["Meru", "Kalasha", "Bindu", "Shikhara"],
+      "answer": 0,
+      "explanation": "The meru, also called the guru bead, stands at the head of the mala as the marker of one round."
+    },
+    {
+      "id": "japa-mala-q09",
+      "difficulty": "easy",
+      "q": "The Mahamrityunjaya mantra, often chanted on a mala, is addressed to which deity?",
+      "options": ["Vishnu", "Surya", "Durga", "Shiva"],
+      "answer": 3,
+      "explanation": "The Mahamrityunjaya mantra honours Shiva as Tryambaka, the three-eyed lord, and is first found in the Rig Veda."
+    },
+    {
+      "id": "japa-mala-q10",
+      "difficulty": "easy",
+      "q": "Tradition says the robber-turned-sage who repeated 'mara' until it became 'Rama' composed which epic?",
+      "options": ["The Mahabharata", "The Ramayana", "The Bhagavata", "The Raghuvamsha"],
+      "answer": 1,
+      "explanation": "By legend a highwayman repeated the name of Rama in reverse, became the sage Valmiki and composed the Ramayana."
+    },
+    {
+      "id": "japa-mala-q11",
+      "difficulty": "medium",
+      "q": "Japa done silently in the mind, held in many texts to be the finest kind, is called what?",
+      "options": ["Manasika", "Upamshu", "Vachika", "Likhita"],
+      "answer": 0,
+      "explanation": "Japa is classed as vachika, spoken aloud; upamshu, whispered; and manasika, mental; the last is often called the most subtle."
+    },
+    {
+      "id": "japa-mala-q12",
+      "difficulty": "medium",
+      "q": "Which type of japa is whispered so softly that only the chanter can hear it?",
+      "options": ["Upamshu", "Ajapa", "Vachika", "Manasika"],
+      "answer": 0,
+      "explanation": "Upamshu japa lies between aloud and mental repetition, with the lips moving but the sound barely audible."
+    },
+    {
+      "id": "japa-mala-q13",
+      "difficulty": "medium",
+      "q": "By custom, which finger of the hand holding the mala does not touch it?",
+      "options": ["The index finger", "The thumb", "The ring finger", "The middle finger"],
+      "answer": 0,
+      "explanation": "The thumb and a middle or ring finger do the counting, and the index finger is kept away by long custom."
+    },
+    {
+      "id": "japa-mala-q14",
+      "difficulty": "medium",
+      "q": "What is the cloth bag, in which the hand is often held during japa, traditionally called?",
+      "options": ["Karandaka", "Pitari", "Jholi", "Gomukhi"],
+      "answer": 3,
+      "explanation": "The gomukhi, named for its cow-mouth shape, covers the counting hand during japa."
+    },
+    {
+      "id": "japa-mala-q15",
+      "difficulty": "medium",
+      "q": "The meru bead of a japa mala is named after Mount Meru, which in Hindu cosmology is said to stand where?",
+      "options": ["At the northern tip of Lanka", "Beneath the netherworlds", "At the centre of the universe", "At the edge of the southern ocean"],
+      "answer": 2,
+      "explanation": "Meru, also called Sumeru, is the mythical mountain at the centre of the world, a fitting name for the central bead."
+    },
+    {
+      "id": "japa-mala-q16",
+      "difficulty": "medium",
+      "q": "What is a list of 108 names of a deity, recited in worship, called?",
+      "options": ["Ashtottara shatanamavali", "Trishati", "Sahasranama", "Dvadasha stotra"],
+      "answer": 0,
+      "explanation": "Ashtottara shata means one hundred and eight, and the namavali is the string of names recited with offerings."
+    },
+    {
+      "id": "japa-mala-q17",
+      "difficulty": "medium",
+      "q": "The Alvars sang of 108 sacred places of Vishnu, which are known by what name?",
+      "options": ["Jyotirlingas", "Padal Petra Sthalams", "Divya Desams", "Shakti Peethas"],
+      "answer": 2,
+      "explanation": "The Divya Desams are the 108 Vishnu temples praised in the hymns of the Tamil Alvars."
+    },
+    {
+      "id": "japa-mala-q18",
+      "difficulty": "medium",
+      "q": "In the Bhagavad Gita, Krishna says that among sacrifices he is which one?",
+      "options": ["The sacrifice of fire", "The sacrifice of japa", "The sacrifice of the horse", "The sacrifice of gold"],
+      "answer": 1,
+      "explanation": "Gita 10.25 says Yajnanam japa-yajno smi, naming the repetition of the divine name as his own among sacrifices."
+    },
+    {
+      "id": "japa-mala-q19",
+      "difficulty": "medium",
+      "q": "Patanjali's Yoga Sutras recommend repeating which sacred syllable, with meditation on its meaning?",
+      "options": ["Soham", "Om", "Hari", "Rama"],
+      "answer": 1,
+      "explanation": "Yoga Sutra 1.28 says that repeating Om and reflecting on its meaning is a way to realisation."
+    },
+    {
+      "id": "japa-mala-q20",
+      "difficulty": "medium",
+      "q": "Which cool, fragrant wood is often made into malas?",
+      "options": ["Teak", "Bamboo", "Mango", "Sandalwood"],
+      "answer": 3,
+      "explanation": "Sandalwood beads are prized for their scent and are used in malas and for the paste tilak."
+    },
+    {
+      "id": "japa-mala-q21",
+      "difficulty": "medium",
+      "q": "Which Bengal saint popularised the chanting of the Hare Krishna maha mantra in the 16th century?",
+      "options": ["Mirabai", "Chaitanya Mahaprabhu", "Ramakrishna Paramahamsa", "Kabir"],
+      "answer": 1,
+      "explanation": "Chaitanya Mahaprabhu led devotional congregational chanting, kirtan, of the divine names, a tradition carried on by ISKCON."
+    },
+    {
+      "id": "japa-mala-q22",
+      "difficulty": "medium",
+      "q": "In Sikhism, what name is given to remembering God by repeating His name?",
+      "options": ["Naam Japna", "Kirat Karni", "Vand Chhakna", "Seva"],
+      "answer": 0,
+      "explanation": "Naam Japna, repeating the divine name, is the first of the three precepts attributed to Guru Nanak."
+    },
+    {
+      "id": "japa-mala-q23",
+      "difficulty": "hard",
+      "q": "Writing a mantra repeatedly, such as Rama's name in a notebook, is called what?",
+      "options": ["Kara japa", "Vachika japa", "Akhanda japa", "Likhita japa"],
+      "answer": 3,
+      "explanation": "Likhita japa, written repetition, is a form of japa practised especially with the name of Rama."
+    },
+    {
+      "id": "japa-mala-q24",
+      "difficulty": "hard",
+      "q": "The Hare Krishna maha mantra appears in which Upanishad?",
+      "options": ["Chandogya Upanishad", "Isha Upanishad", "Kali-Santarana Upanishad", "Mandukya Upanishad"],
+      "answer": 2,
+      "explanation": "The Kali-Santarana Upanishad, a late Vaishnava text, gives the sixteen-word mantra as a means of crossing the troubles of the Kali age."
+    },
+    {
+      "id": "japa-mala-q25",
+      "difficulty": "hard",
+      "q": "The Vishnu mantra Om Namo Bhagavate Vasudevaya has how many syllables?",
+      "options": ["Twelve", "Eight", "Ten", "Sixteen"],
+      "answer": 0,
+      "explanation": "It is the Dvadashakshara, or twelve-syllable, mantra of Vishnu as Vasudeva, while Om Namo Narayanaya is the Ashtakshara."
+    },
+    {
+      "id": "japa-mala-q26",
+      "difficulty": "hard",
+      "q": "What name is given to effortless repetition tied to the breath, the 'Soham' japa?",
+      "options": ["Ajapa japa", "Likhita japa", "Upamshu japa", "Akhanda japa"],
+      "answer": 0,
+      "explanation": "Ajapa means unrepeated, as the sound is held to arise with each breath without deliberate chanting."
+    },
+    {
+      "id": "japa-mala-q27",
+      "difficulty": "hard",
+      "q": "In the Muktika Upanishad, to whom does Rama list the 108 Upanishads?",
+      "options": ["Lakshmana", "Bharata", "Sugriva", "Hanuman"],
+      "answer": 3,
+      "explanation": "The Muktika canon of 108 Upanishads is told by Rama to Hanuman, in the dialogue that opens the Muktika Upanishad."
+    },
+    {
+      "id": "japa-mala-q28",
+      "difficulty": "hard",
+      "q": "What name is given to an intensive course of japa of a mantra a set number of times?",
+      "options": ["Sankalpa", "Pradakshina", "Purashcharana", "Prayashchitta"],
+      "answer": 2,
+      "explanation": "A purashcharana is a formal discipline in which a mantra is repeated many thousands of times, with accompanying rites."
+    },
+    {
+      "id": "japa-mala-q29",
+      "difficulty": "hard",
+      "q": "In the Vaishnava tradition, what is the necklace of tulsi beads worn round the neck called?",
+      "options": ["Mangalsutra", "Kanthi mala", "Rudraksha mala", "Vaijayanti mala"],
+      "answer": 1,
+      "explanation": "The tulsi kanthi mala, worn at the neck, marks a Vaishnava devotee, much as rudraksha marks a Shaiva."
+    },
+    {
+      "id": "japa-mala-q30",
+      "difficulty": "hard",
+      "q": "Which other name does the tulsi plant bear, one that gives Vrindavan its name?",
+      "options": ["Kamala", "Gauri", "Radha", "Vrinda"],
+      "answer": 3,
+      "explanation": "Vrinda is a name of tulsi, and Vrindavan is the forest of Vrinda; the plant is held dear to Vishnu and Krishna."
+    }
+  ]
+}

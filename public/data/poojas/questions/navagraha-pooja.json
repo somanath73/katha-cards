@@ -1,0 +1,245 @@
+{
+  "cardId": "navagraha-pooja",
+  "questions": [
+    {
+      "id": "navagraha-pooja-q01",
+      "difficulty": "easy",
+      "q": "How many grahas does Navagraha Pooja honour?",
+      "options": ["Twelve", "Nine", "Seven", "Five"],
+      "answer": 1,
+      "explanation": "Nava means nine, and the grahas are the Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu."
+    },
+    {
+      "id": "navagraha-pooja-q02",
+      "difficulty": "easy",
+      "q": "Which two grahas are called the shadow planets?",
+      "options": ["Sun and Moon", "Venus and Saturn", "Mars and Mercury", "Rahu and Ketu"],
+      "answer": 3,
+      "explanation": "Rahu and Ketu are the two nodes of the Moon's path and are called chhaya grahas, shadow planets, since they are not bodies like the others."
+    },
+    {
+      "id": "navagraha-pooja-q03",
+      "difficulty": "easy",
+      "q": "In a typical Navagraha shrine, which graha stands at the centre?",
+      "options": ["The Sun", "Saturn", "The Moon", "Jupiter"],
+      "answer": 0,
+      "explanation": "Surya stands at the centre and the other eight grahas are placed around him, each facing a different direction."
+    },
+    {
+      "id": "navagraha-pooja-q04",
+      "difficulty": "easy",
+      "q": "The Moon is the graha of which weekday?",
+      "options": ["Thursday", "Sunday", "Tuesday", "Monday"],
+      "answer": 3,
+      "explanation": "Monday is Somavar, named after Soma, the Moon, who is worshipped on that day."
+    },
+    {
+      "id": "navagraha-pooja-q05",
+      "difficulty": "easy",
+      "q": "Which graha is Saturday dedicated to?",
+      "options": ["Jupiter", "Saturn", "Mercury", "Venus"],
+      "answer": 1,
+      "explanation": "Saturn, called Shani, is worshipped especially on Saturdays, often with sesame oil lamps."
+    },
+    {
+      "id": "navagraha-pooja-q06",
+      "difficulty": "easy",
+      "q": "Which gem is associated with the Sun in the Navagraha scheme?",
+      "options": ["Diamond", "Pearl", "Emerald", "Ruby"],
+      "answer": 3,
+      "explanation": "The ruby, called manikya, is the Sun's gem, and the pearl is the gem of the Moon."
+    },
+    {
+      "id": "navagraha-pooja-q07",
+      "difficulty": "easy",
+      "q": "Which gem is associated with the Moon?",
+      "options": ["Blue sapphire", "Pearl", "Ruby", "Red coral"],
+      "answer": 1,
+      "explanation": "The pearl, with its pale glow, is linked with the Moon and its soft light."
+    },
+    {
+      "id": "navagraha-pooja-q08",
+      "difficulty": "easy",
+      "q": "Which grain is offered to the Sun in the common list of the nine grains?",
+      "options": ["Rice", "Sesame", "Black gram", "Wheat"],
+      "answer": 3,
+      "explanation": "Wheat is offered to Surya, rice to the Moon and sesame to Saturn in the common list of navadhanya."
+    },
+    {
+      "id": "navagraha-pooja-q09",
+      "difficulty": "easy",
+      "q": "Brihaspati, the teacher of the gods, is identified with which planet?",
+      "options": ["Venus", "Jupiter", "Mercury", "Saturn"],
+      "answer": 1,
+      "explanation": "Brihaspati, also called Guru, is Jupiter, and Thursday is his day."
+    },
+    {
+      "id": "navagraha-pooja-q10",
+      "difficulty": "easy",
+      "q": "Mangala, a name of Mars, gives its name to which weekday?",
+      "options": ["Wednesday", "Monday", "Tuesday", "Friday"],
+      "answer": 2,
+      "explanation": "Tuesday is Mangalvar, the day of Mars, called Mangala or Angaraka."
+    },
+    {
+      "id": "navagraha-pooja-q11",
+      "difficulty": "medium",
+      "q": "Which grain is offered to the Moon in the common list?",
+      "options": ["Rice", "Horse gram", "Wheat", "Sesame"],
+      "answer": 0,
+      "explanation": "Rice stands for the Moon, in the navadhanya offered in Navagraha Pooja."
+    },
+    {
+      "id": "navagraha-pooja-q12",
+      "difficulty": "medium",
+      "q": "Which pulse is offered to Mars in the common list?",
+      "options": ["Toor dal", "Chana dal", "Urad dal", "Moong dal"],
+      "answer": 0,
+      "explanation": "Red gram, or toor dal, belongs to Mars, while moong is for Mercury and chana for Jupiter."
+    },
+    {
+      "id": "navagraha-pooja-q13",
+      "difficulty": "medium",
+      "q": "Which seed is offered to Saturn?",
+      "options": ["Flax", "Mustard", "Poppy", "Sesame"],
+      "answer": 3,
+      "explanation": "Black sesame, or til, is offered to Shani, who is also offered lamps of sesame oil."
+    },
+    {
+      "id": "navagraha-pooja-q14",
+      "difficulty": "medium",
+      "q": "Which dal is offered to Rahu in the common list?",
+      "options": ["Toor", "Moong", "Urad", "Masoor"],
+      "answer": 2,
+      "explanation": "Black gram, or urad, is Rahu's grain, as horse gram is Ketu's."
+    },
+    {
+      "id": "navagraha-pooja-q15",
+      "difficulty": "medium",
+      "q": "Which colour is associated with Mercury, or Budha?",
+      "options": ["Red", "Black", "Green", "Yellow"],
+      "answer": 2,
+      "explanation": "Green is Mercury's colour, as red is Mars's and yellow is Jupiter's."
+    },
+    {
+      "id": "navagraha-pooja-q16",
+      "difficulty": "medium",
+      "q": "Which colour is associated with Jupiter, or Guru?",
+      "options": ["Yellow", "White", "Green", "Blue"],
+      "answer": 0,
+      "explanation": "Yellow is Jupiter's colour, and his gem is the yellow sapphire."
+    },
+    {
+      "id": "navagraha-pooja-q17",
+      "difficulty": "medium",
+      "q": "Which gem is associated with Mars?",
+      "options": ["Emerald", "Red coral", "Pearl", "Ruby"],
+      "answer": 1,
+      "explanation": "Red coral, called moonga, is the gem of Mars, who is also called Angaraka."
+    },
+    {
+      "id": "navagraha-pooja-q18",
+      "difficulty": "medium",
+      "q": "Which gem is associated with Ketu?",
+      "options": ["Hessonite", "Pearl", "Cat's eye", "Diamond"],
+      "answer": 2,
+      "explanation": "Cat's eye, or vaidurya, is the gem of Ketu, while hessonite belongs to Rahu."
+    },
+    {
+      "id": "navagraha-pooja-q19",
+      "difficulty": "medium",
+      "q": "Which gem is associated with Saturn?",
+      "options": ["Yellow sapphire", "Emerald", "Blue sapphire", "Diamond"],
+      "answer": 2,
+      "explanation": "Blue sapphire, called neelam, is linked with Saturn, and the yellow sapphire with Jupiter."
+    },
+    {
+      "id": "navagraha-pooja-q20",
+      "difficulty": "medium",
+      "q": "Venus, or Shukra, is identified with the preceptor of whom?",
+      "options": ["The Yadavas", "The Pandavas", "The gods", "The asuras"],
+      "answer": 3,
+      "explanation": "Shukracharya, preceptor of the asuras, is identified with Venus, as Brihaspati is with Jupiter."
+    },
+    {
+      "id": "navagraha-pooja-q21",
+      "difficulty": "medium",
+      "q": "Sade Sati, the period of Saturn's influence on a person, is said to last about how long?",
+      "options": ["Nineteen years", "Two and a half years", "Seven and a half years", "Twelve years"],
+      "answer": 2,
+      "explanation": "Sade Sati means seven and a half, and this phase is traditionally taken as a testing time."
+    },
+    {
+      "id": "navagraha-pooja-q22",
+      "difficulty": "medium",
+      "q": "Saturn is the son of Surya and which goddess?",
+      "options": ["Aditi", "Chhaya", "Rohini", "Sanjna"],
+      "answer": 1,
+      "explanation": "Shani is the son of Surya and Chhaya, the shadow of Sanjna, and the brother of Yama."
+    },
+    {
+      "id": "navagraha-pooja-q23",
+      "difficulty": "hard",
+      "q": "Which grain is offered to Ketu in the common list?",
+      "options": ["Horse gram", "Millet", "Barley", "Maize"],
+      "answer": 0,
+      "explanation": "Horse gram, called kulthi or kollu, belongs to Ketu in the common list of the nine grains."
+    },
+    {
+      "id": "navagraha-pooja-q24",
+      "difficulty": "hard",
+      "q": "Which gem is associated with Rahu?",
+      "options": ["Hessonite", "Red coral", "Cat's eye", "Opal"],
+      "answer": 0,
+      "explanation": "Hessonite, or gomedha, is Rahu's gem, a reddish-brown garnet."
+    },
+    {
+      "id": "navagraha-pooja-q25",
+      "difficulty": "hard",
+      "q": "In legend, which demon was cut in two by Vishnu, his head becoming Rahu and his body Ketu?",
+      "options": ["Hiranyaksha", "Mahabali", "Svarbhanu", "Jalandhara"],
+      "answer": 2,
+      "explanation": "Svarbhanu drank a drop of the nectar of immortality, and Vishnu cut him in two, so that the head became Rahu and the body Ketu."
+    },
+    {
+      "id": "navagraha-pooja-q26",
+      "difficulty": "hard",
+      "q": "Twigs of which tree are used as samidha for Saturn in a Navagraha homa?",
+      "options": ["Udumbara", "Palasha", "Khadira", "Shami"],
+      "answer": 3,
+      "explanation": "Shami is used for Saturn, while palasha belongs to the Moon, khadira to Mars and udumbara to Venus."
+    },
+    {
+      "id": "navagraha-pooja-q27",
+      "difficulty": "hard",
+      "q": "Near which Tamil Nadu town is Suryanar Koil, the Navagraha temple of the Sun?",
+      "options": ["Madurai", "Kumbakonam", "Tirunelveli", "Salem"],
+      "answer": 1,
+      "explanation": "Suryanar Koil lies near Kumbakonam, in the region of nine Navagraha temples around the Kaveri delta."
+    },
+    {
+      "id": "navagraha-pooja-q28",
+      "difficulty": "hard",
+      "q": "In which Union Territory is Thirunallar, a temple known for Saturn?",
+      "options": ["Puducherry", "Goa", "Lakshadweep", "Chandigarh"],
+      "answer": 0,
+      "explanation": "Thirunallar, with the Dharbaranyeswarar temple, lies in the Karaikal region of Puducherry."
+    },
+    {
+      "id": "navagraha-pooja-q29",
+      "difficulty": "hard",
+      "q": "Thirunageswaram, near Kumbakonam, is the Navagraha temple of which graha?",
+      "options": ["Rahu", "Ketu", "Mars", "Venus"],
+      "answer": 0,
+      "explanation": "Thirunageswaram is the Rahu temple, and Ketu's temple is at Keezhperumpallam."
+    },
+    {
+      "id": "navagraha-pooja-q30",
+      "difficulty": "hard",
+      "q": "Vaitheeswaran Koil, a temple of the healer Vaidyanatha, is the Navagraha temple of which graha?",
+      "options": ["Mercury", "Mars", "Moon", "Jupiter"],
+      "answer": 1,
+      "explanation": "Vaitheeswaran Koil is the temple of Mars, called Angaraka, where Shiva is worshipped as the healer Vaidyanatha."
+    }
+  ]
+}

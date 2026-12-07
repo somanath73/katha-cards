@@ -1,0 +1,245 @@
+{
+  "cardId": "shodashopachara",
+  "questions": [
+    {
+      "id": "shodashopachara-q01",
+      "difficulty": "easy",
+      "q": "Shodashopachara is a pooja of how many services?",
+      "options": ["Ten", "Sixteen", "Sixty-four", "Five"],
+      "answer": 1,
+      "explanation": "Shodasha means sixteen and upachara a service or courtesy, so the name means worship by sixteen services."
+    },
+    {
+      "id": "shodashopachara-q02",
+      "difficulty": "easy",
+      "q": "In Shodashopachara, the deity is honoured like which kind of person?",
+      "options": ["A royal guest", "A new-born child", "A departing soldier", "A wandering pilgrim"],
+      "answer": 0,
+      "explanation": "Each service copies the welcome given to a king's honoured guest, from a seat and washing water to food and farewell."
+    },
+    {
+      "id": "shodashopachara-q03",
+      "difficulty": "easy",
+      "q": "Which service is the invocation, in which the deity is invited to be present?",
+      "options": ["Vastra", "Snana", "Avahana", "Tambula"],
+      "answer": 2,
+      "explanation": "Avahana means calling or inviting, and it opens the sixteen services in most lists."
+    },
+    {
+      "id": "shodashopachara-q04",
+      "difficulty": "easy",
+      "q": "Asana, one of the sixteen services, offers the deity what?",
+      "options": ["A garland", "A seat", "A bath", "A garment"],
+      "answer": 1,
+      "explanation": "As with a royal guest, one of the first courtesies is to seat the deity comfortably."
+    },
+    {
+      "id": "shodashopachara-q05",
+      "difficulty": "easy",
+      "q": "Padya, one of the sixteen services, is water offered for washing what?",
+      "options": ["The deity's hands", "The deity's feet", "The deity's face", "The deity's hair"],
+      "answer": 1,
+      "explanation": "Padya comes from pada, the foot, and is the water to wash the feet of a guest who has just arrived."
+    },
+    {
+      "id": "shodashopachara-q06",
+      "difficulty": "easy",
+      "q": "Snana, one of the sixteen services, is the offering of what?",
+      "options": ["A seat", "A bath", "A lamp", "A meal"],
+      "answer": 1,
+      "explanation": "Snana is the bathing of the deity, done with water and often with milk, curd, honey and ghee."
+    },
+    {
+      "id": "shodashopachara-q07",
+      "difficulty": "easy",
+      "q": "Gandha, one of the sixteen services, is the offering of what?",
+      "options": ["Sandal paste", "A bath", "Betel leaf", "A lit lamp"],
+      "answer": 0,
+      "explanation": "Gandha means fragrance, and it is offered to the deity as fragrant sandalwood paste."
+    },
+    {
+      "id": "shodashopachara-q08",
+      "difficulty": "easy",
+      "q": "Which of the sixteen services is the offering of food?",
+      "options": ["Asana", "Vastra", "Padya", "Naivedya"],
+      "answer": 3,
+      "explanation": "Naivedya is the food presented to the deity, which is afterwards shared as prasadam."
+    },
+    {
+      "id": "shodashopachara-q09",
+      "difficulty": "easy",
+      "q": "Deepa, one of the sixteen services, is the offering of what?",
+      "options": ["A lit lamp", "Burning incense", "A seat", "A flower garland"],
+      "answer": 0,
+      "explanation": "Deepa is the showing of a lighted lamp to the deity, usually of ghee or oil with a cotton wick."
+    },
+    {
+      "id": "shodashopachara-q10",
+      "difficulty": "easy",
+      "q": "Which service is the farewell, in which the deity is bid to depart?",
+      "options": ["Gandha", "Pushpa", "Visarjana", "Padya"],
+      "answer": 2,
+      "explanation": "Visarjana is the respectful send-off with which the worship closes."
+    },
+    {
+      "id": "shodashopachara-q11",
+      "difficulty": "medium",
+      "q": "The word upachara in Shodashopachara means what?",
+      "options": ["A service or courtesy", "A sacred sound", "A holy vow", "A fire altar"],
+      "answer": 0,
+      "explanation": "Upachara, from upa and char, \"to attend\", means a courtesy or service rendered to an honoured person."
+    },
+    {
+      "id": "shodashopachara-q12",
+      "difficulty": "medium",
+      "q": "Arghya, offered after padya, is water given for which part of the deity?",
+      "options": ["The hands", "The eyes", "The forehead", "The hair"],
+      "answer": 0,
+      "explanation": "Arghya is respectful water offered into the hands, following padya for the feet."
+    },
+    {
+      "id": "shodashopachara-q13",
+      "difficulty": "medium",
+      "q": "Which service offers water for the deity to sip and rinse the mouth?",
+      "options": ["Padya", "Snana", "Achamaniya", "Tambula"],
+      "answer": 2,
+      "explanation": "Achamaniya comes from achamana, the ritual sipping of water, and follows padya and arghya."
+    },
+    {
+      "id": "shodashopachara-q14",
+      "difficulty": "medium",
+      "q": "Which shorter form of pooja has only five offerings?",
+      "options": ["Panchopachara", "Pradakshina", "Agnihotra", "Sankalpa"],
+      "answer": 0,
+      "explanation": "Panchopachara offers sandal paste, flowers, incense, a lamp and food, and is the quick form of daily pooja."
+    },
+    {
+      "id": "shodashopachara-q15",
+      "difficulty": "medium",
+      "q": "Many manuals begin with a silent meditation on the deity's form; what is it called?",
+      "options": ["Namaskara", "Tarpana", "Dhyana", "Japa"],
+      "answer": 2,
+      "explanation": "Dhyana is the visualising of the deity's form, often with a verse describing it, before the invocation."
+    },
+    {
+      "id": "shodashopachara-q16",
+      "difficulty": "medium",
+      "q": "In many lists, a service called Yajnopavita offers the deity what?",
+      "options": ["A garland", "A crown", "A mirror", "A sacred thread"],
+      "answer": 3,
+      "explanation": "The yajnopavita is the sacred thread worn across the body, and it is offered to the deity after clothing."
+    },
+    {
+      "id": "shodashopachara-q17",
+      "difficulty": "medium",
+      "q": "Tambula, one of the services, is the offering of what?",
+      "options": ["Camphor", "Sandal", "Betel leaf", "Rice"],
+      "answer": 2,
+      "explanation": "Tambula is betel leaf with areca nut, offered after the meal as it is to a guest."
+    },
+    {
+      "id": "shodashopachara-q18",
+      "difficulty": "medium",
+      "q": "Walking clockwise around the deity, often among the closing services, is called what?",
+      "options": ["Achamana", "Pradakshina", "Visarjana", "Sankalpa"],
+      "answer": 1,
+      "explanation": "Pradakshina keeps the deity on the right, and is done around the image, shrine or sacred fire."
+    },
+    {
+      "id": "shodashopachara-q19",
+      "difficulty": "medium",
+      "q": "Before the main pooja, which deity is customarily worshipped first as remover of obstacles?",
+      "options": ["Surya", "Hanuman", "Saraswati", "Ganesha"],
+      "answer": 3,
+      "explanation": "Many household and temple poojas begin with a brief worship of Ganesha, called Vighneshvara, lord of obstacles."
+    },
+    {
+      "id": "shodashopachara-q20",
+      "difficulty": "medium",
+      "q": "In Bengal's Durga Puja, on which day is the farewell visarjana of the goddess held?",
+      "options": ["Ashtami", "Mahalaya", "Saptami", "Vijayadashami"],
+      "answer": 3,
+      "explanation": "The idols are carried in procession and immersed on Vijayadashami, the tenth day, to end the festival."
+    },
+    {
+      "id": "shodashopachara-q21",
+      "difficulty": "medium",
+      "q": "In the usual order, which service of clothing follows the deity's bath?",
+      "options": ["Vastra", "Visarjana", "Naivedya", "Avahana"],
+      "answer": 0,
+      "explanation": "After snana the deity is dressed, so vastra, the offering of cloth, comes next in most lists."
+    },
+    {
+      "id": "shodashopachara-q22",
+      "difficulty": "medium",
+      "q": "A pooja usually begins with a spoken resolve stating its purpose; what is it called?",
+      "options": ["Visarjana", "Pradakshina", "Nirajana", "Sankalpa"],
+      "answer": 3,
+      "explanation": "In the sankalpa the worshipper names the date, place and purpose of the rite before the services begin."
+    },
+    {
+      "id": "shodashopachara-q23",
+      "difficulty": "hard",
+      "q": "In the traditional order, which service comes right after dhupa, the incense?",
+      "options": ["Gandha", "Deepa", "Tambula", "Pushpa"],
+      "answer": 1,
+      "explanation": "The usual order runs gandha, pushpa, dhupa, deepa and naivedya, the same five that make the Panchopachara."
+    },
+    {
+      "id": "shodashopachara-q24",
+      "difficulty": "hard",
+      "q": "In the traditional order, which service comes right before pushpa, the flowers?",
+      "options": ["Deepa", "Naivedya", "Gandha", "Dhupa"],
+      "answer": 2,
+      "explanation": "Sandal paste is applied before flowers are offered, in both the Panchopachara and Shodashopachara."
+    },
+    {
+      "id": "shodashopachara-q25",
+      "difficulty": "hard",
+      "q": "In which Upanishad is the advice \"atithi devo bhava\", treat the guest as a god, given to departing students?",
+      "options": ["Mundaka Upanishad", "Chandogya Upanishad", "Katha Upanishad", "Taittiriya Upanishad"],
+      "answer": 3,
+      "explanation": "The Taittiriya Upanishad's convocation address tells graduates to treat mother, father, teacher and guest as divine, echoing the guest-honouring spirit of the sixteen services."
+    },
+    {
+      "id": "shodashopachara-q26",
+      "difficulty": "hard",
+      "q": "Which class of Vedic texts lays down household rites such as the worship and welcome of guests?",
+      "options": ["Aranyakas", "Puranas", "Upanishads", "Grihya Sutras"],
+      "answer": 3,
+      "explanation": "The Grihya Sutras set out the domestic rituals of the home, including the reception of an honoured guest."
+    },
+    {
+      "id": "shodashopachara-q27",
+      "difficulty": "hard",
+      "q": "Which texts, Shaiva and Vaishnava, lay down the rules of temple worship including the services?",
+      "options": ["The Itihasas", "The Dharmashastras", "The Agamas", "The Brahmanas"],
+      "answer": 2,
+      "explanation": "The Agamas prescribe temple construction, installation and daily worship, and temples follow them in the order of services."
+    },
+    {
+      "id": "shodashopachara-q28",
+      "difficulty": "hard",
+      "q": "Mantra Pushpam, chanted as flowers are offered at the close of many poojas, is from which Veda?",
+      "options": ["Krishna Yajurveda", "Samaveda", "Rigveda", "Atharvaveda"],
+      "answer": 0,
+      "explanation": "Mantra Pushpam is drawn from the Taittiriya Aranyaka of the Krishna Yajurveda, and begins \"yo apam pushpam veda\"."
+    },
+    {
+      "id": "shodashopachara-q29",
+      "difficulty": "hard",
+      "q": "Ganesh Chaturthi's grand visarjana of the idols is traditionally held on which day?",
+      "options": ["Magha Saptami", "Anant Chaturdashi", "Shravana Purnima", "Vijayadashami"],
+      "answer": 1,
+      "explanation": "Many pandals immerse the Ganesha idols on Anant Chaturdashi, the last day of the festival, though homes may do so earlier."
+    },
+    {
+      "id": "shodashopachara-q30",
+      "difficulty": "hard",
+      "q": "Besides the sixteen services, which set of sixteen rites marks a Hindu life from conception to cremation?",
+      "options": ["Shodasha Mahajanapadas", "Shodasha Samskaras", "Shodasha Kalas", "Shodasha Mahadanas"],
+      "answer": 1,
+      "explanation": "The sixteen samskaras run from garbhadhana, before birth, to antyeshti, the last rite, though lists differ in places."
+    }
+  ]
+}

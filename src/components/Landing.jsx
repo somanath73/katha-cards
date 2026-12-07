@@ -31,9 +31,13 @@ const META = {
   ramayana: { group: 'Mythology', diff: 'Medium' },
   monuments: { group: 'History', diff: 'Medium' },
   science: { group: 'Society', diff: 'Easy' },
+  temples: { group: 'Faith', diff: 'Medium' },
+  'pooja-vidhi': { group: 'Faith', diff: 'Medium' },
+  poojas: { group: 'Faith', diff: 'Easy' },
+  'traditional-foods': { group: 'Culture', diff: 'Easy' },
   festivals: { group: 'Culture', diff: 'Easy' },
 }
-const GROUPS = ['All', 'Mythology', 'History', 'Society', 'Culture']
+const GROUPS = ['All', 'Mythology', 'History', 'Faith', 'Society', 'Culture']
 const FAN_ORDER = ['kings-kingdoms', 'mahabharat', 'mythology', 'freedom-struggle', 'indian-politics', 'indian-cinema']
 
 const I = {

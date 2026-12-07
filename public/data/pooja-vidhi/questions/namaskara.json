@@ -1,0 +1,245 @@
+{
+  "cardId": "namaskara",
+  "questions": [
+    {
+      "id": "namaskara-q01",
+      "difficulty": "easy",
+      "q": "What does the greeting 'Namaste' mean?",
+      "options": ["I bow to you", "Thank you kindly", "May you live long", "Welcome to my house"],
+      "answer": 0,
+      "explanation": "Namaste joins namah (bow) and te (to you), a salutation made with the palms pressed together before the chest."
+    },
+    {
+      "id": "namaskara-q02",
+      "difficulty": "easy",
+      "q": "How many limbs touch the ground in sashtanga namaskara?",
+      "options": ["Five", "Ten", "Six", "Eight"],
+      "answer": 3,
+      "explanation": "Sashtanga means eight-limbed, the full prostration in which the body is stretched out on the ground before the deity or teacher."
+    },
+    {
+      "id": "namaskara-q03",
+      "difficulty": "easy",
+      "q": "Which sequence of yoga postures is a salutation to the Sun?",
+      "options": ["Agni Namaskara", "Shiva Namaskara", "Surya Namaskara", "Chandra Namaskara"],
+      "answer": 2,
+      "explanation": "Surya Namaskara, the sun salutation, is a flowing sequence of poses, traditionally twelve, often done at sunrise."
+    },
+    {
+      "id": "namaskara-q04",
+      "difficulty": "easy",
+      "q": "Which form of namaskara, with five limbs touching the ground, is traditionally performed by women?",
+      "options": ["Sashtanga", "Anjali", "Dandavat", "Panchanga"],
+      "answer": 3,
+      "explanation": "Panchanga means five-limbed; by custom women bow in this way rather than the full sashtanga prostration."
+    },
+    {
+      "id": "namaskara-q05",
+      "difficulty": "easy",
+      "q": "What is the touching of an elder's feet in respect called in Hindi?",
+      "options": ["Satsang", "Seva", "Darshan", "Charan sparsh"],
+      "answer": 3,
+      "explanation": "Charan means feet and sparsh touch; the younger person receives the elder's blessing in return."
+    },
+    {
+      "id": "namaskara-q06",
+      "difficulty": "easy",
+      "q": "What is the folded-hands greeting called in Tamil?",
+      "options": ["Sat Sri Akal", "Nandri", "Adaab", "Vanakkam"],
+      "answer": 3,
+      "explanation": "Vanakkam comes from a Tamil root meaning to bow, and it is the usual greeting in Tamil Nadu."
+    },
+    {
+      "id": "namaskara-q07",
+      "difficulty": "easy",
+      "q": "What is sashtanga namaskara?",
+      "options": ["A full prostration, lying flat on the ground", "A bend with hands on the knees", "A bow touching only the feet", "A nod with palms joined at the chest"],
+      "answer": 0,
+      "explanation": "In sashtanga namaskara the worshipper stretches out face down on the ground, forehead, chest and limbs touching the earth."
+    },
+    {
+      "id": "namaskara-q08",
+      "difficulty": "easy",
+      "q": "In 'Om Namah Shivaya', what does the word namah mean?",
+      "options": ["Peace", "I bow", "Victory", "Offering"],
+      "answer": 1,
+      "explanation": "Namah is the word of bowing or obeisance, so the mantra means I bow to Shiva."
+    },
+    {
+      "id": "namaskara-q09",
+      "difficulty": "easy",
+      "q": "On which full-moon day do students honour their teachers by bowing to them?",
+      "options": ["Kartik Purnima", "Sharad Purnima", "Magha Purnima", "Guru Purnima"],
+      "answer": 3,
+      "explanation": "Guru Purnima, in the month of Ashadha, is the day set aside to honour one's gurus."
+    },
+    {
+      "id": "namaskara-q10",
+      "difficulty": "easy",
+      "q": "Which Sanskrit word means a respectful bow or salutation?",
+      "options": ["Pradakshina", "Prasada", "Pranama", "Pranava"],
+      "answer": 2,
+      "explanation": "Pranama is the respectful bow; pranava is the syllable Om, prasada the offered food and pradakshina the circling of a shrine."
+    },
+    {
+      "id": "namaskara-q11",
+      "difficulty": "medium",
+      "q": "Dandavat pranam is named after falling like a what?",
+      "options": ["Wave", "Leaf", "Staff", "Stone"],
+      "answer": 2,
+      "explanation": "Danda means staff or rod, and the dandavat is the full-length prostration in which the body lies as straight as a staff."
+    },
+    {
+      "id": "namaskara-q12",
+      "difficulty": "medium",
+      "q": "In many South Indian temples, devotees perform sashtanga namaskara near which place, facing the sanctum?",
+      "options": ["The flagstaff", "The temple kitchen", "The temple tank", "The outer gate tower"],
+      "answer": 0,
+      "explanation": "The dhwajastambha, or flagstaff, stands on the axis of the shrine, and worshippers often prostrate before it."
+    },
+    {
+      "id": "namaskara-q13",
+      "difficulty": "medium",
+      "q": "What is the gesture of joining the palms before the chest called?",
+      "options": ["Varada mudra", "Gyan mudra", "Anjali mudra", "Abhaya mudra"],
+      "answer": 2,
+      "explanation": "Anjali mudra is the salutation gesture, also seen in images of deities and in classical dance; the others are different hand poses."
+    },
+    {
+      "id": "namaskara-q14",
+      "difficulty": "medium",
+      "q": "How many poses make up the traditional Surya Namaskara sequence?",
+      "options": ["Twelve", "Eight", "Sixteen", "Twenty-one"],
+      "answer": 0,
+      "explanation": "The classical sequence has twelve poses, which many teachers pair with twelve names of the Sun."
+    },
+    {
+      "id": "namaskara-q15",
+      "difficulty": "medium",
+      "q": "The morning verse 'Samudra vasane devi' salutes which goddess before the feet touch the floor?",
+      "options": ["Bhumi Devi, Mother Earth", "Ganga", "Saraswati", "Durga"],
+      "answer": 0,
+      "explanation": "The verse asks the Earth, clothed in the ocean, to forgive the touch of the feet; it is chanted on rising by many families."
+    },
+    {
+      "id": "namaskara-q16",
+      "difficulty": "medium",
+      "q": "In the guru verse 'Gurur Brahma, Gurur Vishnu', the guru is equated with Brahma, Vishnu and which third deity?",
+      "options": ["Maheshwara (Shiva)", "Ganesha", "Indra", "Surya"],
+      "answer": 0,
+      "explanation": "The verse calls the guru creator, preserver and destroyer, and ends with a bow to that guru."
+    },
+    {
+      "id": "namaskara-q17",
+      "difficulty": "medium",
+      "q": "In Shri Vaishnava teaching, what is complete surrender to God called?",
+      "options": ["Dhyana", "Yajna", "Prapatti", "Tapas"],
+      "answer": 2,
+      "explanation": "Prapatti, also called sharanagati, is the act of taking refuge in God; in the Shri Vaishnava tradition it is the path of surrender."
+    },
+    {
+      "id": "namaskara-q18",
+      "difficulty": "medium",
+      "q": "In Prahlada's nine forms of devotion in the Bhagavata Purana, which one is bowing in salutation?",
+      "options": ["Smarana", "Vandana", "Shravana", "Kirtana"],
+      "answer": 1,
+      "explanation": "Vandana is salutation; smarana is remembering, kirtana singing and shravana hearing the Lord's glories."
+    },
+    {
+      "id": "namaskara-q19",
+      "difficulty": "medium",
+      "q": "The word namas comes from a Sanskrit root meaning what?",
+      "options": ["To flow", "To burn", "To weigh", "To bend"],
+      "answer": 3,
+      "explanation": "The root nam means to bend or bow, and namas is the act of bowing in respect."
+    },
+    {
+      "id": "namaskara-q20",
+      "difficulty": "medium",
+      "q": "The refrain 'Ya devi sarvabhuteshu... namastasyai namo namah' comes from which text?",
+      "options": ["Lalita Sahasranama", "Devi Mahatmya", "Bhagavata Purana", "Soundarya Lahari"],
+      "answer": 1,
+      "explanation": "The Devi Mahatmya, or Durga Saptashati, has this hymn to the Goddess, each verse closing with a repeated bow to her."
+    },
+    {
+      "id": "namaskara-q21",
+      "difficulty": "medium",
+      "q": "In many home poojas, the final bow comes right after which step?",
+      "options": ["Avahana", "Naivedya", "Snana", "Pradakshina"],
+      "answer": 3,
+      "explanation": "A common closing sequence runs mantra pushpam, pradakshina and namaskara, after which forgiveness is asked."
+    },
+    {
+      "id": "namaskara-q22",
+      "difficulty": "medium",
+      "q": "Guru Purnima is also called Purnima of which sage, compiler of the Vedas and author of the Mahabharata?",
+      "options": ["Valmiki", "Vyasa", "Narada", "Vasishtha"],
+      "answer": 1,
+      "explanation": "Vyasa Purnima honours Vyasa, regarded as the first guru of the tradition, on the same day as Guru Purnima."
+    },
+    {
+      "id": "namaskara-q23",
+      "difficulty": "hard",
+      "q": "Which traditional greeting has a younger person bow to an elder while reciting their lineage and name?",
+      "options": ["Upanayana", "Abhivadana", "Sankalpa", "Suryopasthana"],
+      "answer": 1,
+      "explanation": "In abhivadana the person names their lineage and then themselves, bowing to the elder, who blesses them in return."
+    },
+    {
+      "id": "namaskara-q24",
+      "difficulty": "hard",
+      "q": "What is the five-syllabled Shiva mantra known as the panchakshara?",
+      "options": ["Namah Shivaya", "Om Sri Ganeshaya Namah", "Om Namo Bhagavate Vasudevaya", "Om Namo Narayanaya"],
+      "answer": 0,
+      "explanation": "Na-mah-shi-va-ya makes five syllables, and it is also called the panchakshara."
+    },
+    {
+      "id": "namaskara-q25",
+      "difficulty": "hard",
+      "q": "According to tradition, which acharya climbed the Thirukkoshtiyur temple tower to proclaim the ashtakshara mantra to all?",
+      "options": ["Vallabha", "Ramanuja", "Shankara", "Madhva"],
+      "answer": 1,
+      "explanation": "Ramanuja is said to have shared the eight-syllabled Om Namo Narayanaya from the tower, despite being told to keep it secret."
+    },
+    {
+      "id": "namaskara-q26",
+      "difficulty": "hard",
+      "q": "In Prahlada's nine forms of devotion, which is the last, meaning complete self-surrender?",
+      "options": ["Dasya", "Atmanivedana", "Archana", "Sakhya"],
+      "answer": 1,
+      "explanation": "Atmanivedana, offering oneself wholly to God, closes the list that begins with hearing and singing the Lord's praise."
+    },
+    {
+      "id": "namaskara-q27",
+      "difficulty": "hard",
+      "q": "In Gita 4.34, Krishna says to learn from the wise by prostration, questioning and what else?",
+      "options": ["Silence", "Fasting", "Service", "Charity"],
+      "answer": 2,
+      "explanation": "The verse reads pranipatena pariprashnena sevaya, so humble bowing, honest questions and service win a teacher's wisdom."
+    },
+    {
+      "id": "namaskara-q28",
+      "difficulty": "hard",
+      "q": "What do Shri Vaishnavas call Gita verse 18.66, asking Arjuna to take refuge in Krishna alone?",
+      "options": ["Dvaya mantra", "Tirumantra", "Charama shloka", "Purusha Suktam"],
+      "answer": 2,
+      "explanation": "The charama shloka, the last verse, begins sarvadharman parityajya and is one of the three secrets of Shri Vaishnava teaching."
+    },
+    {
+      "id": "namaskara-q29",
+      "difficulty": "hard",
+      "q": "Which divine mount is shown facing the sanctum with folded hands in many Vishnu temples?",
+      "options": ["Mushika", "Garuda", "Nandi", "Airavata"],
+      "answer": 1,
+      "explanation": "Garuda, Vishnu's eagle, stands or kneels with folded palms before the sanctum, a figure of constant salutation."
+    },
+    {
+      "id": "namaskara-q30",
+      "difficulty": "hard",
+      "q": "A classical verse on the eight-limbed bow counts chest, head, eyes, feet, hands and knees plus which pair?",
+      "options": ["Mind and speech", "Ears and nose", "Hair and nails", "Breath and skin"],
+      "answer": 0,
+      "explanation": "The verse urasa shirasa drishtya manasa vachasa tatha counts mind and speech along with six bodily parts."
+    }
+  ]
+}

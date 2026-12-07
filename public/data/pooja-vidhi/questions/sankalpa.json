@@ -1,0 +1,245 @@
+{
+  "cardId": "sankalpa",
+  "questions": [
+    {
+      "id": "sankalpa-q01",
+      "difficulty": "easy",
+      "q": "What does the Sanskrit word sankalpa mean when it opens a pooja?",
+      "options": ["A song of praise", "A bath for the deity", "An offering of food", "A solemn resolve or vow"],
+      "answer": 3,
+      "explanation": "The sankalpa is the formal statement of intent in which the worshipper declares which rite they are about to perform and for what purpose."
+    },
+    {
+      "id": "sankalpa-q02",
+      "difficulty": "easy",
+      "q": "In which hand does a worshipper usually hold water, rice and flowers while the sankalpa is recited?",
+      "options": ["Balanced on the head", "The right hand", "Resting in the lap", "The left hand"],
+      "answer": 1,
+      "explanation": "The items are held in the right palm, often covered by the left, and released at the close of the vow."
+    },
+    {
+      "id": "sankalpa-q03",
+      "difficulty": "easy",
+      "q": "Which word for a family's lineage, traced to an ancient sage, is stated in the sankalpa along with the worshipper's name?",
+      "options": ["Gotra", "Tithi", "Rashi", "Ashrama"],
+      "answer": 0,
+      "explanation": "A gotra names a family's descent from a rishi such as Kashyapa or Bharadvaja, and it is recited with the worshipper's own name."
+    },
+    {
+      "id": "sankalpa-q04",
+      "difficulty": "easy",
+      "q": "In which world age, or yuga, does the traditional sankalpa place the present moment?",
+      "options": ["Satya Yuga", "Dvapara Yuga", "Treta Yuga", "Kali Yuga"],
+      "answer": 3,
+      "explanation": "The formula typically says \"Kali yuge prathame pade\", in the first quarter of the Kali Yuga."
+    },
+    {
+      "id": "sankalpa-q05",
+      "difficulty": "easy",
+      "q": "At the end of the sankalpa, what is commonly done with the water held in the hand?",
+      "options": ["It is sipped three times", "It is released into a plate", "It is poured on the lamp", "It is sprinkled on guests"],
+      "answer": 1,
+      "explanation": "Letting the water go, usually into a plate or vessel, seals the vow and formally completes the sankalpa."
+    },
+    {
+      "id": "sankalpa-q06",
+      "difficulty": "easy",
+      "q": "At what point in a pooja is the sankalpa usually recited?",
+      "options": ["At the beginning", "At the very end", "After the arati", "During the prasad"],
+      "answer": 0,
+      "explanation": "The sankalpa opens the rite: the worshipper first declares the time, place, name and purpose, and the main worship follows."
+    },
+    {
+      "id": "sankalpa-q07",
+      "difficulty": "easy",
+      "q": "The sankalpa names the paksha, the fortnight of the lunar month; which two pakshas are there?",
+      "options": ["Surya and Chandra", "Shukla and Krishna", "Purva and Paschima", "Adhika and Nija"],
+      "answer": 1,
+      "explanation": "Shukla paksha is the bright, waxing fortnight and Krishna paksha the dark, waning one."
+    },
+    {
+      "id": "sankalpa-q08",
+      "difficulty": "easy",
+      "q": "Which calendar unit, the lunar day, is named in a sankalpa?",
+      "options": ["Masa", "Ayana", "Ritu", "Tithi"],
+      "answer": 3,
+      "explanation": "A lunar month has thirty tithis, and the sankalpa states the current one, such as Ekadashi or Chaturthi."
+    },
+    {
+      "id": "sankalpa-q09",
+      "difficulty": "easy",
+      "q": "In many traditions, which deity's name is uttered three times at the very start of the sankalpa?",
+      "options": ["Agni", "Indra", "Kubera", "Vishnu"],
+      "answer": 3,
+      "explanation": "Many sankalpas open with \"Om Vishnur Vishnur Vishnuh\", remembering Vishnu before the time and place are named."
+    },
+    {
+      "id": "sankalpa-q10",
+      "difficulty": "easy",
+      "q": "When a fast such as Ekadashi is undertaken, what is the formal vow taken at its start called?",
+      "options": ["Sankalpa", "Visarjana", "Udyapana", "Parana"],
+      "answer": 0,
+      "explanation": "A vrata begins with a sankalpa; parana is the breaking of the fast and udyapana the ceremony that concludes a vow."
+    },
+    {
+      "id": "sankalpa-q11",
+      "difficulty": "medium",
+      "q": "The phrase \"Jambudvipe Bharatavarshe\" in a sankalpa locates the worshipper on which Puranic continent?",
+      "options": ["Jambudvipa", "Pushkaradvipa", "Kushadvipa", "Shakadvipa"],
+      "answer": 0,
+      "explanation": "Jambudvipa is the central of the seven island-continents of Puranic geography, and Bharatavarsha is the land of India within it."
+    },
+    {
+      "id": "sankalpa-q12",
+      "difficulty": "medium",
+      "q": "In a sankalpa, what is the samvatsara that the worshipper names?",
+      "options": ["The ruling planet of the day", "The current solar month", "The worshipper's birth star", "The year's name in a 60-year cycle"],
+      "answer": 3,
+      "explanation": "Each of the sixty years in the traditional cycle has its own name, and the sankalpa states the current one."
+    },
+    {
+      "id": "sankalpa-q13",
+      "difficulty": "medium",
+      "q": "Which two half-years, named in a fuller sankalpa, divide the year by the sun's course?",
+      "options": ["Purva and Apara", "Vasanta and Hemanta", "Uttarayana and Dakshinayana", "Mesha and Tula"],
+      "answer": 2,
+      "explanation": "Uttarayana is the sun's northward journey and Dakshinayana its southward one; the current ayana is named in the sankalpa."
+    },
+    {
+      "id": "sankalpa-q14",
+      "difficulty": "medium",
+      "q": "How many ritus, or seasons, does the traditional calendar named in a sankalpa recognise?",
+      "options": ["Four", "Eight", "Five", "Six"],
+      "answer": 3,
+      "explanation": "The six ritus are Vasanta, Grishma, Varsha, Sharad, Hemanta and Shishira, each lasting about two months."
+    },
+    {
+      "id": "sankalpa-q15",
+      "difficulty": "medium",
+      "q": "What does \"Sri Parameshwara preetyartham\" in a sankalpa express?",
+      "options": ["Seated before the Lord", "In praise of the Lord's form", "For the pleasure of the Lord", "By order of the Lord"],
+      "answer": 2,
+      "explanation": "\"Preetyartham\" means \"for the sake of pleasing\"; the sankalpa names the deity whose grace the rite is meant to win."
+    },
+    {
+      "id": "sankalpa-q16",
+      "difficulty": "medium",
+      "q": "Which breath-control step usually comes just before the sankalpa in a pooja?",
+      "options": ["Arati", "Pranayama", "Pradakshina", "Naivedya"],
+      "answer": 1,
+      "explanation": "A common opening sequence is achamana, the sipping of water, then pranayama, then the sankalpa."
+    },
+    {
+      "id": "sankalpa-q17",
+      "difficulty": "medium",
+      "q": "What is the host of a priest-led rite, on whose behalf the sankalpa is made, called?",
+      "options": ["Hota", "Yajamana", "Purohita", "Acharya"],
+      "answer": 1,
+      "explanation": "The priest recites the formula while the yajamana, the person for whom the rite is done, holds the water and gives name and gotra."
+    },
+    {
+      "id": "sankalpa-q18",
+      "difficulty": "medium",
+      "q": "Which phrase often opens the time section of a sankalpa, naming an auspicious moment?",
+      "options": ["Sarve bhavantu sukhinah", "Shubhe shobhane muhurte", "Om shanti shanti shantih", "Asato ma sadgamaya"],
+      "answer": 1,
+      "explanation": "\"Shubhe shobhane muhurte\", at this auspicious and beautiful moment, leads into the naming of the cosmic and calendar time."
+    },
+    {
+      "id": "sankalpa-q19",
+      "difficulty": "medium",
+      "q": "Which vast cosmic cycle, a single day of Brahma, is named early in a full sankalpa?",
+      "options": ["Muhurta", "Ghatika", "Kalpa", "Paksha"],
+      "answer": 2,
+      "explanation": "A kalpa is one day of Brahma; the sankalpa names it first and then narrows down to the yuga, year, month and day."
+    },
+    {
+      "id": "sankalpa-q20",
+      "difficulty": "medium",
+      "q": "A sankalpa recited on \"Somavasare\" is being made on which weekday?",
+      "options": ["Saturday", "Monday", "Sunday", "Thursday"],
+      "answer": 1,
+      "explanation": "Soma is the moon, so Somavara is Monday; the sankalpa names the weekday along with the tithi and nakshatra."
+    },
+    {
+      "id": "sankalpa-q21",
+      "difficulty": "medium",
+      "q": "In the Yoga Nidra practice taught by Swami Satyananda Saraswati, what is the short positive resolve repeated by the practitioner called?",
+      "options": ["Bhavana", "Pratyahara", "Mantra", "Sankalpa"],
+      "answer": 3,
+      "explanation": "Yoga Nidra, developed at the Bihar School of Yoga, asks the practitioner to repeat a brief resolve, a sankalpa, at its start and close."
+    },
+    {
+      "id": "sankalpa-q22",
+      "difficulty": "medium",
+      "q": "Which panchanga element, the moon's position among 27 star groups, is named in the sankalpa?",
+      "options": ["Nakshatra", "Vara", "Lagna", "Karana"],
+      "answer": 0,
+      "explanation": "The nakshatra is the lunar mansion the moon occupies that day, such as Rohini or Ashvini, and is stated alongside the tithi."
+    },
+    {
+      "id": "sankalpa-q23",
+      "difficulty": "hard",
+      "q": "Which named kalpa, linked to Vishnu's boar form, does the traditional sankalpa give as the present one?",
+      "options": ["Matsya Kalpa", "Brahma Kalpa", "Shveta Varaha Kalpa", "Padma Kalpa"],
+      "answer": 2,
+      "explanation": "\"Shvetavaraha kalpe\" names the present day of Brahma after the white boar avatar of Vishnu."
+    },
+    {
+      "id": "sankalpa-q24",
+      "difficulty": "hard",
+      "q": "Which manvantara, the era of the seventh Manu, does the sankalpa name as the present one?",
+      "options": ["Chakshusha", "Savarni", "Vaivasvata", "Svayambhuva"],
+      "answer": 2,
+      "explanation": "\"Vaivasvata manvantare\" refers to the age of Vaivasvata Manu, son of the sun god Vivasvan, seventh of the fourteen Manus."
+    },
+    {
+      "id": "sankalpa-q25",
+      "difficulty": "hard",
+      "q": "The sankalpa phrase \"dvitiya parardhe\" refers to the second half of whose lifespan?",
+      "options": ["Manu", "Vishnu", "Brahma", "Indra"],
+      "answer": 2,
+      "explanation": "\"Adya Brahmanah dvitiya parardhe\" places the rite in the second half of the creator Brahma's hundred-year life."
+    },
+    {
+      "id": "sankalpa-q26",
+      "difficulty": "hard",
+      "q": "The Shiva Sankalpa verses, with the refrain \"may my mind be of auspicious resolve\", in the Vajasaneyi Samhita belong to which Veda?",
+      "options": ["Samaveda", "Shukla Yajurveda", "Krishna Yajurveda", "Atharvaveda"],
+      "answer": 1,
+      "explanation": "The six verses ending \"tan me manah shiva sankalpam astu\" form the opening of chapter 34 of the Vajasaneyi Samhita of the Shukla Yajurveda."
+    },
+    {
+      "id": "sankalpa-q27",
+      "difficulty": "hard",
+      "q": "In the Bhagavad Gita, Krishna says no one becomes a yogi without renouncing what?",
+      "options": ["Pranayama", "Ahara", "Sankalpa", "Svadharma"],
+      "answer": 2,
+      "explanation": "In chapter 6, verse 2, Krishna says \"na hy asannyasta-sankalpo yogi bhavati kashchana\": none becomes a yogi without giving up selfish resolve."
+    },
+    {
+      "id": "sankalpa-q28",
+      "difficulty": "hard",
+      "q": "The sankalpa phrase \"mamopatta samasta durita kshaya dvara\" asks for the removal of what?",
+      "options": ["All the sins one has incurred", "All debts to the ancestors", "All enemies of the land", "All illness of the body"],
+      "answer": 0,
+      "explanation": "It means \"through the destruction of all sins I have incurred\", a common preface before naming the deity to be pleased."
+    },
+    {
+      "id": "sankalpa-q29",
+      "difficulty": "hard",
+      "q": "The panchanga that supplies a sankalpa's date has five limbs: tithi, vara, nakshatra, yoga and which other?",
+      "options": ["Karana", "Rashi", "Dasha", "Hora"],
+      "answer": 0,
+      "explanation": "A karana is half of a tithi; together the five limbs, or panchanga, give the calendar details a sankalpa recites."
+    },
+    {
+      "id": "sankalpa-q30",
+      "difficulty": "hard",
+      "q": "Which is the first year of the 60-year samvatsara cycle that a sankalpa draws on?",
+      "options": ["Prabhava", "Shukla", "Pramoduta", "Vibhava"],
+      "answer": 0,
+      "explanation": "The cycle runs Prabhava, Vibhava, Shukla, Pramoduta and onwards to Akshaya, the sixtieth, before beginning again."
+    }
+  ]
+}

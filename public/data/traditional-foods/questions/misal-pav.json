@@ -1,0 +1,245 @@
+{
+  "cardId": "misal-pav",
+  "questions": [
+    {
+      "id": "misal-pav-q01",
+      "difficulty": "easy",
+      "q": "Misal pav is a famous breakfast dish of which state?",
+      "options": ["Maharashtra", "Karnataka", "Madhya Pradesh", "Gujarat"],
+      "answer": 0,
+      "explanation": "Misal pav is a favourite Maharashtrian breakfast, with distinct styles in Kolhapur, Pune and Nashik."
+    },
+    {
+      "id": "misal-pav-q02",
+      "difficulty": "easy",
+      "q": "Which sprouted beans form the base of misal?",
+      "options": ["Kidney beans", "Soya beans", "Broad beans", "Moth beans"],
+      "answer": 3,
+      "explanation": "Moth beans, called matki in Marathi, are sprouted and cooked into a spiced curry."
+    },
+    {
+      "id": "misal-pav-q03",
+      "difficulty": "easy",
+      "q": "Misal is traditionally eaten with which bread?",
+      "options": ["Paratha", "Naan", "Pav", "Kulcha"],
+      "answer": 2,
+      "explanation": "Soft pav bread rolls are used to mop up the spicy curry."
+    },
+    {
+      "id": "misal-pav-q04",
+      "difficulty": "easy",
+      "q": "Which crunchy savoury mix is scattered over misal?",
+      "options": ["Farsan", "Poha", "Papad", "Murmura"],
+      "answer": 0,
+      "explanation": "Farsan, a crisp savoury mix, gives misal its crunch against the soft sprouts."
+    },
+    {
+      "id": "misal-pav-q05",
+      "difficulty": "easy",
+      "q": "Which citrus is squeezed over misal before it is eaten?",
+      "options": ["Orange", "Sweet lime", "Pomelo", "Lemon"],
+      "answer": 3,
+      "explanation": "A squeeze of lemon, with chopped onion, brightens the spicy curry."
+    },
+    {
+      "id": "misal-pav-q06",
+      "difficulty": "easy",
+      "q": "Which raw vegetable, chopped, is commonly sprinkled over misal?",
+      "options": ["Onion", "Beetroot", "Carrot", "Cucumber"],
+      "answer": 0,
+      "explanation": "Chopped raw onion adds sharpness and crunch to misal."
+    },
+    {
+      "id": "misal-pav-q07",
+      "difficulty": "easy",
+      "q": "Which Maharashtrian city is famous for a particularly fiery style of misal?",
+      "options": ["Kolhapur", "Aurangabad", "Nagpur", "Solapur"],
+      "answer": 0,
+      "explanation": "Kolhapur is celebrated for its fiery red curry, with local masalas and hot chillies."
+    },
+    {
+      "id": "misal-pav-q08",
+      "difficulty": "easy",
+      "q": "How would you describe the taste of a typical misal?",
+      "options": ["Sour and cold", "Sweet and creamy", "Spicy and savoury", "Bland and mild"],
+      "answer": 2,
+      "explanation": "Misal is a hot, spicy dish, balanced by lemon, raw onion and soft bread."
+    },
+    {
+      "id": "misal-pav-q09",
+      "difficulty": "easy",
+      "q": "Is misal pav vegetarian?",
+      "options": ["No, it has egg", "No, it has fish", "No, it has mutton", "Yes"],
+      "answer": 3,
+      "explanation": "Misal is made of sprouted beans and spices, and is vegetarian."
+    },
+    {
+      "id": "misal-pav-q10",
+      "difficulty": "easy",
+      "q": "At which meal is misal pav most commonly eaten?",
+      "options": ["Breakfast", "Dinner", "Late-night supper", "Tea-time dessert"],
+      "answer": 0,
+      "explanation": "Misal pav is a common Maharashtrian breakfast, and also a quick snack at any time of day."
+    },
+    {
+      "id": "misal-pav-q11",
+      "difficulty": "medium",
+      "q": "What does the Marathi word misal mean?",
+      "options": ["Crunchy", "Mixture", "Spicy", "Sprouted"],
+      "answer": 1,
+      "explanation": "Misal means a mix, referring to the many layers of beans, curry, farsan and toppings."
+    },
+    {
+      "id": "misal-pav-q12",
+      "difficulty": "medium",
+      "q": "Which sprout curry, the base of misal, is a Maharashtrian dish in its own right?",
+      "options": ["Usal", "Varan", "Amti", "Zunka"],
+      "answer": 0,
+      "explanation": "Usal is a sprouted-bean curry, and misal is usal topped with a spicy gravy and farsan."
+    },
+    {
+      "id": "misal-pav-q13",
+      "difficulty": "medium",
+      "q": "What is the moth bean called in Marathi?",
+      "options": ["Chawli", "Masoor", "Matki", "Rajma"],
+      "answer": 2,
+      "explanation": "Matki is the Marathi name for moth bean, the usual base of misal."
+    },
+    {
+      "id": "misal-pav-q14",
+      "difficulty": "medium",
+      "q": "What do cooks do to the moth beans before cooking them for misal?",
+      "options": ["Ferment them", "Soak and sprout them", "Deep-fry them", "Roast them dry"],
+      "answer": 1,
+      "explanation": "The beans are soaked and left in a damp cloth until they sprout."
+    },
+    {
+      "id": "misal-pav-q15",
+      "difficulty": "medium",
+      "q": "Which fine fried strands of gram flour are a topping for misal?",
+      "options": ["Boondi", "Papdi", "Murukku", "Sev"],
+      "answer": 3,
+      "explanation": "Sev is made by pressing gram-flour dough into hot oil, and it forms part of the farsan on misal."
+    },
+    {
+      "id": "misal-pav-q16",
+      "difficulty": "medium",
+      "q": "In Kolhapuri cooking, what does tambda in tambda rassa mean?",
+      "options": ["Hot", "Red", "Thick", "White"],
+      "answer": 1,
+      "explanation": "Tambda is red, describing the fiery red-orange gravy that is a Kolhapur signature."
+    },
+    {
+      "id": "misal-pav-q17",
+      "difficulty": "medium",
+      "q": "In which version of misal is curd added to cool the spicy curry?",
+      "options": ["Sev misal", "Mumbai misal", "Kolhapuri misal", "Dahi misal"],
+      "answer": 3,
+      "explanation": "Dahi misal adds curd to the usual toppings of misal."
+    },
+    {
+      "id": "misal-pav-q18",
+      "difficulty": "medium",
+      "q": "Which flattened-rice breakfast is Maharashtra's other much-loved morning dish?",
+      "options": ["Kanda poha", "Thepla", "Idli", "Upma"],
+      "answer": 0,
+      "explanation": "Kanda poha, flattened rice cooked with onion, mustard and curry leaves, is eaten across Maharashtra."
+    },
+    {
+      "id": "misal-pav-q19",
+      "difficulty": "medium",
+      "q": "Which Maharashtrian flattened-rice snack mix, with peanuts and curry leaves, is part of the farsan family?",
+      "options": ["Kurmura", "Bhel", "Chivda", "Sabudana"],
+      "answer": 2,
+      "explanation": "Chivda is a dry snack of flattened rice, fried with peanuts and spices."
+    },
+    {
+      "id": "misal-pav-q20",
+      "difficulty": "medium",
+      "q": "Which Maharashtrian cooling drink of kokum and coconut milk is often taken after a spicy meal?",
+      "options": ["Aamras", "Sol kadhi", "Kanji", "Thandai"],
+      "answer": 1,
+      "explanation": "Sol kadhi is a pink, tangy digestive drink made from kokum and coconut milk, typical of the Konkan coast."
+    },
+    {
+      "id": "misal-pav-q21",
+      "difficulty": "medium",
+      "q": "Which semolina breakfast, seasoned with mustard and curry leaves, is also common in Maharashtra?",
+      "options": ["Dhokla", "Sheera", "Poha", "Upma"],
+      "answer": 3,
+      "explanation": "Upma is cooked from roasted semolina and seasoned with a tempering of mustard and curry leaves."
+    },
+    {
+      "id": "misal-pav-q22",
+      "difficulty": "medium",
+      "q": "Besides Kolhapur and Pune, which Maharashtrian city is known for its own style of misal?",
+      "options": ["Dhule", "Jalgaon", "Nashik", "Latur"],
+      "answer": 2,
+      "explanation": "Nashik, Kolhapur and Pune each have their own style of misal, differing in spice and gravy."
+    },
+    {
+      "id": "misal-pav-q23",
+      "difficulty": "hard",
+      "q": "Moth bean flour is also used for which crisp Rajasthani snack?",
+      "options": ["Ghevar", "Bikaner bhujia", "Papad", "Dal baati"],
+      "answer": 1,
+      "explanation": "Bikaneri bhujia is traditionally made with moth bean flour."
+    },
+    {
+      "id": "misal-pav-q24",
+      "difficulty": "hard",
+      "q": "In which north-western state is moth bean a major crop of arid lands?",
+      "options": ["Kerala", "Rajasthan", "Assam", "West Bengal"],
+      "answer": 1,
+      "explanation": "The drought-tolerant moth bean thrives in Rajasthan's dry zones and is widely grown there."
+    },
+    {
+      "id": "misal-pav-q25",
+      "difficulty": "hard",
+      "q": "What is kokum called in Marathi?",
+      "options": ["Amsul", "Imli", "Chinch", "Kairi"],
+      "answer": 0,
+      "explanation": "Amsul, or kokum, is a sour dried fruit used to flavour Maharashtrian and Konkan dishes."
+    },
+    {
+      "id": "misal-pav-q26",
+      "difficulty": "hard",
+      "q": "Which Maharashtrian fasting dish is made from soaked tapioca pearls and peanuts?",
+      "options": ["Thalipeeth", "Misal", "Sabudana khichdi", "Masale bhat"],
+      "answer": 2,
+      "explanation": "Sabudana khichdi is a popular fasting dish with peanuts and potatoes."
+    },
+    {
+      "id": "misal-pav-q27",
+      "difficulty": "hard",
+      "q": "What is thecha, the accompaniment to Maharashtrian bhakri?",
+      "options": ["A sweet coconut chutney", "A buttermilk drink", "A fried sprout mix", "A crushed chilli and garlic relish"],
+      "answer": 3,
+      "explanation": "Thecha is a fiery pounded relish of green chillies, garlic and peanuts, eaten with bhakri."
+    },
+    {
+      "id": "misal-pav-q28",
+      "difficulty": "hard",
+      "q": "What is fresh coriander called in Marathi?",
+      "options": ["Karibevu", "Kothimbir", "Pudina", "Kadipatta"],
+      "answer": 1,
+      "explanation": "Kothimbir is the Marathi name for fresh coriander, used on many snacks."
+    },
+    {
+      "id": "misal-pav-q29",
+      "difficulty": "hard",
+      "q": "Which spiced Maharashtrian rice, flavoured with goda masala and vegetables, is a festive favourite?",
+      "options": ["Khichdi", "Masale bhat", "Pongal", "Tawa pulao"],
+      "answer": 1,
+      "explanation": "Masale bhat is a fragrant rice dish cooked with goda masala, often made for weddings and festivals."
+    },
+    {
+      "id": "misal-pav-q30",
+      "difficulty": "hard",
+      "q": "What does the word rassa mean in Marathi cooking, as in the rassa poured over misal?",
+      "options": ["A crunchy topping", "A pickled relish", "A thin gravy", "A dry masala"],
+      "answer": 2,
+      "explanation": "Rassa is the thin, spicy gravy ladled over the usal, and is the part that gives misal its heat."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "namakarana",
+  "questions": [
+    {
+      "id": "namakarana-q01",
+      "difficulty": "easy",
+      "q": "Namakarana is the Hindu ceremony of what?",
+      "options": ["Feeding first rice", "Piercing the ears", "Naming a baby", "Shaving the head"],
+      "answer": 2,
+      "explanation": "Namakarana, from nama meaning name and karana meaning making, is the naming ceremony of a newborn."
+    },
+    {
+      "id": "namakarana-q02",
+      "difficulty": "easy",
+      "q": "On which day after birth is Namakarana traditionally held?",
+      "options": ["The eleventh or twelfth", "The third or fourth", "The fortieth", "The first birthday"],
+      "answer": 0,
+      "explanation": "In the traditional scheme the naming comes on about the eleventh or twelfth day, though families vary."
+    },
+    {
+      "id": "namakarana-q03",
+      "difficulty": "easy",
+      "q": "The first syllable of a baby's name is traditionally guided by what?",
+      "options": ["The father's name", "The birth star", "The weekday of the festival", "The family temple"],
+      "answer": 1,
+      "explanation": "The nakshatra, or birth star, in which the child is born gives the syllable with which the name usually begins."
+    },
+    {
+      "id": "namakarana-q04",
+      "difficulty": "easy",
+      "q": "At the Namakarana, where is the chosen name traditionally whispered?",
+      "options": ["Into the child's ear", "Onto the child's palm", "Over the sacred fire", "Into a water pot"],
+      "answer": 0,
+      "explanation": "The name is whispered into the baby's ear so that it is the first thing the child hears as a person."
+    },
+    {
+      "id": "namakarana-q05",
+      "difficulty": "easy",
+      "q": "Namakarana belongs to which group of Hindu rites?",
+      "options": ["The Navaratri poojas", "The Panchamahayajnas", "The sixteen samskaras", "The Char Dham"],
+      "answer": 2,
+      "explanation": "Namakarana is the fifth of the sixteen samskaras, the rites that mark a Hindu life from conception to cremation."
+    },
+    {
+      "id": "namakarana-q06",
+      "difficulty": "easy",
+      "q": "In the word Namakarana, what does karana mean?",
+      "options": ["Making or doing", "Blessing", "Offering", "Naming"],
+      "answer": 0,
+      "explanation": "Namakarana means making the name, the formal giving of a name to the child."
+    },
+    {
+      "id": "namakarana-q07",
+      "difficulty": "easy",
+      "q": "The choice of the first syllable for a baby's name draws on which traditional science?",
+      "options": ["Vastu Shastra", "Jyotisha, Vedic astrology", "Ayurveda", "Natya Shastra"],
+      "answer": 1,
+      "explanation": "Jyotisha assigns a syllable to each quarter of every nakshatra, and the name is chosen from the syllable of the birth star."
+    },
+    {
+      "id": "namakarana-q08",
+      "difficulty": "easy",
+      "q": "Namakarana is a rite of which stage of life?",
+      "options": ["Old age", "Student life", "Marriage", "Infancy"],
+      "answer": 3,
+      "explanation": "Namakarana is among the earliest rites after birth, usually held within the first fortnight."
+    },
+    {
+      "id": "namakarana-q09",
+      "difficulty": "easy",
+      "q": "The nakshatra used for naming is a lunar what?",
+      "options": ["Month", "Mansion", "Eclipse", "Season"],
+      "answer": 1,
+      "explanation": "The nakshatras are the lunar mansions, the segments of the sky through which the Moon passes in its monthly round."
+    },
+    {
+      "id": "namakarana-q10",
+      "difficulty": "easy",
+      "q": "Many families hold the Namakarana together with the baby's first placing in what?",
+      "options": ["A cradle", "A river", "A chariot", "A swing at a temple"],
+      "answer": 0,
+      "explanation": "The cradling of the baby, with women singing lullabies, often forms part of the naming celebration."
+    },
+    {
+      "id": "namakarana-q11",
+      "difficulty": "medium",
+      "q": "How many nakshatras are there in the traditional list used for choosing a name?",
+      "options": ["Nine", "Twenty-seven", "Thirty-six", "Twelve"],
+      "answer": 1,
+      "explanation": "The Moon is said to travel through twenty-seven nakshatras in a month, each assigned name syllables."
+    },
+    {
+      "id": "namakarana-q12",
+      "difficulty": "medium",
+      "q": "Each nakshatra is divided into how many padas, or quarters, each with its own syllable?",
+      "options": ["Six", "Two", "Three", "Four"],
+      "answer": 3,
+      "explanation": "The four padas of each nakshatra each carry one syllable from which the name may begin."
+    },
+    {
+      "id": "namakarana-q13",
+      "difficulty": "medium",
+      "q": "Which samskara at birth traditionally comes just before Namakarana?",
+      "options": ["Vivaha", "Jatakarma", "Chudakarana", "Pumsavana"],
+      "answer": 1,
+      "explanation": "Jatakarma marks the birth itself, and the naming follows a few days later."
+    },
+    {
+      "id": "namakarana-q14",
+      "difficulty": "medium",
+      "q": "Which samskara follows Namakarana in the usual list, the baby's first outing?",
+      "options": ["Nishkramana", "Upanayana", "Jatakarma", "Garbhadhana"],
+      "answer": 0,
+      "explanation": "After the naming comes Nishkramana, when the infant is first taken out of the house."
+    },
+    {
+      "id": "namakarana-q15",
+      "difficulty": "medium",
+      "q": "In Maharashtra, the naming ceremony called Barse takes its name from which number?",
+      "options": ["Ten", "Twenty-one", "Twelve", "Eleven"],
+      "answer": 2,
+      "explanation": "Bara is twelve in Marathi, so Barse is the ceremony of the twelfth day."
+    },
+    {
+      "id": "namakarana-q16",
+      "difficulty": "medium",
+      "q": "In many Gujarati and Maharashtrian families, which relative traditionally announces the baby's name?",
+      "options": ["The mother's brother", "The father's sister", "The mother's mother", "The eldest cousin"],
+      "answer": 1,
+      "explanation": "The paternal aunt, called fui in Gujarati and atya in Marathi, is given the honour of naming the baby."
+    },
+    {
+      "id": "namakarana-q17",
+      "difficulty": "medium",
+      "q": "In the Ramayana, which sage named Dasharatha's four sons?",
+      "options": ["Bharadwaja", "Agastya", "Vishwamitra", "Vasishtha"],
+      "answer": 3,
+      "explanation": "According to the Balakanda, Vasishtha, the family priest, named Rama, Bharata, Lakshmana and Shatrughna."
+    },
+    {
+      "id": "namakarana-q18",
+      "difficulty": "medium",
+      "q": "In Bengal and Bihar, which goddess of children is worshipped on the sixth day after birth?",
+      "options": ["Shashthi", "Annapurna", "Santoshi", "Manasa"],
+      "answer": 0,
+      "explanation": "Shashthi, called Chhathi in the north, is worshipped for the protection of the newborn on the sixth night."
+    },
+    {
+      "id": "namakarana-q19",
+      "difficulty": "medium",
+      "q": "Which nakshatra is first in the traditional list?",
+      "options": ["Bharani", "Rohini", "Ashwini", "Pushya"],
+      "answer": 2,
+      "explanation": "The list opens with Ashwini and ends with Revati, the twenty-seventh."
+    },
+    {
+      "id": "namakarana-q20",
+      "difficulty": "medium",
+      "q": "In Bengali families, the pet name used at home is called what?",
+      "options": ["Bhalo naam", "Rashi naam", "Daak naam", "Gotra naam"],
+      "answer": 2,
+      "explanation": "Daak naam is the pet name, while bhalo naam, the good name, is the formal one used at school and in records."
+    },
+    {
+      "id": "namakarana-q21",
+      "difficulty": "medium",
+      "q": "A child's name may also reflect the rashi, one of how many zodiac signs?",
+      "options": ["Twenty-seven", "Sixteen", "Nine", "Twelve"],
+      "answer": 3,
+      "explanation": "Vedic astrology counts twelve rashis, each covering two and a quarter nakshatras."
+    },
+    {
+      "id": "namakarana-q22",
+      "difficulty": "medium",
+      "q": "In naming by the birth star, the first akshara of the name is a what?",
+      "options": ["Month", "Ritual", "Number", "Syllable"],
+      "answer": 3,
+      "explanation": "Akshara means a syllable, and the traditional rule gives the child's name a first syllable from the birth star."
+    },
+    {
+      "id": "namakarana-q23",
+      "difficulty": "hard",
+      "q": "Which sage, the Yadava family priest, named Krishna and Balarama in the Bhagavata Purana?",
+      "options": ["Garga", "Sandipani", "Narada", "Vyasa"],
+      "answer": 0,
+      "explanation": "Garga Muni was the family priest of the Yadavas and is said to have named the two brothers."
+    },
+    {
+      "id": "namakarana-q24",
+      "difficulty": "hard",
+      "q": "In the Bhagavata Purana, at which place did Garga perform the naming of Krishna and Balarama?",
+      "options": ["A forest hermitage", "A cowshed", "A riverbank", "A temple"],
+      "answer": 1,
+      "explanation": "Garga held the naming secretly in the cowshed, so that Kamsa would not suspect who the boys were."
+    },
+    {
+      "id": "namakarana-q25",
+      "difficulty": "hard",
+      "q": "In the Bhagavata Purana, Ajamila called out his youngest son's name at death. What was it?",
+      "options": ["Narayana", "Hari", "Rama", "Shiva"],
+      "answer": 0,
+      "explanation": "Ajamila was calling his son Narayana, and the story is often cited to show the power of a divine name."
+    },
+    {
+      "id": "namakarana-q26",
+      "difficulty": "hard",
+      "q": "The first quarter of Ashwini nakshatra is traditionally assigned which syllable for naming?",
+      "options": ["Ma", "Hu", "Li", "Chu"],
+      "answer": 3,
+      "explanation": "Ashwini's four syllables are Chu, Che, Cho and La; the other options belong to other nakshatras."
+    },
+    {
+      "id": "namakarana-q27",
+      "difficulty": "hard",
+      "q": "The Manusmriti prescribes the naming ceremony on the tenth day after birth, or on which other day?",
+      "options": ["The twenty-first", "The sixth", "The twelfth", "The fortieth"],
+      "answer": 2,
+      "explanation": "Manu says the naming should be on the tenth or the twelfth day, or on a lucky day."
+    },
+    {
+      "id": "namakarana-q28",
+      "difficulty": "hard",
+      "q": "In which nakshatra is Rama traditionally said to have been born?",
+      "options": ["Rohini", "Punarvasu", "Magha", "Pushya"],
+      "answer": 1,
+      "explanation": "Valmiki places Rama's birth under Punarvasu on Chaitra Shukla Navami, observed as Rama Navami."
+    },
+    {
+      "id": "namakarana-q29",
+      "difficulty": "hard",
+      "q": "Four padas for each of the twenty-seven nakshatras give how many naming syllables?",
+      "options": ["Eighty-one", "One hundred and twenty", "Fifty-four", "One hundred and eight"],
+      "answer": 3,
+      "explanation": "Twenty-seven times four is 108, a number that is also the count of beads on a japa mala."
+    },
+    {
+      "id": "namakarana-q30",
+      "difficulty": "hard",
+      "q": "Vasishtha, who named Rama, was the family priest of which dynasty?",
+      "options": ["The Kurus", "The Chandravamshis", "The Ikshvakus", "The Yadavas"],
+      "answer": 2,
+      "explanation": "The Ikshvaku or Raghu dynasty of Ayodhya, to which Dasharatha and Rama belonged, had Vasishtha as its priest."
+    }
+  ]
+}

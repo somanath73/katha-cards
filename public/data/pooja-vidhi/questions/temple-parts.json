@@ -1,0 +1,245 @@
+{
+  "cardId": "temple-parts",
+  "questions": [
+    {
+      "id": "temple-parts-q01",
+      "difficulty": "easy",
+      "q": "What does garbhagriha, the name of a temple's sanctum, literally mean?",
+      "options": ["Dance chamber", "Womb chamber", "Lamp chamber", "Treasure chamber"],
+      "answer": 1,
+      "explanation": "The garbhagriha is the womb chamber, the small inner room that holds the main image of the deity."
+    },
+    {
+      "id": "temple-parts-q02",
+      "difficulty": "easy",
+      "q": "What is the towering gateway of a South Indian temple called?",
+      "options": ["Prakaram", "Vimana", "Mandapa", "Gopuram"],
+      "answer": 3,
+      "explanation": "Gopurams rise over the entrances in the temple walls, often covered with brightly painted sculpture."
+    },
+    {
+      "id": "temple-parts-q03",
+      "difficulty": "easy",
+      "q": "What is the pillared hall in front of a temple's sanctum called?",
+      "options": ["Gopuram", "Kalasha", "Mandapa", "Garbhagriha"],
+      "answer": 2,
+      "explanation": "The mandapa is the pillared hall where devotees gather, and larger temples have several for different purposes."
+    },
+    {
+      "id": "temple-parts-q04",
+      "difficulty": "easy",
+      "q": "In North Indian Nagara temples, the curved tower rising over the sanctum is called what?",
+      "options": ["Mandapa", "Shikhara", "Torana", "Gopuram"],
+      "answer": 1,
+      "explanation": "Shikhara means mountain peak, and the tower over the sanctum recalls a sacred mountain such as Meru or Kailasa."
+    },
+    {
+      "id": "temple-parts-q05",
+      "difficulty": "easy",
+      "q": "In South Indian Dravida temples, the tower directly over the sanctum is called what?",
+      "options": ["Prakaram", "Gopuram", "Mandapa", "Vimana"],
+      "answer": 3,
+      "explanation": "The vimana rises in storeys above the garbhagriha, while the gopurams stand over the gateways."
+    },
+    {
+      "id": "temple-parts-q06",
+      "difficulty": "easy",
+      "q": "What is the tall temple flagstaff, usually set in line with the sanctum, called?",
+      "options": ["Deepastambha", "Kirtistambha", "Manastambha", "Dhvajastambha"],
+      "answer": 3,
+      "explanation": "The dhvajastambha, often sheathed in metal, carries the temple flag and stands on the axis between the entrance and the deity."
+    },
+    {
+      "id": "temple-parts-q07",
+      "difficulty": "easy",
+      "q": "In a Shiva temple, which bull usually sits facing the sanctum?",
+      "options": ["Nandi", "Garuda", "Airavata", "Kamadhenu"],
+      "answer": 0,
+      "explanation": "Nandi, Shiva's mount, sits facing the sanctum, gazing steadily at the deity within."
+    },
+    {
+      "id": "temple-parts-q08",
+      "difficulty": "easy",
+      "q": "In a Vishnu temple, which mount is often placed facing the sanctum?",
+      "options": ["Nandi", "Mayura", "Mushika", "Garuda"],
+      "answer": 3,
+      "explanation": "Garuda, the eagle mount of Vishnu, is often shown kneeling with joined hands, facing the deity."
+    },
+    {
+      "id": "temple-parts-q09",
+      "difficulty": "easy",
+      "q": "What are the guardian figures flanking the doorway of a temple sanctum called?",
+      "options": ["Ganas", "Dvarapalas", "Dikpalas", "Apsaras"],
+      "answer": 1,
+      "explanation": "Dvarapala means door guardian, and a pair of them stands on either side of the sanctum's entrance."
+    },
+    {
+      "id": "temple-parts-q10",
+      "difficulty": "easy",
+      "q": "What is the pot-shaped finial at the very top of a temple tower called?",
+      "options": ["Kalasha", "Trishula", "Amalaka", "Torana"],
+      "answer": 0,
+      "explanation": "The kalasha, a metal or stone pot, crowns the tower and is the focus of consecration rites."
+    },
+    {
+      "id": "temple-parts-q11",
+      "difficulty": "medium",
+      "q": "What is the vestibule linking the garbhagriha with the mandapa called?",
+      "options": ["Torana", "Jagati", "Antarala", "Prakara"],
+      "answer": 2,
+      "explanation": "The antarala is the narrow antechamber between the sanctum and the hall in front of it."
+    },
+    {
+      "id": "temple-parts-q12",
+      "difficulty": "medium",
+      "q": "What is the passage for walking around a temple's sanctum called?",
+      "options": ["Pradakshina patha", "Ardha mandapa", "Antarala", "Mukha mandapa"],
+      "answer": 0,
+      "explanation": "The pradakshina patha lets devotees walk round the deity clockwise, keeping it on their right."
+    },
+    {
+      "id": "temple-parts-q13",
+      "difficulty": "medium",
+      "q": "Which temple style of the Deccan is described as a blend of the Nagara and Dravida styles?",
+      "options": ["Maru-Gurjara", "Vesara", "Kalinga", "Kerala"],
+      "answer": 1,
+      "explanation": "Vesara is the name used for the mixed style seen in Chalukya and Hoysala temples of the Deccan."
+    },
+    {
+      "id": "temple-parts-q14",
+      "difficulty": "medium",
+      "q": "What are the walled, concentric courtyards around a South Indian temple called?",
+      "options": ["Gopurams", "Prakarams", "Vimanas", "Mandapas"],
+      "answer": 1,
+      "explanation": "Prakarams are the enclosing walls and courtyards, each pierced by gopurams, that ring the sanctum."
+    },
+    {
+      "id": "temple-parts-q15",
+      "difficulty": "medium",
+      "q": "Which temple is famous for its seven concentric prakarams?",
+      "options": ["Ekambareswarar, Kanchipuram", "Ranganathaswamy, Srirangam", "Brihadeeswarar, Thanjavur", "Meenakshi, Madurai"],
+      "answer": 1,
+      "explanation": "The Srirangam temple on an island in the Kaveri is enclosed by seven prakarams, the outer ones holding streets and homes."
+    },
+    {
+      "id": "temple-parts-q16",
+      "difficulty": "medium",
+      "q": "What is the movable image carried out of the temple in festival processions called?",
+      "options": ["Utsava murti", "Mula murti", "Dhruva bera", "Bali murti"],
+      "answer": 0,
+      "explanation": "The fixed main image stays in the sanctum, while the utsava murti, often of bronze, travels in processions."
+    },
+    {
+      "id": "temple-parts-q17",
+      "difficulty": "medium",
+      "q": "Which altar stone, often near the flagstaff, receives offerings for the temple's attendant spirits?",
+      "options": ["Vedika", "Adhishthana", "Balipitha", "Jagati"],
+      "answer": 2,
+      "explanation": "Offerings of cooked rice are placed on the balipitha and on the small bali stones around the sanctum."
+    },
+    {
+      "id": "temple-parts-q18",
+      "difficulty": "medium",
+      "q": "In South Indian temples, which hall is used for the wedding festival of the deities?",
+      "options": ["Kalyana mandapa", "Yagasala", "Nritta mandapa", "Madapalli"],
+      "answer": 0,
+      "explanation": "The divine wedding, such as that of Meenakshi and Sundareswarar, is celebrated in the kalyana mandapa."
+    },
+    {
+      "id": "temple-parts-q19",
+      "difficulty": "medium",
+      "q": "Which pair are the doorkeepers of Vaikuntha, often carved at the doors of Vishnu sanctums?",
+      "options": ["Jaya and Vijaya", "Nara and Narayana", "Lava and Kusha", "Nakula and Sahadeva"],
+      "answer": 0,
+      "explanation": "Jaya and Vijaya guard Vishnu's abode, and by legend they were born on earth under a curse of the Kumaras."
+    },
+    {
+      "id": "temple-parts-q20",
+      "difficulty": "medium",
+      "q": "What is the tall lamp tower in front of many Goan and Maharashtrian temples called?",
+      "options": ["Manastambha", "Kirtistambha", "Deepastambha", "Dhvajastambha"],
+      "answer": 2,
+      "explanation": "The deepastambha holds many small lamps on its tiers, all lit together on festival nights."
+    },
+    {
+      "id": "temple-parts-q21",
+      "difficulty": "medium",
+      "q": "Which ceremony at the flagstaff opens a South Indian temple's annual festival?",
+      "options": ["Pushpanjali", "Dhvajarohanam", "Kumbhabhishekam", "Visarjana"],
+      "answer": 1,
+      "explanation": "Hoisting the festival flag on the dhvajastambha marks the start of the brahmotsavam, and lowering it marks the close."
+    },
+    {
+      "id": "temple-parts-q22",
+      "difficulty": "medium",
+      "q": "What kind of space is the garbhagriha of a traditional temple?",
+      "options": ["A wide open-air courtyard", "A tall hall lit by windows", "A small dark chamber lit by lamps", "A raised open pavilion"],
+      "answer": 2,
+      "explanation": "The sanctum is kept small, plain and windowless, with the deity lit by oil lamps and the arati flame."
+    },
+    {
+      "id": "temple-parts-q23",
+      "difficulty": "hard",
+      "q": "In a Nagara temple, which ribbed, disc-shaped stone crowns the shikhara beneath the finial?",
+      "options": ["Kalasha", "Antarala", "Amalaka", "Jagati"],
+      "answer": 2,
+      "explanation": "The amalaka, named after the ribbed amla fruit, sits atop the shikhara, with the kalasha above it."
+    },
+    {
+      "id": "temple-parts-q24",
+      "difficulty": "hard",
+      "q": "In Odisha's temples, what is the hall attached directly in front of the sanctum tower called?",
+      "options": ["Bhoga mandapa", "Jagamohana", "Kalyana mandapa", "Nata mandira"],
+      "answer": 1,
+      "explanation": "Odishan temples set the deula, then the jagamohana, with the nata mandira and bhoga mandapa beyond in larger temples like Puri's."
+    },
+    {
+      "id": "temple-parts-q25",
+      "difficulty": "hard",
+      "q": "At which Chola temple does the vimana over the sanctum rise far above its gateways?",
+      "options": ["Ranganathaswamy, Srirangam", "Meenakshi, Madurai", "Arunachaleswarar, Tiruvannamalai", "Brihadeeswarar, Thanjavur"],
+      "answer": 3,
+      "explanation": "Rajaraja Chola's temple has a towering vimana, while in later temples the outer gopurams came to dwarf the sanctum tower."
+    },
+    {
+      "id": "temple-parts-q26",
+      "difficulty": "hard",
+      "q": "In temples such as those at Khajuraho, what is the high platform on which the temple stands called?",
+      "options": ["Amalaka", "Torana", "Antarala", "Jagati"],
+      "answer": 3,
+      "explanation": "The Khajuraho temples stand on a raised jagati, which also serves as an open walkway around the building."
+    },
+    {
+      "id": "temple-parts-q27",
+      "difficulty": "hard",
+      "q": "Which square grid, also used for houses, traditionally lays out the plan of a Hindu temple?",
+      "options": ["Sarvatobhadra mandala", "Navagraha mandala", "Vastu Purusha mandala", "Kalachakra mandala"],
+      "answer": 2,
+      "explanation": "Architectural texts plan the temple on the Vastu Purusha mandala, with Brahma's square at the centre where the sanctum stands."
+    },
+    {
+      "id": "temple-parts-q28",
+      "difficulty": "hard",
+      "q": "What is the sanctum of a Kerala temple called?",
+      "options": ["Sreekovil", "Nalambalam", "Chuttambalam", "Koothambalam"],
+      "answer": 0,
+      "explanation": "The sreekovil, often round or square with a sloping roof, stands within the nalambalam, the cloistered enclosure around it."
+    },
+    {
+      "id": "temple-parts-q29",
+      "difficulty": "hard",
+      "q": "Which Kerala temple hall is built for performances of Koodiyattam and Chakyar Koothu?",
+      "options": ["Koothambalam", "Sreekovil", "Nalambalam", "Agrasala"],
+      "answer": 0,
+      "explanation": "The koothambalam is a temple theatre where Koodiyattam, the old Sanskrit drama, is staged as an offering to the deity."
+    },
+    {
+      "id": "temple-parts-q30",
+      "difficulty": "hard",
+      "q": "What is the spout that carries the abhisheka water out of the sanctum called?",
+      "options": ["Antarala", "Amalaka", "Jagati", "Pranala"],
+      "answer": 3,
+      "explanation": "The pranala drains the water poured over the deity out through the sanctum wall, often from a carved spout."
+    }
+  ]
+}

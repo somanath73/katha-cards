@@ -1,0 +1,245 @@
+{
+  "cardId": "sadya",
+  "questions": [
+    {
+      "id": "sadya-q01",
+      "difficulty": "easy",
+      "q": "Sadya is the traditional banana-leaf feast of which state?",
+      "options": ["Goa", "Karnataka", "Tamil Nadu", "Kerala"],
+      "answer": 3,
+      "explanation": "Sadya is Kerala's classic vegetarian feast, eaten sitting down at weddings, festivals and family occasions."
+    },
+    {
+      "id": "sadya-q02",
+      "difficulty": "easy",
+      "q": "On what is a Kerala sadya traditionally served?",
+      "options": ["A banana leaf", "A brass plate", "A clay plate", "A steel thali"],
+      "answer": 0,
+      "explanation": "The meal is laid out on a fresh banana leaf, with each dish having its own place on the leaf."
+    },
+    {
+      "id": "sadya-q03",
+      "difficulty": "easy",
+      "q": "The grandest sadya, called the Onasadya, belongs to which festival?",
+      "options": ["Pongal", "Diwali", "Onam", "Vishu"],
+      "answer": 2,
+      "explanation": "Onasadya is the great feast of Onam, Kerala's harvest festival, eaten on Thiruvonam day."
+    },
+    {
+      "id": "sadya-q04",
+      "difficulty": "easy",
+      "q": "What kind of meal is a traditional Kerala sadya?",
+      "options": ["Vegetarian", "Egg-based", "Mutton-based", "Seafood-based"],
+      "answer": 0,
+      "explanation": "A traditional sadya contains no meat, fish or eggs; its dishes are made from vegetables, lentils, coconut and dairy."
+    },
+    {
+      "id": "sadya-q05",
+      "difficulty": "easy",
+      "q": "Which sweet milk or jaggery pudding, such as palada, ends a sadya?",
+      "options": ["Payasam", "Gulab jamun", "Mysore pak", "Rasmalai"],
+      "answer": 0,
+      "explanation": "A sadya usually closes with one or more payasams, the sweet puddings of Kerala."
+    },
+    {
+      "id": "sadya-q06",
+      "difficulty": "easy",
+      "q": "Avial, a sadya dish of mixed vegetables, is bound with grated coconut and what?",
+      "options": ["Tomato puree", "Cashew paste", "Tamarind pulp", "Curd"],
+      "answer": 3,
+      "explanation": "Avial is vegetables cooked in a paste of coconut and curd, finished with raw coconut oil and curry leaves."
+    },
+    {
+      "id": "sadya-q07",
+      "difficulty": "easy",
+      "q": "Which thick, reddish rice is typical of a Kerala sadya?",
+      "options": ["Matta rice", "Gobindobhog rice", "Basmati rice", "Ambemohar rice"],
+      "answer": 0,
+      "explanation": "Kerala matta rice, red, plump and earthy, is the usual rice for a sadya."
+    },
+    {
+      "id": "sadya-q08",
+      "difficulty": "easy",
+      "q": "Which crisp round wafer is served alongside a sadya?",
+      "options": ["Murukku", "Chakli", "Pappadam", "Thattai"],
+      "answer": 2,
+      "explanation": "Pappadam, thin and crisp, is part of a sadya and is often broken over the rice."
+    },
+    {
+      "id": "sadya-q09",
+      "difficulty": "easy",
+      "q": "Which crisp fried snack of raw banana slices is served on a sadya leaf?",
+      "options": ["Potato wafers", "Sev", "Rice flakes", "Banana chips"],
+      "answer": 3,
+      "explanation": "Banana chips, called upperi in Malayalam, sit at the top corner of the leaf along with other fried accompaniments."
+    },
+    {
+      "id": "sadya-q10",
+      "difficulty": "easy",
+      "q": "Sambar, a sadya dish of lentils and vegetables, is soured with what?",
+      "options": ["Curd", "Lime juice", "Tamarind", "Raw mango"],
+      "answer": 2,
+      "explanation": "Sambar gets its tang from tamarind; it is eaten with rice and is a fixture of the sadya."
+    },
+    {
+      "id": "sadya-q11",
+      "difficulty": "medium",
+      "q": "Olan, a mild sadya dish of ash gourd and cowpeas, is cooked in what?",
+      "options": ["Coconut milk", "Curd", "Tamarind water", "Tomato gravy"],
+      "answer": 0,
+      "explanation": "Olan is a pale, gentle dish finished with a drizzle of coconut oil, a cooling contrast to spicier items."
+    },
+    {
+      "id": "sadya-q12",
+      "difficulty": "medium",
+      "q": "In a sadya, a thoran is a dry dish of chopped vegetables mixed with what?",
+      "options": ["Jaggery syrup", "Tamarind pulp", "Grated coconut", "Curd"],
+      "answer": 2,
+      "explanation": "Thoran is finely chopped vegetables, such as beans or cabbage, stir-fried with mustard seeds and fresh grated coconut."
+    },
+    {
+      "id": "sadya-q13",
+      "difficulty": "medium",
+      "q": "With which dish, along with ghee, does a Kerala sadya traditionally begin the rice course?",
+      "options": ["Parippu", "Avial", "Sambar", "Rasam"],
+      "answer": 0,
+      "explanation": "The first course is rice with parippu, a simple lentil curry, and a spoonful of ghee, eaten with pappadam."
+    },
+    {
+      "id": "sadya-q14",
+      "difficulty": "medium",
+      "q": "Which payasam of rice flakes cooked in jaggery and coconut milk is a sadya favourite?",
+      "options": ["Semiya payasam", "Ada pradhaman", "Paal payasam", "Gothambu payasam"],
+      "answer": 1,
+      "explanation": "Ada pradhaman is dark, rich and fragrant, made with ada, jaggery and coconut milk."
+    },
+    {
+      "id": "sadya-q15",
+      "difficulty": "medium",
+      "q": "When a Kerala sadya is laid out, the narrow tip of the banana leaf traditionally points which way?",
+      "options": ["To the diner's right", "Towards the diner", "Away from the diner", "To the diner's left"],
+      "answer": 3,
+      "explanation": "By custom the leaf is placed with its tapering end to the left, and each dish has its fixed place on it."
+    },
+    {
+      "id": "sadya-q16",
+      "difficulty": "medium",
+      "q": "Erissery, a sadya dish, is most often made of pumpkin cooked with which pulse?",
+      "options": ["Horse gram", "Chickpeas", "Red cowpeas", "Kidney beans"],
+      "answer": 2,
+      "explanation": "Mathanga erissery cooks pumpkin with red cowpeas, vanpayar, and is topped with coconut fried golden."
+    },
+    {
+      "id": "sadya-q17",
+      "difficulty": "medium",
+      "q": "Besides Onam, a sadya is also prepared for which Kerala new-year festival?",
+      "options": ["Ugadi", "Bihu", "Vishu", "Pongal"],
+      "answer": 2,
+      "explanation": "Vishu, the Malayali new year celebrated in the month of Medam, is also marked with a sadya."
+    },
+    {
+      "id": "sadya-q18",
+      "difficulty": "medium",
+      "q": "Which oil gives Kerala's sadya dishes their characteristic aroma?",
+      "options": ["Groundnut oil", "Coconut oil", "Sesame oil", "Mustard oil"],
+      "answer": 1,
+      "explanation": "Coconut oil is the traditional cooking and finishing oil of Kerala and flavours many sadya dishes."
+    },
+    {
+      "id": "sadya-q19",
+      "difficulty": "medium",
+      "q": "Which sweet-sour sadya condiment of ginger, tamarind and jaggery is served in small amounts?",
+      "options": ["Inji puli", "Avial", "Olan", "Thoran"],
+      "answer": 0,
+      "explanation": "Inji puli, also called puliyinchi, is a thick relish of ginger cooked with tamarind and jaggery."
+    },
+    {
+      "id": "sadya-q20",
+      "difficulty": "medium",
+      "q": "Pappadam is made mainly from the flour of which pulse?",
+      "options": ["Toor dal", "Urad dal", "Chana dal", "Masoor dal"],
+      "answer": 1,
+      "explanation": "Pappadam dough is based on urad flour seasoned with salt, spices and a little alkali, then rolled thin and sun-dried."
+    },
+    {
+      "id": "sadya-q21",
+      "difficulty": "medium",
+      "q": "What does the Malayalam word sadya mean?",
+      "options": ["A fast", "A feast", "A festival", "A pickle"],
+      "answer": 1,
+      "explanation": "Sadya means feast or banquet, and the word is used for the vegetarian meal served on a banana leaf."
+    },
+    {
+      "id": "sadya-q22",
+      "difficulty": "medium",
+      "q": "Which large Kerala plantain variety is usually used to make banana chips?",
+      "options": ["Nendran", "Rasthali", "Robusta", "Poovan"],
+      "answer": 0,
+      "explanation": "The firm, starchy nendran banana is the usual choice for chips and for dishes such as pradhaman."
+    },
+    {
+      "id": "sadya-q23",
+      "difficulty": "hard",
+      "q": "Kaalan, a sadya dish, is a thick curry of yam or raw banana cooked in what?",
+      "options": ["Tomato and onion", "Peanut and sesame", "Poppy and cashew", "Curd and coconut"],
+      "answer": 3,
+      "explanation": "Kaalan is a thick, sour-hot dish of yam or raw banana cooked in curd and coconut, with pepper."
+    },
+    {
+      "id": "sadya-q24",
+      "difficulty": "hard",
+      "q": "At which Kerala temple town is the Valla Sadya feast offered to snake-boat crews?",
+      "options": ["Vaikom", "Guruvayur", "Aranmula", "Sabarimala"],
+      "answer": 2,
+      "explanation": "The Aranmula Valla Sadya is a grand feast offered at the Parthasarathy temple to the crews of the snake boats."
+    },
+    {
+      "id": "sadya-q25",
+      "difficulty": "hard",
+      "q": "According to a popular legend, avial was first made by which Mahabharata character?",
+      "options": ["Nakula", "Arjuna", "Sahadeva", "Bhima"],
+      "answer": 3,
+      "explanation": "The popular tale says Bhima, working as a cook in the Virata court, improvised avial from leftover vegetables."
+    },
+    {
+      "id": "sadya-q26",
+      "difficulty": "hard",
+      "q": "Koottu curry, a sadya dish of yam and raw banana with roasted coconut, also contains which pulse?",
+      "options": ["Moong dal", "Black chickpeas", "Rajma", "Masoor dal"],
+      "answer": 1,
+      "explanation": "Kerala's koottu curry mixes vegetables with black chickpeas, kadala, and a fragrant roasted coconut."
+    },
+    {
+      "id": "sadya-q27",
+      "difficulty": "hard",
+      "q": "Parippu pradhaman, a payasam served at a sadya, is based on which pulse?",
+      "options": ["Black gram", "Split moong dal", "Pigeon pea", "Chickpea"],
+      "answer": 1,
+      "explanation": "Parippu pradhaman is made with roasted split moong dal cooked in jaggery and coconut milk."
+    },
+    {
+      "id": "sadya-q28",
+      "difficulty": "hard",
+      "q": "Which wide, shallow bell-metal vessel is used to cook payasam for large feasts?",
+      "options": ["Handi", "Tawa", "Patila", "Uruli"],
+      "answer": 3,
+      "explanation": "The uruli is a heavy bronze vessel, broad enough for large batches and for slow, constant stirring of payasam."
+    },
+    {
+      "id": "sadya-q29",
+      "difficulty": "hard",
+      "q": "Sharkara upperi, served in a sadya, is banana chips coated with what?",
+      "options": ["Sugar syrup", "Jaggery", "Honey", "Coconut paste"],
+      "answer": 1,
+      "explanation": "Sharkara means jaggery in Malayalam; the chips are coated in a jaggery glaze with a touch of ginger and cardamom."
+    },
+    {
+      "id": "sadya-q30",
+      "difficulty": "hard",
+      "q": "Which spiced buttermilk, poured over the last portion of rice, ends the rice courses of a sadya?",
+      "options": ["Olan", "Moru", "Erissery", "Thoran"],
+      "answer": 1,
+      "explanation": "Moru, seasoned buttermilk, is poured over the final rice and is often served before the payasam or after it."
+    }
+  ]
+}

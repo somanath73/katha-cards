@@ -1,0 +1,245 @@
+{
+  "cardId": "panchamrita",
+  "questions": [
+    {
+      "id": "panchamrita-q01",
+      "difficulty": "easy",
+      "q": "How many ingredients, or nectars, does the name Panchamrita refer to?",
+      "options": ["Five", "Seven", "Three", "Nine"],
+      "answer": 0,
+      "explanation": "Pancha means five and amrita means nectar, so the name is the five nectars, mixed for the deity's bath."
+    },
+    {
+      "id": "panchamrita-q02",
+      "difficulty": "easy",
+      "q": "The bathing of a deity with panchamrita is a part of which rite?",
+      "options": ["Arati", "Pradakshina", "Sankalpa", "Abhisheka"],
+      "answer": 3,
+      "explanation": "In abhisheka the deity is bathed with liquids such as milk, honey and panchamrita, with mantras and hymns."
+    },
+    {
+      "id": "panchamrita-q03",
+      "difficulty": "easy",
+      "q": "What is panchamrita called when it is shared with the worshippers after the bath?",
+      "options": ["Nirmalya", "Dakshina", "Prasada", "Arghya"],
+      "answer": 2,
+      "explanation": "After the abhisheka, panchamrita becomes prasada, the grace of the deity, and is given in the palm to devotees."
+    },
+    {
+      "id": "panchamrita-q04",
+      "difficulty": "easy",
+      "q": "Which of these is one of the five ingredients of panchamrita?",
+      "options": ["Coconut water", "Curd", "Rice flour", "Sesame oil"],
+      "answer": 1,
+      "explanation": "Panchamrita is made of milk, curd, ghee, honey and sugar, with curd the one that sets it apart from plain milk offerings."
+    },
+    {
+      "id": "panchamrita-q05",
+      "difficulty": "easy",
+      "q": "Which sweet product made by bees is among the ingredients of panchamrita?",
+      "options": ["Jaggery syrup", "Honey", "Dates", "Sugarcane juice"],
+      "answer": 1,
+      "explanation": "Honey is one of the five ingredients, along with milk, curd, ghee and sugar."
+    },
+    {
+      "id": "panchamrita-q06",
+      "difficulty": "easy",
+      "q": "Which deity's idol is traditionally bathed with panchamrita at midnight on Janmashtami?",
+      "options": ["Ganesha", "Rama", "Krishna", "Hanuman"],
+      "answer": 2,
+      "explanation": "On Janmashtami, the infant Krishna is bathed with milk, curd, honey, and panchamrita at midnight, the hour of his birth."
+    },
+    {
+      "id": "panchamrita-q07",
+      "difficulty": "easy",
+      "q": "Panchamrita is also poured over the lingam of which deity in worship?",
+      "options": ["Shiva", "Surya", "Indra", "Brahma"],
+      "answer": 0,
+      "explanation": "Pouring panchamrita and other liquids over the Shiva lingam is a common part of Rudrabhisheka."
+    },
+    {
+      "id": "panchamrita-q08",
+      "difficulty": "easy",
+      "q": "Which animal's milk, curd and ghee are by tradition used in panchamrita?",
+      "options": ["Buffalo", "Goat", "Cow", "Camel"],
+      "answer": 2,
+      "explanation": "Cow's milk products are the traditional choice for panchamrita, as for other forms of worship."
+    },
+    {
+      "id": "panchamrita-q09",
+      "difficulty": "easy",
+      "q": "Which hill temple of Murugan in Tamil Nadu is famous for its panchamirtham prasada?",
+      "options": ["Tiruchendur", "Swamimalai", "Palani", "Tiruttani"],
+      "answer": 2,
+      "explanation": "The Palani temple's panchamirtham, a thick, jam-like sweet, is among the best known temple prasadas of the south."
+    },
+    {
+      "id": "panchamrita-q10",
+      "difficulty": "easy",
+      "q": "Which leaf is often added to panchamrita?",
+      "options": ["Tulsi", "Betel", "Neem", "Banana"],
+      "answer": 0,
+      "explanation": "A tulsi leaf is commonly floated in panchamrita, especially in Vaishnava worship."
+    },
+    {
+      "id": "panchamrita-q11",
+      "difficulty": "medium",
+      "q": "In which district of Tamil Nadu is the Palani hill temple of Murugan?",
+      "options": ["Madurai", "Dindigul", "Tirunelveli", "Salem"],
+      "answer": 1,
+      "explanation": "Palani lies in Dindigul district; its hill shrine is crowned by a temple to Murugan as Dhandayuthapani."
+    },
+    {
+      "id": "panchamrita-q12",
+      "difficulty": "medium",
+      "q": "At Pandharpur in Maharashtra, a panchamrut puja is performed for which deity?",
+      "options": ["Khandoba", "Vitthal", "Dattatreya", "Ganapati"],
+      "answer": 1,
+      "explanation": "The deity Vitthal, also called Vithoba, receives panchamrut puja at Pandharpur, in the Varkari tradition."
+    },
+    {
+      "id": "panchamrita-q13",
+      "difficulty": "medium",
+      "q": "Which Vishnu pooja, whose katha tells of a woodcutter and the merchant Sadhu, offers panchamrita?",
+      "options": ["Vat Savitri", "Satyanarayana pooja", "Varalakshmi vrata", "Karva Chauth"],
+      "answer": 1,
+      "explanation": "In the Satyanarayana pooja panchamrita is offered with other items and then shared among those present."
+    },
+    {
+      "id": "panchamrita-q14",
+      "difficulty": "medium",
+      "q": "What is the Sanskrit word for honey?",
+      "options": ["Dadhi", "Sharkara", "Ksheera", "Madhu"],
+      "answer": 3,
+      "explanation": "Madhu is the Sanskrit for honey; ksheera is milk, dadhi is curd and sharkara is sugar."
+    },
+    {
+      "id": "panchamrita-q15",
+      "difficulty": "medium",
+      "q": "What is the Sanskrit word for curd?",
+      "options": ["Navanita", "Takra", "Madhu", "Dadhi"],
+      "answer": 3,
+      "explanation": "Dadhi is curd, as in dadhi-mantha, the churning of curd; takra is buttermilk and navanita fresh butter."
+    },
+    {
+      "id": "panchamrita-q16",
+      "difficulty": "medium",
+      "q": "What does the Sanskrit word amrita literally mean?",
+      "options": ["Sweet", "Immortal", "Golden", "Fragrant"],
+      "answer": 1,
+      "explanation": "Amrita means not dead, so it is the nectar of immortality in the Puranas."
+    },
+    {
+      "id": "panchamrita-q17",
+      "difficulty": "medium",
+      "q": "Which physician of the gods rose from the churning of the ocean carrying a pot of amrita?",
+      "options": ["Dhanvantari", "Sushruta", "Charaka", "Narada"],
+      "answer": 0,
+      "explanation": "Dhanvantari is honoured as the divine physician, shown with the pot of amrita he carried out of the ocean of milk."
+    },
+    {
+      "id": "panchamrita-q18",
+      "difficulty": "medium",
+      "q": "Which form of Vishnu distributed the amrita among the gods?",
+      "options": ["Kurma", "Mohini", "Narasimha", "Vamana"],
+      "answer": 1,
+      "explanation": "Vishnu took the enchanting form of Mohini to give the amrita to the gods and keep it from the asuras."
+    },
+    {
+      "id": "panchamrita-q19",
+      "difficulty": "medium",
+      "q": "What is the welcome mixture of honey, curd and ghee given to an honoured guest called?",
+      "options": ["Madhuparka", "Panchagavya", "Charanamrita", "Prasada"],
+      "answer": 0,
+      "explanation": "Madhuparka is offered to a distinguished guest or a bridegroom in the old household texts."
+    },
+    {
+      "id": "panchamrita-q20",
+      "difficulty": "medium",
+      "q": "On which night do devotees especially bathe the Shiva lingam with milk, curd and honey?",
+      "options": ["Holi", "Deepavali", "Kartik Purnima", "Maha Shivaratri"],
+      "answer": 3,
+      "explanation": "Maha Shivaratri is the great night of Shiva, kept with fasting, night vigil and repeated abhisheka of the lingam."
+    },
+    {
+      "id": "panchamrita-q21",
+      "difficulty": "medium",
+      "q": "Palani is one of how many abodes, the Arupadai Veedu, of Murugan celebrated in Tamil tradition?",
+      "options": ["Five", "Eight", "Six", "Seven"],
+      "answer": 2,
+      "explanation": "Arupadai Veedu means six abodes, and Palani is one of them, along with Tiruchendur and Swamimalai."
+    },
+    {
+      "id": "panchamrita-q22",
+      "difficulty": "medium",
+      "q": "Which mixture of five products of the cow is used in purification rites?",
+      "options": ["Panchaloha", "Panchanga", "Panchamrita", "Panchagavya"],
+      "answer": 3,
+      "explanation": "Panchagavya uses milk, curd, ghee, urine and dung, unlike the sweet panchamrita."
+    },
+    {
+      "id": "panchamrita-q23",
+      "difficulty": "hard",
+      "q": "What is the ceremonial bath of the deity called in the Vaishnava temples of Tamil Nadu?",
+      "options": ["Brahmotsavam", "Pavitrotsavam", "Kalyanotsavam", "Tirumanjanam"],
+      "answer": 3,
+      "explanation": "Tirumanjanam is the sacred bath of the deity; at Srirangam it is held with abhisheka of the processional image."
+    },
+    {
+      "id": "panchamrita-q24",
+      "difficulty": "hard",
+      "q": "In which form is Murugan worshipped at the Palani hill temple?",
+      "options": ["Senthilandavar", "Shanmukha", "Swaminatha", "Dhandayuthapani"],
+      "answer": 3,
+      "explanation": "At Palani, Murugan stands as Dhandayuthapani, an ascetic with a staff, or dandam."
+    },
+    {
+      "id": "panchamrita-q25",
+      "difficulty": "hard",
+      "q": "Which fruit is a characteristic ingredient of Palani panchamirtham?",
+      "options": ["Jackfruit", "Apple", "Banana", "Mango"],
+      "answer": 2,
+      "explanation": "The south Indian panchamirtham includes mashed bananas, jaggery, ghee, cardamom and honey."
+    },
+    {
+      "id": "panchamrita-q26",
+      "difficulty": "hard",
+      "q": "What is the Sanskrit word for sugar, the fifth ingredient of panchamrita?",
+      "options": ["Sharkara", "Guda", "Madhu", "Ikshu"],
+      "answer": 0,
+      "explanation": "Sharkara means sugar, and gives the English word sugar; guda is jaggery and ikshu sugarcane."
+    },
+    {
+      "id": "panchamrita-q27",
+      "difficulty": "hard",
+      "q": "Which mountain was used as the churning rod in the churning of the ocean of milk?",
+      "options": ["Mandara", "Kailasa", "Meru", "Govardhana"],
+      "answer": 0,
+      "explanation": "Mount Mandara served as the churning rod, held steady on the back of the tortoise Kurma."
+    },
+    {
+      "id": "panchamrita-q28",
+      "difficulty": "hard",
+      "q": "Which serpent served as the churning rope in the churning of the ocean of milk?",
+      "options": ["Shesha", "Vasuki", "Kaliya", "Takshaka"],
+      "answer": 1,
+      "explanation": "Vasuki, the serpent worn by Shiva, was the rope; the gods held the tail and the asuras the head."
+    },
+    {
+      "id": "panchamrita-q29",
+      "difficulty": "hard",
+      "q": "Which Vedic text, chanted during Shaiva abhisheka, is part of the Yajurveda?",
+      "options": ["Nasadiya Sukta", "Gayatri Mantra", "Sri Rudram", "Purusha Sukta"],
+      "answer": 2,
+      "explanation": "Sri Rudram, from the Taittiriya Samhita of the Yajurveda, is chanted as the lingam is bathed."
+    },
+    {
+      "id": "panchamrita-q30",
+      "difficulty": "hard",
+      "q": "In which mandala of the Rigveda does the Purusha Sukta occur, chanted at many abhishekas?",
+      "options": ["Tenth", "First", "Seventh", "Fifth"],
+      "answer": 0,
+      "explanation": "The Purusha Sukta, in the tenth mandala, is recited in the worship of Vishnu and many other deities."
+    }
+  ]
+}

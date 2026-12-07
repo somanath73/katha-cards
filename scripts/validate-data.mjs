@@ -6,12 +6,15 @@ import { fileURLToPath } from 'node:url'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const category = process.argv[2] || 'mahabharat'
 const dataDir = join(root, 'public', 'data', category)
-const EMBLEMS = new Set(['chakra','bow','arrow','conch','mace','sword','trident','spear','shield','chariot','crown','throne','palace','dice','scroll','flute','lotus','tree','fire','river','mountain','sun','moon','star','serpent','garuda','elephant','horse','eye','vessel'])
+const EMBLEMS = new Set(['chakra','bow','arrow','conch','mace','sword','trident','spear','shield','chariot','crown','throne','palace','dice','scroll','flute','lotus','tree','fire','river','mountain','sun','moon','star','serpent','garuda','elephant','horse','eye','vessel','temple','lamp','bell','bowl','cup','leaf','sweet'])
 const PALETTES = new Set(['royal','flame','forest','ocean','dusk','dawn'])
-const TYPES = new Set(['character','event','place','artifact','concept'])
+const DEFAULT_TYPES = ['character','event','place','artifact','concept']
 
 const problems = []
 const deck = JSON.parse(readFileSync(join(dataDir, 'cards.json'), 'utf8'))
+// A deck may define its own card types: cards.json `types` maps key → chip label.
+const TYPES = new Set(deck.types ? Object.keys(deck.types) : DEFAULT_TYPES)
+if (deck.types && Object.values(deck.types).some((l) => !l || typeof l !== 'string')) problems.push('types: every key needs a label')
 
 if (deck.cards.length !== 100) problems.push(`cards.json has ${deck.cards.length} cards, expected 100`)
 const ids = new Set()

@@ -1,0 +1,245 @@
+{
+  "cardId": "tithi",
+  "questions": [
+    {
+      "id": "tithi-q01",
+      "difficulty": "easy",
+      "q": "What is a tithi?",
+      "options": ["A planetary period", "A lunar day", "A sacred thread", "A solar year"],
+      "answer": 1,
+      "explanation": "A tithi is a lunar day, one thirtieth of the Moon's cycle from new moon to new moon, used to date festivals and fasts."
+    },
+    {
+      "id": "tithi-q02",
+      "difficulty": "easy",
+      "q": "What is the full-moon day called in the Hindu calendar?",
+      "options": ["Ekadashi", "Pratipada", "Amavasya", "Purnima"],
+      "answer": 3,
+      "explanation": "Purnima is the fifteenth and last tithi of the bright fortnight, when the Moon is full."
+    },
+    {
+      "id": "tithi-q03",
+      "difficulty": "easy",
+      "q": "What is the new-moon day called in the Hindu calendar?",
+      "options": ["Amavasya", "Chaturthi", "Purnima", "Ashtami"],
+      "answer": 0,
+      "explanation": "Amavasya, the moonless night, ends the waning fortnight and is a day for rites for the ancestors and for Lakshmi Pooja at Diwali."
+    },
+    {
+      "id": "tithi-q04",
+      "difficulty": "easy",
+      "q": "What is the waxing fortnight, from new moon to full moon, called?",
+      "options": ["Uttarayana", "Chaturmas", "Krishna Paksha", "Shukla Paksha"],
+      "answer": 3,
+      "explanation": "Shukla means bright, and the Shukla Paksha is the fortnight when the Moon grows towards full."
+    },
+    {
+      "id": "tithi-q05",
+      "difficulty": "easy",
+      "q": "What is the waning fortnight, from full moon to new moon, called?",
+      "options": ["Shukla Paksha", "Dakshinayana", "Krishna Paksha", "Adhika Masa"],
+      "answer": 2,
+      "explanation": "Krishna means dark, and the Krishna Paksha is the fortnight when the Moon wanes towards the new moon."
+    },
+    {
+      "id": "tithi-q06",
+      "difficulty": "easy",
+      "q": "Ekadashi, a day for fasting to Vishnu, is which tithi of the fortnight?",
+      "options": ["Eleventh", "Fifteenth", "Eighth", "Fifth"],
+      "answer": 0,
+      "explanation": "Ekadashi means eleven, and it falls twice in each lunar month, once in each fortnight."
+    },
+    {
+      "id": "tithi-q07",
+      "difficulty": "easy",
+      "q": "How many tithis does each paksha, or fortnight, hold?",
+      "options": ["7", "15", "30", "10"],
+      "answer": 1,
+      "explanation": "Each fortnight has fifteen tithis, so the lunar month has thirty."
+    },
+    {
+      "id": "tithi-q08",
+      "difficulty": "easy",
+      "q": "Ganesh Chaturthi falls in which Hindu lunar month?",
+      "options": ["Chaitra", "Kartika", "Magha", "Bhadrapada"],
+      "answer": 3,
+      "explanation": "Ganesh Chaturthi falls on Shukla Chaturthi in the month of Bhadrapada, the fourth day of the bright fortnight."
+    },
+    {
+      "id": "tithi-q09",
+      "difficulty": "easy",
+      "q": "Diwali's main Lakshmi Pooja is held on which tithi in most of India?",
+      "options": ["Navami", "Amavasya", "Dwadashi", "Purnima"],
+      "answer": 1,
+      "explanation": "The Lakshmi Pooja of Diwali falls on the new-moon night of the month of Ashwin or Kartika, depending on the calendar followed."
+    },
+    {
+      "id": "tithi-q10",
+      "difficulty": "easy",
+      "q": "Which festival of colours is held on the full-moon tithi of Phalguna?",
+      "options": ["Navaratri", "Diwali", "Makar Sankranti", "Holi"],
+      "answer": 3,
+      "explanation": "Holika Dahan is lit on the Phalguna Purnima, and the festival of colours follows the next day."
+    },
+    {
+      "id": "tithi-q11",
+      "difficulty": "medium",
+      "q": "Which tithi is the first of each fortnight?",
+      "options": ["Ekadashi", "Pratipada", "Dwitiya", "Chaturdashi"],
+      "answer": 1,
+      "explanation": "Pratipada is the first tithi, followed by Dwitiya, Tritiya and so on up to the fifteenth."
+    },
+    {
+      "id": "tithi-q12",
+      "difficulty": "medium",
+      "q": "Which tithi is called Pradosha, when Shiva is worshipped at twilight?",
+      "options": ["Trayodashi", "Chaturthi", "Ekadashi", "Saptami"],
+      "answer": 0,
+      "explanation": "The Pradosha vrata is kept on Trayodashi, the thirteenth tithi, in each fortnight, at the twilight hour."
+    },
+    {
+      "id": "tithi-q13",
+      "difficulty": "medium",
+      "q": "In which month does Krishna Janmashtami fall in the Amanta calendar?",
+      "options": ["Vaishakha", "Magha", "Bhadrapada", "Chaitra"],
+      "answer": 2,
+      "explanation": "Janmashtami is observed on Krishna Ashtami; in the Amanta calendar this is Bhadrapada, though the Purnimanta calendar calls it Shravana."
+    },
+    {
+      "id": "tithi-q14",
+      "difficulty": "medium",
+      "q": "On Sankashti Chaturthi, the Ganesha fast of the dark fortnight, when is the fast traditionally broken?",
+      "options": ["At noon", "At moonrise", "At midnight", "At sunrise"],
+      "answer": 1,
+      "explanation": "Sankashti falls on Chaturthi of the dark fortnight, when devotees traditionally fast until the moon is seen."
+    },
+    {
+      "id": "tithi-q15",
+      "difficulty": "medium",
+      "q": "Rama Navami, celebrating Rama's birth, falls in which Hindu month?",
+      "options": ["Chaitra", "Shravana", "Magha", "Kartika"],
+      "answer": 0,
+      "explanation": "Rama Navami is observed on the ninth tithi of the bright fortnight of Chaitra."
+    },
+    {
+      "id": "tithi-q16",
+      "difficulty": "medium",
+      "q": "On which tithi is Maha Shivaratri, the great night of Shiva, kept?",
+      "options": ["Shukla Ekadashi", "Purnima", "Shukla Pratipada", "Krishna Chaturdashi"],
+      "answer": 3,
+      "explanation": "Maha Shivaratri falls on the fourteenth tithi of the dark fortnight in Magha or Phalguna, depending on the calendar."
+    },
+    {
+      "id": "tithi-q17",
+      "difficulty": "medium",
+      "q": "Vasant Panchami, dedicated to Saraswati, falls in which Hindu month?",
+      "options": ["Chaitra", "Ashadha", "Kartika", "Magha"],
+      "answer": 3,
+      "explanation": "Vasant Panchami marks the fifth day of the bright fortnight of Magha and heralds spring."
+    },
+    {
+      "id": "tithi-q18",
+      "difficulty": "medium",
+      "q": "Guru Purnima, honouring teachers and Vyasa, falls in which month?",
+      "options": ["Magha", "Chaitra", "Ashadha", "Kartika"],
+      "answer": 2,
+      "explanation": "Guru Purnima is the full moon of Ashadha, also called Vyasa Purnima."
+    },
+    {
+      "id": "tithi-q19",
+      "difficulty": "medium",
+      "q": "Which tithi marks Akshaya Tritiya?",
+      "options": ["Third tithi of Vaishakha's bright half", "Fourteenth tithi of Magha's dark half", "New-moon night of Ashwin", "Fifth tithi of Magha's bright half"],
+      "answer": 0,
+      "explanation": "Akshaya Tritiya falls on Vaishakha Shukla Tritiya, a day regarded as auspicious throughout."
+    },
+    {
+      "id": "tithi-q20",
+      "difficulty": "medium",
+      "q": "What do the festivals Raksha Bandhan and Narali Purnima have in common?",
+      "options": ["Both fall on Chaitra Dwitiya", "Both fall on Ashadha Amavasya", "Both fall on Magha Ashtami", "Both fall on Shravana Purnima"],
+      "answer": 3,
+      "explanation": "Raksha Bandhan and the coconut festival Narali Purnima of the western coast both fall on the full moon of Shravana."
+    },
+    {
+      "id": "tithi-q21",
+      "difficulty": "medium",
+      "q": "What is the ritual breaking of an Ekadashi fast on Dwadashi called?",
+      "options": ["Udyapana", "Parana", "Sankalpa", "Visarjana"],
+      "answer": 1,
+      "explanation": "Parana is the morning meal that ends the Ekadashi fast, taken on Dwadashi within the time the almanac gives."
+    },
+    {
+      "id": "tithi-q22",
+      "difficulty": "medium",
+      "q": "Nag Panchami, honouring serpents, falls in which Hindu month?",
+      "options": ["Shravana", "Magha", "Chaitra", "Kartika"],
+      "answer": 0,
+      "explanation": "Nag Panchami is kept on the fifth tithi of the bright fortnight of Shravana."
+    },
+    {
+      "id": "tithi-q23",
+      "difficulty": "hard",
+      "q": "How much does the Moon gain on the Sun to complete one tithi?",
+      "options": ["6 degrees", "30 degrees", "12 degrees", "24 degrees"],
+      "answer": 2,
+      "explanation": "Because 360 degrees divide into thirty tithis, each tithi is complete when the Moon has gained 12 degrees on the Sun."
+    },
+    {
+      "id": "tithi-q24",
+      "difficulty": "hard",
+      "q": "In the panchanga, a tithi that begins and ends between two sunrises, touching neither, is called what?",
+      "options": ["Kshaya tithi", "Vriddhi tithi", "Shubha tithi", "Adhika tithi"],
+      "answer": 0,
+      "explanation": "A kshaya tithi begins and ends between two sunrises, so it is skipped in the almanac's day count."
+    },
+    {
+      "id": "tithi-q25",
+      "difficulty": "hard",
+      "q": "Which tithi is Mahalaya Amavasya, when Hindus honour all ancestors?",
+      "options": ["The full moon of Magha", "The eighth of Navaratri", "The new moon at the end of Pitru Paksha", "The first of Chaitra"],
+      "answer": 2,
+      "explanation": "Mahalaya Amavasya ends Pitru Paksha, the dark fortnight of ancestor rites, and is followed by Navaratri."
+    },
+    {
+      "id": "tithi-q26",
+      "difficulty": "hard",
+      "q": "Which Ekadashi, the Shukla Ekadashi in Jyeshtha, is kept without even water?",
+      "options": ["Nirjala Ekadashi", "Devshayani Ekadashi", "Mokshada Ekadashi", "Vaikuntha Ekadashi"],
+      "answer": 0,
+      "explanation": "Nirjala means waterless, and Nirjala Ekadashi is widely regarded as the strictest of the year's Ekadashis."
+    },
+    {
+      "id": "tithi-q27",
+      "difficulty": "hard",
+      "q": "On which Ekadashi, in Margashirsha, is the Gita Jayanti observed?",
+      "options": ["Kamada Ekadashi", "Mokshada Ekadashi", "Prabodhini Ekadashi", "Nirjala Ekadashi"],
+      "answer": 1,
+      "explanation": "Mokshada Ekadashi in Margashirsha is the day traditionally linked with Krishna's teaching of the Gita at Kurukshetra."
+    },
+    {
+      "id": "tithi-q28",
+      "difficulty": "hard",
+      "q": "Rishi Panchami, a day honouring the sages, falls on the day after which festival?",
+      "options": ["Rama Navami", "Ganesh Chaturthi", "Maha Shivaratri", "Holi"],
+      "answer": 1,
+      "explanation": "Rishi Panchami is kept on the fifth tithi of the bright fortnight of Bhadrapada, the day after Ganesh Chaturthi."
+    },
+    {
+      "id": "tithi-q29",
+      "difficulty": "hard",
+      "q": "In the Purnimanta system followed in much of North India, when does the lunar month end?",
+      "options": ["At the Ekadashi", "At the new moon", "At the full moon", "At sunrise on the first day"],
+      "answer": 2,
+      "explanation": "The Purnimanta month ends on Purnima, while the Amanta system of the south and west ends it on Amavasya, so dark fortnights are named differently."
+    },
+    {
+      "id": "tithi-q30",
+      "difficulty": "hard",
+      "q": "Buddha Purnima, traditionally marking the Buddha's birth, falls on which full moon?",
+      "options": ["The full moon of Kartika", "The full moon of Ashwin", "The full moon of Vaishakha", "The full moon of Magha"],
+      "answer": 2,
+      "explanation": "Buddha Purnima falls on the full moon of Vaishakha, observed by Hindus and Buddhists alike."
+    }
+  ]
+}

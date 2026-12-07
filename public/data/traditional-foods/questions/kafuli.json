@@ -1,0 +1,245 @@
+{
+  "cardId": "kafuli",
+  "questions": [
+    {
+      "id": "kafuli-q01",
+      "difficulty": "easy",
+      "q": "Kafuli is a traditional dish of which Himalayan state?",
+      "options": ["Uttarakhand", "Sikkim", "Himachal Pradesh", "Arunachal Pradesh"],
+      "answer": 0,
+      "explanation": "Kafuli is a green leafy dish of Uttarakhand, cooked in both the Garhwal and Kumaon hills."
+    },
+    {
+      "id": "kafuli-q02",
+      "difficulty": "easy",
+      "q": "Which leafy green is the main ingredient of kafuli?",
+      "options": ["Lettuce", "Spinach", "Cabbage", "Kale"],
+      "answer": 1,
+      "explanation": "Kafuli is a thick, slow-cooked curry of spinach leaves, ground to a coarse green paste."
+    },
+    {
+      "id": "kafuli-q03",
+      "difficulty": "easy",
+      "q": "Which leaves are cooked with spinach in kafuli?",
+      "options": ["Mint", "Curry leaf", "Coriander", "Fenugreek"],
+      "answer": 3,
+      "explanation": "Fenugreek, or methi, gives kafuli its slightly bitter, aromatic edge."
+    },
+    {
+      "id": "kafuli-q04",
+      "difficulty": "easy",
+      "q": "What is the colour of a finished kafuli?",
+      "options": ["Pale yellow", "Deep green", "Bright red", "Creamy white"],
+      "answer": 1,
+      "explanation": "The pureed spinach and methi give kafuli its deep green colour."
+    },
+    {
+      "id": "kafuli-q05",
+      "difficulty": "easy",
+      "q": "In which vessel is kafuli traditionally cooked?",
+      "options": ["An iron kadhai", "A steel cooker", "A copper handi", "A clay pot"],
+      "answer": 0,
+      "explanation": "Cooking in an iron kadhai is traditional, and many say it deepens the colour and flavour."
+    },
+    {
+      "id": "kafuli-q06",
+      "difficulty": "easy",
+      "q": "What is kafuli thickened with?",
+      "options": ["Ground peanuts", "A paste of rice or wheat flour", "Cream and cashews", "Coconut milk"],
+      "answer": 1,
+      "explanation": "A smooth paste of rice or wheat flour is stirred in, giving kafuli its characteristic thick texture."
+    },
+    {
+      "id": "kafuli-q07",
+      "difficulty": "easy",
+      "q": "With what staple is kafuli commonly eaten?",
+      "options": ["Steamed rice", "Puri", "Idli", "Appam"],
+      "answer": 0,
+      "explanation": "Kafuli is commonly served with steamed rice, which soaks up the thick green curry."
+    },
+    {
+      "id": "kafuli-q08",
+      "difficulty": "easy",
+      "q": "Is kafuli a vegetarian dish?",
+      "options": ["No, it contains fish", "Yes, entirely", "No, it contains egg", "No, it contains mutton"],
+      "answer": 1,
+      "explanation": "Kafuli is vegetarian, made of leafy greens and flour, and cooked in oil or ghee."
+    },
+    {
+      "id": "kafuli-q09",
+      "difficulty": "easy",
+      "q": "What is the consistency of kafuli?",
+      "options": ["Thin and watery", "Thick and creamy", "Dry and crumbly", "Crisp and flaky"],
+      "answer": 1,
+      "explanation": "Kafuli is thick and smooth, closer to a puree than a thin soup."
+    },
+    {
+      "id": "kafuli-q10",
+      "difficulty": "easy",
+      "q": "Which millet flatbread of Uttarakhand goes well with kafuli?",
+      "options": ["Bajra roti", "Mandua roti", "Makki roti", "Jowar roti"],
+      "answer": 1,
+      "explanation": "Mandua roti, made of finger millet, is a staple of the Uttarakhand hills."
+    },
+    {
+      "id": "kafuli-q11",
+      "difficulty": "medium",
+      "q": "Chainsoo, a Garhwali dish cooked in an iron kadhai, is made from which pulse?",
+      "options": ["Pigeon pea", "Green gram", "Black gram", "Chickpea"],
+      "answer": 2,
+      "explanation": "Chainsoo uses roasted and ground black gram, cooked slowly into a thick, dark dal."
+    },
+    {
+      "id": "kafuli-q12",
+      "difficulty": "medium",
+      "q": "Phanu is a Garhwali dal made of which kind of pulse?",
+      "options": ["Roasted peas", "Boiled beans", "Whole chickpeas", "Soaked and ground lentils"],
+      "answer": 3,
+      "explanation": "Phanu is made from soaked and ground pulses, cooked into a thick, hearty dal."
+    },
+    {
+      "id": "kafuli-q13",
+      "difficulty": "medium",
+      "q": "Aloo ke gutke is a Kumaoni dish of what?",
+      "options": ["Mashed lentils", "Spiced boiled potatoes", "Fried dumplings", "Stuffed parathas"],
+      "answer": 1,
+      "explanation": "Aloo ke gutke is a dry dish of boiled potatoes tempered with red chilli and the hill seed jakhya."
+    },
+    {
+      "id": "kafuli-q14",
+      "difficulty": "medium",
+      "q": "Gahat ki dal is made from which pulse?",
+      "options": ["Black gram", "Pigeon pea", "Horse gram", "Green gram"],
+      "answer": 2,
+      "explanation": "Gahat is horse gram, a hill pulse that is cooked into a hearty dal in Uttarakhand."
+    },
+    {
+      "id": "kafuli-q15",
+      "difficulty": "medium",
+      "q": "Jhangora ki kheer is a pudding made with which millet?",
+      "options": ["Barnyard millet", "Sorghum", "Finger millet", "Pearl millet"],
+      "answer": 0,
+      "explanation": "Jhangora, barnyard millet, is cooked in milk and sugar to make a Garhwali kheer."
+    },
+    {
+      "id": "kafuli-q16",
+      "difficulty": "medium",
+      "q": "Arsa, a sweet of the Garhwal hills, is a fried cake of rice flour and what?",
+      "options": ["Jaggery", "Condensed milk", "Honey", "Coconut"],
+      "answer": 0,
+      "explanation": "Arsa is made from ground rice and jaggery, shaped into small cakes and deep-fried."
+    },
+    {
+      "id": "kafuli-q17",
+      "difficulty": "medium",
+      "q": "Singori, an Almora sweet, is traditionally wrapped in the leaf of which creeper?",
+      "options": ["Banana", "Betel", "Sal", "Maalu"],
+      "answer": 3,
+      "explanation": "Singori is a khoya sweet wrapped in a cone of maalu leaf, a speciality of Almora."
+    },
+    {
+      "id": "kafuli-q18",
+      "difficulty": "medium",
+      "q": "Which cucumber raita of Kumaon is flavoured with ground mustard?",
+      "options": ["Mint raita", "Pineapple raita", "Pahadi raita", "Boondi raita"],
+      "answer": 2,
+      "explanation": "Kumaoni raita is made with grated cucumber, yoghurt and a pinch of ground mustard seeds."
+    },
+    {
+      "id": "kafuli-q19",
+      "difficulty": "medium",
+      "q": "Jakhya, used to temper hill dishes, is the seed of which plant?",
+      "options": ["Fennel", "Wild mustard", "Poppy", "Sesame"],
+      "answer": 1,
+      "explanation": "Jakhya is the seed of a wild mustard-like plant used in Uttarakhand cooking."
+    },
+    {
+      "id": "kafuli-q20",
+      "difficulty": "medium",
+      "q": "Kafuli belongs to which two hill regions of Uttarakhand?",
+      "options": ["Kangra and Chamba", "Spiti and Kinnaur", "Ladakh and Zanskar", "Garhwal and Kumaon"],
+      "answer": 3,
+      "explanation": "Garhwal and Kumaon are the two traditional divisions of Uttarakhand, and kafuli is cooked in both."
+    },
+    {
+      "id": "kafuli-q21",
+      "difficulty": "medium",
+      "q": "In which season is a warming, leafy dish like kafuli most welcome?",
+      "options": ["Summer", "Spring", "Monsoon", "Winter"],
+      "answer": 3,
+      "explanation": "The cold hill winter is when hot, hearty dishes like kafuli are most welcome."
+    },
+    {
+      "id": "kafuli-q22",
+      "difficulty": "medium",
+      "q": "Pisyu loon, served in the Kumaon hills, is what?",
+      "options": ["A flavoured salt", "A pickle", "A sweet chutney", "A ghee"],
+      "answer": 0,
+      "explanation": "Pisyu loon is salt ground on a stone slab with garlic, chilli and herbs, a favourite relish of the hills."
+    },
+    {
+      "id": "kafuli-q23",
+      "difficulty": "hard",
+      "q": "Jambu, a tempering herb of Uttarakhand, belongs to which family of plants?",
+      "options": ["Onion family", "Mustard family", "Mint family", "Citrus family"],
+      "answer": 0,
+      "explanation": "Jambu is a Himalayan herb in the onion family, dried and used to season dals and curries."
+    },
+    {
+      "id": "kafuli-q24",
+      "difficulty": "hard",
+      "q": "Kafal, a tangy-sweet red berry of the Uttarakhand hills, ripens in which season?",
+      "options": ["Autumn", "Monsoon", "Summer", "Winter"],
+      "answer": 2,
+      "explanation": "Kafal ripens in the hot weather and is sold along hill roads in baskets."
+    },
+    {
+      "id": "kafuli-q25",
+      "difficulty": "hard",
+      "q": "Buransh, a rhododendron flower of Uttarakhand, is made into what?",
+      "options": ["A pickle", "A flatbread", "A sweet red squash", "A dal"],
+      "answer": 2,
+      "explanation": "Buransh squash, made from the crimson rhododendron blossom, is a refreshing drink of the hills."
+    },
+    {
+      "id": "kafuli-q26",
+      "difficulty": "hard",
+      "q": "Timur, used in hill chutneys, is related to which spice?",
+      "options": ["Long pepper", "Black pepper", "Sichuan pepper", "Cubeb"],
+      "answer": 2,
+      "explanation": "Timur is the Himalayan cousin of Sichuan pepper, with a tingling citrus aroma."
+    },
+    {
+      "id": "kafuli-q27",
+      "difficulty": "hard",
+      "q": "Bhatt, an Uttarakhand pulse, is which kind of bean?",
+      "options": ["Black soybean", "Broad bean", "Kidney bean", "Black-eyed pea"],
+      "answer": 0,
+      "explanation": "Bhatt is black soybean, cooked into churkani, a thick curry, in Garhwal and Kumaon."
+    },
+    {
+      "id": "kafuli-q28",
+      "difficulty": "hard",
+      "q": "Mandua, the Uttarakhand millet, is better known as what?",
+      "options": ["Foxtail millet", "Pearl millet", "Barnyard millet", "Finger millet"],
+      "answer": 3,
+      "explanation": "Mandua is finger millet, called ragi in the south, and is ground into flour for rotis."
+    },
+    {
+      "id": "kafuli-q29",
+      "difficulty": "hard",
+      "q": "Kandali, a Himalayan green cooked in Uttarakhand, is which stinging plant?",
+      "options": ["Amaranth", "Colocasia", "Nettle", "Mustard"],
+      "answer": 2,
+      "explanation": "Kandali is the Himalayan nettle, cooked as a green after its sting is gone."
+    },
+    {
+      "id": "kafuli-q30",
+      "difficulty": "hard",
+      "q": "Dehradun is famed for growing which kind of rice?",
+      "options": ["Gobindobhog", "Ambemohar", "Sona Masuri", "Basmati"],
+      "answer": 3,
+      "explanation": "Dehradun basmati, grown in the Doon valley, is prized for its long grains and fragrance."
+    }
+  ]
+}

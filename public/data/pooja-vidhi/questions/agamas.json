@@ -1,0 +1,245 @@
+{
+  "cardId": "agamas",
+  "questions": [
+    {
+      "id": "agamas-q01",
+      "difficulty": "easy",
+      "q": "The Agamas are scriptures chiefly concerned with what?",
+      "options": ["Astronomy and calendars", "Temple building and worship", "Grammar and phonetics", "Medicine and herbs"],
+      "answer": 1,
+      "explanation": "The Agamas lay down how temples are built, how images are made and consecrated, and how daily and festival worship is done."
+    },
+    {
+      "id": "agamas-q02",
+      "difficulty": "easy",
+      "q": "The Pancharatra and Vaikhanasa Agamas govern worship in the temples of which deity?",
+      "options": ["Vishnu", "Ganesha", "Shiva", "Murugan"],
+      "answer": 0,
+      "explanation": "Both are Vaishnava Agamas, and one or the other guides the rituals of most Vishnu temples in South India."
+    },
+    {
+      "id": "agamas-q03",
+      "difficulty": "easy",
+      "q": "The Agamas of the Shakta tradition, centred on the Goddess, are usually called by what name?",
+      "options": ["Brahmanas", "Sutras", "Tantras", "Puranas"],
+      "answer": 2,
+      "explanation": "Agamic literature falls into Shaiva, Vaishnava and Shakta streams, and the Shakta texts are generally known as Tantras."
+    },
+    {
+      "id": "agamas-q04",
+      "difficulty": "easy",
+      "q": "The innermost sanctum of a temple, whose layout the Agamas lay down, is called what?",
+      "options": ["Garbhagriha", "Mandapa", "Prakara", "Gopuram"],
+      "answer": 0,
+      "explanation": "Garbhagriha means womb chamber; this small, dark room houses the main image of the temple."
+    },
+    {
+      "id": "agamas-q05",
+      "difficulty": "easy",
+      "q": "The Agamic rite that invites life into a newly made temple image is called what?",
+      "options": ["Prana pratishtha", "Shraddha", "Visarjan", "Upanayana"],
+      "answer": 0,
+      "explanation": "Prana pratishtha consecrates the image so that the deity is held to dwell in it, after which daily worship can begin."
+    },
+    {
+      "id": "agamas-q06",
+      "difficulty": "easy",
+      "q": "Which grand Agamic consecration is held when a temple is built or renovated?",
+      "options": ["Tulsi Vivah", "Kumbhabhishekam", "Annaprashan", "Namakaran"],
+      "answer": 1,
+      "explanation": "At a Kumbhabhishekam, water sanctified in kalashas is poured over the temple towers and images, and by custom it is renewed about every twelve years."
+    },
+    {
+      "id": "agamas-q07",
+      "difficulty": "easy",
+      "q": "Where the old Vedic rite centred on the sacred fire, Agamic temple worship centres on what?",
+      "options": ["A banyan tree", "A sacred river", "A guru's sandals", "A consecrated image"],
+      "answer": 3,
+      "explanation": "Agamic worship is built around the murti, which is bathed, dressed, fed and honoured as a living presence."
+    },
+    {
+      "id": "agamas-q08",
+      "difficulty": "easy",
+      "q": "The tall gateway towers of South Indian temples, built to Agamic and Shilpa rules, are called what?",
+      "options": ["Chhatris", "Gopurams", "Minarets", "Stupas"],
+      "answer": 1,
+      "explanation": "Gopurams rise over the entrances in the outer walls, often growing taller towards the outermost enclosure."
+    },
+    {
+      "id": "agamas-q09",
+      "difficulty": "easy",
+      "q": "Temple priests trained in Agamic ritual who perform the daily worship are commonly called what?",
+      "options": ["Jyotishis", "Archakas", "Sannyasis", "Kathakars"],
+      "answer": 1,
+      "explanation": "An archaka is one who performs archana, the worship of the image, following the rules of his temple's Agama."
+    },
+    {
+      "id": "agamas-q10",
+      "difficulty": "easy",
+      "q": "The traditional texts on sculpture and architecture that work alongside the Agamas are called what?",
+      "options": ["Shilpa Shastras", "Natya Shastras", "Jyotisha Shastras", "Dharma Shastras"],
+      "answer": 0,
+      "explanation": "The Shilpa Shastras give the measurements and forms of temples and images, matching the ritual rules of the Agamas."
+    },
+    {
+      "id": "agamas-q11",
+      "difficulty": "medium",
+      "q": "The Venkateswara temple at Tirumala follows which Agama?",
+      "options": ["Vaikhanasa", "Pancharatra", "Kamika", "Karana"],
+      "answer": 0,
+      "explanation": "Tirumala is the best known temple of the Vaikhanasa tradition, whose hereditary priests conduct its worship."
+    },
+    {
+      "id": "agamas-q12",
+      "difficulty": "medium",
+      "q": "The Ranganathaswamy temple at Srirangam follows which Agama?",
+      "options": ["Vaikhanasa", "Kamika", "Pancharatra", "Ajita"],
+      "answer": 2,
+      "explanation": "Srirangam follows the Pancharatra, and tradition credits Ramanuja with organising its worship on Pancharatra lines."
+    },
+    {
+      "id": "agamas-q13",
+      "difficulty": "medium",
+      "q": "In the Shaiva Siddhanta tradition, how many principal Shaiva Agamas are counted?",
+      "options": ["64", "18", "108", "28"],
+      "answer": 3,
+      "explanation": "Shaiva Siddhanta counts twenty-eight principal Agamas, held to be revealed by Shiva, along with many subsidiary Upagamas."
+    },
+    {
+      "id": "agamas-q14",
+      "difficulty": "medium",
+      "q": "Which Agama is traditionally counted first among the principal Shaiva Agamas?",
+      "options": ["Lakshmi Tantra", "Kamika", "Jayakhya", "Ahirbudhnya"],
+      "answer": 1,
+      "explanation": "The Kamika Agama heads the list and is among the most widely followed in the Shiva temples of Tamil Nadu."
+    },
+    {
+      "id": "agamas-q15",
+      "difficulty": "medium",
+      "q": "The Sanskrit word agama is usually explained as meaning what?",
+      "options": ["That which is hidden", "That which has come down", "That which is burnt", "That which is sung"],
+      "answer": 1,
+      "explanation": "From the root gam, to go or come, agama means a teaching handed down by tradition."
+    },
+    {
+      "id": "agamas-q16",
+      "difficulty": "medium",
+      "q": "In the paired phrase Agama-Nigama, which body of scripture is meant by Nigama?",
+      "options": ["The Puranas", "The Sutras", "The epics", "The Vedas"],
+      "answer": 3,
+      "explanation": "Nigama is a traditional name for the Vedas, set beside the Agamas as the two great sources of Hindu ritual."
+    },
+    {
+      "id": "agamas-q17",
+      "difficulty": "medium",
+      "q": "A Shaiva Agama is classically divided into jnana, yoga, kriya and which fourth part?",
+      "options": ["Karma", "Bhakti", "Dhyana", "Charya"],
+      "answer": 3,
+      "explanation": "The four padas cover knowledge, meditation, ritual action and charya, the conduct and service expected of the devotee."
+    },
+    {
+      "id": "agamas-q18",
+      "difficulty": "medium",
+      "q": "The name Pancharatra is commonly explained as meaning what?",
+      "options": ["Five jewels", "Five rivers", "Five nights", "Five fires"],
+      "answer": 2,
+      "explanation": "Pancharatra literally means five nights, and the name is linked in tradition with a teaching given over five nights."
+    },
+    {
+      "id": "agamas-q19",
+      "difficulty": "medium",
+      "q": "The Vaikhanasa tradition traces its teachings to which sage?",
+      "options": ["Vikhanasa", "Vasishtha", "Bharadvaja", "Agastya"],
+      "answer": 0,
+      "explanation": "The Vaikhanasas take their name from the sage Vikhanasa, whose teachings were carried on by his disciples."
+    },
+    {
+      "id": "agamas-q20",
+      "difficulty": "medium",
+      "q": "In Kerala temples, the hereditary priest who holds authority over Agamic rituals is called what?",
+      "options": ["Dikshitar", "Bhattar", "Tantri", "Gurukkal"],
+      "answer": 2,
+      "explanation": "The Tantri of a Kerala temple presides over consecration and major rites and settles questions of ritual."
+    },
+    {
+      "id": "agamas-q21",
+      "difficulty": "medium",
+      "q": "In Tamil Shiva temples, hereditary priests trained in the Shaiva Agamas are traditionally known as what?",
+      "options": ["Adi Shaivas", "Nambudiris", "Vaikhanasas", "Pandas"],
+      "answer": 0,
+      "explanation": "The Adi Shaivas, also called Shivacharyas or Gurukkal, carry the Agamic worship of Tamil Shiva temples."
+    },
+    {
+      "id": "agamas-q22",
+      "difficulty": "medium",
+      "q": "Which school of philosophy takes the Shaiva Agamas as its core scripture beside the Vedas?",
+      "options": ["Shaiva Siddhanta", "Vishishtadvaita", "Dvaita Vedanta", "Advaita Vedanta"],
+      "answer": 0,
+      "explanation": "Shaiva Siddhanta, strong in Tamil Nadu, treats the Agamas as revealed by Shiva and builds its theology on them."
+    },
+    {
+      "id": "agamas-q23",
+      "difficulty": "hard",
+      "q": "In Pancharatra teaching, God's presence in a consecrated temple image is called which form?",
+      "options": ["Vibhava", "Archa", "Vyuha", "Para"],
+      "answer": 1,
+      "explanation": "Pancharatra speaks of God's supreme, emanated, incarnate, indwelling and archa forms, the last being the image in worship."
+    },
+    {
+      "id": "agamas-q24",
+      "difficulty": "hard",
+      "q": "The Pancharatra's four vyuha forms are Vasudeva, Sankarshana, Pradyumna and who?",
+      "options": ["Narasimha", "Trivikrama", "Aniruddha", "Vamana"],
+      "answer": 2,
+      "explanation": "The vyuhas are emanations of Vishnu named after Krishna, his brother, his son and his grandson Aniruddha."
+    },
+    {
+      "id": "agamas-q25",
+      "difficulty": "hard",
+      "q": "Which Sri Vaishnava teacher wrote the Agamapramanya, defending the Pancharatra as authoritative?",
+      "options": ["Pillai Lokacharya", "Nathamuni", "Madhvacharya", "Yamunacharya"],
+      "answer": 3,
+      "explanation": "Yamunacharya, a predecessor of Ramanuja, argued in the Agamapramanya that the Pancharatra is consistent with the Vedas."
+    },
+    {
+      "id": "agamas-q26",
+      "difficulty": "hard",
+      "q": "The Sattvata, Jayakhya and which other Samhita are called the three gems of the Pancharatra?",
+      "options": ["Mrigendra", "Ahirbudhnya", "Paushkara", "Kamika"],
+      "answer": 2,
+      "explanation": "The Sattvata, Paushkara and Jayakhya Samhitas are honoured as the ratnatraya, the three jewels of Pancharatra literature."
+    },
+    {
+      "id": "agamas-q27",
+      "difficulty": "hard",
+      "q": "Vaikhanasa ritual texts are attributed to four sages: Atri, Bhrigu, Kashyapa and who?",
+      "options": ["Vishvamitra", "Jamadagni", "Gautama", "Marichi"],
+      "answer": 3,
+      "explanation": "These four disciples of Vikhanasa are credited with the Samhitas that guide Vaikhanasa temple ritual."
+    },
+    {
+      "id": "agamas-q28",
+      "difficulty": "hard",
+      "q": "Which ritual manual by Chennas Narayanan Namboodiri guides worship in many Kerala temples?",
+      "options": ["Kamikagama", "Tantrasamuccaya", "Manasara", "Mayamata"],
+      "answer": 1,
+      "explanation": "Written in the fifteenth century, the Tantrasamuccaya is the standard guide for Kerala temple ritual and consecration."
+    },
+    {
+      "id": "agamas-q29",
+      "difficulty": "hard",
+      "q": "The 28 Shaiva Agamas are traditionally split into ten Shiva-bheda texts and eighteen of which group?",
+      "options": ["Shakti-bheda", "Vishnu-bheda", "Brahma-bheda", "Rudra-bheda"],
+      "answer": 3,
+      "explanation": "The Kamika and nine others form the Shiva-bheda group, while the remaining eighteen are classed as Rudra-bheda."
+    },
+    {
+      "id": "agamas-q30",
+      "difficulty": "hard",
+      "q": "Which Kashmiri master wrote the Tantraloka, a vast summary of Shaiva Agamic tradition?",
+      "options": ["Vasugupta", "Kalhana", "Abhinavagupta", "Kshemendra"],
+      "answer": 2,
+      "explanation": "Abhinavagupta's Tantraloka, from around the eleventh century, gathers the ritual and doctrine of the Shaiva Tantras of Kashmir."
+    }
+  ]
+}

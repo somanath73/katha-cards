@@ -1,0 +1,245 @@
+{
+  "cardId": "rogan-josh",
+  "questions": [
+    {
+      "id": "rogan-josh-q01",
+      "difficulty": "easy",
+      "q": "Rogan josh is a signature lamb curry from which Himalayan region?",
+      "options": ["Kashmir", "Kullu", "Kumaon", "Sikkim"],
+      "answer": 0,
+      "explanation": "Rogan josh is the best-known lamb curry of Kashmir, cooked in both Muslim and Pandit homes."
+    },
+    {
+      "id": "rogan-josh-q02",
+      "difficulty": "easy",
+      "q": "Which meat is traditionally used in rogan josh?",
+      "options": ["Chicken", "Duck", "Lamb", "Fish"],
+      "answer": 2,
+      "explanation": "Rogan josh is made with lamb or mutton, traditionally on the bone, simmered until tender."
+    },
+    {
+      "id": "rogan-josh-q03",
+      "difficulty": "easy",
+      "q": "What is the characteristic colour of a rogan josh gravy?",
+      "options": ["Golden yellow", "Bright green", "Pale white", "Deep red"],
+      "answer": 3,
+      "explanation": "The gravy gets its deep red from Kashmiri chillies and, traditionally, the root ratan jot."
+    },
+    {
+      "id": "rogan-josh-q04",
+      "difficulty": "easy",
+      "q": "Rogan josh is a centrepiece dish of which Kashmiri ceremonial feast?",
+      "options": ["Dham", "Sadhya", "Wazwan", "Bhoj"],
+      "answer": 2,
+      "explanation": "Wazwan is Kashmir's multi-course banquet, and rogan josh is among its most famous dishes."
+    },
+    {
+      "id": "rogan-josh-q05",
+      "difficulty": "easy",
+      "q": "Which type of chilli gives rogan josh its red colour without fierce heat?",
+      "options": ["Bhut jolokia", "Bird's eye chilli", "Kashmiri chilli", "Guntur Sannam"],
+      "answer": 2,
+      "explanation": "Kashmiri chillies are prized for a deep red colour and mild heat, which suits rogan josh."
+    },
+    {
+      "id": "rogan-josh-q06",
+      "difficulty": "easy",
+      "q": "With what staple is rogan josh usually served in Kashmir?",
+      "options": ["Dosa", "Steamed rice", "Puttu", "Appam"],
+      "answer": 1,
+      "explanation": "Rice is the everyday staple of Kashmir, and rogan josh is typically eaten with a mound of steamed rice."
+    },
+    {
+      "id": "rogan-josh-q07",
+      "difficulty": "easy",
+      "q": "Which cooking method best describes how rogan josh is made?",
+      "options": ["Slow braising in a gravy", "Deep frying", "Steaming", "Grilling in a tandoor"],
+      "answer": 0,
+      "explanation": "The lamb is cooked slowly in its spiced gravy until the meat is tender and the oil separates."
+    },
+    {
+      "id": "rogan-josh-q08",
+      "difficulty": "easy",
+      "q": "Rogan josh is strongly associated with which Kashmiri city?",
+      "options": ["Dehradun", "Leh", "Srinagar", "Shimla"],
+      "answer": 2,
+      "explanation": "Srinagar, the summer capital, is the heart of Kashmiri cooking and a home of rogan josh."
+    },
+    {
+      "id": "rogan-josh-q09",
+      "difficulty": "easy",
+      "q": "Which of these is another famous non-vegetarian dish of Kashmir?",
+      "options": ["Dal makhani", "Sarson da saag", "Butter chicken", "Gushtaba"],
+      "answer": 3,
+      "explanation": "Gushtaba, pounded meatballs in a yoghurt gravy, is the traditional last dish of the Kashmiri wazwan."
+    },
+    {
+      "id": "rogan-josh-q10",
+      "difficulty": "easy",
+      "q": "The name rogan josh is commonly traced to which language?",
+      "options": ["Sanskrit", "Persian", "Portuguese", "Tibetan"],
+      "answer": 1,
+      "explanation": "Rogan josh is generally explained as a Persian name, reflecting Kashmir's long Persian-influenced food culture."
+    },
+    {
+      "id": "rogan-josh-q11",
+      "difficulty": "medium",
+      "q": "In rogan josh, the word rogan is usually taken to mean what?",
+      "options": ["Oil or fat", "Feast", "Meat", "Spice"],
+      "answer": 0,
+      "explanation": "Rogan is the Persian word for oil or fat, the base in which the lamb is cooked."
+    },
+    {
+      "id": "rogan-josh-q12",
+      "difficulty": "medium",
+      "q": "Which root, traditionally used to colour the oil red, is associated with rogan josh?",
+      "options": ["Beetroot", "Ginger", "Ratan jot", "Turmeric"],
+      "answer": 2,
+      "explanation": "Ratan jot gives the oil a rich red tint; the root is steeped in the fat before the meat goes in."
+    },
+    {
+      "id": "rogan-josh-q13",
+      "difficulty": "medium",
+      "q": "Besides dry ginger, which powdered seed is a signature spice of Kashmiri rogan josh?",
+      "options": ["Mustard", "Fennel", "Ajwain", "Fenugreek"],
+      "answer": 1,
+      "explanation": "Ground fennel and dry ginger give Kashmiri meat dishes their characteristic sweet-warm aroma."
+    },
+    {
+      "id": "rogan-josh-q14",
+      "difficulty": "medium",
+      "q": "Which two alliums do Kashmiri Pandit cooks traditionally leave out of rogan josh?",
+      "options": ["Spring onion and ramps", "Onion and garlic", "Shallot and leek", "Chives and scallion"],
+      "answer": 1,
+      "explanation": "The Kashmiri Pandit version traditionally leaves out onion and garlic, relying on asafoetida and dry ginger instead."
+    },
+    {
+      "id": "rogan-josh-q15",
+      "difficulty": "medium",
+      "q": "Which pungent seasoning is a hallmark of Kashmiri Pandit rogan josh?",
+      "options": ["Tamarind", "Asafoetida", "Kokum", "Curry leaf"],
+      "answer": 1,
+      "explanation": "Asafoetida, or hing, is a signature flavour of the Pandit style of cooking meat."
+    },
+    {
+      "id": "rogan-josh-q16",
+      "difficulty": "medium",
+      "q": "Which oil is traditionally associated with Kashmiri cooking, including rogan josh?",
+      "options": ["Coconut oil", "Groundnut oil", "Palm oil", "Mustard oil"],
+      "answer": 3,
+      "explanation": "Kashmiri kitchens have long cooked in mustard oil, whose pungency shapes the local style."
+    },
+    {
+      "id": "rogan-josh-q17",
+      "difficulty": "medium",
+      "q": "According to a popular account, rogan josh reached Kashmir with which rulers?",
+      "options": ["The British", "The Mughals", "The Portuguese", "The Dutch"],
+      "answer": 1,
+      "explanation": "A popular account links the dish to the Mughal era, though its exact origin is not firmly documented."
+    },
+    {
+      "id": "rogan-josh-q18",
+      "difficulty": "medium",
+      "q": "Which wazwan dish is meatballs in a fiery red gravy?",
+      "options": ["Tabak maaz", "Yakhni", "Gushtaba", "Rista"],
+      "answer": 3,
+      "explanation": "Rista is made of pounded lamb meatballs in a bright red, chilli-coloured gravy."
+    },
+    {
+      "id": "rogan-josh-q19",
+      "difficulty": "medium",
+      "q": "Which Kashmiri lamb curry is pale, yoghurt-based and not red like rogan josh?",
+      "options": ["Rista", "Marchwangan korma", "Tabak maaz", "Yakhni"],
+      "answer": 3,
+      "explanation": "Yakhni is a mild, yoghurt-based curry flavoured with fennel, dry ginger and cardamom."
+    },
+    {
+      "id": "rogan-josh-q20",
+      "difficulty": "medium",
+      "q": "Which Kashmiri dish of collard greens is eaten daily with rice?",
+      "options": ["Haak", "Chaman kaliya", "Dum olav", "Nadru yakhni"],
+      "answer": 0,
+      "explanation": "Haak, simmered collard greens, is an everyday Kashmiri accompaniment to rice and often to meat dishes."
+    },
+    {
+      "id": "rogan-josh-q21",
+      "difficulty": "medium",
+      "q": "Which Kashmiri town is famed for its saffron fields?",
+      "options": ["Pampore", "Kupwara", "Pahalgam", "Gulmarg"],
+      "answer": 0,
+      "explanation": "Pampore, near Srinagar, is the centre of Kashmir's saffron cultivation."
+    },
+    {
+      "id": "rogan-josh-q22",
+      "difficulty": "medium",
+      "q": "Which wazwan dish consists of lamb ribs that are fried after being cooked?",
+      "options": ["Tabak maaz", "Yakhni", "Rista", "Aab gosh"],
+      "answer": 0,
+      "explanation": "Tabak maaz is a rack of lamb ribs cooked and then fried until crisp and golden."
+    },
+    {
+      "id": "rogan-josh-q23",
+      "difficulty": "hard",
+      "q": "Ratan jot, the red dye root used in rogan josh, is known in English as what?",
+      "options": ["Orris", "Alkanet", "Galangal", "Burdock"],
+      "answer": 1,
+      "explanation": "Ratan jot is alkanet root, which tints oil and fat a deep red."
+    },
+    {
+      "id": "rogan-josh-q24",
+      "difficulty": "hard",
+      "q": "Who is the head chef of a wazwan team called?",
+      "options": ["Bawarchi", "Khansama", "Boti", "Vasta waza"],
+      "answer": 3,
+      "explanation": "The vasta waza is the master chef who leads the wazas in cooking and serving the feast."
+    },
+    {
+      "id": "rogan-josh-q25",
+      "difficulty": "hard",
+      "q": "The wazwan dish daniwal korma is flavoured chiefly with which herb?",
+      "options": ["Dill", "Coriander", "Mint", "Fenugreek"],
+      "answer": 1,
+      "explanation": "Daniwal means coriander in Kashmiri, and the green herb flavours this yoghurt-based korma."
+    },
+    {
+      "id": "rogan-josh-q26",
+      "difficulty": "hard",
+      "q": "Which wazwan dish is lamb cooked in milk and spices?",
+      "options": ["Aab gosh", "Tabak maaz", "Rogan josh", "Rista"],
+      "answer": 0,
+      "explanation": "Aab gosh is lamb simmered in milk with spices until it is soft and creamy."
+    },
+    {
+      "id": "rogan-josh-q27",
+      "difficulty": "hard",
+      "q": "How is the lamb for a traditional rogan josh usually cut?",
+      "options": ["Into bone-in pieces", "Into fine mince", "Into thin slices", "Into long strips"],
+      "answer": 0,
+      "explanation": "Bone-in pieces are traditional, because the bones add flavour and body to the gravy as it simmers."
+    },
+    {
+      "id": "rogan-josh-q28",
+      "difficulty": "hard",
+      "q": "Which whole spice is commonly used to scent the oil at the start of a rogan josh?",
+      "options": ["Marathi moggu", "Kokum", "Kalpasi", "Cloves"],
+      "answer": 3,
+      "explanation": "Cloves, along with cardamom and cinnamon, are among the whole spices that perfume the oil."
+    },
+    {
+      "id": "rogan-josh-q29",
+      "difficulty": "hard",
+      "q": "Which dairy ingredient is traditionally whisked into the gravy of rogan josh?",
+      "options": ["Paneer", "Khoya", "Yoghurt", "Cream"],
+      "answer": 2,
+      "explanation": "Yoghurt enriches and slightly tangs the gravy, and cooks are careful to stir it in so it does not curdle."
+    },
+    {
+      "id": "rogan-josh-q30",
+      "difficulty": "hard",
+      "q": "What is the name of Kashmir's pink salted tea?",
+      "options": ["Gur gur cha", "Kahwa", "Noon chai", "Sheer khurma"],
+      "answer": 2,
+      "explanation": "Noon chai, also called sheer chai, is a pink tea made with milk and salt."
+    }
+  ]
+}

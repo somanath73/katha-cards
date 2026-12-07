@@ -1,0 +1,245 @@
+{
+  "cardId": "dhyana-avahana",
+  "questions": [
+    {
+      "id": "dhyana-avahana-q01",
+      "difficulty": "easy",
+      "q": "What is done in dhyana, the opening service of a full pooja?",
+      "options": ["Meditation on the deity's form", "Offering food to the deity", "Washing the deity's feet", "Waving the lamp before the deity"],
+      "answer": 0,
+      "explanation": "In dhyana the worshipper calls the deity's form to mind, usually with a verse that describes it, before the invitation."
+    },
+    {
+      "id": "dhyana-avahana-q02",
+      "difficulty": "easy",
+      "q": "What is done in avahana?",
+      "options": ["The deity is sent off", "The deity is bathed", "The deity is fed", "The deity is invited to be present"],
+      "answer": 3,
+      "explanation": "Avahana means calling or inviting; the worshipper invites the divine presence into the image, pot or picture."
+    },
+    {
+      "id": "dhyana-avahana-q03",
+      "difficulty": "easy",
+      "q": "Dhyana comes from a Sanskrit root meaning what?",
+      "options": ["To walk around", "To offer or give", "To meditate or contemplate", "To sing or chant"],
+      "answer": 2,
+      "explanation": "The root dhyai means to think on or contemplate, and dhyana is meditation."
+    },
+    {
+      "id": "dhyana-avahana-q04",
+      "difficulty": "easy",
+      "q": "Which of these services comes earliest in a full pooja?",
+      "options": ["Dhyana", "Naivedya", "Visarjana", "Arati"],
+      "answer": 0,
+      "explanation": "A full pooja opens with dhyana and avahana; food is offered later, the lamp waved near the end, and the deity is bid farewell last."
+    },
+    {
+      "id": "dhyana-avahana-q05",
+      "difficulty": "easy",
+      "q": "Which service at the end of a pooja bids the deity farewell, the opposite of avahana?",
+      "options": ["Sankalpa", "Achamana", "Dhyana", "Visarjana"],
+      "answer": 3,
+      "explanation": "Visarjana, also called udvasana, respectfully sends the invoked presence back, so avahana opens and visarjana closes the rite."
+    },
+    {
+      "id": "dhyana-avahana-q06",
+      "difficulty": "easy",
+      "q": "What does a dhyana shloka, recited for meditation, describe?",
+      "options": ["The list of offerings", "The history of the temple", "The form of the deity", "The date of the festival"],
+      "answer": 2,
+      "explanation": "A dhyana verse paints the deity's form, colour and ornaments in words, as an aid to picturing the deity."
+    },
+    {
+      "id": "dhyana-avahana-q07",
+      "difficulty": "easy",
+      "q": "The Shiva dhyana verse beginning Karpuragauram describes Shiva as white as what?",
+      "options": ["Jasmine", "Milk", "Camphor", "Snow"],
+      "answer": 2,
+      "explanation": "Karpura-gauram means camphor-white, and the verse is a favourite prayer to Shiva, often sung at the arati."
+    },
+    {
+      "id": "dhyana-avahana-q08",
+      "difficulty": "easy",
+      "q": "The dhyana verse beginning Shantakaram bhujagashayanam is addressed to which deity?",
+      "options": ["Hanuman", "Vishnu", "Shiva", "Ganesha"],
+      "answer": 1,
+      "explanation": "The verse describes Vishnu as peaceful in form, resting on the serpent Shesha, and the lord of the gods."
+    },
+    {
+      "id": "dhyana-avahana-q09",
+      "difficulty": "easy",
+      "q": "The verse beginning Ya kundendu tusharahara dhavala is a prayer and meditation on which goddess?",
+      "options": ["Parvati", "Saraswati", "Lakshmi", "Durga"],
+      "answer": 1,
+      "explanation": "Saraswati, goddess of learning, is described in this familiar verse as white as jasmine and the moon, seated on a white lotus."
+    },
+    {
+      "id": "dhyana-avahana-q10",
+      "difficulty": "easy",
+      "q": "Dhyana also names the seventh limb of which discipline?",
+      "options": ["Vastu", "Ayurveda", "Yoga", "Jyotisha"],
+      "answer": 2,
+      "explanation": "In Patanjali's eight limbs of yoga, dhyana, sustained meditation, comes after dharana and before samadhi."
+    },
+    {
+      "id": "dhyana-avahana-q11",
+      "difficulty": "medium",
+      "q": "What are unbroken rice grains, tinted with turmeric or kumkuma and offered while invoking a deity, called?",
+      "options": ["Naivedya", "Akshata", "Lajja", "Sattu"],
+      "answer": 1,
+      "explanation": "Akshata means unbroken, and these whole grains are offered in avahana and at many other points in a pooja."
+    },
+    {
+      "id": "dhyana-avahana-q12",
+      "difficulty": "medium",
+      "q": "How many services does the shodashopachara pooja contain?",
+      "options": ["Sixty-four", "Five", "Sixteen", "Eight"],
+      "answer": 2,
+      "explanation": "Shodasha means sixteen, and the sixteen upacharas begin with dhyana and avahana in many lists."
+    },
+    {
+      "id": "dhyana-avahana-q13",
+      "difficulty": "medium",
+      "q": "Which rite, closely linked with avahana, infuses the image with life breath?",
+      "options": ["Visarjana", "Udyapana", "Nirajana", "Prana pratishtha"],
+      "answer": 3,
+      "explanation": "Prana pratishtha is the invoking of life into an image, and is the formal basis of its worship in temple and home alike."
+    },
+    {
+      "id": "dhyana-avahana-q14",
+      "difficulty": "medium",
+      "q": "In a kalasha pooja, which fruit placed on the mango leaves atop the pot commonly stands for the deity's presence?",
+      "options": ["Pomegranate", "Coconut", "Banana", "Lemon"],
+      "answer": 1,
+      "explanation": "A coconut resting on mango leaves crowns the water pot, which becomes the seat of the invoked deity."
+    },
+    {
+      "id": "dhyana-avahana-q15",
+      "difficulty": "medium",
+      "q": "Which chapter of the Bhagavad Gita is called Dhyana Yoga, on the discipline of meditation?",
+      "options": ["Chapter Two", "Chapter Twelve", "Chapter Nine", "Chapter Six"],
+      "answer": 3,
+      "explanation": "The sixth chapter describes the seat, posture and steady mind of the meditating yogi."
+    },
+    {
+      "id": "dhyana-avahana-q16",
+      "difficulty": "medium",
+      "q": "In Patanjali's eight limbs, which limb follows dhyana?",
+      "options": ["Samadhi", "Pranayama", "Dharana", "Pratyahara"],
+      "answer": 0,
+      "explanation": "The last three limbs are dharana, dhyana and samadhi, and meditation deepens into absorption."
+    },
+    {
+      "id": "dhyana-avahana-q17",
+      "difficulty": "medium",
+      "q": "The verse Japakusuma sankasham, from the Navagraha stotra, is a meditation on which deity?",
+      "options": ["Chandra", "Surya", "Mangala", "Shani"],
+      "answer": 1,
+      "explanation": "It describes Surya, red as the japa flower and son of Kashyapa, the first of the nine planetary deities."
+    },
+    {
+      "id": "dhyana-avahana-q18",
+      "difficulty": "medium",
+      "q": "In many orders of a full pooja, which service of the seat follows the invitation?",
+      "options": ["Dhupa", "Gandha", "Padya", "Asana"],
+      "answer": 3,
+      "explanation": "After avahana the deity is offered a seat, asana, then water for the feet and hands, padya and arghya."
+    },
+    {
+      "id": "dhyana-avahana-q19",
+      "difficulty": "medium",
+      "q": "In the five-fold pooja, the lamp offering stands for which element?",
+      "options": ["Water", "Fire", "Earth", "Air"],
+      "answer": 1,
+      "explanation": "In the panchopachara, gandha is earth, pushpa ether, dhupa air, deepa fire and naivedya water."
+    },
+    {
+      "id": "dhyana-avahana-q20",
+      "difficulty": "medium",
+      "q": "In many orders of a full pooja, what does sthapana, following avahana, mean?",
+      "options": ["Establishing the deity", "Offering a garland", "Bathing the deity", "Waving the lamp"],
+      "answer": 0,
+      "explanation": "Sthapana means setting up or establishing, asking the invoked presence to stay and be firmly seated."
+    },
+    {
+      "id": "dhyana-avahana-q21",
+      "difficulty": "medium",
+      "q": "Which ritual at the start of Navaratri installs and invokes the goddess in a pot?",
+      "options": ["Bhoomi pooja", "Kalarambham", "Ghatasthapana", "Sandhi pooja"],
+      "answer": 2,
+      "explanation": "Ghatasthapana, or kalasha sthapana, sets a pot with the goddess invoked in it for the nine days of Navaratri."
+    },
+    {
+      "id": "dhyana-avahana-q22",
+      "difficulty": "medium",
+      "q": "Padmanabha, a name of Vishnu in the Shantakaram verse, means he from whose navel grows what?",
+      "options": ["A flame", "A lotus", "A river", "A banyan tree"],
+      "answer": 1,
+      "explanation": "Padmanabha means lotus-navelled, for the lotus that springs from Vishnu's navel and bears Brahma."
+    },
+    {
+      "id": "dhyana-avahana-q23",
+      "difficulty": "hard",
+      "q": "Which mudra is made to invite the deity at avahana in many ritual manuals?",
+      "options": ["Avahani", "Abhaya", "Varada", "Dhyana"],
+      "answer": 0,
+      "explanation": "Avahani is one of the ritual gestures used in pooja, along with sthapani and sannidhapani for the later steps."
+    },
+    {
+      "id": "dhyana-avahana-q24",
+      "difficulty": "hard",
+      "q": "Which of the three Vedic ritual fires, named for calling or invoking, receives oblations for the gods?",
+      "options": ["Sabhya", "Dakshinagni", "Garhapatya", "Ahavaniya"],
+      "answer": 3,
+      "explanation": "Ahavaniya comes from the same root as avahana, to call, and is the fire where offerings for the devas are made."
+    },
+    {
+      "id": "dhyana-avahana-q25",
+      "difficulty": "hard",
+      "q": "The verse dhyana mulam gurormurtih, on meditation on the guru's form, belongs to which text?",
+      "options": ["Yoga Vasishtha", "Narada Bhakti Sutra", "Guru Gita", "Vivekachudamani"],
+      "answer": 2,
+      "explanation": "The Guru Gita, traditionally held to be part of the Skanda Purana, contains this verse in praise of the teacher."
+    },
+    {
+      "id": "dhyana-avahana-q26",
+      "difficulty": "hard",
+      "q": "The Chinese word Chan and the Japanese Zen both derive from which Sanskrit word?",
+      "options": ["Dhyana", "Prana", "Karma", "Mantra"],
+      "answer": 0,
+      "explanation": "The Sanskrit dhyana became Chan in Chinese and Zen in Japanese as the practice of meditation travelled with Buddhism."
+    },
+    {
+      "id": "dhyana-avahana-q27",
+      "difficulty": "hard",
+      "q": "The first hymn of the Rigveda is an invocation addressed to which deity?",
+      "options": ["Soma", "Varuna", "Indra", "Agni"],
+      "answer": 3,
+      "explanation": "The Rigveda opens with Agnim ile purohitam, praising Agni as the priest of the sacrifice."
+    },
+    {
+      "id": "dhyana-avahana-q28",
+      "difficulty": "hard",
+      "q": "In Sri Vaishnava thought, which name is given to Vishnu's presence in a consecrated temple image?",
+      "options": ["Archa", "Vibhava", "Vyuha", "Para"],
+      "answer": 0,
+      "explanation": "Archa, the worshipped form, is the fifth of the five forms of Vishnu, and the one most accessible to worshippers."
+    },
+    {
+      "id": "dhyana-avahana-q29",
+      "difficulty": "hard",
+      "q": "In the Sri Sukta, which goddess does the worshipper ask Agni, as Jatavedas, to bring?",
+      "options": ["Ganga", "Lakshmi", "Parvati", "Saraswati"],
+      "answer": 1,
+      "explanation": "The verse says Jatavedo ma avaha, bringing Lakshmi to the speaker, using the same root as avahana."
+    },
+    {
+      "id": "dhyana-avahana-q30",
+      "difficulty": "hard",
+      "q": "In Bengal's Durga Pooja, what is the ritual of awakening the goddess on Shashthi called?",
+      "options": ["Bodhana", "Sindoor khela", "Dhunuchi naach", "Kumari pooja"],
+      "answer": 0,
+      "explanation": "Bodhana awakens the goddess, who is then invoked, with her life breath installed on the next day."
+    }
+  ]
+}

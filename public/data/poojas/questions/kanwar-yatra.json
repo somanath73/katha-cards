@@ -1,0 +1,245 @@
+{
+  "cardId": "kanwar-yatra",
+  "questions": [
+    {
+      "id": "kanwar-yatra-q01",
+      "difficulty": "easy",
+      "q": "What is the kanwar that gives the Kanwar Yatra its name?",
+      "options": ["A palanquin carried by four men", "A shoulder pole with a pot at each end", "A staff topped with a trident", "A small boat for river crossings"],
+      "answer": 1,
+      "explanation": "The kanwar is a pole balanced on the shoulder with a pot or basket at each end, in which the pilgrim carries Ganga water."
+    },
+    {
+      "id": "kanwar-yatra-q02",
+      "difficulty": "easy",
+      "q": "The water carried by kanwariyas is drawn from which river?",
+      "options": ["The Ganga", "The Godavari", "The Narmada", "The Yamuna"],
+      "answer": 0,
+      "explanation": "Pilgrims fill their pots with Gangajal, the holy water of the Ganga, at places such as Haridwar, Gaumukh and Sultanganj."
+    },
+    {
+      "id": "kanwar-yatra-q03",
+      "difficulty": "easy",
+      "q": "On whose linga is the Ganga water poured at the end of the Kanwar Yatra?",
+      "options": ["Brahma's", "Surya's", "Vishnu's", "Shiva's"],
+      "answer": 3,
+      "explanation": "The water is poured on the Shiva linga, the pilgrimage's goal, usually at a Shiva temple in or near the pilgrim's home area."
+    },
+    {
+      "id": "kanwar-yatra-q04",
+      "difficulty": "easy",
+      "q": "Which colour of clothing do kanwariyas typically wear?",
+      "options": ["Blue", "Saffron", "White", "Black"],
+      "answer": 1,
+      "explanation": "Saffron is the colour of renunciation and of Shiva's devotees, and a river of saffron-clad pilgrims marks the season."
+    },
+    {
+      "id": "kanwar-yatra-q05",
+      "difficulty": "easy",
+      "q": "Which cry do kanwariyas shout along the route?",
+      "options": ["Bol Bam", "Jai Mata Di", "Hari Bol", "Jai Bajrang Bali"],
+      "answer": 0,
+      "explanation": "Bol Bam, a call to Shiva, echoes along the roads, together with Har Har Mahadev."
+    },
+    {
+      "id": "kanwar-yatra-q06",
+      "difficulty": "easy",
+      "q": "Which Uttarakhand city on the Ganga is a major place for kanwariyas to collect water?",
+      "options": ["Dehradun", "Haridwar", "Almora", "Nainital"],
+      "answer": 1,
+      "explanation": "Haridwar, where the Ganga leaves the hills, is the starting point for many kanwariyas of western Uttar Pradesh, Haryana and Delhi."
+    },
+    {
+      "id": "kanwar-yatra-q07",
+      "difficulty": "easy",
+      "q": "In which monsoon month, sacred to Shiva, is the Kanwar Yatra made?",
+      "options": ["Kartika", "Chaitra", "Shravan", "Magha"],
+      "answer": 2,
+      "explanation": "The pilgrimage is made in Shravan, called Sawan in North India, when worship of Shiva is at its height."
+    },
+    {
+      "id": "kanwar-yatra-q08",
+      "difficulty": "easy",
+      "q": "Which day of the week is especially sacred to Shiva, kept as a fast in this season?",
+      "options": ["Tuesday", "Thursday", "Saturday", "Monday"],
+      "answer": 3,
+      "explanation": "Monday, Somvar, is Shiva's day, and Sawan Somvar fasts are kept by many devotees through the season."
+    },
+    {
+      "id": "kanwar-yatra-q09",
+      "difficulty": "easy",
+      "q": "What is the pouring of water on the Shiva linga called?",
+      "options": ["Annadaan", "Pradakshina", "Jalabhishek", "Aarti"],
+      "answer": 2,
+      "explanation": "Jalabhishek, from jal, water, and abhishek, bathing, is the offering of water, crowning the Kanwar Yatra."
+    },
+    {
+      "id": "kanwar-yatra-q10",
+      "difficulty": "easy",
+      "q": "What are the pilgrims who carry the kanwar called?",
+      "options": ["Warkaris", "Pandas", "Akharas", "Kanwariyas"],
+      "answer": 3,
+      "explanation": "Kanwariyas carry the kanwar, often barefoot, to a Shiva temple many miles away."
+    },
+    {
+      "id": "kanwar-yatra-q11",
+      "difficulty": "medium",
+      "q": "By custom, the kanwar must not be allowed to touch what while the pilgrim is on the road?",
+      "options": ["The ground", "A temple wall", "Another pilgrim", "Any water"],
+      "answer": 0,
+      "explanation": "Pilgrims who stop to rest hang the kanwar on a stand, as it is not to be set on the ground."
+    },
+    {
+      "id": "kanwar-yatra-q12",
+      "difficulty": "medium",
+      "q": "In the Dak Kanwar, what do the carriers do?",
+      "options": ["Run without stopping", "Float down the river", "Travel only by night", "Walk in silence"],
+      "answer": 0,
+      "explanation": "Dak kanwariyas, often in relays, carry the water at a run without stopping, to reach the temple in a set time."
+    },
+    {
+      "id": "kanwar-yatra-q13",
+      "difficulty": "medium",
+      "q": "Which famous Haridwar ghat do kanwariyas visit to fill their pots?",
+      "options": ["Har Ki Pauri", "Assi Ghat", "Manikarnika Ghat", "Dashashwamedh Ghat"],
+      "answer": 0,
+      "explanation": "Har Ki Pauri, where the Ganga is worshipped each evening, is where many fill pots with Gangajal."
+    },
+    {
+      "id": "kanwar-yatra-q14",
+      "difficulty": "medium",
+      "q": "Which Shiva temple near Rishikesh draws large numbers of kanwariyas?",
+      "options": ["Tungnath", "Neelkanth Mahadev", "Kedarnath", "Jageshwar"],
+      "answer": 1,
+      "explanation": "The Neelkanth Mahadev temple in the hills near Rishikesh draws many kanwariyas in the season."
+    },
+    {
+      "id": "kanwar-yatra-q15",
+      "difficulty": "medium",
+      "q": "Gaumukh, a source of Ganga water for some kanwariyas, is the snout of the glacier feeding which river?",
+      "options": ["The Bhagirathi", "The Mandakini", "The Yamuna", "The Alaknanda"],
+      "answer": 0,
+      "explanation": "The Gangotri glacier ends at Gaumukh, from where the Bhagirathi flows, to become the Ganga at Devprayag."
+    },
+    {
+      "id": "kanwar-yatra-q16",
+      "difficulty": "medium",
+      "q": "In which Jharkhand town is the Baidyanath Dham that pilgrims reach with Ganga water?",
+      "options": ["Ranchi", "Giridih", "Deoghar", "Dumka"],
+      "answer": 2,
+      "explanation": "Baidyanath Dham at Deoghar is the goal of the long walk from Sultanganj, by the Ganga in Bihar."
+    },
+    {
+      "id": "kanwar-yatra-q17",
+      "difficulty": "medium",
+      "q": "Pilgrims bound for Baidyanath Dham fetch Ganga water from which Bihar town?",
+      "options": ["Buxar", "Patna", "Gaya", "Sultanganj"],
+      "answer": 3,
+      "explanation": "Sultanganj, on the Ganga in Bihar, is the starting point of the Kanwar Yatra to Deoghar."
+    },
+    {
+      "id": "kanwar-yatra-q18",
+      "difficulty": "medium",
+      "q": "Kanwariyas call themselves devotees of Bholenath; what does this name of Shiva suggest?",
+      "options": ["The wealthy lord", "The simple-hearted lord", "The warlike lord", "The wandering lord"],
+      "answer": 1,
+      "explanation": "Bholenath is the innocent or simple-hearted lord, the Shiva who is pleased by a humble offering of water and leaves."
+    },
+    {
+      "id": "kanwar-yatra-q19",
+      "difficulty": "medium",
+      "q": "Why is Shiva called Neelkantha, the blue-throated, in the story of the churning of the ocean?",
+      "options": ["He bathed in a blue lake", "He drank blue wine", "He wore a blue serpent", "He held poison in his throat"],
+      "answer": 3,
+      "explanation": "At the churning of the ocean, Shiva swallowed the Halahala poison and held it in his throat, turning it blue."
+    },
+    {
+      "id": "kanwar-yatra-q20",
+      "difficulty": "medium",
+      "q": "Which dutiful son of the Ramayana carried his blind parents in baskets on a shoulder-pole?",
+      "options": ["Lakshmana", "Shravana Kumara", "Lava", "Kusha"],
+      "answer": 1,
+      "explanation": "Shravana Kumara carried his blind parents on a pole with two baskets, and his death by Dasharatha's arrow brought Dasharatha a curse."
+    },
+    {
+      "id": "kanwar-yatra-q21",
+      "difficulty": "medium",
+      "q": "Which three-leafed tree leaf is offered to the Shiva linga?",
+      "options": ["Neem", "Banana", "Bilva", "Tulsi"],
+      "answer": 2,
+      "explanation": "Bilva, or bel, leaves are a key offering to Shiva, along with water and milk, and the three leaflets are linked in tradition with his three eyes."
+    },
+    {
+      "id": "kanwar-yatra-q22",
+      "difficulty": "medium",
+      "q": "Which bull, whose image faces the Shiva linga, is Shiva's mount?",
+      "options": ["Mushika", "Airavata", "Nandi", "Garuda"],
+      "answer": 2,
+      "explanation": "Nandi, the bull, is Shiva's vehicle and gatekeeper, and his image sits facing the sanctum in Shiva temples."
+    },
+    {
+      "id": "kanwar-yatra-q23",
+      "difficulty": "hard",
+      "q": "At Pura Mahadev in Baghpat, local tradition credits which sage-warrior as the first to pour Ganga water on the linga?",
+      "options": ["Hanuman", "Bhagiratha", "Parashurama", "Vishvamitra"],
+      "answer": 2,
+      "explanation": "At Pura Mahadev, in Uttar Pradesh, a local tradition holds that Parashurama installed the linga and offered Ganga water."
+    },
+    {
+      "id": "kanwar-yatra-q24",
+      "difficulty": "hard",
+      "q": "At Sultanganj, which Shiva temple stands on a rocky outcrop in the Ganga?",
+      "options": ["Vishwanath", "Ajgaibinath", "Mahakaleshwar", "Baidyanath"],
+      "answer": 1,
+      "explanation": "The Ajgaibinath temple on a rock in the Ganga at Sultanganj is the starting point of the pilgrim walk to Deoghar."
+    },
+    {
+      "id": "kanwar-yatra-q25",
+      "difficulty": "hard",
+      "q": "What is the month-long fair at Deoghar during Shravan known as?",
+      "options": ["Shravani Mela", "Kumbh Mela", "Sonepur Mela", "Pushkar Mela"],
+      "answer": 0,
+      "explanation": "The Shravani Mela draws lakhs of pilgrims to Baidyanath Dham, who offer Ganga water on the linga."
+    },
+    {
+      "id": "kanwar-yatra-q26",
+      "difficulty": "hard",
+      "q": "By legend, which demon king brought the atmalinga that became Baidyanath?",
+      "options": ["Banasura", "Kumbhakarna", "Hiranyakashipu", "Ravana"],
+      "answer": 3,
+      "explanation": "By legend, Ravana carried Shiva's atmalinga toward Lanka, but it was set down at Deoghar and could not be lifted again."
+    },
+    {
+      "id": "kanwar-yatra-q27",
+      "difficulty": "hard",
+      "q": "In which Uttarakhand district are Gangotri and Gaumukh?",
+      "options": ["Uttarkashi", "Rudraprayag", "Chamoli", "Tehri Garhwal"],
+      "answer": 0,
+      "explanation": "Gangotri and the glacier at Gaumukh lie in Uttarkashi district, high in the Garhwal Himalaya."
+    },
+    {
+      "id": "kanwar-yatra-q28",
+      "difficulty": "hard",
+      "q": "Which king's penance, by tradition, brought the Ganga down to earth?",
+      "options": ["Sagara", "Dilipa", "Harishchandra", "Bhagiratha"],
+      "answer": 3,
+      "explanation": "Bhagiratha's penance brought the Ganga down, and Shiva held her in his locks to ease the fall."
+    },
+    {
+      "id": "kanwar-yatra-q29",
+      "difficulty": "hard",
+      "q": "What do Tamil devotees of Murugan carry at Thaipusam, much as kanwariyas carry the kanwar?",
+      "options": ["The ratha", "The palki", "The kavadi", "The torana"],
+      "answer": 2,
+      "explanation": "The kavadi is a decorated frame or arch carried on the shoulders in fulfilment of vows to Murugan."
+    },
+    {
+      "id": "kanwar-yatra-q30",
+      "difficulty": "hard",
+      "q": "Which old name for Haridwar means gateway of the Ganga?",
+      "options": ["Mayapuri", "Gangadwara", "Prayaga", "Kankhal"],
+      "answer": 1,
+      "explanation": "Haridwar was also called Gangadwara, where the Ganga enters the plains, and Mayapuri is another old name."
+    }
+  ]
+}

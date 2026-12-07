@@ -1,0 +1,245 @@
+{
+  "cardId": "kathi-roll",
+  "questions": [
+    {
+      "id": "kathi-roll-q01",
+      "difficulty": "easy",
+      "q": "The kathi roll is the famous street food of which city?",
+      "options": ["Kolkata", "Lucknow", "Hyderabad", "Chennai"],
+      "answer": 0,
+      "explanation": "The kathi roll was born in Kolkata and has since spread to street stalls across India."
+    },
+    {
+      "id": "kathi-roll-q02",
+      "difficulty": "easy",
+      "q": "What does the word kathi in kathi roll refer to?",
+      "options": ["Banana leaves", "Rolling pins", "Skewers", "Clay ovens"],
+      "answer": 2,
+      "explanation": "Kathi means stick, the skewers on which the kebabs were grilled."
+    },
+    {
+      "id": "kathi-roll-q03",
+      "difficulty": "easy",
+      "q": "Which bread is used to wrap the kebab in a kathi roll?",
+      "options": ["Puri", "Paratha", "Kulcha", "Naan"],
+      "answer": 1,
+      "explanation": "A flaky, lightly fried paratha is wrapped around the grilled kebab and its fillings."
+    },
+    {
+      "id": "kathi-roll-q04",
+      "difficulty": "easy",
+      "q": "In a Kolkata egg roll, what is cooked onto the paratha?",
+      "options": ["Beaten egg", "Boiled potato", "Cheese", "Paneer"],
+      "answer": 0,
+      "explanation": "A beaten egg is cooked on the griddle and the paratha is pressed onto it, then filled and rolled."
+    },
+    {
+      "id": "kathi-roll-q05",
+      "difficulty": "easy",
+      "q": "Which filling makes a vegetarian kathi roll?",
+      "options": ["Prawn", "Paneer", "Mutton", "Chicken"],
+      "answer": 1,
+      "explanation": "Paneer rolls, made with grilled cottage cheese, are the vegetarian favourite."
+    },
+    {
+      "id": "kathi-roll-q06",
+      "difficulty": "easy",
+      "q": "Which sliced raw vegetable is rolled in, usually with a squeeze of lime?",
+      "options": ["Beetroot", "Radish", "Onion", "Pumpkin"],
+      "answer": 2,
+      "explanation": "Sliced onion, green chilli and lime juice give the roll its crunch and tang."
+    },
+    {
+      "id": "kathi-roll-q07",
+      "difficulty": "easy",
+      "q": "What is the meat for a kathi roll commonly marinated in before grilling?",
+      "options": ["Coconut milk", "Tamarind water", "Yoghurt and spices", "Vinegar and soy"],
+      "answer": 2,
+      "explanation": "A yoghurt marinade tenderises the meat and carries the spices."
+    },
+    {
+      "id": "kathi-roll-q08",
+      "difficulty": "easy",
+      "q": "Which Kolkata restaurant is credited as the birthplace of the kathi roll?",
+      "options": ["Mocambo", "Nizam's", "Flurys", "Peter Cat"],
+      "answer": 1,
+      "explanation": "By popular account, the roll was first made at Nizam's restaurant in Kolkata."
+    },
+    {
+      "id": "kathi-roll-q09",
+      "difficulty": "easy",
+      "q": "At a Kolkata street stall, a kathi roll is usually handed over wrapped in what?",
+      "options": ["A clay cup", "A steel plate", "A banana leaf", "A twist of paper"],
+      "answer": 3,
+      "explanation": "Rolls are wrapped halfway in paper so they can be eaten on the go, one bite at a time."
+    },
+    {
+      "id": "kathi-roll-q10",
+      "difficulty": "easy",
+      "q": "Which of these is a traditional non-vegetarian roll filling?",
+      "options": ["Chicken", "Potato", "Mushroom", "Paneer"],
+      "answer": 0,
+      "explanation": "Chicken and mutton kebabs are the classic fillings of the kathi roll."
+    },
+    {
+      "id": "kathi-roll-q11",
+      "difficulty": "medium",
+      "q": "Which Mumbai street roll is a close cousin of the kathi roll?",
+      "options": ["Frankie", "Pav bhaji", "Vada pav", "Misal pav"],
+      "answer": 0,
+      "explanation": "The Mumbai Frankie is also a spiced filling wrapped in a roti."
+    },
+    {
+      "id": "kathi-roll-q12",
+      "difficulty": "medium",
+      "q": "Which flour is the paratha of a Kolkata roll usually made from?",
+      "options": ["Refined flour, maida", "Rice flour", "Gram flour", "Whole wheat, atta"],
+      "answer": 0,
+      "explanation": "Roll parathas are usually made from maida, which makes them soft and flaky."
+    },
+    {
+      "id": "kathi-roll-q13",
+      "difficulty": "medium",
+      "q": "The kebab in a kathi roll was traditionally grilled on skewers made of what?",
+      "options": ["Clay", "Copper", "Brass", "Bamboo"],
+      "answer": 3,
+      "explanation": "Kathi means a stick, and the skewers were of bamboo, hence the name."
+    },
+    {
+      "id": "kathi-roll-q14",
+      "difficulty": "medium",
+      "q": "On what flat griddle is the paratha for a kathi roll cooked?",
+      "options": ["Tandoor", "Handi", "Tawa", "Kadhai"],
+      "answer": 2,
+      "explanation": "The paratha is fried on a wide, flat tawa with oil, and an egg is cooked on it for egg rolls."
+    },
+    {
+      "id": "kathi-roll-q15",
+      "difficulty": "medium",
+      "q": "The word paratha comes from parat and atta. What does it describe?",
+      "options": ["Folded bread", "Layers of dough", "Stuffed bread", "Fried flour"],
+      "answer": 1,
+      "explanation": "Parat means layer and atta means flour, a name for the bread's flaky layers."
+    },
+    {
+      "id": "kathi-roll-q16",
+      "difficulty": "medium",
+      "q": "Unlike a kathi roll's skewers, shawarma meat is roasted on what?",
+      "options": ["A clay pot", "A bamboo stick", "A hot stone", "A vertical spit"],
+      "answer": 3,
+      "explanation": "Shawarma meat is stacked on a vertical rotating spit and sliced off as it cooks."
+    },
+    {
+      "id": "kathi-roll-q17",
+      "difficulty": "medium",
+      "q": "Which thin, soft bread, whose name means handkerchief, is also used to wrap rolls?",
+      "options": ["Missi roti", "Rumali roti", "Bhatura", "Phulka"],
+      "answer": 1,
+      "explanation": "Rumali roti is stretched thin and cooked on an upturned griddle, and used for tikka rolls."
+    },
+    {
+      "id": "kathi-roll-q18",
+      "difficulty": "medium",
+      "q": "Over what is the kebab for a kathi roll traditionally grilled?",
+      "options": ["A wood-fired oven", "An electric grill", "A charcoal fire", "A gas burner"],
+      "answer": 2,
+      "explanation": "The skewered kebabs are grilled over glowing charcoal, which gives the filling its smoky flavour."
+    },
+    {
+      "id": "kathi-roll-q19",
+      "difficulty": "medium",
+      "q": "Which Kolkata fried paratha is stuffed with egg and minced meat?",
+      "options": ["Malabar parotta", "Aloo paratha", "Lachha paratha", "Mughlai paratha"],
+      "answer": 3,
+      "explanation": "Mughlai paratha is a Kolkata street favourite, with a filling of egg and minced meat."
+    },
+    {
+      "id": "kathi-roll-q20",
+      "difficulty": "medium",
+      "q": "Green chutney, often served with kebabs, is made from mint and which leaf?",
+      "options": ["Curry leaf", "Fenugreek", "Basil", "Coriander"],
+      "answer": 3,
+      "explanation": "Mint and coriander are ground with green chilli and lime for the cooling green chutney."
+    },
+    {
+      "id": "kathi-roll-q21",
+      "difficulty": "medium",
+      "q": "What does the word tikka mean in chicken tikka?",
+      "options": ["Smoked", "A small piece", "Skewered", "Spiced"],
+      "answer": 1,
+      "explanation": "Tikka means a bit or piece, and the chicken is marinated in pieces and grilled."
+    },
+    {
+      "id": "kathi-roll-q22",
+      "difficulty": "medium",
+      "q": "By a popular account, why did Nizam's start wrapping its kebabs in paratha?",
+      "options": ["So they could be eaten without soiling hands", "To keep them warm in winter", "To hide burnt edges", "To stretch scarce meat"],
+      "answer": 0,
+      "explanation": "The story goes that busy customers wanted kebabs they could hold and eat on the move, so they were rolled in paratha."
+    },
+    {
+      "id": "kathi-roll-q23",
+      "difficulty": "hard",
+      "q": "In seekh kebab, what does the word seekh mean?",
+      "options": ["Roasted", "Minced", "Skewer", "Spice"],
+      "answer": 2,
+      "explanation": "Seekh is the Persian and Urdu word for skewer, as kathi is the Bengali word for a stick."
+    },
+    {
+      "id": "kathi-roll-q24",
+      "difficulty": "hard",
+      "q": "Dimer devil, a Kolkata snack, is a boiled egg coated in what?",
+      "options": ["Rice batter", "Spiced mashed potato", "Chickpea flour paste", "Coconut paste"],
+      "answer": 1,
+      "explanation": "The boiled egg is wrapped in spiced mashed potato, crumbed and fried."
+    },
+    {
+      "id": "kathi-roll-q25",
+      "difficulty": "hard",
+      "q": "The kebab in a classic kathi roll is made from what?",
+      "options": ["Meat on the bone", "Minced meat", "Whole drumsticks", "Boneless chunks of meat"],
+      "answer": 3,
+      "explanation": "Classic kathi kebabs are boneless pieces of marinated meat, skewered and grilled, unlike minced seekh kebabs."
+    },
+    {
+      "id": "kathi-roll-q26",
+      "difficulty": "hard",
+      "q": "Which spice mix is often sprinkled on the filling of a Kolkata roll before it is rolled?",
+      "options": ["Chaat masala", "Sambar powder", "Panch phoron", "Goda masala"],
+      "answer": 0,
+      "explanation": "A pinch of tangy chaat masala, with onion, chilli and lime, finishes the filling of many Kolkata rolls."
+    },
+    {
+      "id": "kathi-roll-q27",
+      "difficulty": "hard",
+      "q": "How does a Kolkata double egg roll differ from a plain egg roll?",
+      "options": ["The roll is fried twice", "Two eggs are cooked onto the paratha", "It has a double portion of chicken", "Two parathas are used"],
+      "answer": 1,
+      "explanation": "In a double egg roll, two beaten eggs are cooked onto the paratha before it is filled and rolled."
+    },
+    {
+      "id": "kathi-roll-q28",
+      "difficulty": "hard",
+      "q": "Which Mumbai eatery's name is tied to the Frankie roll?",
+      "options": ["Britannia", "Leopold", "Cafe Mondegar", "Tibb's Frankie"],
+      "answer": 3,
+      "explanation": "Tibb's Frankie is the shop usually credited with the Mumbai Frankie."
+    },
+    {
+      "id": "kathi-roll-q29",
+      "difficulty": "hard",
+      "q": "In Bengali, what does telebhaja mean?",
+      "options": ["Something fried in oil", "Something steamed in leaf", "Something pickled in oil", "Something grilled over coals"],
+      "answer": 0,
+      "explanation": "Tele means oil and bhaja means fried, so telebhaja covers fritters like beguni and chop."
+    },
+    {
+      "id": "kathi-roll-q30",
+      "difficulty": "hard",
+      "q": "Kolkata's kabiraji cutlet is coated in a lacy net of what?",
+      "options": ["Bread crumbs", "Fried onions", "Beaten egg", "Rice noodles"],
+      "answer": 2,
+      "explanation": "The cutlet is wrapped in fine threads of beaten egg, then fried, giving it a lacy golden coat."
+    }
+  ]
+}

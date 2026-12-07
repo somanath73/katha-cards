@@ -1,0 +1,245 @@
+{
+  "cardId": "pakhala",
+  "questions": [
+    {
+      "id": "pakhala-q01",
+      "difficulty": "easy",
+      "q": "Pakhala, rice soaked in water, is a traditional staple of which state?",
+      "options": ["Assam", "Odisha", "Andhra Pradesh", "West Bengal"],
+      "answer": 1,
+      "explanation": "Pakhala is the best-known rice dish of Odisha, eaten in homes across the state, especially in summer."
+    },
+    {
+      "id": "pakhala-q02",
+      "difficulty": "easy",
+      "q": "Pakhala is made by soaking what in water?",
+      "options": ["Cooked rice", "Wheat dough", "Soaked poha", "Boiled lentils"],
+      "answer": 0,
+      "explanation": "Cooked rice is left in water, often overnight, so that it turns lightly fermented and cool."
+    },
+    {
+      "id": "pakhala-q03",
+      "difficulty": "easy",
+      "q": "In which season is Pakhala eaten most?",
+      "options": ["Monsoon", "Winter", "Autumn", "Summer"],
+      "answer": 3,
+      "explanation": "Pakhala is the cooling summer staple of Odisha, eaten especially at lunch in the heat."
+    },
+    {
+      "id": "pakhala-q04",
+      "difficulty": "easy",
+      "q": "Pakhala Dibasa, a day celebrating the dish, is marked on which date?",
+      "options": ["1 April", "20 March", "15 August", "14 April"],
+      "answer": 1,
+      "explanation": "Odias mark Pakhala Dibasa every 20 March, as the summer begins, with a meal of pakhala and its sides."
+    },
+    {
+      "id": "pakhala-q05",
+      "difficulty": "easy",
+      "q": "Pakhala is classically eaten with sun-dried lentil nuggets called what?",
+      "options": ["Papdi", "Thepla", "Badi", "Murukku"],
+      "answer": 2,
+      "explanation": "Badi, usually fried or crushed into badi chura, is a traditional side with pakhala, along with greens and fried fish."
+    },
+    {
+      "id": "pakhala-q06",
+      "difficulty": "easy",
+      "q": "Which taste does the lightly fermented water of Pakhala have?",
+      "options": ["Smoky", "Sweet", "Mildly sour", "Bitter"],
+      "answer": 2,
+      "explanation": "The overnight soaking gives the rice and its water a gentle sour, tangy taste that suits the heat."
+    },
+    {
+      "id": "pakhala-q07",
+      "difficulty": "easy",
+      "q": "Saga bhaja, a classic side dish with Pakhala, is a stir-fry of what?",
+      "options": ["Raw papaya", "Pumpkin", "Leafy greens", "Bitter gourd"],
+      "answer": 2,
+      "explanation": "Saga means leafy greens in Odia, and a quick fry of them in mustard oil is a favourite partner of Pakhala."
+    },
+    {
+      "id": "pakhala-q08",
+      "difficulty": "easy",
+      "q": "Basi Pakhala is cooked rice left to ferment in water for about how long?",
+      "options": ["Overnight", "An hour", "A month", "A week"],
+      "answer": 0,
+      "explanation": "Basi means stale or kept, and the rice is left in water overnight so that it turns lightly sour by morning."
+    },
+    {
+      "id": "pakhala-q09",
+      "difficulty": "easy",
+      "q": "Which baked sweet made of fresh cheese is a famed speciality of Odisha?",
+      "options": ["Chhena poda", "Mishti doi", "Rasmalai", "Sandesh"],
+      "answer": 0,
+      "explanation": "Chhena poda is baked until browned, and is among the best-loved sweets of Odisha."
+    },
+    {
+      "id": "pakhala-q10",
+      "difficulty": "easy",
+      "q": "Pakhala is traditionally served with fried what?",
+      "options": ["Mushroom", "Paneer", "Fish", "Tofu"],
+      "answer": 2,
+      "explanation": "Fried fish is a classic accompaniment, along with badi, greens and sometimes curd or a mashed vegetable."
+    },
+    {
+      "id": "pakhala-q11",
+      "difficulty": "medium",
+      "q": "Which Bengali dish of rice soaked in water is the counterpart of Pakhala?",
+      "options": ["Khichuri", "Tehari", "Panta bhat", "Jhal muri"],
+      "answer": 2,
+      "explanation": "Panta bhat is Bengal's overnight water-soaked rice, eaten with onion, chilli, fried fish or mustard oil."
+    },
+    {
+      "id": "pakhala-q12",
+      "difficulty": "medium",
+      "q": "What is Assam's water-soaked rice, similar to Pakhala, called?",
+      "options": ["Pitika", "Laru", "Poita bhat", "Khar"],
+      "answer": 2,
+      "explanation": "Poita bhat is the Assamese water-soaked rice, often eaten at breakfast with fried fish and a mashed vegetable."
+    },
+    {
+      "id": "pakhala-q13",
+      "difficulty": "medium",
+      "q": "Which Tamil Nadu dish of old rice soaked overnight resembles Pakhala?",
+      "options": ["Pazhaya sadam", "Puliyodarai", "Pongal", "Thayir sadam"],
+      "answer": 0,
+      "explanation": "Pazhaya sadam is leftover rice soaked in water overnight and eaten with onion, pickle or buttermilk."
+    },
+    {
+      "id": "pakhala-q14",
+      "difficulty": "medium",
+      "q": "Which dairy product is mixed in to make Dahi Pakhala?",
+      "options": ["Chhena", "Curd", "Khoya", "Cream"],
+      "answer": 1,
+      "explanation": "Dahi Pakhala is made by adding curd to the soaked rice, giving a creamier and richer taste."
+    },
+    {
+      "id": "pakhala-q15",
+      "difficulty": "medium",
+      "q": "Which five-spice mix is a signature of Odia cooking?",
+      "options": ["Garam masala", "Sambar powder", "Chaat masala", "Panch phutana"],
+      "answer": 3,
+      "explanation": "Panch phutana, with seeds such as cumin, mustard and fenugreek, flavours many Odia vegetable dishes and dals."
+    },
+    {
+      "id": "pakhala-q16",
+      "difficulty": "medium",
+      "q": "Which Odia dish of dal cooked with vegetables is a daily favourite?",
+      "options": ["Sambar", "Dalma", "Dhokar dalna", "Kadhi"],
+      "answer": 1,
+      "explanation": "Dalma combines lentils with vegetables such as raw banana and pumpkin, and is also made for temple offerings."
+    },
+    {
+      "id": "pakhala-q17",
+      "difficulty": "medium",
+      "q": "In what are Puri's Jagannath Temple's mahaprasad dishes traditionally cooked?",
+      "options": ["Iron woks", "Brass pans", "Copper vessels", "Earthen pots"],
+      "answer": 3,
+      "explanation": "The Jagannath Temple kitchen cooks its offerings on wood fires in earthen pots, new ones used for each meal."
+    },
+    {
+      "id": "pakhala-q18",
+      "difficulty": "medium",
+      "q": "Which sweet drink of fruit, jaggery and curd is made for the Odia New Year in April?",
+      "options": ["Sattu sharbat", "Thandai", "Jaljeera", "Pana"],
+      "answer": 3,
+      "explanation": "Pana is made on Maha Vishuva Sankranti in April, the start of the Odia year, which is also called Pana Sankranti."
+    },
+    {
+      "id": "pakhala-q19",
+      "difficulty": "medium",
+      "q": "How does Saja Pakhala differ from Basi Pakhala?",
+      "options": ["It is made with flattened rice", "It is eaten fresh, not fermented", "It is fried before serving", "It is sweetened with jaggery"],
+      "answer": 1,
+      "explanation": "Saja Pakhala adds water to freshly cooked rice and is eaten the same day, while Basi Pakhala is left to sour overnight."
+    },
+    {
+      "id": "pakhala-q20",
+      "difficulty": "medium",
+      "q": "Baigana poda, often eaten with Pakhala, is a mashed, fire-roasted dish of which vegetable?",
+      "options": ["Tomato", "Brinjal", "Pumpkin", "Potato"],
+      "answer": 1,
+      "explanation": "Baigana is brinjal in Odia and poda means burnt or roasted, so the dish is a smoky mash of roasted brinjal."
+    },
+    {
+      "id": "pakhala-q21",
+      "difficulty": "medium",
+      "q": "Which Western Odisha festival celebrates eating the first rice of the new harvest?",
+      "options": ["Kumar Purnima", "Rath Yatra", "Bali Jatra", "Nuakhai"],
+      "answer": 3,
+      "explanation": "Nuakhai, observed especially in Sambalpur and western Odisha, offers the new rice to the deity before everyone eats it."
+    },
+    {
+      "id": "pakhala-q22",
+      "difficulty": "medium",
+      "q": "At which meal of the day is Pakhala most often eaten in an Odia summer?",
+      "options": ["Breakfast", "Evening tea", "A late-night snack", "Lunch"],
+      "answer": 3,
+      "explanation": "Pakhala is the classic midday meal of the hot months, when its cool, watery rice is most welcome."
+    },
+    {
+      "id": "pakhala-q23",
+      "difficulty": "hard",
+      "q": "Santula, an Odia dish often paired with rice, is a mildly spiced preparation of what?",
+      "options": ["Mixed vegetables", "Mixed lentils", "Fish roe", "Dried fish"],
+      "answer": 0,
+      "explanation": "Santula is a light, mildly spiced stew of mixed vegetables, cooked with very little oil."
+    },
+    {
+      "id": "pakhala-q24",
+      "difficulty": "hard",
+      "q": "Rasabali, cottage-cheese patties soaked in thickened sweet milk, is linked with which Odisha town?",
+      "options": ["Kendrapara", "Puri", "Cuttack", "Baripada"],
+      "answer": 0,
+      "explanation": "Rasabali is the signature sweet of Kendrapara, a town in coastal Odisha."
+    },
+    {
+      "id": "pakhala-q25",
+      "difficulty": "hard",
+      "q": "Which roadside town between Bhubaneswar and Cuttack is famed for its rasagola?",
+      "options": ["Balasore", "Khurda", "Pahala", "Jajpur"],
+      "answer": 2,
+      "explanation": "Pahala, on the highway between Bhubaneswar and Cuttack, is known for its spongy rasagola sold at roadside shops."
+    },
+    {
+      "id": "pakhala-q26",
+      "difficulty": "hard",
+      "q": "Chakuli pitha, an Odia crepe, is made from rice and which lentil?",
+      "options": ["Chana dal", "Black gram", "Toor dal", "Masoor dal"],
+      "answer": 1,
+      "explanation": "Chakuli pitha is a soft pancake of fermented rice and urad batter, served with ghuguni or jaggery."
+    },
+    {
+      "id": "pakhala-q27",
+      "difficulty": "hard",
+      "q": "In Odia, what does chingudi mean?",
+      "options": ["Prawn", "Crab", "Eel", "Mussel"],
+      "answer": 0,
+      "explanation": "Chingudi is prawn, and chingudi malai curry and fried prawns are favourites of coastal Odisha."
+    },
+    {
+      "id": "pakhala-q28",
+      "difficulty": "hard",
+      "q": "Poda pitha is especially made for which three-day Odisha festival of womanhood and the first rains?",
+      "options": ["Nuakhai", "Dola Purnima", "Kartika Purnima", "Raja Parba"],
+      "answer": 3,
+      "explanation": "Raja Parba, held in June, features swings, rest for women and baked cakes such as poda pitha."
+    },
+    {
+      "id": "pakhala-q29",
+      "difficulty": "hard",
+      "q": "What is the Jagannath Temple's famous kitchen at Puri called?",
+      "options": ["Rosha Ghara", "Anand Bazar", "Mukti Mandap", "Jagamohan"],
+      "answer": 0,
+      "explanation": "The Rosha Ghara is a huge kitchen where cooks make the daily offerings, which are then sold at Anand Bazar."
+    },
+    {
+      "id": "pakhala-q30",
+      "difficulty": "hard",
+      "q": "Which hill district of Odisha is famous for its turmeric?",
+      "options": ["Keonjhar", "Kandhamal", "Sundargarh", "Koraput"],
+      "answer": 1,
+      "explanation": "Kandhamal, in the Eastern Ghats, grows a well-known turmeric, called haladi in Odia."
+    }
+  ]
+}

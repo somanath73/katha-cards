@@ -1,0 +1,245 @@
+{
+  "cardId": "weekday-vrats",
+  "questions": [
+    {
+      "id": "weekday-vrats-q01",
+      "difficulty": "easy",
+      "q": "Which deity is honoured by fasting on Monday?",
+      "options": ["Surya", "Shani", "Hanuman", "Shiva"],
+      "answer": 3,
+      "explanation": "Monday, Somvar, is Shiva's day, and many devotees fast and offer water, milk and bilva leaves at his shrine."
+    },
+    {
+      "id": "weekday-vrats-q02",
+      "difficulty": "easy",
+      "q": "Which deity is honoured by fasting on Saturday?",
+      "options": ["Surya", "Brihaspati", "Shani", "Soma"],
+      "answer": 2,
+      "explanation": "Saturday is Shanivar, the day of Shani, the planet-god Saturn, and devotees keep a fast and make offerings to him."
+    },
+    {
+      "id": "weekday-vrats-q03",
+      "difficulty": "easy",
+      "q": "Which deity is honoured by fasting on Tuesday?",
+      "options": ["Shiva", "Hanuman", "Surya", "Shani"],
+      "answer": 1,
+      "explanation": "Tuesday, Mangalvar, is the day of Hanuman in much of North India, and devotees recite the Hanuman Chalisa."
+    },
+    {
+      "id": "weekday-vrats-q04",
+      "difficulty": "easy",
+      "q": "Which deity is honoured by fasting on Sunday?",
+      "options": ["Shiva", "Ganesha", "Vishnu", "Surya"],
+      "answer": 3,
+      "explanation": "Sunday, Ravivar, takes its name from Ravi, the Sun, and Surya is the deity of the day."
+    },
+    {
+      "id": "weekday-vrats-q05",
+      "difficulty": "easy",
+      "q": "Which goddess is especially honoured by the Friday vrat popular across North India, with an offering of jaggery and gram?",
+      "options": ["Santoshi Mata", "Chhathi Maiya", "Shitala Mata", "Ahoi Mata"],
+      "answer": 0,
+      "explanation": "The Friday vrat of Santoshi Mata, kept for sixteen Fridays with gur-chana and no sour food, spread widely in the 1970s."
+    },
+    {
+      "id": "weekday-vrats-q06",
+      "difficulty": "easy",
+      "q": "Thursday is honoured alongside Brihaspati for which preserver of the universe?",
+      "options": ["Indra", "Vishnu", "Brahma", "Agni"],
+      "answer": 1,
+      "explanation": "Thursday, Guruvar or Brihaspativar, is kept for Vishnu and for Brihaspati, the teacher of the gods."
+    },
+    {
+      "id": "weekday-vrats-q07",
+      "difficulty": "easy",
+      "q": "The Hindi name for Monday, Somvar, comes from Soma, which means what?",
+      "options": ["Mars", "The Sun", "The Moon", "Saturn"],
+      "answer": 2,
+      "explanation": "Soma is the Moon in Sanskrit, and Somvar is the Moon's day; Shiva bears the crescent moon on his head."
+    },
+    {
+      "id": "weekday-vrats-q08",
+      "difficulty": "easy",
+      "q": "What is the Sanskrit word for a religious vow or fast?",
+      "options": ["Yajna", "Vrata", "Mantra", "Japa"],
+      "answer": 1,
+      "explanation": "A vrata is a vow, often kept with fasting; Hindu tradition has vratas for different days, tithis and deities."
+    },
+    {
+      "id": "weekday-vrats-q09",
+      "difficulty": "easy",
+      "q": "Which leaves are offered to Shiva on a Monday?",
+      "options": ["Tulsi leaves", "Bilva leaves", "Banana leaves", "Mango leaves"],
+      "answer": 1,
+      "explanation": "The trifoliate bilva leaf is dear to Shiva, and tulsi is offered instead to Vishnu."
+    },
+    {
+      "id": "weekday-vrats-q10",
+      "difficulty": "easy",
+      "q": "Thursday fasts are associated with which colour?",
+      "options": ["White", "Yellow", "Black", "Red"],
+      "answer": 1,
+      "explanation": "Yellow clothes, yellow flowers and yellow sweets are customary for Thursday, the day of Brihaspati and Vishnu."
+    },
+    {
+      "id": "weekday-vrats-q11",
+      "difficulty": "medium",
+      "q": "How many Mondays does the Solah Somvar vrat to Shiva run for?",
+      "options": ["Eleven", "Seven", "Sixteen", "Twenty-one"],
+      "answer": 2,
+      "explanation": "Solah means sixteen, and the vow is kept for sixteen successive Mondays and then closed with a concluding rite."
+    },
+    {
+      "id": "weekday-vrats-q12",
+      "difficulty": "medium",
+      "q": "Which taste is traditionally avoided in the Santoshi Mata Friday vrat?",
+      "options": ["Sour", "Bitter", "Pungent", "Sweet"],
+      "answer": 0,
+      "explanation": "By custom no sour food is eaten or even touched in the Santoshi Mata vrat, which is usually kept on sixteen Fridays."
+    },
+    {
+      "id": "weekday-vrats-q13",
+      "difficulty": "medium",
+      "q": "Which 1975 Hindi film popularised the worship of Santoshi Mata?",
+      "options": ["Bhakta Prahlada", "Sampoorna Ramayana", "Har Har Mahadev", "Jai Santoshi Maa"],
+      "answer": 3,
+      "explanation": "Jai Santoshi Maa became a surprise hit and made Friday fasts to the goddess far better known across North India."
+    },
+    {
+      "id": "weekday-vrats-q14",
+      "difficulty": "medium",
+      "q": "In popular tradition Santoshi Mata is regarded as the daughter of which deity?",
+      "options": ["Ganesha", "Hanuman", "Surya", "Kartikeya"],
+      "answer": 0,
+      "explanation": "Devotees of Santoshi Mata, whose name means mother of contentment, call her the daughter of Ganesha."
+    },
+    {
+      "id": "weekday-vrats-q15",
+      "difficulty": "medium",
+      "q": "In the Thursday Brihaspati vrat, which tree is traditionally worshipped?",
+      "options": ["The mango tree", "The banyan tree", "The banana tree", "The neem tree"],
+      "answer": 2,
+      "explanation": "Water and offerings of chana dal and jaggery are given to the banana tree on Thursdays, which is why the day's vow is associated with it."
+    },
+    {
+      "id": "weekday-vrats-q16",
+      "difficulty": "medium",
+      "q": "Shani Shingnapur, a village famed for its temple of Shani, is in which state?",
+      "options": ["Gujarat", "Karnataka", "Maharashtra", "Rajasthan"],
+      "answer": 2,
+      "explanation": "Shani Shingnapur, in Ahmednagar district, is one of the most visited Shani shrines, and Saturdays draw large crowds."
+    },
+    {
+      "id": "weekday-vrats-q17",
+      "difficulty": "medium",
+      "q": "In which Maharashtra town do devotees of Sai Baba gather particularly on Thursdays?",
+      "options": ["Shirdi", "Pandharpur", "Nashik", "Aurangabad"],
+      "answer": 0,
+      "explanation": "Thursday is the day many devotees of Sai Baba of Shirdi keep as special, with large gatherings at the Shirdi temple."
+    },
+    {
+      "id": "weekday-vrats-q18",
+      "difficulty": "medium",
+      "q": "The Hanuman Chalisa, recited on Tuesdays, is traditionally credited to which poet?",
+      "options": ["Kabir", "Valmiki", "Surdas", "Tulsidas"],
+      "answer": 3,
+      "explanation": "The forty-verse Hanuman Chalisa is traditionally credited to Tulsidas, who also wrote the Ramcharitmanas."
+    },
+    {
+      "id": "weekday-vrats-q19",
+      "difficulty": "medium",
+      "q": "Shani is traditionally regarded as the son of which deity?",
+      "options": ["Surya", "Shiva", "Indra", "Vishnu"],
+      "answer": 0,
+      "explanation": "Shani is the son of Surya and Chhaya, and by tradition his brother is Yama."
+    },
+    {
+      "id": "weekday-vrats-q20",
+      "difficulty": "medium",
+      "q": "Which item is traditionally offered to Shani on Saturdays?",
+      "options": ["Tulsi leaves", "Black sesame seeds", "Bilva leaves", "Durva grass"],
+      "answer": 1,
+      "explanation": "Black sesame, iron and black cloth are traditional Shani offerings, while bilva, durva and tulsi belong to Shiva, Ganesha and Vishnu."
+    },
+    {
+      "id": "weekday-vrats-q21",
+      "difficulty": "medium",
+      "q": "In South India, Saturdays are especially sacred to which form of Vishnu?",
+      "options": ["Ranganatha", "Venkateswara", "Padmanabha", "Jagannath"],
+      "answer": 1,
+      "explanation": "Saturdays are specially kept for Lord Venkateswara of Tirumala in Tamil Nadu and Andhra Pradesh."
+    },
+    {
+      "id": "weekday-vrats-q22",
+      "difficulty": "medium",
+      "q": "Which red powder is traditionally smeared on images of Hanuman on Tuesdays?",
+      "options": ["Vibhuti", "Turmeric", "Sindoor", "Sandal paste"],
+      "answer": 2,
+      "explanation": "By tradition Hanuman is offered sindoor mixed with oil, recalling the story in which he smeared himself with the vermilion Sita wore."
+    },
+    {
+      "id": "weekday-vrats-q23",
+      "difficulty": "hard",
+      "q": "In Tamil, Velli kizhamai is a day especially sacred to the goddess; which weekday is it?",
+      "options": ["Tuesday", "Saturday", "Thursday", "Friday"],
+      "answer": 3,
+      "explanation": "Velli is the Tamil name for Venus and Friday, and Velli kizhamai is a day when women visit goddess shrines."
+    },
+    {
+      "id": "weekday-vrats-q24",
+      "difficulty": "hard",
+      "q": "At Mantralayam on the Tungabhadra, Thursday is especially kept for which saint?",
+      "options": ["Raghavendra Swami", "Madhvacharya", "Ramanuja", "Basaveshwara"],
+      "answer": 0,
+      "explanation": "Thursday is the day many devotees visit the brindavana of Raghavendra Swami at Mantralayam in Andhra Pradesh."
+    },
+    {
+      "id": "weekday-vrats-q25",
+      "difficulty": "hard",
+      "q": "Which deity, regarded as uniting Brahma, Vishnu and Shiva, is specially worshipped on Thursdays?",
+      "options": ["Dattatreya", "Ganesha", "Murugan", "Ayyappa"],
+      "answer": 0,
+      "explanation": "Dattatreya, the three-headed teacher figure of the Datta tradition, is traditionally worshipped on Thursdays."
+    },
+    {
+      "id": "weekday-vrats-q26",
+      "difficulty": "hard",
+      "q": "The name Shanaishchara describes Shani as what?",
+      "options": ["The slow mover", "The son of the Sun", "The lord of iron", "The dark one"],
+      "answer": 0,
+      "explanation": "Shanaishchara means the slow-moving one, because Saturn takes about thirty years to circle the zodiac."
+    },
+    {
+      "id": "weekday-vrats-q27",
+      "difficulty": "hard",
+      "q": "Brihaspati, honoured on Thursday, is the guru of which beings?",
+      "options": ["The asuras", "The Rakshasas", "The Nagas", "The devas"],
+      "answer": 3,
+      "explanation": "Brihaspati is the preceptor of the gods, while Shukracharya, honoured on Friday through Venus, is the guru of the asuras."
+    },
+    {
+      "id": "weekday-vrats-q28",
+      "difficulty": "hard",
+      "q": "Wednesday's Sanskrit name, Budhavara, honours which planet?",
+      "options": ["Mars", "Venus", "Mercury", "Jupiter"],
+      "answer": 2,
+      "explanation": "Budha is Mercury, whose name Budhavara gives the weekday, while Mars gives Tuesday and Venus gives Friday."
+    },
+    {
+      "id": "weekday-vrats-q29",
+      "difficulty": "hard",
+      "q": "Varalakshmi Vratam, kept by married women in the South, is a vow to which goddess?",
+      "options": ["Annapurna", "Lakshmi", "Parvati", "Saraswati"],
+      "answer": 1,
+      "explanation": "Varalakshmi Vratam is kept on a Friday in the monsoon season in Andhra, Telangana, Karnataka and Tamil Nadu for Lakshmi, who is called the giver of boons."
+    },
+    {
+      "id": "weekday-vrats-q30",
+      "difficulty": "hard",
+      "q": "Which two items are traditionally offered in the Santoshi Mata vrat?",
+      "options": ["Rice and milk", "Ghee and honey", "Coconut and banana", "Roasted gram and jaggery"],
+      "answer": 3,
+      "explanation": "Roasted chana and gur are the characteristic offerings of the Santoshi Mata vrat, and they are shared afterwards as prasad."
+    }
+  ]
+}

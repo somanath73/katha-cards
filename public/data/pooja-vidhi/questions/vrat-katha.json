@@ -1,0 +1,245 @@
+{
+  "cardId": "vrat-katha",
+  "questions": [
+    {
+      "id": "vrat-katha-q01",
+      "difficulty": "easy",
+      "q": "In the phrase vrat katha, what does katha mean?",
+      "options": ["A story", "A rule", "A song", "A hymn"],
+      "answer": 0,
+      "explanation": "Katha is a story or narration, and a vrat katha is the tale recited or heard in connection with a vow."
+    },
+    {
+      "id": "vrat-katha-q02",
+      "difficulty": "easy",
+      "q": "Satyanarayan, whose katha is read at many household poojas, is a form of which deity?",
+      "options": ["Ganesha", "Surya", "Shiva", "Vishnu"],
+      "answer": 3,
+      "explanation": "Satyanarayan is Vishnu as the lord of truth, and his katha is heard before prasad is shared."
+    },
+    {
+      "id": "vrat-katha-q03",
+      "difficulty": "easy",
+      "q": "Which North Indian fast, kept by married women for their husbands, includes the katha of Queen Veeravati?",
+      "options": ["Govardhan Puja", "Bhai Dooj", "Karwa Chauth", "Raksha Bandhan"],
+      "answer": 2,
+      "explanation": "Women gather to hear the story of Veeravati, who broke her fast too soon, before the fast is ended at moonrise."
+    },
+    {
+      "id": "vrat-katha-q04",
+      "difficulty": "easy",
+      "q": "The Sanskrit word vrata, as in vrat katha, means what?",
+      "options": ["A vow", "A hymn", "A feast", "A pilgrimage"],
+      "answer": 0,
+      "explanation": "A vrata is a vow or religious observance, often including a fast, and its katha explains its origin and rewards."
+    },
+    {
+      "id": "vrat-katha-q05",
+      "difficulty": "easy",
+      "q": "Which deity is honoured in the Monday fasts and their kathas, such as Solah Somvar?",
+      "options": ["Shiva", "Surya", "Hanuman", "Vishnu"],
+      "answer": 0,
+      "explanation": "Monday, Somvar, is Shiva's day, and the Solah Somvar vrat runs over sixteen Mondays with its own story."
+    },
+    {
+      "id": "vrat-katha-q06",
+      "difficulty": "easy",
+      "q": "On which weekday is the Santoshi Mata vrat traditionally kept?",
+      "options": ["Monday", "Wednesday", "Sunday", "Friday"],
+      "answer": 3,
+      "explanation": "Santoshi Mata's fast is kept on Fridays by custom, and a katha is read to close each fast."
+    },
+    {
+      "id": "vrat-katha-q07",
+      "difficulty": "easy",
+      "q": "According to the Ganesh Chaturthi katha, which sight should be avoided on that night?",
+      "options": ["The Sun", "Venus", "The Pole Star", "The Moon"],
+      "answer": 3,
+      "explanation": "By tradition the moon is avoided on Ganesha's day, a custom explained by a katha in which the Moon mocked Ganesha and was cursed."
+    },
+    {
+      "id": "vrat-katha-q08",
+      "difficulty": "easy",
+      "q": "In the story told at Vat Savitri, whom does Savitri follow and persuade to give back her husband's life?",
+      "options": ["Agni", "Indra", "Yama", "Varuna"],
+      "answer": 2,
+      "explanation": "Savitri follows Yama, lord of death, and wins back Satyavan's life by her wisdom and devotion."
+    },
+    {
+      "id": "vrat-katha-q09",
+      "difficulty": "easy",
+      "q": "Ekadashi, which has its own vrat kathas, falls on which tithi of each fortnight?",
+      "options": ["The fifth", "The eleventh", "The fourteenth", "The eighth"],
+      "answer": 1,
+      "explanation": "Ekadashi means eleventh, and the fast is kept twice a month, on the eleventh day of each lunar fortnight."
+    },
+    {
+      "id": "vrat-katha-q10",
+      "difficulty": "easy",
+      "q": "In the Satyanarayan Katha, which wandering sage asks Vishnu for a way to end people's suffering?",
+      "options": ["Durvasa", "Vyasa", "Narada", "Vasishtha"],
+      "answer": 2,
+      "explanation": "Narada travels the worlds, sees suffering, and is taught the Satyanarayan vrata by Vishnu in the traditional telling."
+    },
+    {
+      "id": "vrat-katha-q11",
+      "difficulty": "medium",
+      "q": "Which Purana is traditionally named as the source of the Satyanarayan Katha, in its Reva Khanda?",
+      "options": ["Vishnu Purana", "Bhagavata Purana", "Skanda Purana", "Garuda Purana"],
+      "answer": 2,
+      "explanation": "The katha is attributed to the Reva Khanda of the Skanda Purana, though it circulates in many vernacular versions."
+    },
+    {
+      "id": "vrat-katha-q12",
+      "difficulty": "medium",
+      "q": "Into how many chapters is the Satyanarayan Katha traditionally divided?",
+      "options": ["Three", "Five", "Twelve", "Seven"],
+      "answer": 1,
+      "explanation": "Printed and recited versions give five adhyayas, usually read one after another during the pooja."
+    },
+    {
+      "id": "vrat-katha-q13",
+      "difficulty": "medium",
+      "q": "In the Satyanarayan Katha, the sage Suta tells the story to sages gathered in which forest?",
+      "options": ["Dandakaranya", "Naimisharanya", "Panchavati", "Kamyaka"],
+      "answer": 1,
+      "explanation": "Naimisharanya is the forest where Suta recounts the Puranas to Shaunaka and other sages, and the katha is framed there."
+    },
+    {
+      "id": "vrat-katha-q14",
+      "difficulty": "medium",
+      "q": "In the Utpanna Ekadashi katha, the goddess Ekadashi is born from Vishnu to slay which demon?",
+      "options": ["Kaitabha", "Madhu", "Mura", "Hiranyaksha"],
+      "answer": 2,
+      "explanation": "In the Puranic tale Ekadashi arose from Vishnu to destroy Mura, whence the name Murari, and the fast honours her."
+    },
+    {
+      "id": "vrat-katha-q15",
+      "difficulty": "medium",
+      "q": "In the Hartalika Teej katha, who is carried away by her friend to a forest to perform austerities for Shiva?",
+      "options": ["Parvati", "Radha", "Lakshmi", "Sita"],
+      "answer": 0,
+      "explanation": "Hartalika means abducted by a friend; Parvati's friend hid her so that her father could not marry her to Vishnu."
+    },
+    {
+      "id": "vrat-katha-q16",
+      "difficulty": "medium",
+      "q": "What is the rite that formally concludes a vrata after its term is complete?",
+      "options": ["Pradakshina", "Sankalpa", "Udyapana", "Avahana"],
+      "answer": 2,
+      "explanation": "Udyapana means concluding, and often includes a pooja, a katha, feeding people and gifts."
+    },
+    {
+      "id": "vrat-katha-q17",
+      "difficulty": "medium",
+      "q": "What is the word for the act of breaking a fast, as after the Ekadashi vrata?",
+      "options": ["Prasada", "Parana", "Pradakshina", "Prayaschitta"],
+      "answer": 1,
+      "explanation": "Parana, taken at the proper time on the day after Ekadashi, ends the fast."
+    },
+    {
+      "id": "vrat-katha-q18",
+      "difficulty": "medium",
+      "q": "In many Ekadashi kathas, who narrates the vrata's merits to Yudhishthira?",
+      "options": ["Narada", "Sanjaya", "Vyasa", "Krishna"],
+      "answer": 3,
+      "explanation": "Puranic Ekadashi mahatmyas, such as those of the Bhavishyottara Purana, are framed as Krishna telling Yudhishthira."
+    },
+    {
+      "id": "vrat-katha-q19",
+      "difficulty": "medium",
+      "q": "In the Santoshi Mata tradition, whose daughter is the goddess regarded to be?",
+      "options": ["Indra", "Ganesha", "Shiva", "Surya"],
+      "answer": 1,
+      "explanation": "She is held to be Ganesha's daughter, born of his consorts Riddhi and Siddhi, and her vrata is a popular modern one."
+    },
+    {
+      "id": "vrat-katha-q20",
+      "difficulty": "medium",
+      "q": "In the Bhagavata Purana, which sage narrates the story to King Parikshit over seven days?",
+      "options": ["Narada", "Markandeya", "Vyasa", "Shukadeva"],
+      "answer": 3,
+      "explanation": "Parikshit had seven days to live, and the Bhagavata Saptaha still follows that seven-day reading."
+    },
+    {
+      "id": "vrat-katha-q21",
+      "difficulty": "medium",
+      "q": "What is a professional narrator who recites religious stories to an audience called?",
+      "options": ["Archaka", "Jyotishi", "Kathavachak", "Sutradhar"],
+      "answer": 2,
+      "explanation": "A kathavachak recites and explains kathas, such as the Ramayana or Bhagavata, to gathered listeners."
+    },
+    {
+      "id": "vrat-katha-q22",
+      "difficulty": "medium",
+      "q": "The Vat Savitri vrata centres on worship of which tree?",
+      "options": ["Banyan", "Peepal", "Mango", "Neem"],
+      "answer": 0,
+      "explanation": "Vat is the banyan, and married women circle it with thread while recalling Savitri's devotion."
+    },
+    {
+      "id": "vrat-katha-q23",
+      "difficulty": "hard",
+      "q": "The Ganesh Chaturthi moon katha is linked with which jewel, falsely blamed on Krishna?",
+      "options": ["Syamantaka", "Kaustubha", "Nilamani", "Chintamani"],
+      "answer": 0,
+      "explanation": "In the Puranic tale Krishna was wrongly accused of stealing the Syamantaka jewel after seeing the moon on that night, and cleared his name."
+    },
+    {
+      "id": "vrat-katha-q24",
+      "difficulty": "hard",
+      "q": "In the story of Savitri, her husband Satyavan is the son of which blind exiled king?",
+      "options": ["Ashvapati", "Dyumatsena", "Virata", "Drupada"],
+      "answer": 1,
+      "explanation": "Dyumatsena, a blind king of the Shalvas who lost his kingdom, lived in the forest; Savitri's own father was Ashvapati."
+    },
+    {
+      "id": "vrat-katha-q25",
+      "difficulty": "hard",
+      "q": "In which parva of the Mahabharata is the story of Savitri and Satyavan told?",
+      "options": ["Adi Parva", "Shanti Parva", "Virata Parva", "Vana Parva"],
+      "answer": 3,
+      "explanation": "The sage Markandeya tells the Savitri tale to Yudhishthira in the Vana Parva."
+    },
+    {
+      "id": "vrat-katha-q26",
+      "difficulty": "hard",
+      "q": "Which 1975 Hindi film greatly popularised devotion to Santoshi Mata and her Friday vrat?",
+      "options": ["Jai Santoshi Maa", "Sampoorna Ramayan", "Har Har Mahadev", "Bhakta Prahlad"],
+      "answer": 0,
+      "explanation": "The low-budget film became a surprise success and drew crowds to the goddess's shrines and fasts."
+    },
+    {
+      "id": "vrat-katha-q27",
+      "difficulty": "hard",
+      "q": "Which vrata's katha centres on a sacred thread with fourteen knots tied on the arm?",
+      "options": ["Raksha Bandhan", "Anant Chaturdashi", "Karwa Chauth", "Hartalika Teej"],
+      "answer": 1,
+      "explanation": "The Ananta thread, with fourteen knots, is tied after worship of Vishnu as Ananta, and Krishna tells its story to Yudhishthira."
+    },
+    {
+      "id": "vrat-katha-q28",
+      "difficulty": "hard",
+      "q": "Varalakshmi Vratam, observed in South India with its own katha, falls in which Hindu month?",
+      "options": ["Chaitra", "Magha", "Margashirsha", "Shravana"],
+      "answer": 3,
+      "explanation": "Women observe it on the Friday before the Shravana full moon, worshipping Lakshmi as the giver of boons."
+    },
+    {
+      "id": "vrat-katha-q29",
+      "difficulty": "hard",
+      "q": "In the Tulsi Vivah katha, Tulsi was earlier the wife of which demon?",
+      "options": ["Hiranyakashipu", "Jalandhara", "Ravana", "Mahishasura"],
+      "answer": 1,
+      "explanation": "Vrinda, Jalandhara's devoted wife, became the tulsi plant, which is wed to Vishnu as Shaligrama each year."
+    },
+    {
+      "id": "vrat-katha-q30",
+      "difficulty": "hard",
+      "q": "Which taste do devotees by custom avoid during the Santoshi Mata Friday vrat?",
+      "options": ["Sour", "Bitter", "Sweet", "Salty"],
+      "answer": 0,
+      "explanation": "Sour foods such as curd and citrus are kept away during the fast, a rule the vrata katha stresses."
+    }
+  ]
+}

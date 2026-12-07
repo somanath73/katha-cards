@@ -1,0 +1,245 @@
+{
+  "cardId": "agra-petha",
+  "questions": [
+    {
+      "id": "agra-petha-q01",
+      "difficulty": "easy",
+      "q": "Petha is the famous sweet of which city?",
+      "options": ["Agra", "Lucknow", "Mathura", "Varanasi"],
+      "answer": 0,
+      "explanation": "Agra, the city of the Taj Mahal, is the home of petha, which is sold in shops across its old bazaars."
+    },
+    {
+      "id": "agra-petha-q02",
+      "difficulty": "easy",
+      "q": "Which gourd is the main ingredient of petha?",
+      "options": ["Bitter gourd", "Ash gourd", "Snake gourd", "Bottle gourd"],
+      "answer": 1,
+      "explanation": "Petha is made from ash gourd, also called white pumpkin, a large, pale vegetable with a mild, watery flesh."
+    },
+    {
+      "id": "agra-petha-q03",
+      "difficulty": "easy",
+      "q": "In what is the ash gourd cooked to turn it into petha?",
+      "options": ["Jaggery water", "Milk", "Honey", "Sugar syrup"],
+      "answer": 3,
+      "explanation": "The gourd pieces are simmered in sugar syrup until they turn sweet, soft and translucent."
+    },
+    {
+      "id": "agra-petha-q04",
+      "difficulty": "easy",
+      "q": "What is the texture of a piece of petha?",
+      "options": ["Soft and translucent", "Chewy and stretchy", "Hard and brittle", "Fluffy and airy"],
+      "answer": 0,
+      "explanation": "Petha is soft, moist and translucent, with a faintly crisp skin on some dry varieties."
+    },
+    {
+      "id": "agra-petha-q05",
+      "difficulty": "easy",
+      "q": "Which green variety of petha is flavoured to taste of betel leaf?",
+      "options": ["Paan petha", "Angoori petha", "Sookha petha", "Kesar petha"],
+      "answer": 0,
+      "explanation": "Paan petha carries the flavour and green colour of the betel leaf, one of many varieties sold in Agra."
+    },
+    {
+      "id": "agra-petha-q06",
+      "difficulty": "easy",
+      "q": "Which costly spice flavours kesar petha?",
+      "options": ["Saffron", "Cardamom", "Turmeric", "Nutmeg"],
+      "answer": 0,
+      "explanation": "Kesar petha is flavoured with saffron, which gives it a yellowish hue and fragrance."
+    },
+    {
+      "id": "agra-petha-q07",
+      "difficulty": "easy",
+      "q": "Which natural colour is plain petha?",
+      "options": ["Pink", "White", "Green", "Brown"],
+      "answer": 1,
+      "explanation": "Plain petha is pale, white and translucent, the natural colour of the ash gourd."
+    },
+    {
+      "id": "agra-petha-q08",
+      "difficulty": "easy",
+      "q": "Before going into the syrup, petha pieces are soaked in what to keep them firm?",
+      "options": ["Lime water", "Vinegar", "Salt water", "Milk"],
+      "answer": 0,
+      "explanation": "A soak in lime water, made from edible slaked lime, firms the gourd so it holds its shape in the syrup."
+    },
+    {
+      "id": "agra-petha-q09",
+      "difficulty": "easy",
+      "q": "Petha belongs to which type of food?",
+      "options": ["Breads", "Drinks", "Sweets", "Pickles"],
+      "answer": 2,
+      "explanation": "Petha is a sweet, found in both dry and syrupy forms, and is often given as a gift."
+    },
+    {
+      "id": "agra-petha-q10",
+      "difficulty": "easy",
+      "q": "Which very tiny, syrupy form of petha is named for its resemblance to a fruit?",
+      "options": ["Paan petha", "Angoori petha", "Kesar petha", "Sookha petha"],
+      "answer": 1,
+      "explanation": "Angoori means like grapes, and the small, round, syrup-soaked pieces look like grapes."
+    },
+    {
+      "id": "agra-petha-q11",
+      "difficulty": "medium",
+      "q": "What is the English name for ash gourd, besides white pumpkin?",
+      "options": ["Musk melon", "Bitter melon", "Water melon", "Winter melon"],
+      "answer": 3,
+      "explanation": "Ash gourd is also known as winter melon, and is used in sweets and savoury dishes across Asia."
+    },
+    {
+      "id": "agra-petha-q12",
+      "difficulty": "medium",
+      "q": "Which spicy fried lentil snack is another famous food of Agra?",
+      "options": ["Bhujia", "Mathri", "Chivda", "Dalmoth"],
+      "answer": 3,
+      "explanation": "Agra's dalmoth is a crisp, spicy snack of fried lentils, famous across north India."
+    },
+    {
+      "id": "agra-petha-q13",
+      "difficulty": "medium",
+      "q": "Bedai, a famous breakfast of Agra, is a fried bread stuffed with what?",
+      "options": ["Spiced urad dal", "Sweet khoya", "Spiced potato", "Fresh paneer"],
+      "answer": 0,
+      "explanation": "Bedai is a crisp, puffed poori stuffed with spiced urad dal, eaten with potato curry, and often with jalebi."
+    },
+    {
+      "id": "agra-petha-q14",
+      "difficulty": "medium",
+      "q": "In Kerala's olan, ash gourd is cooked in what?",
+      "options": ["Mustard paste", "Curd", "Coconut milk", "Tamarind water"],
+      "answer": 2,
+      "explanation": "Olan is a mild dish of ash gourd and black-eyed peas, cooked in coconut milk and served at Kerala feasts."
+    },
+    {
+      "id": "agra-petha-q15",
+      "difficulty": "medium",
+      "q": "Which halwa of coastal Karnataka is made from ash gourd?",
+      "options": ["Gokak karadant", "Kashi halwa", "Dharwad peda", "Mysore pak"],
+      "answer": 1,
+      "explanation": "Kashi halwa is a translucent, ash gourd sweet, made in the coastal towns of Mangalore and Udupi."
+    },
+    {
+      "id": "agra-petha-q16",
+      "difficulty": "medium",
+      "q": "Why are the pieces of ash gourd pricked before they are cooked?",
+      "options": ["To let the seeds out", "To brown the skin", "To remove the bitterness", "To let the syrup soak in"],
+      "answer": 3,
+      "explanation": "Pricking makes tiny holes through which the sugar syrup can seep into the gourd flesh."
+    },
+    {
+      "id": "agra-petha-q17",
+      "difficulty": "medium",
+      "q": "In Hindi, the ash gourd itself is commonly called by which name?",
+      "options": ["Lauki", "Tinda", "Petha", "Karela"],
+      "answer": 2,
+      "explanation": "The vegetable and the sweet share the name petha; the gourd is also called safed kaddu."
+    },
+    {
+      "id": "agra-petha-q18",
+      "difficulty": "medium",
+      "q": "What is ash gourd called in Tamil?",
+      "options": ["Vazhakkai", "Kathirikai", "Poosanikai", "Murungakkai"],
+      "answer": 2,
+      "explanation": "Poosanikai, or ash gourd, is used in Tamil kootu and sambar."
+    },
+    {
+      "id": "agra-petha-q19",
+      "difficulty": "medium",
+      "q": "What is the dry, sugar-crystal coated form of petha called?",
+      "options": ["Rasila petha", "Angoori petha", "Sookha petha", "Paan petha"],
+      "answer": 2,
+      "explanation": "Sookha means dry, and this petha is coated with a thin crust of sugar."
+    },
+    {
+      "id": "agra-petha-q20",
+      "difficulty": "medium",
+      "q": "Which part of the ash gourd is cut into pieces to make petha?",
+      "options": ["The leaves", "The seeds", "The skin", "The white flesh"],
+      "answer": 3,
+      "explanation": "The gourd is peeled and seeded, and its firm white flesh is cut into cubes or shapes for the syrup."
+    },
+    {
+      "id": "agra-petha-q21",
+      "difficulty": "medium",
+      "q": "What is ash gourd called in Malayalam?",
+      "options": ["Padavalanga", "Vellarikka", "Kumbalanga", "Chakka"],
+      "answer": 2,
+      "explanation": "Kumbalanga is ash gourd in Malayalam, used in Kerala's olan and pulissery."
+    },
+    {
+      "id": "agra-petha-q22",
+      "difficulty": "medium",
+      "q": "Besides ash gourd, which gourd is grated and cooked in milk and sugar to make a north Indian halwa?",
+      "options": ["Snake gourd", "Bitter gourd", "Bottle gourd", "Ridge gourd"],
+      "answer": 2,
+      "explanation": "Lauki ka halwa is grated bottle gourd cooked in milk, sugar and ghee, and is a favourite sweet across north India."
+    },
+    {
+      "id": "agra-petha-q23",
+      "difficulty": "hard",
+      "q": "What does a drop of ek taar sugar syrup form between the finger and thumb?",
+      "options": ["A single thread", "A thin sheet", "A hard bead", "A thick paste"],
+      "answer": 0,
+      "explanation": "Ek taar means one thread, where a drop of syrup pulled between finger and thumb forms a single thread."
+    },
+    {
+      "id": "agra-petha-q24",
+      "difficulty": "hard",
+      "q": "What is ash gourd called in Bengali?",
+      "options": ["Jhinge", "Chal kumro", "Potol", "Lau"],
+      "answer": 1,
+      "explanation": "Chal kumro is used in Bengali cooking in stir-fries and ghonto."
+    },
+    {
+      "id": "agra-petha-q25",
+      "difficulty": "hard",
+      "q": "Why is ash gourd so called?",
+      "options": ["It grows in volcanic soil", "It is burnt before use", "Its flesh is grey", "Its skin has an ashy waxy coating"],
+      "answer": 3,
+      "explanation": "The mature fruit develops a powdery, waxy coating that looks like ash."
+    },
+    {
+      "id": "agra-petha-q26",
+      "difficulty": "hard",
+      "q": "What is the botanical name of ash gourd?",
+      "options": ["Benincasa hispida", "Momordica charantia", "Cucurbita maxima", "Lagenaria siceraria"],
+      "answer": 0,
+      "explanation": "Benincasa hispida is ash gourd, while Momordica charantia is bitter gourd and Lagenaria siceraria is bottle gourd."
+    },
+    {
+      "id": "agra-petha-q27",
+      "difficulty": "hard",
+      "q": "Which Karnataka sweet is a rich block of gram flour, ghee and sugar?",
+      "options": ["Kaju katli", "Mysore pak", "Petha", "Dharwad peda"],
+      "answer": 1,
+      "explanation": "Mysore pak is a rich, melt-in-the-mouth sweet of gram flour, ghee and sugar, and is associated with Mysuru."
+    },
+    {
+      "id": "agra-petha-q28",
+      "difficulty": "hard",
+      "q": "Which flaky, thread-like sweet is a common Diwali gift in boxes?",
+      "options": ["Mysore pak", "Soan papdi", "Balushahi", "Kaju katli"],
+      "answer": 1,
+      "explanation": "Soan papdi is spun into fine, flaky threads of sugar, ghee and flour, and is often given at Diwali."
+    },
+    {
+      "id": "agra-petha-q29",
+      "difficulty": "hard",
+      "q": "Which diamond-shaped sweet is made with cashew paste and sugar?",
+      "options": ["Soan papdi", "Mysore pak", "Sandesh", "Kaju katli"],
+      "answer": 3,
+      "explanation": "Kaju katli is a thin diamond-shaped barfi of ground cashew nuts, often topped with silver leaf."
+    },
+    {
+      "id": "agra-petha-q30",
+      "difficulty": "hard",
+      "q": "Which Maharashtrian hill-station sweet is made of nuts and jaggery?",
+      "options": ["Gajak", "Chikki", "Revdi", "Laddu"],
+      "answer": 1,
+      "explanation": "Chikki is a brittle of groundnuts or other nuts set in jaggery, famously sold in Lonavala."
+    }
+  ]
+}

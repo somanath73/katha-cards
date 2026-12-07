@@ -1,0 +1,245 @@
+{
+  "cardId": "khar",
+  "questions": [
+    {
+      "id": "khar-q01",
+      "difficulty": "easy",
+      "q": "Khar is a traditional dish of which north-eastern state?",
+      "options": ["Assam", "Nagaland", "Meghalaya", "Manipur"],
+      "answer": 0,
+      "explanation": "Khar is the dish that begins an Assamese meal, and is made with an alkaline liquid filtered through ash."
+    },
+    {
+      "id": "khar-q02",
+      "difficulty": "easy",
+      "q": "Where does Khar come in a traditional Assamese meal?",
+      "options": ["As the dessert", "As the drink", "As the opening dish", "As the last dish"],
+      "answer": 2,
+      "explanation": "A traditional meal starts with khar, goes on to other courses and ends with a light, sour tenga."
+    },
+    {
+      "id": "khar-q03",
+      "difficulty": "easy",
+      "q": "The alkaline liquid for Khar is filtered through the ash of which sun-dried peel?",
+      "options": ["Orange", "Coconut", "Mango", "Banana"],
+      "answer": 3,
+      "explanation": "Banana peel is dried in the sun, burnt, and its ash is steeped and strained to give the alkaline water."
+    },
+    {
+      "id": "khar-q04",
+      "difficulty": "easy",
+      "q": "Khar is most often cooked with which raw fruit?",
+      "options": ["Mango", "Papaya", "Jackfruit", "Pineapple"],
+      "answer": 1,
+      "explanation": "Raw papaya is the most common choice, though khar is also made with other vegetables and pulses."
+    },
+    {
+      "id": "khar-q05",
+      "difficulty": "easy",
+      "q": "In Assamese, the word khar refers to what?",
+      "options": ["Fermentation", "Alkali", "Sourness", "Pickle"],
+      "answer": 1,
+      "explanation": "Khar means alkali, and the word names both the filtrate and the dishes cooked with it."
+    },
+    {
+      "id": "khar-q06",
+      "difficulty": "easy",
+      "q": "How would you describe the distinctive flavour of Khar?",
+      "options": ["Mildly alkaline", "Smoky and sour", "Sweet and creamy", "Fiery and oily"],
+      "answer": 0,
+      "explanation": "The ash filtrate gives the dish a gentle alkaline taste, quite unlike other Indian curries."
+    },
+    {
+      "id": "khar-q07",
+      "difficulty": "easy",
+      "q": "Which kitchen ingredient is a common modern stand-in for the banana-ash alkali of Khar?",
+      "options": ["Baking soda", "Yeast", "Vinegar", "Lemon juice"],
+      "answer": 0,
+      "explanation": "When banana-peel ash is not to hand, cooks add a pinch of baking soda to get the alkaline taste of Khar."
+    },
+    {
+      "id": "khar-q08",
+      "difficulty": "easy",
+      "q": "What is the filtered alkaline liquid made from banana-peel ash called in Assam?",
+      "options": ["Tenga", "Pitika", "Khorisa", "Kola khar"],
+      "answer": 3,
+      "explanation": "Kola khar is the alkaline water filtered from the ash of burnt, sun-dried banana peel, the key ingredient of Khar."
+    },
+    {
+      "id": "khar-q09",
+      "difficulty": "easy",
+      "q": "With what is Khar usually eaten?",
+      "options": ["Noodles", "Bread", "Roti", "Rice"],
+      "answer": 3,
+      "explanation": "A little Khar is mixed with the first mouthfuls of rice, before the other dishes are served."
+    },
+    {
+      "id": "khar-q10",
+      "difficulty": "easy",
+      "q": "Papaya Khar, in its plain form, is what kind of dish?",
+      "options": ["Made with mutton", "Made with chicken", "Vegetarian", "Made with pork"],
+      "answer": 2,
+      "explanation": "The everyday papaya Khar is cooked from raw papaya and kola khar, though fish versions also exist."
+    },
+    {
+      "id": "khar-q11",
+      "difficulty": "medium",
+      "q": "Before it is burnt to ash for Khar, what is done to the banana peel?",
+      "options": ["It is sun-dried", "It is fermented", "It is pickled", "It is boiled"],
+      "answer": 0,
+      "explanation": "The peels are dried in the sun, burnt, and the ash is soaked in water and filtered to make kola khar."
+    },
+    {
+      "id": "khar-q12",
+      "difficulty": "medium",
+      "q": "How is banana-peel ash turned into the liquid used for Khar?",
+      "options": ["Boiled with sugar", "Soaked in water and filtered", "Fermented with rice", "Mixed with mustard oil"],
+      "answer": 1,
+      "explanation": "Water is passed through or soaked with the ash and strained, giving a clear brownish alkaline liquid."
+    },
+    {
+      "id": "khar-q13",
+      "difficulty": "medium",
+      "q": "In the Assamese name for a Khar made with raw papaya, what does omita mean?",
+      "options": ["Bottle gourd", "Banana", "Pumpkin", "Papaya"],
+      "answer": 3,
+      "explanation": "Omita is papaya in Assamese, and omita khar is the best-known Khar of all."
+    },
+    {
+      "id": "khar-q14",
+      "difficulty": "medium",
+      "q": "Til pitha, made in Assam for Magh Bihu, is a rice-flour roll filled with what?",
+      "options": ["Sesame and jaggery", "Spiced potato", "Coconut and sugar", "Minced fish"],
+      "answer": 0,
+      "explanation": "Til pitha is a thin roll of sticky-rice flour cooked on a pan and filled with sesame seeds and jaggery."
+    },
+    {
+      "id": "khar-q15",
+      "difficulty": "medium",
+      "q": "Matimah Khar is made with which pulse?",
+      "options": ["Red lentil", "Black gram", "Chickpea", "Pigeon pea"],
+      "answer": 1,
+      "explanation": "Matimah is black gram, which is cooked with kola khar into a popular Khar of Assamese homes."
+    },
+    {
+      "id": "khar-q16",
+      "difficulty": "medium",
+      "q": "Assamese people sometimes call themselves kharkhowa, which means what?",
+      "options": ["Fish-lovers", "Rice-growers", "Tea-drinkers", "Khar-eaters"],
+      "answer": 3,
+      "explanation": "The fond nickname kharkhowa comes from the long Assamese love of khar dishes."
+    },
+    {
+      "id": "khar-q17",
+      "difficulty": "medium",
+      "q": "Besides cooking, what was kola khar traditionally also used for in Assamese homes?",
+      "options": ["Polishing brass", "Lighting lamps", "Dyeing silk", "Washing hair and clothes"],
+      "answer": 3,
+      "explanation": "Kola khar's alkali once served as a natural shampoo and detergent in Assamese homes."
+    },
+    {
+      "id": "khar-q18",
+      "difficulty": "medium",
+      "q": "Which light meal of Assam combines flattened or puffed rice with curd and jaggery?",
+      "options": ["Khar", "Pitika", "Jolpan", "Tenga"],
+      "answer": 2,
+      "explanation": "Jolpan, often of chira or komal saul with doi and gur, is eaten at breakfast and on Bihu mornings."
+    },
+    {
+      "id": "khar-q19",
+      "difficulty": "medium",
+      "q": "What is fermented bamboo shoot called in Assam?",
+      "options": ["Tenga", "Khorisa", "Khar", "Pitika"],
+      "answer": 1,
+      "explanation": "Khorisa is a fermented bamboo shoot used to flavour curries, especially pork and fish dishes."
+    },
+    {
+      "id": "khar-q20",
+      "difficulty": "medium",
+      "q": "In a traditional Assamese meal, which sour dish usually comes near the end?",
+      "options": ["Jolpan", "Tenga", "Laru", "Pitika"],
+      "answer": 1,
+      "explanation": "A traditional Assamese meal is said to begin with alkaline Khar and end with a sour tenga, such as Masor Tenga."
+    },
+    {
+      "id": "khar-q21",
+      "difficulty": "medium",
+      "q": "Narikol laru, made for Bihu in Assam, is a sweet ball of what?",
+      "options": ["Rice and milk", "Sesame and honey", "Coconut and sugar or jaggery", "Peanuts and jaggery"],
+      "answer": 2,
+      "explanation": "Narikol is coconut, and these laru are grated coconut cooked with sugar or jaggery and rolled into balls."
+    },
+    {
+      "id": "khar-q22",
+      "difficulty": "medium",
+      "q": "Aloo pitika, eaten with rice in Assam, is mashed potato mixed with raw onion, chilli and which oil?",
+      "options": ["Coconut oil", "Mustard oil", "Sesame oil", "Groundnut oil"],
+      "answer": 1,
+      "explanation": "A few drops of raw mustard oil give pitika its sharp, pungent kick."
+    },
+    {
+      "id": "khar-q23",
+      "difficulty": "hard",
+      "q": "The peel of which seeded banana variety is traditionally preferred for making kola khar?",
+      "options": ["Bhim kol", "Malbhog", "Chenichampa", "Jahaji"],
+      "answer": 0,
+      "explanation": "The peel of the seeded Bhim kol banana is the traditional choice for burning into the ash of kola khar."
+    },
+    {
+      "id": "khar-q24",
+      "difficulty": "hard",
+      "q": "In the past, khar was widely used in Assam in place of which costly ingredient?",
+      "options": ["Oil", "Ghee", "Sugar", "Salt"],
+      "answer": 3,
+      "explanation": "Salt was once costly in Assam, and alkaline khar took its place in everyday cooking, giving rise to the word kharkhowa."
+    },
+    {
+      "id": "khar-q25",
+      "difficulty": "hard",
+      "q": "How much Khar is usually eaten at a traditional meal?",
+      "options": ["A small first portion", "A dessert bowl", "A large main course", "A whole pot per person"],
+      "answer": 0,
+      "explanation": "Khar is served in a small helping and mixed with the first rice of the meal, before the main dishes."
+    },
+    {
+      "id": "khar-q26",
+      "difficulty": "hard",
+      "q": "On Uruka, the night before Magh Bihu, what do Assamese families and friends gather to do?",
+      "options": ["Fast until dawn", "Exchange new clothes", "Cook and share a feast", "Plant rice seedlings"],
+      "answer": 2,
+      "explanation": "Uruka is a night of community cooking and feasting, often in temporary huts called bhelaghar."
+    },
+    {
+      "id": "khar-q27",
+      "difficulty": "hard",
+      "q": "Bhut jolokia, a chilli of Assam and the North-East, is known for what?",
+      "options": ["Its blue colour", "Sweetness", "Extreme heat", "Mildness"],
+      "answer": 2,
+      "explanation": "Bhut jolokia, the ghost pepper, is among the hottest chillies in the world and is used sparingly in north-eastern cooking."
+    },
+    {
+      "id": "khar-q28",
+      "difficulty": "hard",
+      "q": "Which small-grained aromatic rice of Assam holds a GI tag?",
+      "options": ["Basmati", "Kalanamak", "Joha", "Gobindobhog"],
+      "answer": 2,
+      "explanation": "Joha rice, prized for its fragrance, is grown in Assam and used for payas and festive meals."
+    },
+    {
+      "id": "khar-q29",
+      "difficulty": "hard",
+      "q": "Which Assamese duck dish is a festive favourite, especially at Bihu?",
+      "options": ["Duck with ash gourd", "Duck with coconut milk", "Duck with cashew paste", "Duck with bamboo shoot"],
+      "answer": 0,
+      "explanation": "Hanh kumura, duck cooked with ash gourd, is a well-loved Assamese festive dish."
+    },
+    {
+      "id": "khar-q30",
+      "difficulty": "hard",
+      "q": "Magh Bihu is also called Bhogali Bihu, from bhog, a word linked with what?",
+      "options": ["Sowing", "Feasting", "Fasting", "Dancing"],
+      "answer": 1,
+      "explanation": "Bhogali Bihu marks the end of the harvest with feasts of pitha, laru, meat and fish."
+    }
+  ]
+}

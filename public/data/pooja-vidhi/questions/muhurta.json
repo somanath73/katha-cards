@@ -1,0 +1,245 @@
+{
+  "cardId": "muhurta",
+  "questions": [
+    {
+      "id": "muhurta-q01",
+      "difficulty": "easy",
+      "q": "As a unit of time, how long is one muhurta?",
+      "options": ["48 minutes", "24 minutes", "60 minutes", "90 minutes"],
+      "answer": 0,
+      "explanation": "A muhurta is 48 minutes, one-thirtieth of a full day and night, so a day and night together hold thirty muhurtas."
+    },
+    {
+      "id": "muhurta-q02",
+      "difficulty": "easy",
+      "q": "When does the Brahma Muhurta, prized for prayer, fall?",
+      "options": ["Just after sunset", "At midnight", "Shortly before sunrise", "Around noon"],
+      "answer": 2,
+      "explanation": "The Brahma Muhurta comes in the quiet hours before sunrise and is traditionally valued for prayer, meditation and study."
+    },
+    {
+      "id": "muhurta-q03",
+      "difficulty": "easy",
+      "q": "In planning a pooja or wedding, what is a muhurta?",
+      "options": ["A hymn sung to close the rite", "A sacred thread worn for the rite", "A vow taken before the rite", "An auspicious time for the rite"],
+      "answer": 3,
+      "explanation": "Fixing the muhurta means choosing the auspicious moment for a rite, usually by consulting the almanac."
+    },
+    {
+      "id": "muhurta-q04",
+      "difficulty": "easy",
+      "q": "Which childhood rite, timed to an auspicious muhurta, marks a baby's first solid food?",
+      "options": ["Annaprashana", "Namakarana", "Mundan", "Karnavedha"],
+      "answer": 0,
+      "explanation": "Annaprashana, the first feeding of grain, usually rice, is held at about six months on a day and hour chosen from the almanac."
+    },
+    {
+      "id": "muhurta-q05",
+      "difficulty": "easy",
+      "q": "Which almanac is consulted to fix a muhurta?",
+      "options": ["Panchanga", "Amarakosha", "Hitopadesha", "Panchatantra"],
+      "answer": 0,
+      "explanation": "The panchanga lists tithi, weekday, nakshatra, yoga and karana, from which auspicious times are worked out."
+    },
+    {
+      "id": "muhurta-q06",
+      "difficulty": "easy",
+      "q": "Which roughly ninety-minute daily period do many in South India avoid when choosing a time to begin something new?",
+      "options": ["Brahma Muhurta", "Rahu Kala", "Abhijit Muhurta", "Godhuli Bela"],
+      "answer": 1,
+      "explanation": "Rahu Kala, ruled by the shadow planet Rahu, shifts with the weekday and is widely avoided for new beginnings, especially in the South."
+    },
+    {
+      "id": "muhurta-q07",
+      "difficulty": "easy",
+      "q": "During which four-month period, when Vishnu is believed to sleep, are weddings traditionally not held in much of India?",
+      "options": ["Magha Masa", "Uttarayana", "Vasanta Ritu", "Chaturmas"],
+      "answer": 3,
+      "explanation": "Chaturmas runs from Devshayani Ekadashi to Prabodhini Ekadashi, and by custom wedding muhurtas are not fixed within it."
+    },
+    {
+      "id": "muhurta-q08",
+      "difficulty": "easy",
+      "q": "In a Tamil wedding, the muhurtham is the moment of which rite?",
+      "options": ["The bride's arrival", "Tying the thali", "Exchanging garlands", "Serving the feast"],
+      "answer": 1,
+      "explanation": "The muhurtham is the auspicious instant at which the groom ties the thali, the sacred marriage pendant, around the bride's neck."
+    },
+    {
+      "id": "muhurta-q09",
+      "difficulty": "easy",
+      "q": "Which muhurta-fixed ceremony marks a family's first entry into a new home?",
+      "options": ["Griha Pravesh", "Namakarana", "Bhoomi Pooja", "Upanayana"],
+      "answer": 0,
+      "explanation": "Griha Pravesh, the house-warming rite, is traditionally timed to an auspicious muhurta chosen from the panchanga."
+    },
+    {
+      "id": "muhurta-q10",
+      "difficulty": "easy",
+      "q": "Which day is widely held so auspicious that new ventures and gold purchases need no separate muhurta?",
+      "options": ["Bhishma Ashtami", "Akshaya Tritiya", "Mahalaya Amavasya", "Naraka Chaturdashi"],
+      "answer": 1,
+      "explanation": "Akshaya Tritiya, the bright third of Vaishakha, is considered auspicious throughout; akshaya means imperishable."
+    },
+    {
+      "id": "muhurta-q11",
+      "difficulty": "medium",
+      "q": "A muhurta is made up of two of which smaller units of 24 minutes each?",
+      "options": ["Hora", "Prahar", "Ghatika", "Yama"],
+      "answer": 2,
+      "explanation": "A ghatika, also called ghadi or nazhigai, lasts 24 minutes, so two of them make one 48-minute muhurta."
+    },
+    {
+      "id": "muhurta-q12",
+      "difficulty": "medium",
+      "q": "Which named muhurta falls around midday and is widely held auspicious?",
+      "options": ["Brahma", "Godhuli", "Abhijit", "Nishita"],
+      "answer": 2,
+      "explanation": "The Abhijit Muhurta is the muhurta around local noon, traditionally regarded as favourable for most undertakings."
+    },
+    {
+      "id": "muhurta-q13",
+      "difficulty": "medium",
+      "q": "At which named period around midnight is Krishna's birth celebrated on Janmashtami?",
+      "options": ["Pradosh Kaal", "Abhijit Muhurta", "Nishita Kaal", "Brahma Muhurta"],
+      "answer": 2,
+      "explanation": "Janmashtami worship peaks at Nishita Kaal, the midnight hour when Krishna is believed to have been born."
+    },
+    {
+      "id": "muhurta-q14",
+      "difficulty": "medium",
+      "q": "Godhuli Bela, a time favoured for weddings in parts of North India, falls when?",
+      "options": ["At noon", "At dawn", "At dusk", "At midnight"],
+      "answer": 2,
+      "explanation": "Godhuli means cow-dust: it is the dusk hour when cattle return home, raising dust, and it is traditionally thought auspicious."
+    },
+    {
+      "id": "muhurta-q15",
+      "difficulty": "medium",
+      "q": "Diwali's Lakshmi Pooja is most widely timed to which period just after sunset?",
+      "options": ["Pradosh Kaal", "Abhijit Muhurta", "Brahma Muhurta", "Nishita Kaal"],
+      "answer": 0,
+      "explanation": "Panchangas commonly give the Lakshmi Pooja muhurta within Pradosh Kaal, the twilight period after sunset on Amavasya."
+    },
+    {
+      "id": "muhurta-q16",
+      "difficulty": "medium",
+      "q": "Which system, popular in Gujarat and Rajasthan, divides the day into slots named Amrit, Shubh, Labh and others?",
+      "options": ["Hora", "Choghadiya", "Ghatika", "Prahar"],
+      "answer": 1,
+      "explanation": "Choghadiya divides daytime and night-time into eight slots each, some auspicious like Amrit and Labh, others like Rog and Kaal to be avoided."
+    },
+    {
+      "id": "muhurta-q17",
+      "difficulty": "medium",
+      "q": "After which Ekadashi, when Vishnu is believed to wake, do weddings traditionally resume in much of North India?",
+      "options": ["Devshayani Ekadashi", "Vaikuntha Ekadashi", "Prabodhini Ekadashi", "Nirjala Ekadashi"],
+      "answer": 2,
+      "explanation": "Prabodhini, or Devutthana, Ekadashi in Kartika ends Chaturmas, and the wedding season reopens around Tulsi Vivah."
+    },
+    {
+      "id": "muhurta-q18",
+      "difficulty": "medium",
+      "q": "The science of choosing auspicious times belongs to which Vedanga?",
+      "options": ["Vyakarana", "Jyotisha", "Shiksha", "Kalpa"],
+      "answer": 1,
+      "explanation": "Jyotisha, the Vedanga of astronomy and time-reckoning, arose to time Vedic rites and later grew to include muhurta."
+    },
+    {
+      "id": "muhurta-q19",
+      "difficulty": "medium",
+      "q": "Along with Rahu Kalam, which daily period do South Indian calendars mark as unsuitable for beginnings?",
+      "options": ["Abhijit Muhurta", "Yamagandam", "Brahma Muhurta", "Amrit Kaal"],
+      "answer": 1,
+      "explanation": "Tamil and Telugu calendars print Rahu Kalam and Yamagandam for each day so that new work can be kept out of them."
+    },
+    {
+      "id": "muhurta-q20",
+      "difficulty": "medium",
+      "q": "In Maharashtra, which of these days is one of the 'sade teen muhurta', auspicious without any muhurta check?",
+      "options": ["Makar Sankranti", "Ganesh Chaturthi", "Nag Panchami", "Gudi Padwa"],
+      "answer": 3,
+      "explanation": "The three and a half muhurtas are Gudi Padwa, Akshaya Tritiya and Vijayadashami, with Diwali Padwa counted as the half."
+    },
+    {
+      "id": "muhurta-q21",
+      "difficulty": "medium",
+      "q": "During which fortnight, given to the ancestors, are weddings and new ventures traditionally avoided?",
+      "options": ["Navaratri", "Shravana Shukla Paksha", "Pitru Paksha", "Devi Paksha"],
+      "answer": 2,
+      "explanation": "Pitru Paksha is devoted to shraddha for the ancestors, so auspicious beginnings are customarily postponed until it ends."
+    },
+    {
+      "id": "muhurta-q22",
+      "difficulty": "medium",
+      "q": "For which rite, marking the start of construction, is a muhurta fixed to worship the earth?",
+      "options": ["Bhoomi Pooja", "Griha Pravesh", "Annaprashana", "Namakarana"],
+      "answer": 0,
+      "explanation": "Bhoomi Pooja honours the earth and the site before ground is broken, and its timing is set by an auspicious muhurta."
+    },
+    {
+      "id": "muhurta-q23",
+      "difficulty": "hard",
+      "q": "At the muhurtham of a Telugu wedding, what paste do bride and groom place on each other's heads?",
+      "options": ["Ghee and honey", "Cumin and jaggery", "Turmeric and rice", "Sandal and saffron"],
+      "answer": 1,
+      "explanation": "Jeelakarra-bellam, a paste of cumin and jaggery, is placed on each other's heads at the exact muhurtham, the binding moment of the wedding."
+    },
+    {
+      "id": "muhurta-q24",
+      "difficulty": "hard",
+      "q": "Which classic Sanskrit text is devoted to choosing auspicious times for rites?",
+      "options": ["Arthashastra", "Muhurta Chintamani", "Natyashastra", "Amarakosha"],
+      "answer": 1,
+      "explanation": "The Muhurta Chintamani, composed around 1600, remains a standard reference for astrologers fixing muhurtas."
+    },
+    {
+      "id": "muhurta-q25",
+      "difficulty": "hard",
+      "q": "Which classic text advises 'brahme muhurte uttishthet svastho', rising in the Brahma Muhurta to guard one's health?",
+      "options": ["Kamasutra", "Arthashastra", "Natyashastra", "Ashtanga Hridaya"],
+      "answer": 3,
+      "explanation": "Vagbhata's Ayurvedic Ashtanga Hridaya opens its chapter on daily routine by advising the healthy to rise in the Brahma Muhurta."
+    },
+    {
+      "id": "muhurta-q26",
+      "difficulty": "hard",
+      "q": "The Vedanga Jyotisha, composed to time Vedic rites, is traditionally attributed to whom?",
+      "options": ["Varahamihira", "Panini", "Aryabhata", "Lagadha"],
+      "answer": 3,
+      "explanation": "The Vedanga Jyotisha, the oldest Indian text on time-keeping for sacrifices, is credited to Lagadha."
+    },
+    {
+      "id": "muhurta-q27",
+      "difficulty": "hard",
+      "q": "The midday Abhijit Muhurta shares its name with an extra nakshatra identified with which star?",
+      "options": ["Canopus", "Polaris", "Sirius", "Vega"],
+      "answer": 3,
+      "explanation": "Abhijit, the intercalary 28th nakshatra of older lists, is identified with Vega, the bright star in Lyra."
+    },
+    {
+      "id": "muhurta-q28",
+      "difficulty": "hard",
+      "q": "Which month-long period, when the Sun is in Dhanu or Meena, is avoided for weddings in North India?",
+      "options": ["Kharmas", "Pitru Paksha", "Chaturmas", "Adhik Maas"],
+      "answer": 0,
+      "explanation": "Kharmas covers the Sun's transit through Sagittarius and Pisces, and auspicious ceremonies are customarily not held during it."
+    },
+    {
+      "id": "muhurta-q29",
+      "difficulty": "hard",
+      "q": "The Tamil system of good and bad daily slots, printed in calendars as 'Gowri Nalla Neram', is named after which goddess?",
+      "options": ["Gowri", "Ganga", "Lakshmi", "Saraswati"],
+      "answer": 0,
+      "explanation": "Gowri Panchangam, named for the goddess Gowri or Parvati, divides each day into slots marked good or bad for beginnings."
+    },
+    {
+      "id": "muhurta-q30",
+      "difficulty": "hard",
+      "q": "The name Choghadiya reflects that each of its slots spans how many ghadis?",
+      "options": ["Eight", "Six", "Two", "Four"],
+      "answer": 3,
+      "explanation": "Chau-ghadiya means four ghadis; in practice the day and the night are each split into eight slots of roughly an hour and a half."
+    }
+  ]
+}

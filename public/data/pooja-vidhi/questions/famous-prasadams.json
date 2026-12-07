@@ -1,0 +1,245 @@
+{
+  "cardId": "famous-prasadams",
+  "questions": [
+    {
+      "id": "famous-prasadams-q01",
+      "difficulty": "easy",
+      "q": "The famous Tirupati laddu is the prasadam of the Tirumala temple of which deity?",
+      "options": ["Lord Venkateswara", "Lord Jagannath", "Lord Ranganatha", "Lord Padmanabhaswamy"],
+      "answer": 0,
+      "explanation": "The laddu is the signature prasadam of the Venkateswara temple on the Tirumala hills in Andhra Pradesh."
+    },
+    {
+      "id": "famous-prasadams-q02",
+      "difficulty": "easy",
+      "q": "Palani's celebrated panchamirtham is the prasadam of a hill temple to which deity?",
+      "options": ["Narasimha", "Ganesha", "Murugan", "Ayyappa"],
+      "answer": 2,
+      "explanation": "The Palani hill temple in Tamil Nadu is dedicated to Murugan as Dandayudhapani, and its panchamirtham is famous across the south."
+    },
+    {
+      "id": "famous-prasadams-q03",
+      "difficulty": "easy",
+      "q": "Aravana payasam is the best-known prasadam of the Sabarimala shrine of which deity?",
+      "options": ["Krishna", "Ayyappa", "Murugan", "Vitthala"],
+      "answer": 1,
+      "explanation": "Sabarimala in Kerala is the hill shrine of Ayyappa, and pilgrims carry its dark, sweet aravana payasam home."
+    },
+    {
+      "id": "famous-prasadams-q04",
+      "difficulty": "easy",
+      "q": "In Ambalapuzha's famous pal payasam, what does the word \"pal\" mean?",
+      "options": ["Sugar", "Ghee", "Milk", "Rice"],
+      "answer": 2,
+      "explanation": "Pal means milk in Malayalam and Tamil, and the Ambalapuzha pal payasam is a slow-cooked sweet of milk, rice and sugar."
+    },
+    {
+      "id": "famous-prasadams-q05",
+      "difficulty": "easy",
+      "q": "Ambalapuzha, whose Krishna temple is famous for its pal payasam, is in which state?",
+      "options": ["Karnataka", "Goa", "Tamil Nadu", "Kerala"],
+      "answer": 3,
+      "explanation": "The Ambalapuzha Sri Krishna temple stands in Alappuzha district of Kerala, and its payasam is among the state's best-known offerings."
+    },
+    {
+      "id": "famous-prasadams-q06",
+      "difficulty": "easy",
+      "q": "The Mahaprasad of Puri in Odisha is first offered to which deity?",
+      "options": ["Vitthala", "Venkateswara", "Jagannath", "Lingaraja"],
+      "answer": 2,
+      "explanation": "The Mahaprasad is cooked in the kitchen of the Jagannath temple at Puri and offered to Jagannath before being shared with devotees."
+    },
+    {
+      "id": "famous-prasadams-q07",
+      "difficulty": "easy",
+      "q": "The Sanskrit word prasadam, for food shared after worship, literally means what?",
+      "options": ["Grace or favour", "Sacred fire", "Holy water", "Sacred thread"],
+      "answer": 0,
+      "explanation": "Prasada means grace or favour: food offered to the deity is received back as a token of divine grace."
+    },
+    {
+      "id": "famous-prasadams-q08",
+      "difficulty": "easy",
+      "q": "What is food offered to the deity during a pooja called, before it is shared as prasadam?",
+      "options": ["Achamana", "Arghya", "Tilaka", "Naivedya"],
+      "answer": 3,
+      "explanation": "Naivedya is the food offering placed before the deity; once offered, it is distributed as prasadam."
+    },
+    {
+      "id": "famous-prasadams-q09",
+      "difficulty": "easy",
+      "q": "Palani, home of the famous panchamirtham, is in which state?",
+      "options": ["Tamil Nadu", "Kerala", "Karnataka", "Andhra Pradesh"],
+      "answer": 0,
+      "explanation": "Palani is in Dindigul district of Tamil Nadu, and its hill temple to Murugan draws pilgrims throughout the year."
+    },
+    {
+      "id": "famous-prasadams-q10",
+      "difficulty": "easy",
+      "q": "The Tirupati laddu is rich with which fat, used generously in its making?",
+      "options": ["Mustard oil", "Ghee", "Sesame oil", "Coconut oil"],
+      "answer": 1,
+      "explanation": "The laddu is made with gram flour, sugar and generous amounts of ghee, studded with cashews, raisins and cardamom."
+    },
+    {
+      "id": "famous-prasadams-q11",
+      "difficulty": "medium",
+      "q": "The Tirupati laddu is built on which flour, made into tiny fried drops before shaping?",
+      "options": ["Wheat flour", "Rice flour", "Bengal gram flour", "Ragi flour"],
+      "answer": 2,
+      "explanation": "Besan, or Bengal gram flour, is fried into small boondi-like drops that are bound with sugar syrup and ghee into the laddu."
+    },
+    {
+      "id": "famous-prasadams-q12",
+      "difficulty": "medium",
+      "q": "Which body runs the Tirumala temple and makes the Tirupati laddu?",
+      "options": ["Guruvayur Devaswom", "Tirumala Tirupati Devasthanams", "Shri Jagannath Temple Administration", "Travancore Devaswom Board"],
+      "answer": 1,
+      "explanation": "Tirumala Tirupati Devasthanams, or TTD, manages the Venkateswara temple and its large laddu kitchens."
+    },
+    {
+      "id": "famous-prasadams-q13",
+      "difficulty": "medium",
+      "q": "Which board administers the Sabarimala temple, source of the aravana payasam?",
+      "options": ["Guruvayur Devaswom", "Travancore Devaswom Board", "Malabar Devaswom Board", "Cochin Devaswom Board"],
+      "answer": 1,
+      "explanation": "Sabarimala is one of the temples under the Travancore Devaswom Board, which also oversees its aravana production."
+    },
+    {
+      "id": "famous-prasadams-q14",
+      "difficulty": "medium",
+      "q": "Sabarimala's aravana payasam is made from rice and ghee sweetened with what?",
+      "options": ["Sugar candy", "Jaggery", "Date syrup", "Honey"],
+      "answer": 1,
+      "explanation": "Aravana is a thick, dark payasam of rice cooked with jaggery and ghee, which helps it keep for the journey home."
+    },
+    {
+      "id": "famous-prasadams-q15",
+      "difficulty": "medium",
+      "q": "Besides aravana, which fried sweet is the other famous prasadam of Sabarimala?",
+      "options": ["Appam", "Modak", "Mysore pak", "Jalebi"],
+      "answer": 0,
+      "explanation": "The Sabarimala appam, made from rice flour, jaggery and banana fried in ghee, is sold alongside the aravana."
+    },
+    {
+      "id": "famous-prasadams-q16",
+      "difficulty": "medium",
+      "q": "Which fruit forms the base of Palani's panchamirtham?",
+      "options": ["Jackfruit", "Pineapple", "Banana", "Mango"],
+      "answer": 2,
+      "explanation": "Palani panchamirtham is a thick blend of bananas with jaggery, ghee, honey, cardamom and other sweet ingredients."
+    },
+    {
+      "id": "famous-prasadams-q17",
+      "difficulty": "medium",
+      "q": "Palani is one of the six sacred abodes of Murugan, known by what collective name?",
+      "options": ["Navagraha Sthalam", "Arupadai Veedu", "Divya Desam", "Pancha Bhoota Sthalam"],
+      "answer": 1,
+      "explanation": "The Arupadai Veedu are six Murugan shrines in Tamil Nadu, including Palani, Tiruchendur and Swamimalai."
+    },
+    {
+      "id": "famous-prasadams-q18",
+      "difficulty": "medium",
+      "q": "According to legend, the Ambalapuzha pal payasam began with a chess wager whose prize was what?",
+      "options": ["Rice doubling on each square", "A gold coin on each square", "A village for every win", "An elephant for every pawn"],
+      "answer": 0,
+      "explanation": "In the legend, Krishna as a sage asked for rice grains doubling on every square; the king repaid the debt by serving payasam to pilgrims."
+    },
+    {
+      "id": "famous-prasadams-q19",
+      "difficulty": "medium",
+      "q": "In what are the Mahaprasad dishes of the Puri Jagannath temple traditionally cooked?",
+      "options": ["Iron woks", "Copper cauldrons", "Brass vessels", "Earthen pots"],
+      "answer": 3,
+      "explanation": "The temple kitchen cooks Mahaprasad in fresh earthen pots stacked over wood fires, and the pots are not reused."
+    },
+    {
+      "id": "famous-prasadams-q20",
+      "difficulty": "medium",
+      "q": "In which market within the Puri Jagannath temple complex is Mahaprasad sold to devotees?",
+      "options": ["Ananda Bazar", "Bada Bazar", "Meena Bazar", "Johari Bazar"],
+      "answer": 0,
+      "explanation": "Ananda Bazar, inside the temple walls, is where devotees buy and share the cooked Mahaprasad."
+    },
+    {
+      "id": "famous-prasadams-q21",
+      "difficulty": "medium",
+      "q": "The panchamrita used in pooja for bathing a deity traditionally mixes milk, curd, ghee, honey and what?",
+      "options": ["Sesame oil", "Turmeric", "Sugar", "Rice flour"],
+      "answer": 2,
+      "explanation": "Panchamrita, the five nectars, is milk, curd, ghee, honey and sugar; Palani's panchamirtham is a richer, fruit-based relative."
+    },
+    {
+      "id": "famous-prasadams-q22",
+      "difficulty": "medium",
+      "q": "In what is Sabarimala's aravana payasam usually packed for pilgrims to carry home?",
+      "options": ["Clay pots", "Palm-leaf boxes", "Banana leaves", "Sealed tins"],
+      "answer": 3,
+      "explanation": "Aravana is filled into sealed tins at Sabarimala, so pilgrims can carry it long distances without it spoiling."
+    },
+    {
+      "id": "famous-prasadams-q23",
+      "difficulty": "hard",
+      "q": "By tradition, food offered to Jagannath becomes Mahaprasad only after it is also offered to which goddess?",
+      "options": ["Bimala", "Mangala", "Subhadra", "Kamakhya"],
+      "answer": 0,
+      "explanation": "The goddess Bimala has a shrine in the Puri temple complex, and by tradition the offering becomes Mahaprasad after it reaches her."
+    },
+    {
+      "id": "famous-prasadams-q24",
+      "difficulty": "hard",
+      "q": "Venkateswara of Tirumala, whose laddu is famed, is called Edukondalavadu in Telugu, meaning lord of what?",
+      "options": ["The seven hills", "The seven sages", "The seven seas", "The seven rivers"],
+      "answer": 0,
+      "explanation": "Tirumala is known for its seven hills, the Saptagiri, and Venkateswara is lovingly called the lord of the seven hills."
+    },
+    {
+      "id": "famous-prasadams-q25",
+      "difficulty": "hard",
+      "q": "By tradition, the Palani Murugan idol was fashioned from navapashanam by which Siddhar?",
+      "options": ["Thirumoolar", "Bhogar", "Agathiyar", "Pambatti Siddhar"],
+      "answer": 1,
+      "explanation": "Tradition credits the Siddhar Bhogar with making the Palani idol from navapashanam, a compound of nine minerals; his shrine is on the hill."
+    },
+    {
+      "id": "famous-prasadams-q26",
+      "difficulty": "hard",
+      "q": "The Mahaprasad of the Puri Jagannath temple is also known by which Odia name?",
+      "options": ["Dalma", "Chhena poda", "Pakhala", "Abhada"],
+      "answer": 3,
+      "explanation": "Abhada is the Odia name for Jagannath's Mahaprasad, the rice, dal and vegetable dishes cooked in the temple kitchen."
+    },
+    {
+      "id": "famous-prasadams-q27",
+      "difficulty": "hard",
+      "q": "Sun-dried rice Mahaprasad of the Puri Jagannath temple, carried home by pilgrims, is called what?",
+      "options": ["Pakhala", "Nirmalya", "Khaja", "Chhena poda"],
+      "answer": 1,
+      "explanation": "Nirmalya, rice prasad dried in the sun, keeps for a long time and is treasured in homes far from Puri."
+    },
+    {
+      "id": "famous-prasadams-q28",
+      "difficulty": "hard",
+      "q": "Sabarimala's pilgrimage season, when aravana is most in demand, ends with which festival in January?",
+      "options": ["Vishu", "Attukal Pongala", "Makaravilakku", "Thrissur Pooram"],
+      "answer": 2,
+      "explanation": "The season runs through the Mandala period and culminates at Makara Sankranti with the Makaravilakku festival."
+    },
+    {
+      "id": "famous-prasadams-q29",
+      "difficulty": "hard",
+      "q": "What is the two-part cloth bundle that Sabarimala pilgrims carry on their heads?",
+      "options": ["Kavadi", "Kalasam", "Thottil", "Irumudi"],
+      "answer": 3,
+      "explanation": "The irumudi holds offerings for Ayyappa, including a ghee-filled coconut, in one part and the pilgrim's provisions in the other."
+    },
+    {
+      "id": "famous-prasadams-q30",
+      "difficulty": "hard",
+      "q": "Sabarimala, home of the aravana payasam, lies in which district of Kerala?",
+      "options": ["Kollam", "Kottayam", "Idukki", "Pathanamthitta"],
+      "answer": 3,
+      "explanation": "The Sabarimala temple stands in the forested Western Ghats of Pathanamthitta district."
+    }
+  ]
+}

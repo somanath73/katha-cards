@@ -1,0 +1,245 @@
+{
+  "cardId": "nageshwar",
+  "questions": [
+    {
+      "id": "nageshwar-q01",
+      "difficulty": "easy",
+      "q": "Nageshwar is one of which sacred group of Shiva shrines?",
+      "options": ["The twelve jyotirlingas", "The Char Dham", "The Divya Desams", "The Shakti Peethas"],
+      "answer": 0,
+      "explanation": "Nageshwar is revered as one of the twelve jyotirlingas, where Shiva is worshipped as a lingam of light."
+    },
+    {
+      "id": "nageshwar-q02",
+      "difficulty": "easy",
+      "q": "Near which famous pilgrimage town does the Nageshwar Jyotirlinga stand?",
+      "options": ["Nashik", "Ujjain", "Dwarka", "Somnath"],
+      "answer": 2,
+      "explanation": "Nageshwar lies a short drive from Dwarka on the Saurashtra coast, and most pilgrims visit both together."
+    },
+    {
+      "id": "nageshwar-q03",
+      "difficulty": "easy",
+      "q": "What great landmark rises beside the Nageshwar shrine?",
+      "options": ["A tall victory tower", "A seated statue of Shiva", "A great stepped tank", "A thousand-pillared hall"],
+      "answer": 1,
+      "explanation": "A towering seated image of Shiva in the open air marks Nageshwar from far across the flat countryside."
+    },
+    {
+      "id": "nageshwar-q04",
+      "difficulty": "easy",
+      "q": "What does the name Nageshwar mean?",
+      "options": ["Lord of serpents", "Lord of time", "Lord of the ocean", "Lord of mountains"],
+      "answer": 0,
+      "explanation": "Naga means serpent and Ishwar lord: Shiva, who wears serpents as ornaments, is the Lord of Serpents."
+    },
+    {
+      "id": "nageshwar-q05",
+      "difficulty": "easy",
+      "q": "The Nageshwar Jyotirlinga is dedicated to which god?",
+      "options": ["Hanuman", "Vishnu", "Shiva", "Krishna"],
+      "answer": 2,
+      "explanation": "Nageshwar enshrines Shiva in the form of a jyotirlinga, though it lies in Krishna's Dwarka country."
+    },
+    {
+      "id": "nageshwar-q06",
+      "difficulty": "easy",
+      "q": "Which demon is linked with the legend of the Nageshwar Jyotirlinga?",
+      "options": ["Tarakasura", "Tripurasura", "Andhaka", "Daruka"],
+      "answer": 3,
+      "explanation": "By legend, Shiva appeared here to destroy the demon Daruka and save a devotee he had imprisoned."
+    },
+    {
+      "id": "nageshwar-q07",
+      "difficulty": "easy",
+      "q": "In which state is the Nageshwar Jyotirlinga?",
+      "options": ["Uttarakhand", "Gujarat", "Maharashtra", "Madhya Pradesh"],
+      "answer": 1,
+      "explanation": "Nageshwar is in Gujarat's Devbhumi Dwarka district, at the western edge of the Saurashtra peninsula."
+    },
+    {
+      "id": "nageshwar-q08",
+      "difficulty": "easy",
+      "q": "Besides Nageshwar, which other jyotirlinga lies in Gujarat?",
+      "options": ["Trimbakeshwar", "Mahakaleshwar", "Kedarnath", "Somnath"],
+      "answer": 3,
+      "explanation": "Gujarat has two jyotirlingas, Somnath at Prabhas Patan and Nageshwar near Dwarka."
+    },
+    {
+      "id": "nageshwar-q09",
+      "difficulty": "easy",
+      "q": "Which serpent does Shiva, the Lord of Serpents at Nageshwar, wear around his neck?",
+      "options": ["Vasuki", "Kaliya", "Takshaka", "Shesha"],
+      "answer": 0,
+      "explanation": "Vasuki, king of serpents, coils around Shiva's neck; Shesha is the serpent on whom Vishnu rests."
+    },
+    {
+      "id": "nageshwar-q10",
+      "difficulty": "easy",
+      "q": "Which night festival of Shiva draws the largest crowds to Nageshwar?",
+      "options": ["Mahashivratri", "Navratri", "Diwali", "Holi"],
+      "answer": 0,
+      "explanation": "Mahashivratri, the great night of Shiva, brings night-long worship and huge crowds to Nageshwar."
+    },
+    {
+      "id": "nageshwar-q11",
+      "difficulty": "medium",
+      "q": "According to legend, which Shiva devotee did Daruka imprison before Shiva appeared at Nageshwar?",
+      "options": ["Markandeya", "Upamanyu", "Shrikar", "Supriya"],
+      "answer": 3,
+      "explanation": "By legend, the devotee Supriya kept worshipping Shiva in captivity, and Shiva rose from the earth to free him."
+    },
+    {
+      "id": "nageshwar-q12",
+      "difficulty": "medium",
+      "q": "According to legend, what was the Shiva devotee held captive by Daruka before Shiva appeared at Nageshwar?",
+      "options": ["A priest", "A merchant", "A fisherman", "A king"],
+      "answer": 1,
+      "explanation": "In the Shiva Purana story, the devotee was a merchant, seized with his companions by Daruka's followers and kept in chains."
+    },
+    {
+      "id": "nageshwar-q13",
+      "difficulty": "medium",
+      "q": "The jyotirlinga hymn places Nageshwar in which forest?",
+      "options": ["Dharmaranya", "Naimisharanya", "Darukavana", "Dandakaranya"],
+      "answer": 2,
+      "explanation": "The hymn says Nagesham Darukavane, Nageshwar in the Daruka forest, named after the demon of the legend."
+    },
+    {
+      "id": "nageshwar-q14",
+      "difficulty": "medium",
+      "q": "Nageshwar lies on the road from Dwarka towards which island?",
+      "options": ["Bet Dwarka", "Shial Bet", "Diu", "Piram"],
+      "answer": 0,
+      "explanation": "Pilgrims usually stop at Nageshwar on the way from Dwarka to Okha and the island of Bet Dwarka."
+    },
+    {
+      "id": "nageshwar-q15",
+      "difficulty": "medium",
+      "q": "According to legend, Shiva appeared as an endless pillar of light, the idea behind the jyotirlingas, to end a quarrel between which gods?",
+      "options": ["Indra and Agni", "Brahma and Vishnu", "Surya and Chandra", "Vishnu and Indra"],
+      "answer": 1,
+      "explanation": "Brahma and Vishnu argued over who was greater, and Shiva appeared as a boundless column of light to humble them both."
+    },
+    {
+      "id": "nageshwar-q16",
+      "difficulty": "medium",
+      "q": "Which leaf is traditionally offered on the lingam at Nageshwar, as at Shiva shrines everywhere?",
+      "options": ["Tulsi", "Bilva", "Banana", "Peepal"],
+      "answer": 1,
+      "explanation": "The three-lobed bilva leaf is dear to Shiva; tulsi is offered to Vishnu and Krishna."
+    },
+    {
+      "id": "nageshwar-q17",
+      "difficulty": "medium",
+      "q": "Nageshwar lies on which peninsula of Gujarat?",
+      "options": ["Konkan", "Saurashtra", "Malabar", "Kutch"],
+      "answer": 1,
+      "explanation": "Nageshwar, Dwarka and Somnath all lie on the Saurashtra peninsula, also called Kathiawar."
+    },
+    {
+      "id": "nageshwar-q18",
+      "difficulty": "medium",
+      "q": "Which temple in Maharashtra's Hingoli district also claims to be the Nageshwar jyotirlinga?",
+      "options": ["Aundha Nagnath", "Bhimashankar", "Trimbakeshwar", "Grishneshwar"],
+      "answer": 0,
+      "explanation": "Aundha Nagnath also claims the title; the other three are separate jyotirlingas in Maharashtra."
+    },
+    {
+      "id": "nageshwar-q19",
+      "difficulty": "medium",
+      "q": "What is the five-syllable mantra chanted to Shiva by devotees at Nageshwar called?",
+      "options": ["Gayatri", "Bija mantra", "Panchakshara", "Ashtakshara"],
+      "answer": 2,
+      "explanation": "Namah Shivaya, the Panchakshara or five-syllable mantra, is the core chant of Shiva worship; the Ashtakshara is Vishnu's."
+    },
+    {
+      "id": "nageshwar-q20",
+      "difficulty": "medium",
+      "q": "Which of these jyotirlingas lies in Madhya Pradesh?",
+      "options": ["Grishneshwar", "Bhimashankar", "Omkareshwar", "Baidyanath"],
+      "answer": 2,
+      "explanation": "Omkareshwar and Mahakaleshwar are Madhya Pradesh's two jyotirlingas; Nageshwar is one of Gujarat's two."
+    },
+    {
+      "id": "nageshwar-q21",
+      "difficulty": "medium",
+      "q": "Besides the demon of the Nageshwar legend, who else in the Krishna story is named Daruka?",
+      "options": ["Krishna's brother", "Krishna's father-in-law", "Krishna's charioteer", "Krishna's guru"],
+      "answer": 2,
+      "explanation": "Daruka was Krishna's faithful charioteer, a fitting coincidence for a shrine so close to Dwarka."
+    },
+    {
+      "id": "nageshwar-q22",
+      "difficulty": "medium",
+      "q": "In most of India, Nag Panchami, the festival of serpents, falls in which month?",
+      "options": ["Magh", "Shravan", "Kartik", "Chaitra"],
+      "answer": 1,
+      "explanation": "Nag Panchami falls in the monsoon month of Shravan, the month also held especially sacred to Shiva."
+    },
+    {
+      "id": "nageshwar-q23",
+      "difficulty": "hard",
+      "q": "Which temple group in Uttarakhand's Almora district is also put forward as the Nageshwar jyotirlinga?",
+      "options": ["Tungnath", "Baijnath", "Kedarnath", "Jageshwar"],
+      "answer": 3,
+      "explanation": "The Jageshwar temples near Almora are also claimed as the Daruka-forest jyotirlinga, alongside Nageshwar and Aundha."
+    },
+    {
+      "id": "nageshwar-q24",
+      "difficulty": "hard",
+      "q": "Which music producer's family trust funded the renovation of Nageshwar and its great Shiva statue?",
+      "options": ["Raj Kapoor", "Gulshan Kumar", "Yash Chopra", "Subhash Ghai"],
+      "answer": 1,
+      "explanation": "The Nageshwar temple was renovated with funding from the T-Series founder Gulshan Kumar and his family in the 1990s."
+    },
+    {
+      "id": "nageshwar-q25",
+      "difficulty": "hard",
+      "q": "Gopi Talav, near Nageshwar, is the traditional source of what?",
+      "options": ["Gopi chandan clay", "Sacred ash", "Kumkum powder", "Rudraksha beads"],
+      "answer": 0,
+      "explanation": "The pale yellow clay of Gopi Talav, called gopi chandan, is used by Vaishnava devotees for their forehead marks."
+    },
+    {
+      "id": "nageshwar-q26",
+      "difficulty": "hard",
+      "q": "Which epithet of Shiva, the Lord of Serpents at Nageshwar, means one adorned with serpents?",
+      "options": ["Chandrashekhara", "Nilakantha", "Gangadhara", "Nagabhushana"],
+      "answer": 3,
+      "explanation": "Nagabhushana means he whose ornaments are serpents; Chandrashekhara is moon-crested and Nilakantha blue-throated."
+    },
+    {
+      "id": "nageshwar-q27",
+      "difficulty": "hard",
+      "q": "In the churning of the ocean, what role did Vasuki, Shiva's serpent, play?",
+      "options": ["The base of the rod", "The churning rod", "The churning rope", "The guardian of nectar"],
+      "answer": 2,
+      "explanation": "Vasuki was wound round Mount Mandara as the rope; the mountain was the rod and Vishnu as a tortoise its base."
+    },
+    {
+      "id": "nageshwar-q28",
+      "difficulty": "hard",
+      "q": "Which section of the Shiva Purana tells the legends of the jyotirlingas, including Nageshwar?",
+      "options": ["Rudra Samhita", "Vidyeshvara Samhita", "Uma Samhita", "Kotirudra Samhita"],
+      "answer": 3,
+      "explanation": "The Kotirudra Samhita of the Shiva Purana narrates the jyotirlingas, among them the tale of Daruka and Supriya."
+    },
+    {
+      "id": "nageshwar-q29",
+      "difficulty": "hard",
+      "q": "Temple images of Shiva emerging from the endless pillar of light are known by which name?",
+      "options": ["Ardhanarishvara", "Bhikshatana", "Nataraja", "Lingodbhava"],
+      "answer": 3,
+      "explanation": "The Lingodbhava image shows Shiva within the fiery pillar, with Brahma as a swan above and Vishnu as a boar below."
+    },
+    {
+      "id": "nageshwar-q30",
+      "difficulty": "hard",
+      "q": "Okha and Bet Dwarka, near Nageshwar, lie at the mouth of which gulf?",
+      "options": ["Gulf of Kutch", "Gulf of Khambhat", "Gulf of Mannar", "Persian Gulf"],
+      "answer": 0,
+      "explanation": "The Okhamandal coast around Nageshwar faces the entrance to the Gulf of Kutch, with Bet Dwarka just offshore."
+    }
+  ]
+}

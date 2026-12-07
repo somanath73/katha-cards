@@ -1,0 +1,245 @@
+{
+  "cardId": "ekadashi-vrat",
+  "questions": [
+    {
+      "id": "ekadashi-vrat-q01",
+      "difficulty": "easy",
+      "q": "Which deity is honoured on the Ekadashi fast?",
+      "options": ["Vishnu", "Surya", "Ganesha", "Shiva"],
+      "answer": 0,
+      "explanation": "Ekadashi is the day sacred to Vishnu, and devotees fast and worship him in his forms such as Narayana."
+    },
+    {
+      "id": "ekadashi-vrat-q02",
+      "difficulty": "easy",
+      "q": "Ekadashi falls on which day of the lunar fortnight?",
+      "options": ["The fifteenth", "The ninth", "The eleventh", "The thirteenth"],
+      "answer": 2,
+      "explanation": "Ekadashi means eleven in Sanskrit, and it comes twice a month, once in each fortnight."
+    },
+    {
+      "id": "ekadashi-vrat-q03",
+      "difficulty": "easy",
+      "q": "Which foods are traditionally avoided on Ekadashi?",
+      "options": ["Milk and curd", "Fresh fruit", "Potatoes", "Grains such as rice"],
+      "answer": 3,
+      "explanation": "On Ekadashi many devotees give up cereals and pulses, rice above all, and eat fruit, milk and tubers."
+    },
+    {
+      "id": "ekadashi-vrat-q04",
+      "difficulty": "easy",
+      "q": "About how many Ekadashi fasts fall in a normal year?",
+      "options": ["Twelve", "Forty-eight", "Twenty-four", "Thirty-six"],
+      "answer": 2,
+      "explanation": "There are two Ekadashis in every lunar month, so about twenty-four in a year, with more in a leap year."
+    },
+    {
+      "id": "ekadashi-vrat-q05",
+      "difficulty": "easy",
+      "q": "What is the rite of breaking the Ekadashi fast called?",
+      "options": ["Parana", "Dakshina", "Abhisheka", "Sankalpa"],
+      "answer": 0,
+      "explanation": "Parana is the breaking of the fast, done at a set time after sunrise on the day after Ekadashi."
+    },
+    {
+      "id": "ekadashi-vrat-q06",
+      "difficulty": "easy",
+      "q": "On which day is the Ekadashi fast traditionally broken?",
+      "options": ["Dwadashi, the twelfth", "Chaturdashi, the fourteenth", "Dashami, the tenth", "Trayodashi, the thirteenth"],
+      "answer": 0,
+      "explanation": "The fast is broken the next morning, on Dwadashi, after worship and often a gift of food."
+    },
+    {
+      "id": "ekadashi-vrat-q07",
+      "difficulty": "easy",
+      "q": "The leaves of which sacred plant are offered to Vishnu in worship?",
+      "options": ["Madar", "Tulsi", "Durva", "Bilva"],
+      "answer": 1,
+      "explanation": "Tulsi is dear to Vishnu and is offered to him, while bilva is for Shiva and durva for Ganesha."
+    },
+    {
+      "id": "ekadashi-vrat-q08",
+      "difficulty": "easy",
+      "q": "In which state is Pandharpur, where pilgrims gather on Ashadhi Ekadashi?",
+      "options": ["Odisha", "Gujarat", "Madhya Pradesh", "Maharashtra"],
+      "answer": 3,
+      "explanation": "Pandharpur, on the Bhima river, draws lakhs of warkari pilgrims who walk there to worship Vithoba."
+    },
+    {
+      "id": "ekadashi-vrat-q09",
+      "difficulty": "easy",
+      "q": "Which dish of sago pearls is a popular food on fast days like Ekadashi?",
+      "options": ["Rava upma", "Poha", "Sabudana khichdi", "Idli"],
+      "answer": 2,
+      "explanation": "Sabudana, made from sago, is eaten on fasts, usually cooked with potato, peanuts and rock salt."
+    },
+    {
+      "id": "ekadashi-vrat-q10",
+      "difficulty": "easy",
+      "q": "On which serpent does Vishnu recline during his cosmic sleep?",
+      "options": ["Kaliya", "Takshaka", "Shesha", "Vasuki"],
+      "answer": 2,
+      "explanation": "Vishnu is shown reclining on the many-hooded serpent Shesha, floating on the cosmic ocean."
+    },
+    {
+      "id": "ekadashi-vrat-q11",
+      "difficulty": "medium",
+      "q": "Devshayani Ekadashi marks the start of Vishnu's sleep for how long, by tradition?",
+      "options": ["Four weeks", "Four years", "Four months", "Forty days"],
+      "answer": 2,
+      "explanation": "Vishnu is believed to sleep for four months, called Chaturmas, and wake on Prabodhini Ekadashi."
+    },
+    {
+      "id": "ekadashi-vrat-q12",
+      "difficulty": "medium",
+      "q": "The waking of Vishnu on Prabodhini Ekadashi begins the season of which wedding rite?",
+      "options": ["Sita Kalyanam", "Tulsi Vivah", "Rukmini Kalyanam", "Meenakshi Kalyanam"],
+      "answer": 1,
+      "explanation": "Tulsi Vivah, the ritual wedding of the Tulsi plant to Vishnu, begins after the Ekadashi on which he wakes."
+    },
+    {
+      "id": "ekadashi-vrat-q13",
+      "difficulty": "medium",
+      "q": "In the legend of Utpanna Ekadashi, the goddess Ekadashi slays which demon?",
+      "options": ["Hiranyaksha", "Madhu", "Mahishasura", "Mura"],
+      "answer": 3,
+      "explanation": "The goddess Ekadashi arose from Vishnu's body to kill Mura, giving Vishnu the name Murari."
+    },
+    {
+      "id": "ekadashi-vrat-q14",
+      "difficulty": "medium",
+      "q": "Gita Jayanti, the anniversary of the Bhagavad Gita, falls on which Ekadashi?",
+      "options": ["Mokshada Ekadashi", "Papmochani Ekadashi", "Kamada Ekadashi", "Devshayani Ekadashi"],
+      "answer": 0,
+      "explanation": "Tradition holds that Krishna taught the Gita to Arjuna on Mokshada Ekadashi, in the bright fortnight."
+    },
+    {
+      "id": "ekadashi-vrat-q15",
+      "difficulty": "medium",
+      "q": "Nirjala Ekadashi is linked with which Pandava, who found fasting hard?",
+      "options": ["Arjuna", "Yudhishthira", "Bhima", "Nakula"],
+      "answer": 2,
+      "explanation": "Bhima, a big eater, was advised to keep this one waterless fast, so it is also called Bhimaseni Ekadashi."
+    },
+    {
+      "id": "ekadashi-vrat-q16",
+      "difficulty": "medium",
+      "q": "In the Bhagavata Purana, which king's Ekadashi vow was tested by the sage Durvasa?",
+      "options": ["Yayati", "Ambarisha", "Shibi", "Harishchandra"],
+      "answer": 1,
+      "explanation": "Durvasa arrived as Ambarisha was about to break his Ekadashi fast, and the king's devotion was shown to be great."
+    },
+    {
+      "id": "ekadashi-vrat-q17",
+      "difficulty": "medium",
+      "q": "Which seed gives Shattila Ekadashi its name?",
+      "options": ["Cumin", "Sesame", "Poppy", "Mustard"],
+      "answer": 1,
+      "explanation": "Shat means six and tila means sesame, as the day is observed with sesame used in six ways."
+    },
+    {
+      "id": "ekadashi-vrat-q18",
+      "difficulty": "medium",
+      "q": "Which tree is worshipped on Amalaki Ekadashi?",
+      "options": ["Bilva", "Banyan", "Peepal", "Amla"],
+      "answer": 3,
+      "explanation": "On Amalaki Ekadashi worshippers honour the amla tree, the Indian gooseberry, and Vishnu."
+    },
+    {
+      "id": "ekadashi-vrat-q19",
+      "difficulty": "medium",
+      "q": "Who is the form of Vishnu worshipped at Pandharpur?",
+      "options": ["Khandoba", "Vithoba", "Venkateshwara", "Jagannath"],
+      "answer": 1,
+      "explanation": "Vithoba, also called Vitthala or Panduranga, is the deity at Pandharpur, much loved by the warkari saints."
+    },
+    {
+      "id": "ekadashi-vrat-q20",
+      "difficulty": "medium",
+      "q": "At which Divya Desam, on an island in the Kaveri, is the Paramapada Vasal opened on Vaikuntha Ekadashi?",
+      "options": ["Srirangam", "Guruvayur", "Kanchipuram", "Tirupati"],
+      "answer": 0,
+      "explanation": "At Srirangam the Paramapada Vasal, the gate to Vaikuntha, is opened and Ranganatha's devotees walk through it."
+    },
+    {
+      "id": "ekadashi-vrat-q21",
+      "difficulty": "medium",
+      "q": "Kuttu flour, often used for Ekadashi fasting rotis, is ground from which seed?",
+      "options": ["Finger millet", "Buckwheat", "Pearl millet", "Barley"],
+      "answer": 1,
+      "explanation": "Kuttu, buckwheat, is not a true cereal and is a common fasting food in North India."
+    },
+    {
+      "id": "ekadashi-vrat-q22",
+      "difficulty": "medium",
+      "q": "The name Putrada Ekadashi means the giver of what?",
+      "options": ["Victory", "Wealth", "Liberation", "Sons"],
+      "answer": 3,
+      "explanation": "Putra means son, and Putrada Ekadashi is observed by those who seek children."
+    },
+    {
+      "id": "ekadashi-vrat-q23",
+      "difficulty": "hard",
+      "q": "What is the first quarter of Dwadashi, when parana is traditionally avoided, called?",
+      "options": ["Hari Vasara", "Rahu Kalam", "Brahma Muhurta", "Pradosha"],
+      "answer": 0,
+      "explanation": "Hari Vasara is the first quarter of Dwadashi; the fast is broken only after it has passed."
+    },
+    {
+      "id": "ekadashi-vrat-q24",
+      "difficulty": "hard",
+      "q": "Padmini Ekadashi occurs only in which kind of month?",
+      "options": ["A kshaya masa, or lost month", "Dhanurmasa", "Chaturmas", "An adhika masa, or leap month"],
+      "answer": 3,
+      "explanation": "Padmini and Parama Ekadashi are the additional ones in an adhika masa, giving twenty-six in such a year."
+    },
+    {
+      "id": "ekadashi-vrat-q25",
+      "difficulty": "hard",
+      "q": "From which town near Pune does the palkhi of Saint Dnyaneshwar set out for Pandharpur?",
+      "options": ["Jejuri", "Alandi", "Paithan", "Dehu"],
+      "answer": 1,
+      "explanation": "The padukas of Dnyaneshwar are carried from Alandi, while those of Tukaram go from Dehu, to reach Pandharpur by Ashadhi Ekadashi."
+    },
+    {
+      "id": "ekadashi-vrat-q26",
+      "difficulty": "hard",
+      "q": "In the Ambarisha story, which weapon of Vishnu chases the sage Durvasa?",
+      "options": ["Panchajanya conch", "Sudarshana chakra", "Kaumodaki mace", "Nandaka sword"],
+      "answer": 1,
+      "explanation": "Ambarisha's devotion drew Vishnu's discus, and Durvasa had to flee until the king himself called it back."
+    },
+    {
+      "id": "ekadashi-vrat-q27",
+      "difficulty": "hard",
+      "q": "Which truthful king's story is told in the katha of Aja Ekadashi?",
+      "options": ["Harishchandra", "Rantideva", "Nala", "Yayati"],
+      "answer": 0,
+      "explanation": "Aja Ekadashi is said to have restored Harishchandra to his kingdom after his trials."
+    },
+    {
+      "id": "ekadashi-vrat-q28",
+      "difficulty": "hard",
+      "q": "Many observers eat only a single light meal the day before Ekadashi; which day is that?",
+      "options": ["Trayodashi", "Dwadashi", "Navami", "Dashami"],
+      "answer": 3,
+      "explanation": "The vow is taken on Dashami, and by custom only a light meal is eaten, before the Ekadashi fast begins."
+    },
+    {
+      "id": "ekadashi-vrat-q29",
+      "difficulty": "hard",
+      "q": "In North India, which other name does Prabodhini Ekadashi go by?",
+      "options": ["Dev Uthani Ekadashi", "Dev Diwali", "Dev Snan Purnima", "Dev Shayani Ekadashi"],
+      "answer": 0,
+      "explanation": "Dev Uthani means the waking of the gods, and it is the day Vishnu is believed to wake."
+    },
+    {
+      "id": "ekadashi-vrat-q30",
+      "difficulty": "hard",
+      "q": "Which Ekadashi is named for Vishnu's enchantress form?",
+      "options": ["Kamada Ekadashi", "Apara Ekadashi", "Mohini Ekadashi", "Varuthini Ekadashi"],
+      "answer": 2,
+      "explanation": "Vishnu took the female form of Mohini to distribute the nectar, and one Ekadashi recalls it."
+    }
+  ]
+}

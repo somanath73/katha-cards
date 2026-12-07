@@ -1,0 +1,245 @@
+{
+  "cardId": "homa",
+  "questions": [
+    {
+      "id": "homa-q01",
+      "difficulty": "easy",
+      "q": "Homa is worship in which offerings are placed into what?",
+      "options": ["A river", "Sacred fire", "The wind", "A lotus pond"],
+      "answer": 1,
+      "explanation": "In a homa, also called havan or yajna, offerings go into a consecrated fire while mantras are chanted."
+    },
+    {
+      "id": "homa-q02",
+      "difficulty": "easy",
+      "q": "Which word is spoken as each offering is placed in the fire?",
+      "options": ["Svaha", "Shanti", "Namah", "Tathastu"],
+      "answer": 0,
+      "explanation": "Each oblation ends with the word svaha, said as the offering is given to the fire."
+    },
+    {
+      "id": "homa-q03",
+      "difficulty": "easy",
+      "q": "Which deity is the fire and the carrier of offerings to the gods in a homa?",
+      "options": ["Varuna", "Vayu", "Agni", "Indra"],
+      "answer": 2,
+      "explanation": "Agni is called the mouth of the gods, bearing the offerings from humans to the divine."
+    },
+    {
+      "id": "homa-q04",
+      "difficulty": "easy",
+      "q": "Which clarified butter is the chief liquid offering in a homa?",
+      "options": ["Curd", "Ghee", "Honey", "Milk"],
+      "answer": 1,
+      "explanation": "Ghee poured into the fire with a ladle is the usual offering, along with grains and herbs."
+    },
+    {
+      "id": "homa-q05",
+      "difficulty": "easy",
+      "q": "What are the sacred twigs offered as fuel in a homa called?",
+      "options": ["Kusha", "Samidha", "Durva", "Bilva"],
+      "answer": 1,
+      "explanation": "Samidhas are twigs of trees such as peepal, palasha and mango, added to feed the fire."
+    },
+    {
+      "id": "homa-q06",
+      "difficulty": "easy",
+      "q": "The Hindi word for the fire ritual, popular in homes and temples, is what?",
+      "options": ["Havan", "Japa", "Abhisheka", "Aarti"],
+      "answer": 0,
+      "explanation": "Havan, from the Sanskrit havana, is the common name for the homa fire ritual."
+    },
+    {
+      "id": "homa-q07",
+      "difficulty": "easy",
+      "q": "Dried cakes of which animal's dung are used as fuel in many homas?",
+      "options": ["Cow", "Horse", "Elephant", "Goat"],
+      "answer": 0,
+      "explanation": "Dried cow-dung cakes are the usual fuel for the fire in a simple homa or Agnihotra, along with samidhas."
+    },
+    {
+      "id": "homa-q08",
+      "difficulty": "easy",
+      "q": "In a Hindu wedding, the saptapadi, seven steps taken together, is made before which sacred witness?",
+      "options": ["A lamp", "The fire", "A banyan tree", "The river"],
+      "answer": 1,
+      "explanation": "The seven steps are taken by the sacred fire, which makes Agni the witness of the couple's vows."
+    },
+    {
+      "id": "homa-q09",
+      "difficulty": "easy",
+      "q": "A Ganapati Homa is commonly performed to begin what?",
+      "options": ["Funeral rites", "Pilgrimages", "New ventures", "Harvest feasts"],
+      "answer": 2,
+      "explanation": "Ganesha, remover of obstacles, is honoured with a homa when a house, a business or a project begins."
+    },
+    {
+      "id": "homa-q10",
+      "difficulty": "easy",
+      "q": "The Agnihotra is traditionally offered at which times of day?",
+      "options": ["Dusk and midnight", "Dawn and noon", "Noon and midnight", "Sunrise and sunset"],
+      "answer": 3,
+      "explanation": "Agnihotra is a simple Vedic fire offering made at sunrise and sunset."
+    },
+    {
+      "id": "homa-q11",
+      "difficulty": "medium",
+      "q": "In tradition, who is personified as Svaha, the word spoken at each offering?",
+      "options": ["Vayu's daughter", "Varuna's sister", "Agni's wife", "Indra's wife"],
+      "answer": 2,
+      "explanation": "Svaha is described as the wife of Agni, who carries the offering to the gods."
+    },
+    {
+      "id": "homa-q12",
+      "difficulty": "medium",
+      "q": "What do the words idam na mama, said at a homa offering, mean?",
+      "options": ["This is not mine", "Peace to all", "This is for all", "Let it be so"],
+      "answer": 0,
+      "explanation": "Idam na mama expresses that the offering is given up, not kept for oneself."
+    },
+    {
+      "id": "homa-q13",
+      "difficulty": "medium",
+      "q": "Of the four main priests at a Vedic yajna, which one chants the Rigvedic hymns?",
+      "options": ["Adhvaryu", "Udgatr", "Hotr", "Brahma"],
+      "answer": 2,
+      "explanation": "The hotr recites Rigvedic verses, the adhvaryu handles Yajurvedic rites, the udgatr chants Samans, and the brahma supervises."
+    },
+    {
+      "id": "homa-q14",
+      "difficulty": "medium",
+      "q": "Which sage conducted the Putrakameshti yajna for King Dasharatha in the Ramayana?",
+      "options": ["Valmiki", "Atri", "Rishyashringa", "Agastya"],
+      "answer": 2,
+      "explanation": "Rishyashringa performed the rite, after which Dasharatha's sons were born, according to Valmiki."
+    },
+    {
+      "id": "homa-q15",
+      "difficulty": "medium",
+      "q": "In tradition, Agni has how many tongues, or flames, that receive offerings?",
+      "options": ["Three", "Five", "Nine", "Seven"],
+      "answer": 3,
+      "explanation": "The seven tongues of Agni are named in the Upanishads and Puranas as the flames that consume offerings."
+    },
+    {
+      "id": "homa-q16",
+      "difficulty": "medium",
+      "q": "In a Navagraha homa, the shami samidha is offered for which planet?",
+      "options": ["Jupiter", "Saturn", "Venus", "Mars"],
+      "answer": 1,
+      "explanation": "The traditional list pairs the Sun with arka, the Moon with palasha, Mars with khadira, Saturn with shami, and so on."
+    },
+    {
+      "id": "homa-q17",
+      "difficulty": "medium",
+      "q": "Which plant juice is offered in Vedic soma sacrifices such as the Agnistoma?",
+      "options": ["Sura", "Amrita", "Madhu", "Soma"],
+      "answer": 3,
+      "explanation": "The Agnistoma centres on pressing and offering soma juice to the gods."
+    },
+    {
+      "id": "homa-q18",
+      "difficulty": "medium",
+      "q": "Which term names the final full offering that concludes a homa?",
+      "options": ["Purnahuti", "Arghya", "Pradakshina", "Avahana"],
+      "answer": 0,
+      "explanation": "Purnahuti means complete oblation, often a coconut or a ladle of ghee offered at the end."
+    },
+    {
+      "id": "homa-q19",
+      "difficulty": "medium",
+      "q": "In ritual language, ghee used as the offering is called what?",
+      "options": ["Pinda", "Charu", "Soma", "Ajya"],
+      "answer": 3,
+      "explanation": "Ajya is clarified butter for the oblation, while charu is a cooked grain offering."
+    },
+    {
+      "id": "homa-q20",
+      "difficulty": "medium",
+      "q": "Each single offering put into the fire is called what?",
+      "options": ["Dakshina", "Ahuti", "Pinda", "Prasada"],
+      "answer": 1,
+      "explanation": "Ahuti means oblation, and a homa is a series of ahutis with mantras."
+    },
+    {
+      "id": "homa-q21",
+      "difficulty": "medium",
+      "q": "Domestic fire rites, including weddings and naming, are prescribed in which class of texts?",
+      "options": ["Grihya Sutras", "Brahma Sutras", "Dharma Sutras", "Shulba Sutras"],
+      "answer": 0,
+      "explanation": "The Grihya Sutras lay out household samskaras and their homas, as distinct from the large public sacrifices."
+    },
+    {
+      "id": "homa-q22",
+      "difficulty": "medium",
+      "q": "In the Hindu wedding homa, what do the bride and her brother by custom offer into the fire?",
+      "options": ["Puffed rice", "Barley flour", "Mango twigs", "Black sesame"],
+      "answer": 0,
+      "explanation": "In the lajahoma, puffed rice is poured into the fire, by custom, with the brother's help."
+    },
+    {
+      "id": "homa-q23",
+      "difficulty": "hard",
+      "q": "Which wooden sticks, rubbed together, produce the sacred fire in Vedic ritual?",
+      "options": ["Kusha", "Ladle", "Samidha", "Arani"],
+      "answer": 3,
+      "explanation": "Arani are two sticks of fig wood; churning one in the other kindles the sacred fire by friction."
+    },
+    {
+      "id": "homa-q24",
+      "difficulty": "hard",
+      "q": "The Rigveda's opening verse calls Agni by which title, one placed in front?",
+      "options": ["Guru", "Upadhyaya", "Acharya", "Purohita"],
+      "answer": 3,
+      "explanation": "Agnim ile purohitam calls Agni the purohita, the one set before, of the sacrifice."
+    },
+    {
+      "id": "homa-q25",
+      "difficulty": "hard",
+      "q": "In a Shrauta sacrifice, offerings to the gods are poured into which of the three fires?",
+      "options": ["Dakshinagni", "Ahavaniya", "Garhapatya", "Vaishvanara"],
+      "answer": 1,
+      "explanation": "The Ahavaniya is the offering fire, set in the east, where the share of the gods is poured."
+    },
+    {
+      "id": "homa-q26",
+      "difficulty": "hard",
+      "q": "A Chandi Homa, offered to the Goddess, accompanies the recitation of which text?",
+      "options": ["Vishnu Sahasranama", "Soundarya Lahari", "Devi Mahatmya", "Lalita Sahasranama"],
+      "answer": 2,
+      "explanation": "The Devi Mahatmya, also called Durga Saptashati, is part of the Markandeya Purana and is recited verse by verse in the homa."
+    },
+    {
+      "id": "homa-q27",
+      "difficulty": "hard",
+      "q": "Which royal Vedic sacrifice involves a horse let loose to roam for a year?",
+      "options": ["Ashvamedha", "Putrakameshti", "Agnistoma", "Agnihotra"],
+      "answer": 0,
+      "explanation": "The Ashvamedha was performed by powerful kings to assert sovereignty over the lands the horse wandered into."
+    },
+    {
+      "id": "homa-q28",
+      "difficulty": "hard",
+      "q": "Which Brahmana of the Shukla Yajurveda describes sacrificial rites in great detail?",
+      "options": ["Taittiriya Brahmana", "Panchavimsha Brahmana", "Aitareya Brahmana", "Shatapatha Brahmana"],
+      "answer": 3,
+      "explanation": "The Shatapatha Brahmana, traditionally attributed to Yajnavalkya, is a major source on Vedic ritual."
+    },
+    {
+      "id": "homa-q29",
+      "difficulty": "hard",
+      "q": "Which of the three Shrauta fires is the householder's fire, from which the other two are lit?",
+      "options": ["Dakshinagni", "Garhapatya", "Ahavaniya", "Vaishvanara"],
+      "answer": 1,
+      "explanation": "The Garhapatya is kept alight in the sacrificer's home and has a round hearth."
+    },
+    {
+      "id": "homa-q30",
+      "difficulty": "hard",
+      "q": "Which Upanishad names the flaming tongues of Agni, beginning with Kali and Karali?",
+      "options": ["Katha", "Isha", "Mundaka", "Prashna"],
+      "answer": 2,
+      "explanation": "Mundaka Upanishad 1.2.4 lists the seven tongues of Agni, the flames into which offerings are poured."
+    }
+  ]
+}

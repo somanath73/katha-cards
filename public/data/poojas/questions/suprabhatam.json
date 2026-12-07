@@ -1,0 +1,245 @@
+{
+  "cardId": "suprabhatam",
+  "questions": [
+    {
+      "id": "suprabhatam-q01",
+      "difficulty": "easy",
+      "q": "The Suprabhatam sung each morning at Tirumala wakes which form of the Lord?",
+      "options": ["Jagannath", "Venkateswara", "Padmanabha", "Nataraja"],
+      "answer": 1,
+      "explanation": "The Venkateswara Suprabhatam wakes the presiding deity of Tirumala, a form of Vishnu also called Balaji or Srinivasa."
+    },
+    {
+      "id": "suprabhatam-q02",
+      "difficulty": "easy",
+      "q": "What does the Sanskrit word Suprabhatam mean?",
+      "options": ["Midnight prayer", "Noon offering", "Evening lamp", "Auspicious dawn"],
+      "answer": 3,
+      "explanation": "Su means good and prabhata dawn, so Suprabhatam is a good-morning greeting to the Lord."
+    },
+    {
+      "id": "suprabhatam-q03",
+      "difficulty": "easy",
+      "q": "Which legendary Carnatic singer's recording made the Venkateswara Suprabhatam familiar in homes across India?",
+      "options": ["M. S. Subbulakshmi", "Bhimsen Joshi", "Lata Mangeshkar", "Kishori Amonkar"],
+      "answer": 0,
+      "explanation": "M. S. Subbulakshmi's rendering of the Suprabhatam is played at dawn in countless homes and temples."
+    },
+    {
+      "id": "suprabhatam-q04",
+      "difficulty": "easy",
+      "q": "In which state is the Tirumala temple, where the Venkateswara Suprabhatam is sung?",
+      "options": ["Tamil Nadu", "Andhra Pradesh", "Karnataka", "Kerala"],
+      "answer": 1,
+      "explanation": "Tirumala stands on the Seshachalam hills near Tirupati in Andhra Pradesh."
+    },
+    {
+      "id": "suprabhatam-q05",
+      "difficulty": "easy",
+      "q": "At what time of day is a Suprabhatam traditionally sung?",
+      "options": ["At midnight", "Before sunrise", "At noon", "At sunset"],
+      "answer": 1,
+      "explanation": "Suprabhatam is a pre-dawn service that wakes the deity as a king is woken at the start of the day."
+    },
+    {
+      "id": "suprabhatam-q06",
+      "difficulty": "easy",
+      "q": "In which language is the Venkateswara Suprabhatam composed?",
+      "options": ["Telugu", "Kannada", "Tamil", "Sanskrit"],
+      "answer": 3,
+      "explanation": "The Suprabhatam is composed in Sanskrit verse, though it is sung by devotees across South India."
+    },
+    {
+      "id": "suprabhatam-q07",
+      "difficulty": "easy",
+      "q": "Lord Venkateswara is also widely known by which name?",
+      "options": ["Ganapati", "Skanda", "Balaji", "Narasimha"],
+      "answer": 2,
+      "explanation": "Balaji, Srinivasa and Govinda are among the best-known names for the Lord of Tirumala."
+    },
+    {
+      "id": "suprabhatam-q08",
+      "difficulty": "easy",
+      "q": "The opening verse of the Venkateswara Suprabhatam is borrowed from which text?",
+      "options": ["The Mahabharata", "Valmiki's Ramayana", "The Bhagavata Purana", "The Ramcharitmanas"],
+      "answer": 1,
+      "explanation": "The first verse is the one with which Vishvamitra wakes the young prince in the Bala Kanda of Valmiki's Ramayana."
+    },
+    {
+      "id": "suprabhatam-q09",
+      "difficulty": "easy",
+      "q": "The Tirumala temple stands among how many hills, by tradition?",
+      "options": ["Nine", "Seven", "Five", "Twelve"],
+      "answer": 1,
+      "explanation": "The hill temple is said to stand among the seven peaks of Saptagiri, and the Lord is called Lord of the Seven Hills."
+    },
+    {
+      "id": "suprabhatam-q10",
+      "difficulty": "easy",
+      "q": "At Tirumala, what is the first service of the day, performed to wake the Lord?",
+      "options": ["Sahasra Deepalankara Seva", "Ekanta Seva", "Kalyanotsavam", "Suprabhata Seva"],
+      "answer": 3,
+      "explanation": "The Suprabhata Seva opens the day's rituals, while Ekanta Seva closes it at night."
+    },
+    {
+      "id": "suprabhatam-q11",
+      "difficulty": "medium",
+      "q": "Which figure does the first verse of the Venkateswara Suprabhatam address as Kausalya's good son?",
+      "options": ["Bharata", "Lakshmana", "Rama", "Krishna"],
+      "answer": 2,
+      "explanation": "The hymn opens Kausalya supraja Rama, calling Rama, Kausalya's son, to rise as the first twilight of the day begins."
+    },
+    {
+      "id": "suprabhatam-q12",
+      "difficulty": "medium",
+      "q": "At Tirumala, which seva of flowers and garlands follows the Suprabhata Seva?",
+      "options": ["Kalyanotsavam", "Abhishekam", "Thomala Seva", "Tiruppavada"],
+      "answer": 2,
+      "explanation": "In the Thomala Seva the Lord is adorned with flowers and garlands after he is woken by the Suprabhatam."
+    },
+    {
+      "id": "suprabhatam-q13",
+      "difficulty": "medium",
+      "q": "Which night service at Tirumala puts the Lord to rest?",
+      "options": ["Ekanta Seva", "Suprabhata Seva", "Koluvu", "Thomala Seva"],
+      "answer": 0,
+      "explanation": "Ekanta Seva is the last service of the day, when the Lord is lulled to sleep."
+    },
+    {
+      "id": "suprabhatam-q14",
+      "difficulty": "medium",
+      "q": "Which hymn closes the day at Sabarimala by lulling Lord Ayyappa to sleep?",
+      "options": ["Harivarasanam", "Panchakshari", "Vishnu Sahasranama", "Suprabhatam"],
+      "answer": 0,
+      "explanation": "Harivarasanam is the lullaby sung at the end of the night, a counterpart of the dawn Suprabhatam."
+    },
+    {
+      "id": "suprabhatam-q15",
+      "difficulty": "medium",
+      "q": "In Maharashtra, what is the dawn aarti that wakes the deity called?",
+      "options": ["Dhoop Aarti", "Shej Aarti", "Sandhya Aarti", "Kakad Aarti"],
+      "answer": 3,
+      "explanation": "Kakad Aarti is the early-morning aarti at shrines such as Pandharpur and Shirdi, while Shej Aarti is the one at night."
+    },
+    {
+      "id": "suprabhatam-q16",
+      "difficulty": "medium",
+      "q": "Which woman Alvar composed the Tiruppavai, a dawn hymn waking her companions?",
+      "options": ["Karaikal Ammaiyar", "Lalleshwari", "Andal", "Avvaiyar"],
+      "answer": 2,
+      "explanation": "Andal, the only woman among the twelve Alvars, composed the Tiruppavai in thirty verses."
+    },
+    {
+      "id": "suprabhatam-q17",
+      "difficulty": "medium",
+      "q": "How many verses does Andal's Tiruppavai have?",
+      "options": ["Twenty-one", "Thirty", "Twelve", "One hundred and eight"],
+      "answer": 1,
+      "explanation": "The Tiruppavai has thirty verses, recited through the Tamil month of Margazhi."
+    },
+    {
+      "id": "suprabhatam-q18",
+      "difficulty": "medium",
+      "q": "Tiruppalliyezhuchi, a Tamil hymn of awakening, wakes the Lord at which temple?",
+      "options": ["Srirangam", "Kanchipuram", "Guruvayur", "Tirumala"],
+      "answer": 0,
+      "explanation": "Tiruppalliyezhuchi wakes Lord Ranganatha at Srirangam, and was composed by Tondaradippodi Alvar."
+    },
+    {
+      "id": "suprabhatam-q19",
+      "difficulty": "medium",
+      "q": "Besides Suprabhatam, Stotram and Prapatti, which is the fourth part of the Venkateswara Suprabhatam set?",
+      "options": ["Kavacham", "Sahasranamam", "Mangalasasanam", "Ashtottaram"],
+      "answer": 2,
+      "explanation": "The four parts are Suprabhatam, Stotram, Prapatti and Mangalasasanam, usually recited together."
+    },
+    {
+      "id": "suprabhatam-q20",
+      "difficulty": "medium",
+      "q": "Which fifteenth-century composer wrote thousands of songs in praise of Venkateswara?",
+      "options": ["Annamacharya", "Muthuswami Dikshitar", "Syama Sastri", "Tyagaraja"],
+      "answer": 0,
+      "explanation": "Annamacharya of Tallapaka, Andhra Pradesh, composed devotional songs for Venkateswara in the fifteenth century."
+    },
+    {
+      "id": "suprabhatam-q21",
+      "difficulty": "medium",
+      "q": "At Tirumala, before which golden doorway of the sanctum is the Suprabhatam recited?",
+      "options": ["Ananda Nilayam", "Gali Gopuram", "Mahadwaram", "Bangaru Vakili"],
+      "answer": 3,
+      "explanation": "The Suprabhatam is chanted before the closed Bangaru Vakili, the golden door, before it is opened for the day's first darshan."
+    },
+    {
+      "id": "suprabhatam-q22",
+      "difficulty": "medium",
+      "q": "The auspicious pre-dawn hour for worship is called what?",
+      "options": ["Abhijit Muhurta", "Godhuli", "Brahma Muhurta", "Rahu Kala"],
+      "answer": 2,
+      "explanation": "Brahma Muhurta, the period before sunrise, is traditionally held to be best for prayer, and Suprabhatam is sung then."
+    },
+    {
+      "id": "suprabhatam-q23",
+      "difficulty": "hard",
+      "q": "Prativadi Bhayankaram Annan, composer of the Venkateswara Suprabhatam, was a disciple of which Vaishnava teacher?",
+      "options": ["Madhvacharya", "Ramanuja", "Manavala Mamunigal", "Vedanta Desika"],
+      "answer": 2,
+      "explanation": "Annan was a disciple of Manavala Mamunigal, and later traditions place him in the fifteenth century."
+    },
+    {
+      "id": "suprabhatam-q24",
+      "difficulty": "hard",
+      "q": "At Tirumala, in which month is the Suprabhatam replaced with Andal's Tiruppavai?",
+      "options": ["Dhanurmasa", "Vaishakha", "Ashvina", "Makara masa"],
+      "answer": 0,
+      "explanation": "In Dhanurmasa, the month when the Sun is in Dhanus, Tirumala recites the Tiruppavai verses in place of the Suprabhatam."
+    },
+    {
+      "id": "suprabhatam-q25",
+      "difficulty": "hard",
+      "q": "Which Alvar composed Tiruppalliyezhuchi to wake Lord Ranganatha?",
+      "options": ["Nammalvar", "Tondaradippodi", "Tirumangai", "Periyalvar"],
+      "answer": 1,
+      "explanation": "Tondaradippodi Alvar composed the ten verses of Tiruppalliyezhuchi to wake the Lord at Srirangam."
+    },
+    {
+      "id": "suprabhatam-q26",
+      "difficulty": "hard",
+      "q": "Which Alvar, Vishnuchitta, found and raised Andal as his daughter?",
+      "options": ["Nammalvar", "Kulasekhara", "Tirumazhisai", "Periyalvar"],
+      "answer": 3,
+      "explanation": "Periyalvar found the infant Andal in his garden at Srivilliputtur, and raised her as his daughter, by tradition."
+    },
+    {
+      "id": "suprabhatam-q27",
+      "difficulty": "hard",
+      "q": "Who is traditionally credited with compiling the Alvars' verses into the Nalayira Divya Prabandham?",
+      "options": ["Nathamuni", "Pillai Lokacharya", "Parashara Bhatta", "Ramanuja"],
+      "answer": 0,
+      "explanation": "Nathamuni, of the ninth to tenth centuries, collected the hymns of the twelve Alvars into the four thousand verses."
+    },
+    {
+      "id": "suprabhatam-q28",
+      "difficulty": "hard",
+      "q": "Who is traditionally credited with composing the Harivarasanam lullaby of Sabarimala?",
+      "options": ["Kuttamath Kunhikuttan", "Swathi Thirunal", "Irayimman Thampi", "Kumbakudi Kulathur Srinivasa Iyer"],
+      "answer": 3,
+      "explanation": "The Harivarasanam is traditionally credited to Srinivasa Iyer, and K. J. Yesudas's singing made it widely known."
+    },
+    {
+      "id": "suprabhatam-q29",
+      "difficulty": "hard",
+      "q": "In the name Prativadi Bhayankaram Annan, what does Prativadi Bhayankaram mean?",
+      "options": ["Terror of rival debaters", "Master of the hymns", "Protector of the Vedas", "Lord of the learned"],
+      "answer": 0,
+      "explanation": "Prativadi means a rival in debate and bhayankara fearsome, a title earned by his skill in disputation."
+    },
+    {
+      "id": "suprabhatam-q30",
+      "difficulty": "hard",
+      "q": "By tradition, Andal offered which item to Lord Ranganatha after first wearing it herself?",
+      "options": ["A silk robe", "A flower garland", "Sandal paste", "A crown"],
+      "answer": 1,
+      "explanation": "Andal's habit of wearing the garland first earned her the title Chudikodutha Nachiyar, giver of the worn garland."
+    }
+  ]
+}

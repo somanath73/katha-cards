@@ -9,5 +9,8 @@ dist
 .art/
 .art-test/
 
+# Plain-text question drafts (compiled by scripts/build-questions.mjs)
+.content/
+
 # Stray PWA output if cap:assets is ever run without --ios --android
 icons/

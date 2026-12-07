@@ -1,0 +1,245 @@
+{
+  "cardId": "durga-pooja",
+  "questions": [
+    {
+      "id": "durga-pooja-q01",
+      "difficulty": "easy",
+      "q": "Durga Pooja celebrates the goddess's victory over which buffalo-demon?",
+      "options": ["Ravana", "Kamsa", "Mahishasura", "Hiranyakashipu"],
+      "answer": 2,
+      "explanation": "The goddess Durga, as Mahishasuramardini, is worshipped as the slayer of the buffalo-demon Mahishasura."
+    },
+    {
+      "id": "durga-pooja-q02",
+      "difficulty": "easy",
+      "q": "In which Indian state is Durga Pooja celebrated on the grandest scale?",
+      "options": ["Goa", "Punjab", "Kerala", "West Bengal"],
+      "answer": 3,
+      "explanation": "Durga Pooja is Bengal's biggest festival, with pandals, lights and crowds in Kolkata and every town."
+    },
+    {
+      "id": "durga-pooja-q03",
+      "difficulty": "easy",
+      "q": "Which large drums are beaten by dhakis during Durga Pooja in Bengal?",
+      "options": ["Dhak", "Tabla", "Dholak", "Mridangam"],
+      "answer": 0,
+      "explanation": "The deep, rolling beat of the dhak is the sound of Durga Pooja in Bengal."
+    },
+    {
+      "id": "durga-pooja-q04",
+      "difficulty": "easy",
+      "q": "What are the large temporary decorated shrines where Durga idols are installed called?",
+      "options": ["Akharas", "Ghats", "Chowks", "Pandals"],
+      "answer": 3,
+      "explanation": "Pandals are built just for the festival, often as elaborate themed structures, and are visited in great numbers."
+    },
+    {
+      "id": "durga-pooja-q05",
+      "difficulty": "easy",
+      "q": "On which five days is Durga Pooja chiefly celebrated in Bengal?",
+      "options": ["Dwitiya to Shashthi", "Navami to Dwadashi", "Shashthi to Dashami", "Pratipada to Panchami"],
+      "answer": 2,
+      "explanation": "Shashthi, Saptami, Ashtami, Navami and Dashami are the five days, and the idols are immersed on the last."
+    },
+    {
+      "id": "durga-pooja-q06",
+      "difficulty": "easy",
+      "q": "On which animal is Durga usually shown riding?",
+      "options": ["An elephant", "A peacock", "A lion", "A bull"],
+      "answer": 2,
+      "explanation": "Durga is shown mounted on a lion, with the demon Mahishasura beneath her trident."
+    },
+    {
+      "id": "durga-pooja-q07",
+      "difficulty": "easy",
+      "q": "How many arms does the Bengali image of Durga commonly have?",
+      "options": ["Ten", "Six", "Twelve", "Four"],
+      "answer": 0,
+      "explanation": "The Dashabhuja Durga holds a weapon given by a god in each of her ten hands."
+    },
+    {
+      "id": "durga-pooja-q08",
+      "difficulty": "easy",
+      "q": "In the Bengali family image, which pair of goddesses stand beside Durga as her daughters?",
+      "options": ["Radha and Rukmini", "Sita and Draupadi", "Gauri and Ganga", "Lakshmi and Saraswati"],
+      "answer": 3,
+      "explanation": "By Bengali tradition Durga comes to her maternal home with her children, Lakshmi, Saraswati, Ganesha and Kartikeya."
+    },
+    {
+      "id": "durga-pooja-q09",
+      "difficulty": "easy",
+      "q": "In which season does Durga Pooja fall?",
+      "options": ["Autumn", "Summer", "Spring", "Winter"],
+      "answer": 0,
+      "explanation": "Durga Pooja is also called Sharadotsav, the festival of the sharad, or autumn."
+    },
+    {
+      "id": "durga-pooja-q10",
+      "difficulty": "easy",
+      "q": "Which ritual of Bijoya Dashami sees married women smear vermilion on one another?",
+      "options": ["Bodhon", "Pushpanjali", "Dhunuchi Naach", "Sindur Khela"],
+      "answer": 3,
+      "explanation": "On the last day, married women offer sweets to the goddess and smear sindoor on each other in Sindur Khela."
+    },
+    {
+      "id": "durga-pooja-q11",
+      "difficulty": "medium",
+      "q": "Which new-moon day, with the radio recital Mahishasura Mardini, begins the Durga Pooja season in Bengal?",
+      "options": ["Mahalaya", "Bhai Phonta", "Dol Jatra", "Poila Boishakh"],
+      "answer": 0,
+      "explanation": "Mahalaya, the last new-moon night before the festival, is when Bengalis traditionally call down the goddess."
+    },
+    {
+      "id": "durga-pooja-q12",
+      "difficulty": "medium",
+      "q": "What is the Bengali rite of painting the eyes of the Durga idol called?",
+      "options": ["Bodhon", "Chokkhu Daan", "Sindur Khela", "Pushpanjali"],
+      "answer": 1,
+      "explanation": "Chokkhu Daan, the gift of eyes, is the sculptor's final act on the idol, traditionally done on Mahalaya."
+    },
+    {
+      "id": "durga-pooja-q13",
+      "difficulty": "medium",
+      "q": "What is the ritual awakening of the goddess, performed on Shashthi evening, called?",
+      "options": ["Bodhon", "Visarjan", "Sandhi Pujo", "Pushpanjali"],
+      "answer": 0,
+      "explanation": "Bodhon, the awakening, begins the Durga Pooja, when the goddess is invoked into the image."
+    },
+    {
+      "id": "durga-pooja-q14",
+      "difficulty": "medium",
+      "q": "Sandhi Pujo is performed at the moment between which two lunar days?",
+      "options": ["Saptami and Ashtami", "Ashtami and Navami", "Navami and Dashami", "Shashthi and Saptami"],
+      "answer": 1,
+      "explanation": "Sandhi Pujo is at the junction of Ashtami and Navami, with 108 lamps, which is thought the most powerful hour of the festival."
+    },
+    {
+      "id": "durga-pooja-q15",
+      "difficulty": "medium",
+      "q": "The Nabapatrika, bathed on Saptami, is a bundle of how many plants?",
+      "options": ["Seven", "Twelve", "Nine", "Five"],
+      "answer": 2,
+      "explanation": "The nine plants, bound together and draped in a sari, are bathed and worshipped as the goddess on Saptami."
+    },
+    {
+      "id": "durga-pooja-q16",
+      "difficulty": "medium",
+      "q": "What is a dhunuchi, used in Bengali Durga Pooja?",
+      "options": ["A ritual drum", "A clay incense burner", "A temple bell", "A brass conch"],
+      "answer": 1,
+      "explanation": "Devotees dance holding a dhunuchi smoking with coconut husk and incense, in front of the goddess during aarti."
+    },
+    {
+      "id": "durga-pooja-q17",
+      "difficulty": "medium",
+      "q": "Which text, part of the Markandeya Purana, narrates Durga's slaying of Mahishasura?",
+      "options": ["Gita Govinda", "Devi Mahatmya", "Soundarya Lahari", "Lalita Sahasranama"],
+      "answer": 1,
+      "explanation": "The Devi Mahatmya, also called the Durga Saptashati, is recited as the Chandi Path during the festival."
+    },
+    {
+      "id": "durga-pooja-q18",
+      "difficulty": "medium",
+      "q": "In 2021, UNESCO inscribed Durga Puja in which city on its Intangible Cultural Heritage list?",
+      "options": ["Guwahati", "Kolkata", "Dhaka", "Cuttack"],
+      "answer": 1,
+      "explanation": "UNESCO recognised Durga Puja in Kolkata as intangible cultural heritage of humanity in December 2021."
+    },
+    {
+      "id": "durga-pooja-q19",
+      "difficulty": "medium",
+      "q": "Which potters' quarter of Kolkata is famed for making Durga idols?",
+      "options": ["Kumartuli", "Park Street", "Esplanade", "Salt Lake"],
+      "answer": 0,
+      "explanation": "Kumartuli in north Kolkata is the centre of idol-making, where artisans model clay figures through the year."
+    },
+    {
+      "id": "durga-pooja-q20",
+      "difficulty": "medium",
+      "q": "Idol clay for Durga is traditionally gathered from the banks of which river?",
+      "options": ["The Brahmaputra", "The Ganga", "The Godavari", "The Yamuna"],
+      "answer": 1,
+      "explanation": "Idol clay traditionally includes soil from the Ganga banks, which is an important ritual ingredient."
+    },
+    {
+      "id": "durga-pooja-q21",
+      "difficulty": "medium",
+      "q": "What greeting do Bengalis exchange on Dashami?",
+      "options": ["Shubho Bijoya", "Shubho Rathayatra", "Shubho Nabobarsho", "Shubho Janmashtami"],
+      "answer": 0,
+      "explanation": "Shubho Bijoya is exchanged on Bijoya Dashami, when people embrace and visit friends and elders."
+    },
+    {
+      "id": "durga-pooja-q22",
+      "difficulty": "medium",
+      "q": "Before immersion, married women bid farewell to the goddess in a rite called what?",
+      "options": ["Bodhon", "Pushpanjali", "Chokkhu Daan", "Debi Boron"],
+      "answer": 3,
+      "explanation": "Debi Boron, the farewell, is done with betel leaf, sweets and sindoor on Dashami before the image is carried to the water."
+    },
+    {
+      "id": "durga-pooja-q23",
+      "difficulty": "hard",
+      "q": "Whose voice is famously heard in the Mahalaya recital of Chandi on All India Radio?",
+      "options": ["Manna Dey", "Hemanta Mukherjee", "Birendra Krishna Bhadra", "Uttam Kumar"],
+      "answer": 2,
+      "explanation": "Birendra Krishna Bhadra's morning recitation of Chandi has been a Mahalaya tradition for generations."
+    },
+    {
+      "id": "durga-pooja-q24",
+      "difficulty": "hard",
+      "q": "By his boon, Mahishasura could be slain only by what?",
+      "options": ["A sage", "Vishnu himself", "A king", "A woman"],
+      "answer": 3,
+      "explanation": "Having won a boon that no man or god could kill him, Mahishasura fell to Durga, born from the gods' combined energy."
+    },
+    {
+      "id": "durga-pooja-q25",
+      "difficulty": "hard",
+      "q": "According to the Devi Mahatmya, Durga arose from what?",
+      "options": ["A pot of amrita", "Vishnu's lotus", "Shiva's third eye alone", "The combined radiance of the gods"],
+      "answer": 3,
+      "explanation": "The gods' radiance joined to form the goddess, and each god then gave her a weapon."
+    },
+    {
+      "id": "durga-pooja-q26",
+      "difficulty": "hard",
+      "q": "In the Devi Mahatmya, who gives Durga her lion as a mount?",
+      "options": ["Himavan", "Surya", "Indra", "Varuna"],
+      "answer": 0,
+      "explanation": "Himavan, the Himalaya, gives the goddess the lion on which she rides into battle."
+    },
+    {
+      "id": "durga-pooja-q27",
+      "difficulty": "hard",
+      "q": "The Bengali Agamani songs welcome Durga in which role?",
+      "options": ["A queen taking her throne", "A daughter visiting her parents' home", "A bride entering her new home", "A warrior back from battle"],
+      "answer": 1,
+      "explanation": "Agamani songs speak of the goddess Uma, as a married daughter, coming to her mother Menaka's house for the festival."
+    },
+    {
+      "id": "durga-pooja-q28",
+      "difficulty": "hard",
+      "q": "The Sanskrit word durga also means what kind of structure?",
+      "options": ["A well", "A temple", "A fort", "A bridge"],
+      "answer": 2,
+      "explanation": "Durga means hard to reach, and durga is also the Sanskrit word for a fort."
+    },
+    {
+      "id": "durga-pooja-q29",
+      "difficulty": "hard",
+      "q": "Which god gives Durga the thunderbolt, or vajra, in the Devi Mahatmya?",
+      "options": ["Yama", "Indra", "Agni", "Vayu"],
+      "answer": 1,
+      "explanation": "Indra, lord of the gods, gives the goddess the thunderbolt and a bell, while Shiva gives the trident."
+    },
+    {
+      "id": "durga-pooja-q30",
+      "difficulty": "hard",
+      "q": "Which monk began the Kumari Puja at Belur Math on Durga Pooja in 1901?",
+      "options": ["Sri Aurobindo", "Chaitanya Mahaprabhu", "Swami Vivekananda", "Dayananda Saraswati"],
+      "answer": 2,
+      "explanation": "Swami Vivekananda introduced the Durga Pooja and the worship of a young girl as the goddess at Belur Math."
+    }
+  ]
+}

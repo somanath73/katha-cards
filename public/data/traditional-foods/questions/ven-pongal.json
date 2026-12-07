@@ -1,0 +1,245 @@
+{
+  "cardId": "ven-pongal",
+  "questions": [
+    {
+      "id": "ven-pongal-q01",
+      "difficulty": "easy",
+      "q": "Ven pongal is a classic breakfast dish of which state?",
+      "options": ["Kashmir", "Tamil Nadu", "Rajasthan", "Bengal"],
+      "answer": 1,
+      "explanation": "Ven pongal is one of the best-loved breakfast dishes of Tamil Nadu."
+    },
+    {
+      "id": "ven-pongal-q02",
+      "difficulty": "easy",
+      "q": "Ven pongal is cooked from rice and which dal?",
+      "options": ["Moong dal", "Masoor dal", "Toor dal", "Chana dal"],
+      "answer": 0,
+      "explanation": "Rice and split yellow moong dal are cooked together until soft and creamy."
+    },
+    {
+      "id": "ven-pongal-q03",
+      "difficulty": "easy",
+      "q": "Which spice gives ven pongal its warm, peppery bite?",
+      "options": ["Red chilli powder", "Turmeric", "Black pepper", "Mustard"],
+      "answer": 2,
+      "explanation": "Whole black peppercorns, tempered in ghee, give ven pongal its gentle heat."
+    },
+    {
+      "id": "ven-pongal-q04",
+      "difficulty": "easy",
+      "q": "In which fat is the tempering for ven pongal made?",
+      "options": ["Mustard oil", "Ghee", "Palm oil", "Butter"],
+      "answer": 1,
+      "explanation": "Pepper, cumin, ginger and cashews are fried in ghee and poured over the pongal."
+    },
+    {
+      "id": "ven-pongal-q05",
+      "difficulty": "easy",
+      "q": "Which nuts are fried golden in ghee and added to ven pongal?",
+      "options": ["Walnuts", "Almonds", "Pistachios", "Cashews"],
+      "answer": 3,
+      "explanation": "Cashews fried in ghee add crunch and richness to the soft pongal."
+    },
+    {
+      "id": "ven-pongal-q06",
+      "difficulty": "easy",
+      "q": "What is the texture of well-made ven pongal?",
+      "options": ["Soft and mushy", "Crisp and flaky", "Dry and fluffy", "Firm and chewy"],
+      "answer": 0,
+      "explanation": "The rice and dal are cooked until they are soft enough to blend into a creamy, porridge-like mass."
+    },
+    {
+      "id": "ven-pongal-q07",
+      "difficulty": "easy",
+      "q": "Which two accompaniments are classically served with ven pongal?",
+      "options": ["Curd and sugar", "Raita and pickle", "Sambar and coconut chutney", "Dal and papad"],
+      "answer": 2,
+      "explanation": "Ven pongal is usually served with sambar and coconut chutney."
+    },
+    {
+      "id": "ven-pongal-q08",
+      "difficulty": "easy",
+      "q": "Ven pongal shares its name with which Tamil harvest festival?",
+      "options": ["Pongal", "Ugadi", "Onam", "Vishu"],
+      "answer": 0,
+      "explanation": "Thai Pongal celebrates the harvest, and pongal is cooked on the festival day."
+    },
+    {
+      "id": "ven-pongal-q09",
+      "difficulty": "easy",
+      "q": "Which sweet pongal, made with jaggery, is the festival cousin of ven pongal?",
+      "options": ["Semiya payasam", "Sakkarai pongal", "Kesari bath", "Rava ladoo"],
+      "answer": 1,
+      "explanation": "Sakkarai pongal is rice and moong dal cooked in jaggery and ghee, with cardamom, cashews and raisins."
+    },
+    {
+      "id": "ven-pongal-q10",
+      "difficulty": "easy",
+      "q": "Is ven pongal vegetarian?",
+      "options": ["Yes, it is vegetarian", "No, it contains meat", "No, it contains egg", "No, it contains fish"],
+      "answer": 0,
+      "explanation": "It is made of rice, dal, ghee and spices, and contains no meat, fish or egg."
+    },
+    {
+      "id": "ven-pongal-q11",
+      "difficulty": "medium",
+      "q": "In ven pongal, what does the Tamil word ven mean?",
+      "options": ["Sweet", "White", "Hot", "Big"],
+      "answer": 1,
+      "explanation": "Ven means white or plain, to distinguish the savoury dish from the sweet sakkarai pongal."
+    },
+    {
+      "id": "ven-pongal-q12",
+      "difficulty": "medium",
+      "q": "The Tamil word pongal means roughly what?",
+      "options": ["To fry", "To harvest", "To boil over", "To feast"],
+      "answer": 2,
+      "explanation": "Pongal means boiling over, and the custom is to let the milk and rice overflow the pot on the festival day."
+    },
+    {
+      "id": "ven-pongal-q13",
+      "difficulty": "medium",
+      "q": "Before cooking ven pongal, what is often done to the moong dal to deepen its flavour?",
+      "options": ["It is sprouted", "It is deep-fried", "It is fermented", "It is dry-roasted lightly"],
+      "answer": 3,
+      "explanation": "Roasting the dal until it smells nutty is a common step before it is cooked soft with the rice."
+    },
+    {
+      "id": "ven-pongal-q14",
+      "difficulty": "medium",
+      "q": "Ven pongal is usually made with which rice, called pachai arisi in Tamil?",
+      "options": ["Red rice", "Parboiled rice", "Black rice", "Raw white rice"],
+      "answer": 3,
+      "explanation": "Pachai arisi is raw, unparboiled rice, which cooks down soft and creamy for pongal."
+    },
+    {
+      "id": "ven-pongal-q15",
+      "difficulty": "medium",
+      "q": "In what type of vessel is the festival pongal traditionally cooked?",
+      "options": ["A copper vessel", "A banana leaf", "A stone bowl", "A new clay pot"],
+      "answer": 3,
+      "explanation": "The clay pot, often decorated with turmeric plant, is set on a fire in the open."
+    },
+    {
+      "id": "ven-pongal-q16",
+      "difficulty": "medium",
+      "q": "Which leaf is fried in the ghee tempering of ven pongal?",
+      "options": ["Betel leaf", "Bay leaf", "Mint leaf", "Curry leaf"],
+      "answer": 3,
+      "explanation": "Curry leaves crackle in the ghee with pepper, cumin and ginger before the tempering is poured over the pongal."
+    },
+    {
+      "id": "ven-pongal-q17",
+      "difficulty": "medium",
+      "q": "Which pungent fresh root is cooked in the ghee tempering of ven pongal?",
+      "options": ["Horseradish", "Turmeric root", "Ginger", "Galangal"],
+      "answer": 2,
+      "explanation": "Ginger, with pepper, cumin and curry leaves, gives the tempering its sharp, fragrant edge."
+    },
+    {
+      "id": "ven-pongal-q18",
+      "difficulty": "medium",
+      "q": "Which fried urad dal fritter is a classic partner of ven pongal in Tamil restaurants?",
+      "options": ["Medu vada", "Bhajji", "Murukku", "Bonda"],
+      "answer": 0,
+      "explanation": "Pongal with vada is a popular combination at South Indian breakfast counters."
+    },
+    {
+      "id": "ven-pongal-q19",
+      "difficulty": "medium",
+      "q": "Which crop is traditionally placed next to the pongal pot at the harvest festival?",
+      "options": ["Tea", "Cotton", "Sugarcane", "Jute"],
+      "answer": 2,
+      "explanation": "Stalks of sugarcane, with turmeric plants, are tied to or placed by the pot for Thai Pongal."
+    },
+    {
+      "id": "ven-pongal-q20",
+      "difficulty": "medium",
+      "q": "Which North Indian rice-and-lentil dish is a cousin of pongal?",
+      "options": ["Biryani", "Khichdi", "Kheer", "Pulao"],
+      "answer": 1,
+      "explanation": "Khichdi, rice and dal cooked together, is a northern relative of pongal."
+    },
+    {
+      "id": "ven-pongal-q21",
+      "difficulty": "medium",
+      "q": "In many Tamil temples, ven pongal is served as what?",
+      "options": ["A fasting dish", "A dessert", "A pickle", "Prasadam"],
+      "answer": 3,
+      "explanation": "Pongal is a common temple offering, shared with devotees after prayer."
+    },
+    {
+      "id": "ven-pongal-q22",
+      "difficulty": "medium",
+      "q": "Which small brown seed, jeeragam in Tamil, is tempered in ghee with the pepper in ven pongal?",
+      "options": ["Fenugreek", "Mustard", "Cumin", "Fennel"],
+      "answer": 2,
+      "explanation": "Cumin and pepper, fried in ghee with curry leaves, give ven pongal its characteristic aroma."
+    },
+    {
+      "id": "ven-pongal-q23",
+      "difficulty": "hard",
+      "q": "In Karnataka, a dish like ven pongal is known as what?",
+      "options": ["Puliyogare", "Huggi", "Upma", "Chitranna"],
+      "answer": 1,
+      "explanation": "Huggi, or khara pongal, is the Kannada name for the rice and moong dal dish."
+    },
+    {
+      "id": "ven-pongal-q24",
+      "difficulty": "hard",
+      "q": "Which Tamil word names black pepper?",
+      "options": ["Jeeragam", "Milagu", "Sombu", "Kadugu"],
+      "answer": 1,
+      "explanation": "Milagu is pepper, jeeragam is cumin, kadugu mustard and sombu fennel."
+    },
+    {
+      "id": "ven-pongal-q25",
+      "difficulty": "hard",
+      "q": "The pongal cooked at the Tamil harvest festival is made from the newly harvested what?",
+      "options": ["Maize", "Rice", "Millet", "Wheat"],
+      "answer": 1,
+      "explanation": "The festival pongal is cooked from the new rice crop, boiled with milk in a fresh pot as a thanksgiving."
+    },
+    {
+      "id": "ven-pongal-q26",
+      "difficulty": "hard",
+      "q": "Which plant is traditionally tied around the neck of the pongal pot?",
+      "options": ["Turmeric", "Basil", "Neem", "Betel"],
+      "answer": 0,
+      "explanation": "A fresh turmeric plant, with the leaves and root, is tied around the pot."
+    },
+    {
+      "id": "ven-pongal-q27",
+      "difficulty": "hard",
+      "q": "Which vegetable is the base of the tangy gotsu served with pongal?",
+      "options": ["Brinjal", "Cauliflower", "Cabbage", "Okra"],
+      "answer": 0,
+      "explanation": "Brinjal gotsu is a tangy, spicy side dish that pairs with ven pongal."
+    },
+    {
+      "id": "ven-pongal-q28",
+      "difficulty": "hard",
+      "q": "Kalkandu pongal, a sweet temple pongal, is sweetened with what?",
+      "options": ["Jaggery", "Palm sugar", "Rock sugar", "Honey"],
+      "answer": 2,
+      "explanation": "Kalkandu is crystallised rock sugar, which gives this pongal a paler colour than jaggery-sweetened sakkarai pongal."
+    },
+    {
+      "id": "ven-pongal-q29",
+      "difficulty": "hard",
+      "q": "Which form of moong dal is used for ven pongal?",
+      "options": ["Sprouted whole gram", "Whole green gram", "Split dal with green skin", "Split and husked yellow dal"],
+      "answer": 3,
+      "explanation": "Ven pongal uses the yellow split moong dal, which cooks to a soft mash with the rice."
+    },
+    {
+      "id": "ven-pongal-q30",
+      "difficulty": "hard",
+      "q": "What is pongal called in Telugu?",
+      "options": ["Pongali", "Pulihora", "Payasam", "Pesarattu"],
+      "answer": 0,
+      "explanation": "Pongali is the Telugu name for the rice and moong dish."
+    }
+  ]
+}

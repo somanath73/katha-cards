@@ -1,0 +1,245 @@
+{
+  "cardId": "dalma",
+  "questions": [
+    {
+      "id": "dalma-q01",
+      "difficulty": "easy",
+      "q": "Dalma is a comforting everyday dish of which state?",
+      "options": ["Gujarat", "Rajasthan", "Odisha", "Punjab"],
+      "answer": 2,
+      "explanation": "Dalma is a staple of Odia cuisine, eaten at home and offered in temples."
+    },
+    {
+      "id": "dalma-q02",
+      "difficulty": "easy",
+      "q": "Dalma is a dish of lentils cooked together with what?",
+      "options": ["Fish", "Paneer", "Eggs", "Vegetables"],
+      "answer": 3,
+      "explanation": "Dalma is a vegetarian dish, with lentils simmered together with several vegetables."
+    },
+    {
+      "id": "dalma-q03",
+      "difficulty": "easy",
+      "q": "Which of these is a classic vegetable in dalma?",
+      "options": ["Broccoli", "Raw banana", "Cauliflower", "Capsicum"],
+      "answer": 1,
+      "explanation": "Raw banana is one of the traditional vegetables that cook down into the dal."
+    },
+    {
+      "id": "dalma-q04",
+      "difficulty": "easy",
+      "q": "Which common ingredient is usually used to finish dalma?",
+      "options": ["Vinegar", "Cream", "Cheese", "Coconut"],
+      "answer": 3,
+      "explanation": "Fresh or roasted coconut is stirred in to finish dalma, giving it a gentle richness."
+    },
+    {
+      "id": "dalma-q05",
+      "difficulty": "easy",
+      "q": "Dalma is typically which kind of dish?",
+      "options": ["Prawn-based", "Vegetarian", "Egg-based", "Mutton-based"],
+      "answer": 1,
+      "explanation": "Dalma uses no meat or fish, so it is vegetarian and suits the temple kitchen."
+    },
+    {
+      "id": "dalma-q06",
+      "difficulty": "easy",
+      "q": "With what is dalma usually eaten?",
+      "options": ["Naan", "Idli", "Steamed rice", "Paratha"],
+      "answer": 2,
+      "explanation": "Dalma is eaten with plain steamed rice, with a vegetable fry and chutney on the side."
+    },
+    {
+      "id": "dalma-q07",
+      "difficulty": "easy",
+      "q": "How is dalma flavoured at the end of cooking?",
+      "options": ["Tempered with whole spices", "Sweetened with jaggery", "Smoked over coals", "Soured with yoghurt"],
+      "answer": 0,
+      "explanation": "Whole spices are sizzled in hot fat and poured over the dal, in a tempering that perfumes the dish."
+    },
+    {
+      "id": "dalma-q08",
+      "difficulty": "easy",
+      "q": "Which of these vegetables is commonly added to dalma?",
+      "options": ["Pumpkin", "Turnip", "Cabbage", "Beetroot"],
+      "answer": 0,
+      "explanation": "Soft, mildly sweet pumpkin melts into the dal and balances the spice."
+    },
+    {
+      "id": "dalma-q09",
+      "difficulty": "easy",
+      "q": "How is the flavour of dalma generally described?",
+      "options": ["Smoky and bitter", "Mild and comforting", "Sweet and creamy", "Fiery and tangy"],
+      "answer": 1,
+      "explanation": "Dalma is gently spiced, a light, comforting dish rather than a fiery one."
+    },
+    {
+      "id": "dalma-q10",
+      "difficulty": "easy",
+      "q": "At which famous temple of Odisha is dalma part of the food offered?",
+      "options": ["Konark Sun Temple", "Lingaraj Temple", "Jagannath Temple, Puri", "Tarini Temple"],
+      "answer": 2,
+      "explanation": "Dalma is among the dishes of the Puri Jagannath Temple's Mahaprasad."
+    },
+    {
+      "id": "dalma-q11",
+      "difficulty": "medium",
+      "q": "Unlike sambar, dalma is not soured with which fruit?",
+      "options": ["Brinjal", "Tamarind", "Coconut", "Pumpkin"],
+      "answer": 1,
+      "explanation": "Sambar gets its sourness from tamarind, while dalma is mild and gently spiced."
+    },
+    {
+      "id": "dalma-q12",
+      "difficulty": "medium",
+      "q": "Which Odia five-spice tempering mix is often used for dalma?",
+      "options": ["Garam masala", "Panch phutana", "Panch phoron", "Chaat masala"],
+      "answer": 1,
+      "explanation": "Panch phutana, a mix of five whole seeds, is the Odia counterpart of Bengal's panch phoron."
+    },
+    {
+      "id": "dalma-q13",
+      "difficulty": "medium",
+      "q": "In what vessels is the Mahaprasad of the Jagannath Temple cooked?",
+      "options": ["Iron griddles", "Steel pressure cookers", "Earthen pots", "Copper pots"],
+      "answer": 2,
+      "explanation": "The Mahaprasad is cooked in earthen pots over wood fires, in the temple's vast kitchen."
+    },
+    {
+      "id": "dalma-q14",
+      "difficulty": "medium",
+      "q": "Which fruit, eaten raw as a vegetable, is often added to dalma?",
+      "options": ["Papaya", "Apple", "Guava", "Pear"],
+      "answer": 0,
+      "explanation": "Raw papaya, known as amrutabhanda in Odia, cooks soft in the dal and adds body."
+    },
+    {
+      "id": "dalma-q15",
+      "difficulty": "medium",
+      "q": "Which fat is traditionally used to temper dalma in temple kitchens?",
+      "options": ["Ghee", "Mustard oil", "Coconut oil", "Sesame oil"],
+      "answer": 0,
+      "explanation": "Temple style dalma is tempered in ghee, with whole spices and no onion or garlic."
+    },
+    {
+      "id": "dalma-q16",
+      "difficulty": "medium",
+      "q": "The dalma offered in Puri's Jagannath Temple is cooked without which two ingredients?",
+      "options": ["Turmeric and salt", "Onion and garlic", "Lentils and pumpkin", "Ghee and cumin"],
+      "answer": 1,
+      "explanation": "Temple food at Puri is cooked without onion and garlic, so its dalma draws its flavour from spices, coconut and vegetables."
+    },
+    {
+      "id": "dalma-q17",
+      "difficulty": "medium",
+      "q": "Besides panch phutana and dried chilli, which leaf often goes into dalma's tempering?",
+      "options": ["Betel leaf", "Mint leaf", "Lime leaf", "Bay leaf"],
+      "answer": 3,
+      "explanation": "A bay leaf with dried red chilli and panch phutana is the usual tempering poured over dalma."
+    },
+    {
+      "id": "dalma-q18",
+      "difficulty": "medium",
+      "q": "What is the Hindi term for tempering whole spices in hot fat?",
+      "options": ["Bhuna", "Dum", "Tadka", "Marinade"],
+      "answer": 2,
+      "explanation": "Tadka, also called chhaunk, is spices sizzled in hot ghee or oil and poured over a dish."
+    },
+    {
+      "id": "dalma-q19",
+      "difficulty": "medium",
+      "q": "Which Tamil dish of lentils, vegetables and coconut is closest to dalma?",
+      "options": ["Kootu", "Sambar", "Rasam", "Poriyal"],
+      "answer": 0,
+      "explanation": "Kootu cooks dal together with vegetables and coconut, much as dalma does."
+    },
+    {
+      "id": "dalma-q20",
+      "difficulty": "medium",
+      "q": "What is brinjal called in Odia?",
+      "options": ["Vangi", "Kathirikai", "Begun", "Baigana"],
+      "answer": 3,
+      "explanation": "Baigana is the Odia word, and brinjal appears in baigana bhaja and dalma."
+    },
+    {
+      "id": "dalma-q21",
+      "difficulty": "medium",
+      "q": "What is khichdi called in Odia?",
+      "options": ["Khechudi", "Bisi bele bath", "Pongal", "Khichuri"],
+      "answer": 0,
+      "explanation": "Khechudi is the Odia khichdi of rice and dal, and is offered at the Jagannath Temple in Puri."
+    },
+    {
+      "id": "dalma-q22",
+      "difficulty": "medium",
+      "q": "What does dal mean in the name dalma?",
+      "options": ["Spices", "Split pulses", "Vegetables", "Rice"],
+      "answer": 1,
+      "explanation": "Dal means split pulses, whether the raw lentils or the dish cooked from them."
+    },
+    {
+      "id": "dalma-q23",
+      "difficulty": "hard",
+      "q": "Khata, in Odia cuisine, is which kind of dish?",
+      "options": ["A sour relish", "A sweet pudding", "A bread", "A fried snack"],
+      "answer": 0,
+      "explanation": "Khata is a tangy dish or chutney made with fruit such as mango, tomato or tamarind, eaten with rice."
+    },
+    {
+      "id": "dalma-q24",
+      "difficulty": "hard",
+      "q": "Santula, an Odia vegetable dish, is known for being cooked with what?",
+      "options": ["Lots of cream", "Very little spice", "Tamarind and jaggery", "Minced meat"],
+      "answer": 1,
+      "explanation": "Santula is a light dish of boiled vegetables, with minimal spices and oil, mild like a stew."
+    },
+    {
+      "id": "dalma-q25",
+      "difficulty": "hard",
+      "q": "A chhappan bhog is an offering of how many dishes?",
+      "options": ["Fifty", "One hundred and eight", "Twenty-seven", "Fifty-six"],
+      "answer": 3,
+      "explanation": "Chhappan means fifty-six, a grand feast of that many dishes offered to a deity."
+    },
+    {
+      "id": "dalma-q26",
+      "difficulty": "hard",
+      "q": "In Odia, what is papaya, a common dalma vegetable, called?",
+      "options": ["Saru", "Kakharu", "Kadali", "Amruta bhanda"],
+      "answer": 3,
+      "explanation": "Raw papaya, amruta bhanda in Odia, is a favourite dalma vegetable, alongside kakharu (pumpkin) and kadali (banana)."
+    },
+    {
+      "id": "dalma-q27",
+      "difficulty": "hard",
+      "q": "Kanika, a festive Odia dish, is a sweet version of which dish?",
+      "options": ["Biryani", "Upma", "Pulao", "Khichdi"],
+      "answer": 2,
+      "explanation": "Kanika is a mildly sweet, fragrant pulao of rice, ghee and dry fruits."
+    },
+    {
+      "id": "dalma-q28",
+      "difficulty": "hard",
+      "q": "Besara, a gravy in Odia cooking, is based on which ground paste?",
+      "options": ["Mustard", "Peanut", "Coconut", "Poppy seed"],
+      "answer": 0,
+      "explanation": "Besara is a pungent gravy of ground mustard seeds, garlic and chilli, often with fish or vegetables."
+    },
+    {
+      "id": "dalma-q29",
+      "difficulty": "hard",
+      "q": "Which pungent resin is used in sattvic cooking in place of onion and garlic?",
+      "options": ["Turmeric", "Tamarind", "Asafoetida", "Cardamom"],
+      "answer": 2,
+      "explanation": "Asafoetida, called hing, supplies a savoury depth in dishes cooked without onion or garlic."
+    },
+    {
+      "id": "dalma-q30",
+      "difficulty": "hard",
+      "q": "Which Odia pitha is a steamed cake of rice and dal wrapped in turmeric leaves?",
+      "options": ["Kakara pitha", "Poda pitha", "Manda pitha", "Enduri pitha"],
+      "answer": 3,
+      "explanation": "Enduri pitha is steamed in turmeric leaves, which perfume the rice-and-dal cake."
+    }
+  ]
+}

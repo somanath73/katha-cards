@@ -1,0 +1,245 @@
+{
+  "cardId": "indori-poha",
+  "questions": [
+    {
+      "id": "indori-poha-q01",
+      "difficulty": "easy",
+      "q": "Indori Poha is made from flakes of which grain?",
+      "options": ["Wheat", "Rice", "Sorghum", "Ragi"],
+      "answer": 1,
+      "explanation": "Poha is rice that has been pressed flat into light flakes, which are then steamed with turmeric and spices."
+    },
+    {
+      "id": "indori-poha-q02",
+      "difficulty": "easy",
+      "q": "Which crisp topping of fried gram-flour strands crowns a plate of Indori Poha?",
+      "options": ["Sev", "Murukku", "Boondi", "Papdi"],
+      "answer": 0,
+      "explanation": "A heap of fine, crunchy sev goes on top of the soft poha, along with chopped onion."
+    },
+    {
+      "id": "indori-poha-q03",
+      "difficulty": "easy",
+      "q": "Which spiral-shaped sweet is the classic partner of Indori Poha at breakfast?",
+      "options": ["Rasgulla", "Gulab jamun", "Jalebi", "Malpua"],
+      "answer": 2,
+      "explanation": "Poha with hot jalebi is Indore's famous morning pairing, the sweet balancing the savoury plate."
+    },
+    {
+      "id": "indori-poha-q04",
+      "difficulty": "easy",
+      "q": "Indori Poha is the signature breakfast of which Madhya Pradesh city?",
+      "options": ["Jabalpur", "Indore", "Gwalior", "Bhopal"],
+      "answer": 1,
+      "explanation": "The poha of Indore is so well known that its name is attached to the city."
+    },
+    {
+      "id": "indori-poha-q05",
+      "difficulty": "easy",
+      "q": "Which spice mix sprinkled on top gives Indori Poha its special flavour?",
+      "options": ["Sambar powder", "Jeeravan", "Panch phoron", "Goda masala"],
+      "answer": 1,
+      "explanation": "Jeeravan is Indore's own spice blend, scattered over the poha just before it is served."
+    },
+    {
+      "id": "indori-poha-q06",
+      "difficulty": "easy",
+      "q": "Which pair of tastes marks Indori Poha?",
+      "options": ["Fiery and smoky", "Lightly sweet and sour", "Creamy and nutty", "Bitter and salty"],
+      "answer": 1,
+      "explanation": "A pinch of sugar and a squeeze of lemon give Indori Poha its gentle sweet-and-sour taste."
+    },
+    {
+      "id": "indori-poha-q07",
+      "difficulty": "easy",
+      "q": "What gives poha its yellow colour?",
+      "options": ["Turmeric", "Mango pulp", "Saffron", "Pumpkin"],
+      "answer": 0,
+      "explanation": "Turmeric is added as the flakes are steamed, turning them a bright yellow."
+    },
+    {
+      "id": "indori-poha-q08",
+      "difficulty": "easy",
+      "q": "Which meal is Indori Poha best known for?",
+      "options": ["Late-night supper", "Dinner", "Breakfast", "A wedding feast"],
+      "answer": 2,
+      "explanation": "In Indore poha is a morning dish, eaten early in the day at stalls and in homes."
+    },
+    {
+      "id": "indori-poha-q09",
+      "difficulty": "easy",
+      "q": "Which raw vegetable, finely chopped, goes on top of Indori Poha?",
+      "options": ["Cabbage", "Cucumber", "Onion", "Radish"],
+      "answer": 2,
+      "explanation": "Raw chopped onion adds a sharp crunch against the soft, mildly sweet flakes."
+    },
+    {
+      "id": "indori-poha-q10",
+      "difficulty": "easy",
+      "q": "In which Indian state is Indori Poha from?",
+      "options": ["Chhattisgarh", "Rajasthan", "Madhya Pradesh", "Gujarat"],
+      "answer": 2,
+      "explanation": "Indore is in Madhya Pradesh, and Indori Poha is among the state's best-loved dishes."
+    },
+    {
+      "id": "indori-poha-q11",
+      "difficulty": "medium",
+      "q": "Rather than being fried or boiled, Indori Poha's flakes are cooked by which method?",
+      "options": ["Dry roasting", "Boiling in milk", "Steaming", "Deep-frying"],
+      "answer": 2,
+      "explanation": "The rinsed flakes are steamed so they turn soft and fluffy without going mushy."
+    },
+    {
+      "id": "indori-poha-q12",
+      "difficulty": "medium",
+      "q": "Sev, the topping on Indori Poha, is made from which flour?",
+      "options": ["Wheat flour", "Maize flour", "Rice flour", "Gram flour"],
+      "answer": 3,
+      "explanation": "Sev is a dough of gram flour, besan, pressed into fine strands and fried crisp."
+    },
+    {
+      "id": "indori-poha-q13",
+      "difficulty": "medium",
+      "q": "Jalebi, the usual partner of Indori Poha, is fried spirals of batter soaked in what?",
+      "options": ["Sugar syrup", "Thickened milk", "Curd", "Hot ghee"],
+      "answer": 0,
+      "explanation": "Freshly fried jalebi spirals are dunked in warm sugar syrup, so they come out crisp and sticky."
+    },
+    {
+      "id": "indori-poha-q14",
+      "difficulty": "medium",
+      "q": "Which seed is crackled in hot oil to begin the tempering for poha?",
+      "options": ["Nigella seed", "Poppy seed", "Sesame seed", "Mustard seed"],
+      "answer": 3,
+      "explanation": "Mustard seeds are popped in oil, usually with curry leaves and green chillies, to start the dish."
+    },
+    {
+      "id": "indori-poha-q15",
+      "difficulty": "medium",
+      "q": "Which fresh herb is scattered over a plate of Indori Poha?",
+      "options": ["Dill", "Basil", "Mint", "Coriander leaves"],
+      "answer": 3,
+      "explanation": "Chopped coriander adds a fresh green note on top of the yellow flakes."
+    },
+    {
+      "id": "indori-poha-q16",
+      "difficulty": "medium",
+      "q": "The Maharashtrian poha made with onion, peanuts and potato is known by which name?",
+      "options": ["Thalipeeth", "Kanda pohe", "Sabudana khichdi", "Misal"],
+      "answer": 1,
+      "explanation": "Kanda pohe, with onions and peanuts, is Maharashtra's cousin of Indore's sweet-and-sour poha."
+    },
+    {
+      "id": "indori-poha-q17",
+      "difficulty": "medium",
+      "q": "Indori Poha's light sweetness comes from a pinch of what?",
+      "options": ["Sugar", "Honey", "Dates", "Raisins"],
+      "answer": 0,
+      "explanation": "A little sugar stirred in, with lemon for sourness, gives Indori Poha its sweet-and-sour balance."
+    },
+    {
+      "id": "indori-poha-q18",
+      "difficulty": "medium",
+      "q": "What is poha called in Tamil and Malayalam?",
+      "options": ["Pori", "Idiyappam", "Aval", "Puttu"],
+      "answer": 2,
+      "explanation": "Aval is flattened rice in the Tamil and Malayalam kitchens, eaten sweet or savoury."
+    },
+    {
+      "id": "indori-poha-q19",
+      "difficulty": "medium",
+      "q": "Which Madhya Pradesh town is famed for a spicy kind of sev?",
+      "options": ["Rewa", "Ratlam", "Satna", "Sagar"],
+      "answer": 1,
+      "explanation": "Ratlami sev, peppery and sharp with spices, is the most famous of Madhya Pradesh's sevs."
+    },
+    {
+      "id": "indori-poha-q20",
+      "difficulty": "medium",
+      "q": "What is flattened rice called in Telugu?",
+      "options": ["Atukulu", "Chura", "Avalakki", "Murmura"],
+      "answer": 0,
+      "explanation": "Atukulu is flattened rice in Telugu, used for upma and for a tamarind-flavoured rice."
+    },
+    {
+      "id": "indori-poha-q21",
+      "difficulty": "medium",
+      "q": "Which other Indore snack is made of grated corn cooked slowly in milk?",
+      "options": ["Garadu", "Bhutte ka kees", "Mirchi vada", "Dahi bhalla"],
+      "answer": 1,
+      "explanation": "Bhutte ka kees is a street dish of Indore, with grated corn cooked in milk and finished with coconut."
+    },
+    {
+      "id": "indori-poha-q22",
+      "difficulty": "medium",
+      "q": "Which Madhya Pradesh dish of wheat balls, boiled and then baked, is eaten with dal and ghee?",
+      "options": ["Dal bafla", "Thekua", "Litti chokha", "Bore baasi"],
+      "answer": 0,
+      "explanation": "Dal bafla is a cousin of Rajasthan's dal baati, with wheat balls that are boiled before they are baked."
+    },
+    {
+      "id": "indori-poha-q23",
+      "difficulty": "hard",
+      "q": "Indore's own spice blend, sprinkled over poha, takes its name and main flavour from which spice?",
+      "options": ["Fennel", "Coriander seed", "Black pepper", "Cumin"],
+      "answer": 3,
+      "explanation": "Jeeravan takes its name from jeera, cumin, which is ground with other spices into the blend."
+    },
+    {
+      "id": "indori-poha-q24",
+      "difficulty": "hard",
+      "q": "Jalebi batter is made from which flour?",
+      "options": ["Plain flour", "Rice flour", "Gram flour", "Semolina"],
+      "answer": 0,
+      "explanation": "Jalebi batter is plain refined flour, maida, fermented briefly before it is piped into hot oil."
+    },
+    {
+      "id": "indori-poha-q25",
+      "difficulty": "hard",
+      "q": "Garadu, a fried night-time snack of Indore, is made from which tuber?",
+      "options": ["Beetroot", "Radish", "Turnip", "Yam"],
+      "answer": 3,
+      "explanation": "Garadu is pieces of a local yam fried crisp and sprinkled with spices, a favourite at Indore's night markets."
+    },
+    {
+      "id": "indori-poha-q26",
+      "difficulty": "hard",
+      "q": "Which seed, uncommon in other pohas, is a hallmark of the Indori tempering?",
+      "options": ["Fennel", "Ajwain", "Poppy", "Nigella"],
+      "answer": 0,
+      "explanation": "Indori poha is tempered with fennel seeds, saunf, along with mustard, curry leaves and green chillies."
+    },
+    {
+      "id": "indori-poha-q27",
+      "difficulty": "hard",
+      "q": "When fried crisp and mixed with peanuts and spices, flattened rice becomes which snack?",
+      "options": ["Namak para", "Chivda", "Chakli", "Mathri"],
+      "answer": 1,
+      "explanation": "Thick poha fried until crisp is the base of chivda, the spiced snack mix eaten with tea."
+    },
+    {
+      "id": "indori-poha-q28",
+      "difficulty": "hard",
+      "q": "In Bihar, flattened rice is eaten with curd on which festival as dahi-chura?",
+      "options": ["Holi", "Diwali", "Chhath", "Makar Sankranti"],
+      "answer": 3,
+      "explanation": "Dahi-chura, flattened rice with curd and jaggery or sugar, is the well-known feast of Makar Sankranti in Bihar."
+    },
+    {
+      "id": "indori-poha-q29",
+      "difficulty": "hard",
+      "q": "At Indore's stalls, how is the poha kept soft and warm?",
+      "options": ["In an ice box", "In a tandoor", "On open coals", "In a vessel set over steam"],
+      "answer": 3,
+      "explanation": "Vendors keep the poha in a covered pan over a pot of boiling water, so it stays moist and fluffy."
+    },
+    {
+      "id": "indori-poha-q30",
+      "difficulty": "hard",
+      "q": "What is poha called in Gujarati?",
+      "options": ["Atukulu", "Aval", "Pauva", "Chura"],
+      "answer": 2,
+      "explanation": "Gujarati kitchens say pauva, as in the popular batata pauva, a close cousin of the Maharashtrian kanda pohe."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "tirunelveli-halwa",
+  "questions": [
+    {
+      "id": "tirunelveli-halwa-q01",
+      "difficulty": "easy",
+      "q": "Tirunelveli halwa is a famous sweet of which state?",
+      "options": ["Karnataka", "Tamil Nadu", "Kerala", "Telangana"],
+      "answer": 1,
+      "explanation": "Tirunelveli halwa takes its name from the city of Tirunelveli in southern Tamil Nadu."
+    },
+    {
+      "id": "tirunelveli-halwa-q02",
+      "difficulty": "easy",
+      "q": "Tirunelveli halwa is made from the milk of which grain?",
+      "options": ["Maize", "Ragi", "Rice", "Wheat"],
+      "answer": 3,
+      "explanation": "Wheat is soaked and ground, and its milky extract is cooked with sugar and ghee to make the halwa."
+    },
+    {
+      "id": "tirunelveli-halwa-q03",
+      "difficulty": "easy",
+      "q": "What texture does Tirunelveli halwa have?",
+      "options": ["Crisp and brittle", "Fluffy and airy", "Glossy and jelly-soft", "Dry and crumbly"],
+      "answer": 2,
+      "explanation": "Hours of slow cooking leave the halwa translucent, shiny and soft like jelly."
+    },
+    {
+      "id": "tirunelveli-halwa-q04",
+      "difficulty": "easy",
+      "q": "Which fat gives Tirunelveli halwa its gloss and richness?",
+      "options": ["Cream", "Ghee", "Margarine", "Coconut oil"],
+      "answer": 1,
+      "explanation": "Large quantities of ghee are stirred into the cooking wheat milk and sugar."
+    },
+    {
+      "id": "tirunelveli-halwa-q05",
+      "difficulty": "easy",
+      "q": "Which famous shop is the best-known seller of Tirunelveli halwa?",
+      "options": ["Ghantewala", "Iruttukadai", "Haldiram's", "Kandan's"],
+      "answer": 1,
+      "explanation": "The Iruttukadai, meaning dark shop, in Tirunelveli is the most famous seller of the halwa."
+    },
+    {
+      "id": "tirunelveli-halwa-q06",
+      "difficulty": "easy",
+      "q": "Which nuts are commonly added to Tirunelveli halwa?",
+      "options": ["Pistachios", "Pine nuts", "Cashews", "Walnuts"],
+      "answer": 2,
+      "explanation": "Cashews, often fried in ghee, are the usual nuts in Tirunelveli halwa."
+    },
+    {
+      "id": "tirunelveli-halwa-q07",
+      "difficulty": "easy",
+      "q": "Ghee, which gives the halwa its gloss, is clarified from which dairy product?",
+      "options": ["Khoya", "Butter", "Paneer", "Curd"],
+      "answer": 1,
+      "explanation": "Ghee is made by simmering butter until the water evaporates and the milk solids are strained out."
+    },
+    {
+      "id": "tirunelveli-halwa-q08",
+      "difficulty": "easy",
+      "q": "Is Tirunelveli halwa vegetarian?",
+      "options": ["No, it contains egg", "No, it contains fish oil", "Yes", "No, it contains gelatin"],
+      "answer": 2,
+      "explanation": "It is made of wheat, sugar and ghee, and contains no meat or egg."
+    },
+    {
+      "id": "tirunelveli-halwa-q09",
+      "difficulty": "easy",
+      "q": "From which part of Tamil Nadu does Tirunelveli halwa come?",
+      "options": ["The Nilgiri hills", "The far north", "The Kaveri delta", "The far south"],
+      "answer": 3,
+      "explanation": "Tirunelveli lies in the far south of Tamil Nadu, and its halwa is carried home by travellers all over the state."
+    },
+    {
+      "id": "tirunelveli-halwa-q10",
+      "difficulty": "easy",
+      "q": "How is the halwa mixture cooked?",
+      "options": ["Quickly deep-fried", "Baked briefly", "Steamed in moulds", "Slowly, stirred for hours"],
+      "answer": 3,
+      "explanation": "The mixture is cooked slowly in large pans, stirred continually for hours, until it becomes thick and glossy."
+    },
+    {
+      "id": "tirunelveli-halwa-q11",
+      "difficulty": "medium",
+      "q": "Before cooking, the wheat for Tirunelveli halwa is first how?",
+      "options": ["Boiled and mashed", "Soaked and ground to extract milk", "Roasted and powdered", "Fermented for days"],
+      "answer": 1,
+      "explanation": "Soaked wheat is ground and strained to extract a starchy milk, which is the base of the halwa."
+    },
+    {
+      "id": "tirunelveli-halwa-q12",
+      "difficulty": "medium",
+      "q": "What does iruttu in Iruttukadai mean?",
+      "options": ["Sweet", "Old", "Big", "Dark"],
+      "answer": 3,
+      "explanation": "Iruttukadai means dark shop; the name is explained as coming from the shop's dim lamp-lit look in the old days."
+    },
+    {
+      "id": "tirunelveli-halwa-q13",
+      "difficulty": "medium",
+      "q": "Which halwa is made with cornflour and ghee and is called Bombay halwa?",
+      "options": ["Karachi halwa", "Gajar halwa", "Kasi halwa", "Ashoka halwa"],
+      "answer": 0,
+      "explanation": "Karachi halwa, also called Bombay halwa, is a cornflour-based sweet in bright colours."
+    },
+    {
+      "id": "tirunelveli-halwa-q14",
+      "difficulty": "medium",
+      "q": "Which Tamil Nadu town is famous for a milk sweet called palkova?",
+      "options": ["Palani", "Rameswaram", "Srivilliputhur", "Kanchipuram"],
+      "answer": 2,
+      "explanation": "Srivilliputhur palkova is a well-known milk sweet of Tamil Nadu."
+    },
+    {
+      "id": "tirunelveli-halwa-q15",
+      "difficulty": "medium",
+      "q": "Which Tamil Nadu town is famous for its kadalai mittai, a peanut brittle?",
+      "options": ["Sivakasi", "Ooty", "Kovilpatti", "Erode"],
+      "answer": 2,
+      "explanation": "Kovilpatti kadalai mittai is a peanut and jaggery sweet."
+    },
+    {
+      "id": "tirunelveli-halwa-q16",
+      "difficulty": "medium",
+      "q": "Adhirasam, a Tamil sweet, is a fried disc of rice flour and what?",
+      "options": ["Jaggery", "Honey", "Coconut milk", "Sugar syrup"],
+      "answer": 0,
+      "explanation": "Adhirasam is made from rice flour and jaggery, and fried; it is a festival sweet."
+    },
+    {
+      "id": "tirunelveli-halwa-q17",
+      "difficulty": "medium",
+      "q": "Which Tamil Nadu sweet of semolina, ghee and sugar, often saffron-coloured, is often served with pongal?",
+      "options": ["Kesari", "Halwa", "Laddu", "Payasam"],
+      "answer": 0,
+      "explanation": "Kesari is semolina, sugar and ghee, coloured with saffron or food colour."
+    },
+    {
+      "id": "tirunelveli-halwa-q18",
+      "difficulty": "medium",
+      "q": "What gives Tirunelveli halwa its deep reddish-brown colour?",
+      "options": ["Jaggery syrup", "Caramelised sugar", "Cocoa powder", "Beetroot juice"],
+      "answer": 1,
+      "explanation": "Part of the sugar is caramelised in the pan, which gives the halwa its colour and a faint toffee note."
+    },
+    {
+      "id": "tirunelveli-halwa-q19",
+      "difficulty": "medium",
+      "q": "Which carrot-based halwa is popular in North India?",
+      "options": ["Moong halwa", "Ashoka halwa", "Kasi halwa", "Gajar halwa"],
+      "answer": 3,
+      "explanation": "Gajar halwa is carrot cooked in milk, sugar and ghee."
+    },
+    {
+      "id": "tirunelveli-halwa-q20",
+      "difficulty": "medium",
+      "q": "The word halwa comes from an Arabic word meaning what?",
+      "options": ["Wheat", "Butter", "Festival", "Sweet"],
+      "answer": 3,
+      "explanation": "Halwa traces to an Arabic word for sweet, and the name is used for many kinds of sweets across India."
+    },
+    {
+      "id": "tirunelveli-halwa-q21",
+      "difficulty": "medium",
+      "q": "Moong dal halwa, rich with ghee, is a famous winter sweet of which state?",
+      "options": ["Goa", "Kerala", "Rajasthan", "Assam"],
+      "answer": 2,
+      "explanation": "Moong dal halwa, slow-cooked with ghee and sugar, is a celebrated Rajasthani sweet of weddings and winters."
+    },
+    {
+      "id": "tirunelveli-halwa-q22",
+      "difficulty": "medium",
+      "q": "Sooji halwa, a common offering in North Indian homes, is made from what?",
+      "options": ["Ash gourd", "Semolina", "Wheat milk", "Grated carrot"],
+      "answer": 1,
+      "explanation": "Sooji halwa roasts semolina in ghee before adding sugar and water, unlike the wheat milk of Tirunelveli halwa."
+    },
+    {
+      "id": "tirunelveli-halwa-q23",
+      "difficulty": "hard",
+      "q": "Ashoka halwa of Thiruvaiyaru is made chiefly from which dal?",
+      "options": ["Chana dal", "Toor dal", "Moong dal", "Urad dal"],
+      "answer": 2,
+      "explanation": "Ashoka halwa, a speciality of Thiruvaiyaru in Thanjavur district, is moong dal cooked in ghee and sugar."
+    },
+    {
+      "id": "tirunelveli-halwa-q24",
+      "difficulty": "hard",
+      "q": "Kasi halwa, a South Indian sweet, is made from which vegetable?",
+      "options": ["Ash gourd", "Bottle gourd", "Carrot", "Beetroot"],
+      "answer": 0,
+      "explanation": "Kasi halwa is made from ash gourd, also called white pumpkin, cooked in sugar and ghee."
+    },
+    {
+      "id": "tirunelveli-halwa-q25",
+      "difficulty": "hard",
+      "q": "How does a halwa maker know Tirunelveli halwa is ready?",
+      "options": ["It leaves the pan and the ghee separates", "It starts to boil over", "It sets hard at once", "It turns pale and white"],
+      "answer": 0,
+      "explanation": "When the mass comes away from the sides of the pan and glossy ghee seeps out, the halwa is done."
+    },
+    {
+      "id": "tirunelveli-halwa-q26",
+      "difficulty": "hard",
+      "q": "Badam halwa, a rich South Indian halwa, is made from which nut?",
+      "options": ["Pistachio", "Almond", "Cashew", "Walnut"],
+      "answer": 1,
+      "explanation": "Badam means almond; the nuts are ground to a paste and cooked with sugar and ghee."
+    },
+    {
+      "id": "tirunelveli-halwa-q27",
+      "difficulty": "hard",
+      "q": "Which Kerala city's Sweetmeat Street is famous for its halwa?",
+      "options": ["Kozhikode", "Kannur", "Thrissur", "Kollam"],
+      "answer": 0,
+      "explanation": "Kozhikode, once Calicut, gave its name to Calicut halwa, sold on Mittai Theruvu, the Sweetmeat Street."
+    },
+    {
+      "id": "tirunelveli-halwa-q28",
+      "difficulty": "hard",
+      "q": "Which port town of Tamil Nadu is famous for its macaroons?",
+      "options": ["Rameswaram", "Nagapattinam", "Cuddalore", "Thoothukudi"],
+      "answer": 3,
+      "explanation": "Thoothukudi, once Tuticorin, is known for its cashew and almond macaroons."
+    },
+    {
+      "id": "tirunelveli-halwa-q29",
+      "difficulty": "hard",
+      "q": "Which Tiruchirappalli-district town is famous for its murukku?",
+      "options": ["Manapparai", "Karur", "Sivakasi", "Ariyalur"],
+      "answer": 0,
+      "explanation": "Manapparai murukku is a well-known crunchy snack of Tamil Nadu."
+    },
+    {
+      "id": "tirunelveli-halwa-q30",
+      "difficulty": "hard",
+      "q": "Which fragrant root syrup, nannari, is a popular Tamil Nadu summer cooler?",
+      "options": ["Indian sarsaparilla", "Vetiver", "Tamarind", "Rose"],
+      "answer": 0,
+      "explanation": "Nannari is made from the root of Indian sarsaparilla and is mixed with water and lime as a cooler."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "appam-stew",
+  "questions": [
+    {
+      "id": "appam-stew-q01",
+      "difficulty": "easy",
+      "q": "Appam and stew is a famous breakfast dish of which state?",
+      "options": ["Kerala", "Maharashtra", "Punjab", "Odisha"],
+      "answer": 0,
+      "explanation": "Appam with stew is a classic of Kerala, especially in the kitchens of the state's Christian community."
+    },
+    {
+      "id": "appam-stew-q02",
+      "difficulty": "easy",
+      "q": "A good appam is soft and fluffy in the centre and how at the edges?",
+      "options": ["Dry and crumbly", "Hard and brittle", "Thick and chewy", "Thin and lacy"],
+      "answer": 3,
+      "explanation": "Swirling the batter up the sides of the pan leaves the edge of an appam thin, crisp and lace-like."
+    },
+    {
+      "id": "appam-stew-q03",
+      "difficulty": "easy",
+      "q": "What is the curved pan used to cook appam called?",
+      "options": ["Uruli", "Kadai", "Appachatti", "Tawa"],
+      "answer": 2,
+      "explanation": "The appachatti is a small, deep, round-bottomed pan with a lid, in which each appam is made."
+    },
+    {
+      "id": "appam-stew-q04",
+      "difficulty": "easy",
+      "q": "Which grain forms the base of appam batter?",
+      "options": ["Wheat", "Ragi", "Maize", "Rice"],
+      "answer": 3,
+      "explanation": "Appam batter is made from ground rice, fermented so that it rises and turns light and slightly tangy."
+    },
+    {
+      "id": "appam-stew-q05",
+      "difficulty": "easy",
+      "q": "Which ingredient makes Kerala's stew so mild and creamy?",
+      "options": ["Khoya", "Fresh cream", "Curd", "Coconut milk"],
+      "answer": 3,
+      "explanation": "Coconut milk, with its thick and thin extracts, gives the stew its pale colour and gentle taste."
+    },
+    {
+      "id": "appam-stew-q06",
+      "difficulty": "easy",
+      "q": "What colour is a traditional Kerala stew?",
+      "options": ["Pale cream", "Deep red", "Dark brown", "Bright green"],
+      "answer": 0,
+      "explanation": "The stew is pale because it is cooked in coconut milk without red chilli powder."
+    },
+    {
+      "id": "appam-stew-q07",
+      "difficulty": "easy",
+      "q": "Which common vegetable is cooked with onions in a Kerala vegetable stew?",
+      "options": ["Bitter gourd", "Okra", "Brinjal", "Potato"],
+      "answer": 3,
+      "explanation": "Potatoes, often with carrots and beans, are simmered in coconut milk with whole spices to make the stew."
+    },
+    {
+      "id": "appam-stew-q08",
+      "difficulty": "easy",
+      "q": "Which whole spice, along with cardamom and cloves, flavours Kerala stew?",
+      "options": ["Cinnamon", "Asafoetida", "Fenugreek", "Mustard seed"],
+      "answer": 0,
+      "explanation": "Cinnamon, cardamom and cloves give the stew its warm, light fragrance."
+    },
+    {
+      "id": "appam-stew-q09",
+      "difficulty": "easy",
+      "q": "What shape does a cooked appam take?",
+      "options": ["A folded half-moon", "A rolled cylinder", "A thin flat disc", "A shallow bowl"],
+      "answer": 3,
+      "explanation": "Because of the curved pan, an appam comes out like a shallow bowl, thick in the middle and thin at the rim."
+    },
+    {
+      "id": "appam-stew-q10",
+      "difficulty": "easy",
+      "q": "How is an appam finished once the batter is swirled in the pan?",
+      "options": ["Baked in a clay oven until crisp", "Deep-fried in hot coconut oil", "Covered with a lid and cooked without flipping", "Flipped over and browned on both sides"],
+      "answer": 2,
+      "explanation": "The lid traps steam so the centre cooks soft, while the swirled edge turns crisp, and the appam is never flipped."
+    },
+    {
+      "id": "appam-stew-q11",
+      "difficulty": "medium",
+      "q": "In Sri Lanka, a similar bowl-shaped rice and coconut pancake is called what?",
+      "options": ["Lamprais", "Kiribath", "Pol roti", "Hoppers"],
+      "answer": 3,
+      "explanation": "Sri Lankan hoppers, also called appa, are cooked in a pan much like the appachatti."
+    },
+    {
+      "id": "appam-stew-q12",
+      "difficulty": "medium",
+      "q": "Traditionally, appam batter was fermented with which palm drink?",
+      "options": ["Tamarind water", "Toddy", "Buttermilk", "Rice vinegar"],
+      "answer": 1,
+      "explanation": "Toddy was the old fermenting agent for appam; yeast is the common substitute in modern kitchens."
+    },
+    {
+      "id": "appam-stew-q13",
+      "difficulty": "medium",
+      "q": "What do Malayalis call stew, a word borrowed from English?",
+      "options": ["Ishtu", "Erissery", "Kurma", "Kootu"],
+      "answer": 0,
+      "explanation": "Ishtu is the Malayalam rendering of the English word stew, which has been part of Kerala's kitchens for generations."
+    },
+    {
+      "id": "appam-stew-q14",
+      "difficulty": "medium",
+      "q": "Appam with stew is a festive breakfast in many Kerala Christian homes at Christmas and which other feast?",
+      "options": ["Easter", "Vishu", "Onam", "Thiruvathira"],
+      "answer": 0,
+      "explanation": "Kerala's Christian families often serve appam with chicken or mutton stew for the Easter breakfast, as at Christmas."
+    },
+    {
+      "id": "appam-stew-q15",
+      "difficulty": "medium",
+      "q": "Appam is also known in Kerala by which name, from the Malayalam word for milk?",
+      "options": ["Neyyappam", "Palappam", "Vattayappam", "Unniyappam"],
+      "answer": 1,
+      "explanation": "Palappam combines pal, milk, and appam, a reference to the milk-white colour and the coconut milk in the batter."
+    },
+    {
+      "id": "appam-stew-q16",
+      "difficulty": "medium",
+      "q": "Which steamed rice-noodle dish of Kerala is also commonly eaten with stew?",
+      "options": ["Rava idli", "Idiyappam", "Pesarattu", "Uttapam"],
+      "answer": 1,
+      "explanation": "Idiyappam, rice dough pressed into strings and steamed, is another classic partner for Kerala stew."
+    },
+    {
+      "id": "appam-stew-q17",
+      "difficulty": "medium",
+      "q": "Which aromatic leaf is tempered in coconut oil to finish Kerala stew?",
+      "options": ["Coriander", "Mint", "Curry leaf", "Bay leaf"],
+      "answer": 2,
+      "explanation": "The stew is often finished with coconut oil, shallots and curry leaves poured over just before serving."
+    },
+    {
+      "id": "appam-stew-q18",
+      "difficulty": "medium",
+      "q": "Which Kerala dish of fish in turmeric-tinged coconut milk is a close cousin of the stew?",
+      "options": ["Fish molee", "Meen pollichathu", "Chemmeen roast", "Fish tawa fry"],
+      "answer": 0,
+      "explanation": "Fish molee, associated with Kerala's Christian kitchens, is simmered in light coconut milk with green chillies and ginger."
+    },
+    {
+      "id": "appam-stew-q19",
+      "difficulty": "medium",
+      "q": "How does a cook spread the batter into a lacy rim in an appachatti?",
+      "options": ["By swirling the pan", "By pouring through a mould", "By pressing with a spatula", "By rolling with a pin"],
+      "answer": 0,
+      "explanation": "The cook pours in a ladle of batter and rotates the pan so the batter climbs the sides and thins out."
+    },
+    {
+      "id": "appam-stew-q20",
+      "difficulty": "medium",
+      "q": "Besides rice, which fresh ingredient is commonly ground into the appam batter?",
+      "options": ["Sesame seeds", "Grated coconut", "Raw banana", "Fresh turmeric"],
+      "answer": 1,
+      "explanation": "Grated coconut, often with a little cooked rice, is ground with the rice to give the batter softness and flavour."
+    },
+    {
+      "id": "appam-stew-q21",
+      "difficulty": "medium",
+      "q": "Which pungent fresh root is cooked with green chillies in Kerala stew?",
+      "options": ["Galangal", "Ginger", "Horseradish", "Turmeric root"],
+      "answer": 1,
+      "explanation": "Ginger and green chillies supply the gentle heat of Kerala stew in place of red chilli powder."
+    },
+    {
+      "id": "appam-stew-q22",
+      "difficulty": "medium",
+      "q": "Unlike pan-cooked appam, vattayappam, a cousin, is cooked in which way?",
+      "options": ["Fried", "Roasted on a flame", "Steamed", "Baked"],
+      "answer": 2,
+      "explanation": "Vattayappam is a soft, slightly sweet rice cake that is steamed in a round vessel, hence the name vattam, meaning round."
+    },
+    {
+      "id": "appam-stew-q23",
+      "difficulty": "hard",
+      "q": "Which Malayalam name, meaning thread-appam, is another name for idiyappam?",
+      "options": ["Vattayappam", "Palappam", "Kallappam", "Noolappam"],
+      "answer": 3,
+      "explanation": "Nool means thread, and noolappam refers to the fine strands of steamed rice dough."
+    },
+    {
+      "id": "appam-stew-q24",
+      "difficulty": "hard",
+      "q": "In Kerala stew, which coconut milk is added last, off the heat, for richness?",
+      "options": ["The thick first milk", "The thin second milk", "Toasted coconut milk", "Coconut water"],
+      "answer": 0,
+      "explanation": "Cooks add the thin second extract first and stir in the thick first milk, onnam paal, at the end so it does not split."
+    },
+    {
+      "id": "appam-stew-q25",
+      "difficulty": "hard",
+      "q": "A palappam made with toddy as its fermenting agent is called what?",
+      "options": ["Unniyappam", "Kallappam", "Vattayappam", "Neyyappam"],
+      "answer": 1,
+      "explanation": "Kallu is toddy in Malayalam, so kallappam is an appam fermented with toddy rather than yeast."
+    },
+    {
+      "id": "appam-stew-q26",
+      "difficulty": "hard",
+      "q": "The Pesaha appam of Kerala Christian homes is eaten on which day?",
+      "options": ["Good Friday", "Christmas Day", "Maundy Thursday", "Easter Sunday"],
+      "answer": 2,
+      "explanation": "Pesaha, or Passover, appam is a steamed unleavened rice bread served on the night of Maundy Thursday."
+    },
+    {
+      "id": "appam-stew-q27",
+      "difficulty": "hard",
+      "q": "Pesaha appam is traditionally eaten with a sweet milk made of coconut milk and what?",
+      "options": ["Palm toddy", "Jaggery", "Honey", "Sugar syrup"],
+      "answer": 1,
+      "explanation": "Pesaha paal, a sweet sauce of coconut milk, jaggery and rice flour, is served with the Passover appam."
+    },
+    {
+      "id": "appam-stew-q28",
+      "difficulty": "hard",
+      "q": "Neyyappam, a sweet appam, is named for ney, the ingredient in which it is traditionally fried. What is ney?",
+      "options": ["Jaggery syrup", "Coconut oil", "Ghee", "Sesame oil"],
+      "answer": 2,
+      "explanation": "Ney is ghee in Malayalam, and neyyappam is a jaggery-sweetened rice fritter fried in it."
+    },
+    {
+      "id": "appam-stew-q29",
+      "difficulty": "hard",
+      "q": "Achappam, a crisp Kerala Christmas snack of rice flour and coconut milk, is fried on an iron mould shaped like what?",
+      "options": ["A crescent", "A fish", "A flower", "A star"],
+      "answer": 2,
+      "explanation": "The flower-shaped mould is dipped in batter and then in hot oil, which is why achappam is also called rose cookie."
+    },
+    {
+      "id": "appam-stew-q30",
+      "difficulty": "hard",
+      "q": "Unniyappam, a sweet Kerala fritter, is traditionally made from rice, jaggery and which fruit?",
+      "options": ["Pineapple", "Ripe banana", "Mango", "Jackfruit"],
+      "answer": 1,
+      "explanation": "Mashed ripe banana goes into the batter of unniyappam, which is fried in small round hollows of a special pan."
+    }
+  ]
+}

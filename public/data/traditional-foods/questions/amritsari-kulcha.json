@@ -1,0 +1,245 @@
+{
+  "cardId": "amritsari-kulcha",
+  "questions": [
+    {
+      "id": "amritsari-kulcha-q01",
+      "difficulty": "easy",
+      "q": "Which city of Punjab gives Amritsari kulcha its name?",
+      "options": ["Amritsar", "Ludhiana", "Jalandhar", "Patiala"],
+      "answer": 0,
+      "explanation": "Amritsari kulcha is the stuffed tandoor bread of Amritsar, the city of the Golden Temple."
+    },
+    {
+      "id": "amritsari-kulcha-q02",
+      "difficulty": "easy",
+      "q": "Which vegetable gives Amritsari kulcha its classic spiced filling?",
+      "options": ["Bottle gourd", "Potato", "Drumstick", "Raw banana"],
+      "answer": 1,
+      "explanation": "The classic filling is mashed potato spiced with chillies and coriander, though paneer and onion fillings are also popular."
+    },
+    {
+      "id": "amritsari-kulcha-q03",
+      "difficulty": "easy",
+      "q": "Which chickpea curry is the traditional partner of Amritsari kulcha?",
+      "options": ["Avial", "Undhiyu", "Sambar", "Chole"],
+      "answer": 3,
+      "explanation": "Kulcha is served with spicy chole, along with a tangy onion chutney and often a dab of butter."
+    },
+    {
+      "id": "amritsari-kulcha-q04",
+      "difficulty": "easy",
+      "q": "In which clay oven is Amritsari kulcha traditionally baked?",
+      "options": ["Tandoor", "Kadhai", "Tawa", "Handi"],
+      "answer": 0,
+      "explanation": "The stuffed dough is baked in a tandoor, which gives the kulcha its crisp, blistered outside."
+    },
+    {
+      "id": "amritsari-kulcha-q05",
+      "difficulty": "easy",
+      "q": "Which refined wheat flour forms the dough of Amritsari kulcha?",
+      "options": ["Makki flour", "Maida", "Ragi flour", "Besan"],
+      "answer": 1,
+      "explanation": "Kulcha dough is made of maida, which is leavened and rested before it is stuffed and rolled."
+    },
+    {
+      "id": "amritsari-kulcha-q06",
+      "difficulty": "easy",
+      "q": "Amritsari kulcha is brushed with which rich dairy fat after baking?",
+      "options": ["Butter", "Sesame oil", "Groundnut oil", "Coconut oil"],
+      "answer": 0,
+      "explanation": "A generous brush of butter makes the crisp, flaky kulcha glisten and gives it its rich flavour."
+    },
+    {
+      "id": "amritsari-kulcha-q07",
+      "difficulty": "easy",
+      "q": "Amritsari kulcha is a speciality of which Indian state?",
+      "options": ["Rajasthan", "Haryana", "Himachal Pradesh", "Punjab"],
+      "answer": 3,
+      "explanation": "Amritsar lies in Punjab, and Punjabi cooking is known for its tandoor breads and butter-rich dishes."
+    },
+    {
+      "id": "amritsari-kulcha-q08",
+      "difficulty": "easy",
+      "q": "What is the free community kitchen of Sikh gurdwaras, famous at Amritsar's Golden Temple, called?",
+      "options": ["Thali", "Langar", "Tiffin", "Dhaba"],
+      "answer": 1,
+      "explanation": "Langar serves simple vegetarian meals free to all visitors, seated together as equals."
+    },
+    {
+      "id": "amritsari-kulcha-q09",
+      "difficulty": "easy",
+      "q": "Which tangy accompaniment, made from a common kitchen vegetable, is served with Amritsari kulcha?",
+      "options": ["Onion chutney", "Coconut chutney", "Curry leaf chutney", "Peanut chutney"],
+      "answer": 0,
+      "explanation": "A tangy onion chutney or pickled onion cuts through the richness of the buttery kulcha and the chole."
+    },
+    {
+      "id": "amritsari-kulcha-q10",
+      "difficulty": "easy",
+      "q": "Which other leavened flatbread, baked on the wall of a tandoor, is kulcha's close cousin?",
+      "options": ["Puran poli", "Bhakri", "Naan", "Thepla"],
+      "answer": 2,
+      "explanation": "Naan and kulcha are both leavened maida breads baked in a tandoor, but kulcha is smaller and is often stuffed."
+    },
+    {
+      "id": "amritsari-kulcha-q11",
+      "difficulty": "medium",
+      "q": "How is a kulcha traditionally baked in a tandoor?",
+      "options": ["Floated in hot oil", "Pressed to the inner wall", "Buried under embers", "Steamed in a cloth"],
+      "answer": 1,
+      "explanation": "The cook slaps the dough onto the hot clay wall, where it bakes until puffed and golden, then lifts it out with a hook."
+    },
+    {
+      "id": "amritsari-kulcha-q12",
+      "difficulty": "medium",
+      "q": "What sets an Amritsari kulcha apart from a plain kulcha?",
+      "options": ["It is made of maize flour", "It is steamed, not baked", "It is stuffed and crisp-layered", "It is sweetened with jaggery"],
+      "answer": 2,
+      "explanation": "A plain kulcha is a soft, unstuffed bread, while the Amritsari kind is filled, flaky and crisp from the tandoor."
+    },
+    {
+      "id": "amritsari-kulcha-q13",
+      "difficulty": "medium",
+      "q": "Unlike kulcha, tandoori roti is made from which flour?",
+      "options": ["Gram flour", "Whole wheat atta", "Rice flour", "Refined maida"],
+      "answer": 1,
+      "explanation": "Tandoori roti is the rustic whole-wheat bread, while kulcha and naan use refined maida."
+    },
+    {
+      "id": "amritsari-kulcha-q14",
+      "difficulty": "medium",
+      "q": "Which pan-cooked stuffed bread of Punjab shares the potato filling of kulcha but is cooked on a tawa?",
+      "options": ["Poori", "Bhature", "Luchi", "Aloo paratha"],
+      "answer": 3,
+      "explanation": "Aloo paratha has a similar potato stuffing but is shallow-fried on a tawa instead of baked in a tandoor."
+    },
+    {
+      "id": "amritsari-kulcha-q15",
+      "difficulty": "medium",
+      "q": "The fried fish of Amritsar is coated in a batter of which flour?",
+      "options": ["Rice flour", "Gram flour", "Semolina", "Maize flour"],
+      "answer": 1,
+      "explanation": "Amritsari fish is marinated with spices, coated in a gram-flour batter and fried until crisp."
+    },
+    {
+      "id": "amritsari-kulcha-q16",
+      "difficulty": "medium",
+      "q": "Karah prasad, served at the Golden Temple, is made of flour, ghee and which sweetener?",
+      "options": ["Honey", "Khoya", "Sugar", "Coconut"],
+      "answer": 2,
+      "explanation": "Karah prasad is traditionally made from wheat flour, ghee and sugar in equal parts, and is shared with all worshippers."
+    },
+    {
+      "id": "amritsari-kulcha-q17",
+      "difficulty": "medium",
+      "q": "In a langar, diners sit in rows on the floor. What are these rows called?",
+      "options": ["Baithak", "Dastarkhwan", "Pangat", "Chaupal"],
+      "answer": 2,
+      "explanation": "Pangat means a row of people sitting together to eat, with no distinction of rank or background."
+    },
+    {
+      "id": "amritsari-kulcha-q18",
+      "difficulty": "medium",
+      "q": "Makki di roti, the winter partner of Punjab's sarson da saag, is made from which flour?",
+      "options": ["Maize", "Pearl millet", "Sorghum", "Barley"],
+      "answer": 0,
+      "explanation": "Makki di roti is a flatbread of maize flour, eaten hot with white butter and a dish of cooked mustard greens."
+    },
+    {
+      "id": "amritsari-kulcha-q19",
+      "difficulty": "medium",
+      "q": "Sarson da saag is made chiefly from the leaves of which plant?",
+      "options": ["Mustard", "Amaranth", "Spinach", "Fenugreek"],
+      "answer": 0,
+      "explanation": "Sarson da saag is a slow-cooked dish of mustard greens, often with a little spinach, served with makki di roti."
+    },
+    {
+      "id": "amritsari-kulcha-q20",
+      "difficulty": "medium",
+      "q": "Chole in Punjab is commonly eaten with kulcha or which puffed, fried bread of leavened maida?",
+      "options": ["Bhakri", "Thepla", "Luchi", "Bhatura"],
+      "answer": 3,
+      "explanation": "Chole bhature is a famous Punjabi pairing, in which the spiced chickpeas meet a puffed, fried bread of leavened maida."
+    },
+    {
+      "id": "amritsari-kulcha-q21",
+      "difficulty": "medium",
+      "q": "In Punjab, what is the name for a roadside eatery known for tandoori breads and hearty curries?",
+      "options": ["Mandi", "Chaupal", "Haveli", "Dhaba"],
+      "answer": 3,
+      "explanation": "Dhabas began as roadside eateries serving truck drivers and are now famed for robust Punjabi cooking."
+    },
+    {
+      "id": "amritsari-kulcha-q22",
+      "difficulty": "medium",
+      "q": "Which Punjabi curry of yoghurt and gram flour holds fried fritters called pakoras?",
+      "options": ["Saag", "Kadhi", "Rajma", "Dal makhani"],
+      "answer": 1,
+      "explanation": "Punjabi kadhi pakora is a tangy yoghurt curry holding crisp gram-flour fritters, eaten with rice."
+    },
+    {
+      "id": "amritsari-kulcha-q23",
+      "difficulty": "hard",
+      "q": "Which lightly sweet, saffron-tinged flatbread, baked in a tandoor, is a speciality of Lucknow?",
+      "options": ["Roomali roti", "Lachha paratha", "Missi roti", "Sheermal"],
+      "answer": 3,
+      "explanation": "Sheermal is a milk-enriched, saffron-scented bread of Awadhi cuisine, often eaten with kebabs and nihari."
+    },
+    {
+      "id": "amritsari-kulcha-q24",
+      "difficulty": "hard",
+      "q": "What is the shared village oven or hearth of rural Punjab called?",
+      "options": ["Sanjha chulha", "Chaupal bhatti", "Dera chulha", "Haveli tandoor"],
+      "answer": 0,
+      "explanation": "In Punjabi villages, women traditionally gathered at the sanjha chulha, the communal hearth, to bake their rotis together."
+    },
+    {
+      "id": "amritsari-kulcha-q25",
+      "difficulty": "hard",
+      "q": "Kanji, a tangy fermented drink of north India, gets its pungency from which seeds?",
+      "options": ["Poppy", "Sesame", "Mustard", "Fenugreek"],
+      "answer": 2,
+      "explanation": "Kanji is made by fermenting black or red carrots in water with ground mustard seeds, salt and chilli."
+    },
+    {
+      "id": "amritsari-kulcha-q26",
+      "difficulty": "hard",
+      "q": "The chickpeas of chole are usually kabuli chana. What does Kabuli refer to?",
+      "options": ["A Punjabi village", "A season of harvest", "The city of Kabul", "A type of soil"],
+      "answer": 2,
+      "explanation": "Kabuli chana are the large, pale chickpeas named after Kabul, whence they came to India."
+    },
+    {
+      "id": "amritsari-kulcha-q27",
+      "difficulty": "hard",
+      "q": "Pinni, a winter sweet of Punjab, is shaped into which form?",
+      "options": ["Round balls", "Coils", "Rolls", "Diamonds"],
+      "answer": 0,
+      "explanation": "Pinni is made from flour, ghee, sugar and nuts, and shaped by hand into round balls."
+    },
+    {
+      "id": "amritsari-kulcha-q28",
+      "difficulty": "hard",
+      "q": "In which vessel is the Punjabi rice pudding phirni traditionally set?",
+      "options": ["Brass plates", "Steel tumblers", "Earthen bowls", "Banana leaves"],
+      "answer": 2,
+      "explanation": "Phirni is a ground-rice and milk pudding set in small clay bowls, which keep it cool and add a faint earthy aroma."
+    },
+    {
+      "id": "amritsari-kulcha-q29",
+      "difficulty": "hard",
+      "q": "Dal makhani, Punjab's creamy lentil dish, is made chiefly from which lentil?",
+      "options": ["Pigeon pea", "Whole black gram", "Green gram", "Red lentil"],
+      "answer": 1,
+      "explanation": "Dal makhani is whole black urad dal, usually with a little rajma, slow-cooked with butter and cream."
+    },
+    {
+      "id": "amritsari-kulcha-q30",
+      "difficulty": "hard",
+      "q": "Anardana, a sour spice used in north Indian cooking including chole, comes from which fruit?",
+      "options": ["Dried kokum rind", "Tamarind pods", "Dried mango slices", "Dried pomegranate seeds"],
+      "answer": 3,
+      "explanation": "Anardana is made from dried, sour pomegranate seeds, and adds a tart note to chole and chutneys."
+    }
+  ]
+}

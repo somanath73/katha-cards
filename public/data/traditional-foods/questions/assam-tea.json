@@ -1,0 +1,245 @@
+{
+  "cardId": "assam-tea",
+  "questions": [
+    {
+      "id": "assam-tea-q01",
+      "difficulty": "easy",
+      "q": "Which Indian state is the largest producer of tea by volume?",
+      "options": ["Tamil Nadu", "West Bengal", "Kerala", "Assam"],
+      "answer": 3,
+      "explanation": "Assam's tea gardens, in the Brahmaputra valley, yield more tea than any other Indian state."
+    },
+    {
+      "id": "assam-tea-q02",
+      "difficulty": "easy",
+      "q": "What kind of tea is Assam tea usually sold as?",
+      "options": ["Green tea", "Oolong", "Black tea", "White tea"],
+      "answer": 2,
+      "explanation": "Assam is best known for its black tea, which is strong, dark and malty."
+    },
+    {
+      "id": "assam-tea-q03",
+      "difficulty": "easy",
+      "q": "How is the flavour of Assam tea usually described?",
+      "options": ["Sweet and fruity", "Strong and malty", "Light and floral", "Smoky and salty"],
+      "answer": 1,
+      "explanation": "Assam tea's brisk, malty character makes it a favourite for milk tea and breakfast blends."
+    },
+    {
+      "id": "assam-tea-q04",
+      "difficulty": "easy",
+      "q": "Assam tea grows mainly in the valley of which river?",
+      "options": ["Cauvery", "Ganga", "Brahmaputra", "Godavari"],
+      "answer": 2,
+      "explanation": "The Brahmaputra valley, with its warm, humid climate and rich soil, is ideal for tea."
+    },
+    {
+      "id": "assam-tea-q05",
+      "difficulty": "easy",
+      "q": "All true tea, including Assam tea, comes from the leaves of which plant?",
+      "options": ["Cinnamomum verum", "Ocimum tenuiflorum", "Camellia sinensis", "Coffea arabica"],
+      "answer": 2,
+      "explanation": "Camellia sinensis is the tea plant, and its assamica variety grows wild in Assam."
+    },
+    {
+      "id": "assam-tea-q06",
+      "difficulty": "easy",
+      "q": "Assam tea is a common base for which kind of blend?",
+      "options": ["Chamomile", "Matcha latte", "Jasmine green", "English Breakfast"],
+      "answer": 3,
+      "explanation": "Its strong body holds up to milk, so Assam is a mainstay of English Breakfast and other breakfast blends."
+    },
+    {
+      "id": "assam-tea-q07",
+      "difficulty": "easy",
+      "q": "Darjeeling tea, a rival of Assam's, is grown in which state?",
+      "options": ["West Bengal", "Sikkim", "Uttarakhand", "Himachal Pradesh"],
+      "answer": 0,
+      "explanation": "Darjeeling's hill gardens in West Bengal produce a lighter, more delicate tea than Assam."
+    },
+    {
+      "id": "assam-tea-q08",
+      "difficulty": "easy",
+      "q": "Nilgiri tea is grown in the hills of which state?",
+      "options": ["Karnataka", "Tamil Nadu", "Andhra Pradesh", "Kerala"],
+      "answer": 1,
+      "explanation": "The Nilgiri Hills of Tamil Nadu grow a bright, fragrant tea, another major tea region of India."
+    },
+    {
+      "id": "assam-tea-q09",
+      "difficulty": "easy",
+      "q": "Assam tea leaves are commonly brewed with milk and sugar into which everyday Indian drink?",
+      "options": ["Chai", "Sattu", "Lassi", "Kahwa"],
+      "answer": 0,
+      "explanation": "Much of the strong tea behind India's roadside chai comes from Assam."
+    },
+    {
+      "id": "assam-tea-q10",
+      "difficulty": "easy",
+      "q": "Which part of the tea plant is plucked to make tea?",
+      "options": ["Roots", "Bark", "Seeds", "Young leaves and bud"],
+      "answer": 3,
+      "explanation": "Pluckers pick the tender shoot, usually two leaves and a bud, for the best quality."
+    },
+    {
+      "id": "assam-tea-q11",
+      "difficulty": "medium",
+      "q": "In CTC tea, what do the letters C, T and C stand for?",
+      "options": ["Cool, toast, crisp", "Crush, tear, curl", "Cut, trim, cure", "Clean, tie, cut"],
+      "answer": 1,
+      "explanation": "The CTC method, widely used in Assam, turns leaf into small, hard granules that brew quickly and strongly."
+    },
+    {
+      "id": "assam-tea-q12",
+      "difficulty": "medium",
+      "q": "Which Scottish trader is credited with reporting wild tea plants in Assam in the 1820s?",
+      "options": ["Robert Bruce", "Robert Fortune", "Thomas Lipton", "William Jardine"],
+      "answer": 0,
+      "explanation": "Robert Bruce is credited with bringing Assam's wild tea to British attention, with local guidance from the Singpho people."
+    },
+    {
+      "id": "assam-tea-q13",
+      "difficulty": "medium",
+      "q": "Which Assamese nobleman, executed in 1858, was one of the first Indian tea planters?",
+      "options": ["Kanaklata Barua", "Gopinath Bordoloi", "Maniram Dewan", "Piyali Phukan"],
+      "answer": 2,
+      "explanation": "Maniram Dewan set up tea gardens in Assam, and was executed by the British in 1858 for his part in the revolt of 1857."
+    },
+    {
+      "id": "assam-tea-q14",
+      "difficulty": "medium",
+      "q": "Which Assam town is home to the Tocklai tea research station?",
+      "options": ["Tezpur", "Jorhat", "Nagaon", "Silchar"],
+      "answer": 1,
+      "explanation": "The Tocklai Tea Research Institute at Jorhat is a long-established centre of tea research for north-east India."
+    },
+    {
+      "id": "assam-tea-q15",
+      "difficulty": "medium",
+      "q": "In which months is Assam's prized second flush usually plucked?",
+      "options": ["November and December", "August and September", "May and June", "January and February"],
+      "answer": 2,
+      "explanation": "The second flush, picked in early summer, gives Assam's famous rich, malty cup."
+    },
+    {
+      "id": "assam-tea-q16",
+      "difficulty": "medium",
+      "q": "Fine plucking of tea takes the bud and how many leaves?",
+      "options": ["Two", "Five", "Seven", "Ten"],
+      "answer": 0,
+      "explanation": "The standard is two leaves and a bud, since the young shoot gives the finest tea."
+    },
+    {
+      "id": "assam-tea-q17",
+      "difficulty": "medium",
+      "q": "In a fine Assam tea, what are the golden tips?",
+      "options": ["Downy unopened leaf buds", "Added saffron threads", "Dried tea flowers", "Crushed tea stems"],
+      "answer": 0,
+      "explanation": "Tips are young buds covered in fine hairs that turn golden when processed; teas rich in them are prized."
+    },
+    {
+      "id": "assam-tea-q18",
+      "difficulty": "medium",
+      "q": "In Assam, black tea served without milk is called lal saah; what does lal mean?",
+      "options": ["Black", "Golden", "Bitter", "Red"],
+      "answer": 3,
+      "explanation": "Lal means red, for the reddish-brown colour of the brew without milk."
+    },
+    {
+      "id": "assam-tea-q19",
+      "difficulty": "medium",
+      "q": "Which chemical process turns freshly picked green leaves dark when making black tea?",
+      "options": ["Pasteurisation", "Carbonation", "Distillation", "Oxidation"],
+      "answer": 3,
+      "explanation": "Leaves are rolled or crushed so that air reacts with their juices, giving black tea its dark colour and flavour."
+    },
+    {
+      "id": "assam-tea-q20",
+      "difficulty": "medium",
+      "q": "Which British firm, set up in 1839, was one of the first large tea companies in India?",
+      "options": ["Tata Tea", "Assam Company", "Brooke Bond", "Lipton"],
+      "answer": 1,
+      "explanation": "The Assam Company, formed in London in 1839, began the commercial growing of tea in the region."
+    },
+    {
+      "id": "assam-tea-q21",
+      "difficulty": "medium",
+      "q": "Why are tall shade trees planted among Assam's tea bushes?",
+      "options": ["To bear fruit for the pluckers", "To keep elephants away", "To attract bees for honey", "To give shade from harsh sun"],
+      "answer": 3,
+      "explanation": "Shade trees, often Albizia, protect the bushes from strong sunlight and also help the soil."
+    },
+    {
+      "id": "assam-tea-q22",
+      "difficulty": "medium",
+      "q": "How does orthodox tea differ from CTC?",
+      "options": ["Leaves are rolled whole", "Leaves are ground to powder", "Leaves are smoked over pine", "Leaves are steamed in baskets"],
+      "answer": 0,
+      "explanation": "Orthodox tea keeps the leaf whole or broken in large pieces, while CTC cuts it into granules."
+    },
+    {
+      "id": "assam-tea-q23",
+      "difficulty": "hard",
+      "q": "Which compounds, formed when tea leaves oxidise, give black tea its colour and briskness?",
+      "options": ["Carotenoids", "Theaflavins", "Chlorophylls", "Anthocyanins"],
+      "answer": 1,
+      "explanation": "Theaflavins and thearubigins form when the leaf's polyphenols oxidise, and they make black tea dark and brisk."
+    },
+    {
+      "id": "assam-tea-q24",
+      "difficulty": "hard",
+      "q": "After plucking, tea leaves are first spread out to lose moisture in which step?",
+      "options": ["Rolling", "Sorting", "Withering", "Firing"],
+      "answer": 2,
+      "explanation": "Withering softens the leaf so it can be rolled or crushed without breaking, and is the first stage in making black tea."
+    },
+    {
+      "id": "assam-tea-q25",
+      "difficulty": "hard",
+      "q": "In tea grading, what does BOP stand for?",
+      "options": ["Bold Oolong Pekoe", "Broken Orange Pekoe", "Brisk Orange Pekoe", "Bright Orange Powder"],
+      "answer": 1,
+      "explanation": "BOP is a common grade of tea made of broken leaf pieces, often used for strong cups."
+    },
+    {
+      "id": "assam-tea-q26",
+      "difficulty": "hard",
+      "q": "Which Himachal Pradesh valley, around Palampur, is known for its tea?",
+      "options": ["Kangra", "Spiti", "Chamba", "Kullu"],
+      "answer": 0,
+      "explanation": "Kangra tea gardens lie under the Dhauladhar range, and Kangra tea is among India's lesser-known teas."
+    },
+    {
+      "id": "assam-tea-q27",
+      "difficulty": "hard",
+      "q": "In which state is the Temi Tea Garden?",
+      "options": ["Arunachal Pradesh", "Sikkim", "Uttarakhand", "Meghalaya"],
+      "answer": 1,
+      "explanation": "Temi, near Ravangla in Sikkim, is the state's best-known tea estate."
+    },
+    {
+      "id": "assam-tea-q28",
+      "difficulty": "hard",
+      "q": "The tea plant native to Assam is known by which botanical variety name?",
+      "options": ["Camellia sasanqua", "Camellia japonica", "Camellia sinensis var. assamica", "Camellia sinensis var. sinensis"],
+      "answer": 2,
+      "explanation": "The Assam variety, assamica, is a larger, more tree-like plant than the China variety, sinensis."
+    },
+    {
+      "id": "assam-tea-q29",
+      "difficulty": "hard",
+      "q": "To which plant family does the tea plant belong?",
+      "options": ["Theaceae", "Rubiaceae", "Lauraceae", "Fabaceae"],
+      "answer": 0,
+      "explanation": "Tea is in the Theaceae family, along with camellias, while coffee belongs to the Rubiaceae."
+    },
+    {
+      "id": "assam-tea-q30",
+      "difficulty": "hard",
+      "q": "Compared with the China tea plant, how do the leaves of the Assam variety differ?",
+      "options": ["They are needle-thin", "They are purple", "They are hairless and waxy", "They are larger"],
+      "answer": 3,
+      "explanation": "The Assam tea plant has broad, large leaves, suited to the hot, wet lowlands of the Brahmaputra valley."
+    }
+  ]
+}

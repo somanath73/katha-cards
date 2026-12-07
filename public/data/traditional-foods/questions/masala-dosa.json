@@ -1,0 +1,245 @@
+{
+  "cardId": "masala-dosa",
+  "questions": [
+    {
+      "id": "masala-dosa-q01",
+      "difficulty": "easy",
+      "q": "The popular form of masala dosa is credited to the cooks of which Karnataka town?",
+      "options": ["Udupi", "Dharwad", "Mangaluru", "Mysuru"],
+      "answer": 0,
+      "explanation": "Udupi cooks are credited with popularising the masala dosa, and Udupi restaurants carried it across India."
+    },
+    {
+      "id": "masala-dosa-q02",
+      "difficulty": "easy",
+      "q": "Which two ingredients make up the batter of masala dosa?",
+      "options": ["Ragi and toor dal", "Wheat and moong dal", "Rice and chana dal", "Rice and urad dal"],
+      "answer": 3,
+      "explanation": "The batter is a ground mix of rice and urad dal, left to ferment before the dosas are made."
+    },
+    {
+      "id": "masala-dosa-q03",
+      "difficulty": "easy",
+      "q": "What is the filling of a masala dosa?",
+      "options": ["Paneer", "Spiced potato", "Minced meat", "Sweet coconut"],
+      "answer": 1,
+      "explanation": "The masala is a mild, spiced potato filling, often with onion, mustard seeds and curry leaves."
+    },
+    {
+      "id": "masala-dosa-q04",
+      "difficulty": "easy",
+      "q": "Which two accompaniments are served with masala dosa?",
+      "options": ["Sambar and coconut chutney", "Raita and pickle", "Kadhi and papad", "Dal and jeera rice"],
+      "answer": 0,
+      "explanation": "A masala dosa arrives with a bowl of sambar and coconut chutney, and often more than one chutney."
+    },
+    {
+      "id": "masala-dosa-q05",
+      "difficulty": "easy",
+      "q": "How would you describe the dosa itself?",
+      "options": ["Thick and spongy", "Syrupy and sweet", "Soft and doughy", "Thin and crisp"],
+      "answer": 3,
+      "explanation": "The dosa is a crisp, golden crepe, spread thin on a hot griddle."
+    },
+    {
+      "id": "masala-dosa-q06",
+      "difficulty": "easy",
+      "q": "On what is a dosa cooked?",
+      "options": ["A hot griddle", "A steamer", "A deep fryer", "A tandoor"],
+      "answer": 0,
+      "explanation": "A ladle of batter is spread in circles on an oiled, hot flat griddle."
+    },
+    {
+      "id": "masala-dosa-q07",
+      "difficulty": "easy",
+      "q": "What process makes the dosa batter light and slightly sour?",
+      "options": ["Fermentation", "Smoking", "Sun-drying", "Pickling"],
+      "answer": 0,
+      "explanation": "The ground batter is left overnight to ferment, which gives the dosa its flavour and crispness."
+    },
+    {
+      "id": "masala-dosa-q08",
+      "difficulty": "easy",
+      "q": "What does masala refer to in the name masala dosa?",
+      "options": ["The ghee", "The sambar", "The spiced potato filling", "The coconut chutney"],
+      "answer": 2,
+      "explanation": "Masala means spice mix, and here it names the spiced potato wrapped inside the dosa."
+    },
+    {
+      "id": "masala-dosa-q09",
+      "difficulty": "easy",
+      "q": "Udupi restaurants, which spread masala dosa across India, are known for which kind of food?",
+      "options": ["Seafood", "Vegetarian", "Egg dishes", "Pork dishes"],
+      "answer": 1,
+      "explanation": "Udupi restaurants are known for strictly vegetarian south Indian fare."
+    },
+    {
+      "id": "masala-dosa-q10",
+      "difficulty": "easy",
+      "q": "How is a masala dosa usually served?",
+      "options": ["Soaked in milk", "Cut into squares and fried", "Served as a round bread", "Folded or rolled around the filling"],
+      "answer": 3,
+      "explanation": "The crisp dosa is folded or rolled around the potato masala, and served hot."
+    },
+    {
+      "id": "masala-dosa-q11",
+      "difficulty": "medium",
+      "q": "Which fiery red spread of chillies and garlic is smeared inside a Mysore masala dosa?",
+      "options": ["Mint raita", "Green chutney", "Red chutney", "Tamarind sauce"],
+      "answer": 2,
+      "explanation": "A layer of red chilli and garlic chutney is the signature of the Mysore masala dosa."
+    },
+    {
+      "id": "masala-dosa-q12",
+      "difficulty": "medium",
+      "q": "Which Karnataka town is famous for butter-rich benne dosa?",
+      "options": ["Belagavi", "Davanagere", "Hassan", "Udupi"],
+      "answer": 1,
+      "explanation": "Davanagere benne dosa is a soft, butter-topped dosa that is a classic of Karnataka."
+    },
+    {
+      "id": "masala-dosa-q13",
+      "difficulty": "medium",
+      "q": "Which small, soft, spongy dosas are served as a stack of two or three?",
+      "options": ["Paper dosa", "Neer dosa", "Rava dosa", "Set dosa"],
+      "answer": 3,
+      "explanation": "Set dosas are small, soft, spongy and usually served with saagu or sambar."
+    },
+    {
+      "id": "masala-dosa-q14",
+      "difficulty": "medium",
+      "q": "Which thin dosa of coastal Karnataka is made from a batter that is not fermented?",
+      "options": ["Mysore dosa", "Benne dosa", "Neer dosa", "Set dosa"],
+      "answer": 2,
+      "explanation": "Neer dosa is a thin, lacy dosa of Mangaluru, made from a thin rice batter."
+    },
+    {
+      "id": "masala-dosa-q15",
+      "difficulty": "medium",
+      "q": "Which dosa uses semolina and gets a lacy, crisp look?",
+      "options": ["Neer dosa", "Set dosa", "Rava dosa", "Benne dosa"],
+      "answer": 2,
+      "explanation": "Rava dosa is made from a thin batter of semolina and rice flour."
+    },
+    {
+      "id": "masala-dosa-q16",
+      "difficulty": "medium",
+      "q": "Which Andhra dosa is made of green gram?",
+      "options": ["Neer dosa", "Adai", "Appam", "Pesarattu"],
+      "answer": 3,
+      "explanation": "Pesarattu is a green dosa made from ground moong."
+    },
+    {
+      "id": "masala-dosa-q17",
+      "difficulty": "medium",
+      "q": "What do you call a very thin, extra-large crisp dosa?",
+      "options": ["Benne dosa", "Paper dosa", "Set dosa", "Neer dosa"],
+      "answer": 1,
+      "explanation": "Paper dosa is stretched so thin that it is crisp as paper and often served rolled."
+    },
+    {
+      "id": "masala-dosa-q18",
+      "difficulty": "medium",
+      "q": "Which steamed rice cake uses a batter similar to dosa?",
+      "options": ["Dhokla", "Idli", "Puttu", "Kozhukattai"],
+      "answer": 1,
+      "explanation": "Idli is made from the same fermented rice and urad dal batter, but steamed rather than fried."
+    },
+    {
+      "id": "masala-dosa-q19",
+      "difficulty": "medium",
+      "q": "In Kannada, what is a dry, stir-fried vegetable dish called, as in the potato filling of masala dosa?",
+      "options": ["Palya", "Saaru", "Huli", "Gojju"],
+      "answer": 0,
+      "explanation": "Palya is a dry vegetable dish tempered with mustard seeds and curry leaves, as in the potato palya of a masala dosa."
+    },
+    {
+      "id": "masala-dosa-q20",
+      "difficulty": "medium",
+      "q": "Which seeds are usually crackled in hot oil when tempering the potato filling?",
+      "options": ["Carom seeds", "Fennel seeds", "Mustard seeds", "Sesame seeds"],
+      "answer": 2,
+      "explanation": "Mustard seeds, with curry leaves, start the tempering of the potato masala."
+    },
+    {
+      "id": "masala-dosa-q21",
+      "difficulty": "medium",
+      "q": "Which seeds are often soaked with the rice and dal for dosa batter?",
+      "options": ["Poppy", "Fenugreek", "Nigella", "Caraway"],
+      "answer": 1,
+      "explanation": "A few fenugreek seeds are commonly added to dosa batter to help it ferment and turn golden."
+    },
+    {
+      "id": "masala-dosa-q22",
+      "difficulty": "medium",
+      "q": "Which thick south Indian pancake is made from the same batter with onion and tomato on top?",
+      "options": ["Uttapam", "Adai", "Paniyaram", "Paper dosa"],
+      "answer": 0,
+      "explanation": "Uttapam is a thick pancake, not a crepe, with toppings cooked into it."
+    },
+    {
+      "id": "masala-dosa-q23",
+      "difficulty": "hard",
+      "q": "What is moong dal called in Kannada?",
+      "options": ["Kadale bele", "Togari bele", "Hesaru bele", "Uddina bele"],
+      "answer": 2,
+      "explanation": "Hesaru bele is moong dal, split green gram, used in Karnataka in dishes from kosambari to payasa."
+    },
+    {
+      "id": "masala-dosa-q24",
+      "difficulty": "hard",
+      "q": "What is urad dal called in Kannada?",
+      "options": ["Togari bele", "Kadale bele", "Hesaru bele", "Uddina bele"],
+      "answer": 3,
+      "explanation": "Uddina bele is urad dal, the lentil that makes dosas crisp and idlis soft."
+    },
+    {
+      "id": "masala-dosa-q25",
+      "difficulty": "hard",
+      "q": "Urad dal comes from which pulse?",
+      "options": ["Pigeon pea", "Green gram", "Black gram", "Chickpea"],
+      "answer": 2,
+      "explanation": "Urad is the hulled, split black gram."
+    },
+    {
+      "id": "masala-dosa-q26",
+      "difficulty": "hard",
+      "q": "In Neer dosa, what does neer mean?",
+      "options": ["Coconut", "Water", "Butter", "Rice"],
+      "answer": 1,
+      "explanation": "Neer means water, a reference to the thin, watery batter of this coastal dosa."
+    },
+    {
+      "id": "masala-dosa-q27",
+      "difficulty": "hard",
+      "q": "Which dals are often fried in the tempering of the potato filling of masala dosa for crunch?",
+      "options": ["Urad and chana dal", "Rajma and lobia", "Toor and horse gram", "Masoor and moong dal"],
+      "answer": 0,
+      "explanation": "A spoon of urad and chana dal crackles in the oil with mustard seeds, adding crunch to the soft potato."
+    },
+    {
+      "id": "masala-dosa-q28",
+      "difficulty": "hard",
+      "q": "Which Kerala pancake of fermented rice batter has soft centre and lacy edges?",
+      "options": ["Appam", "Dosa", "Puttu", "Pathiri"],
+      "answer": 0,
+      "explanation": "Appam, made of fermented rice batter and coconut, is soft in the middle and lacy at the edges."
+    },
+    {
+      "id": "masala-dosa-q29",
+      "difficulty": "hard",
+      "q": "Which gas, produced by the microbes, makes dosa batter rise?",
+      "options": ["Nitrogen", "Methane", "Oxygen", "Carbon dioxide"],
+      "answer": 3,
+      "explanation": "Microbes in the batter produce carbon dioxide, which makes it rise and bubble."
+    },
+    {
+      "id": "masala-dosa-q30",
+      "difficulty": "hard",
+      "q": "Which spice gives the potato filling of masala dosa its yellow colour?",
+      "options": ["Paprika", "Turmeric", "Saffron", "Annatto"],
+      "answer": 1,
+      "explanation": "A pinch of turmeric in the tempering turns the potato filling yellow."
+    }
+  ]
+}

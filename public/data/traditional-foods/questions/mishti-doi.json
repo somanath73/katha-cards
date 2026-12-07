@@ -1,0 +1,245 @@
+{
+  "cardId": "mishti-doi",
+  "questions": [
+    {
+      "id": "mishti-doi-q01",
+      "difficulty": "easy",
+      "q": "Mishti doi is the famous sweet curd of which state?",
+      "options": ["Punjab", "Gujarat", "West Bengal", "Karnataka"],
+      "answer": 2,
+      "explanation": "Mishti doi is Bengal's sweetened curd, a favourite at festivals, weddings and the end of a feast."
+    },
+    {
+      "id": "mishti-doi-q02",
+      "difficulty": "easy",
+      "q": "In what kind of pot is mishti doi traditionally set?",
+      "options": ["Brass vessel", "Glass jar", "Steel tiffin box", "Unglazed earthen pot"],
+      "answer": 3,
+      "explanation": "The unglazed clay pot draws out water from the curd, leaving it thick and firm."
+    },
+    {
+      "id": "mishti-doi-q03",
+      "difficulty": "easy",
+      "q": "What does the name Mishti Doi mean in English?",
+      "options": ["Thick cream", "Sweet curd", "Cold pudding", "Sour milk"],
+      "answer": 1,
+      "explanation": "Mishti means sweet and doi means curd in Bengali, so the name simply says sweet curd."
+    },
+    {
+      "id": "mishti-doi-q04",
+      "difficulty": "easy",
+      "q": "What gives mishti doi its pale caramel-brown colour?",
+      "options": ["Cocoa", "Turmeric", "Caramelised sugar", "Saffron"],
+      "answer": 2,
+      "explanation": "Sugar is cooked to a caramel, or jaggery is used, which gives the curd its brown tinge and toffee-like flavour."
+    },
+    {
+      "id": "mishti-doi-q05",
+      "difficulty": "easy",
+      "q": "Which liquid is thickened, sweetened and set to make mishti doi?",
+      "options": ["Milk", "Buttermilk", "Coconut milk", "Fruit juice"],
+      "answer": 0,
+      "explanation": "Milk is the base of mishti doi, sweetened and then set into curd with a starter."
+    },
+    {
+      "id": "mishti-doi-q06",
+      "difficulty": "easy",
+      "q": "How is mishti doi usually served?",
+      "options": ["Piping hot", "Chilled, in its pot", "Frozen as ice", "Deep-fried"],
+      "answer": 1,
+      "explanation": "It is served cold, straight from the clay pot, and eaten with a spoon as a dessert."
+    },
+    {
+      "id": "mishti-doi-q07",
+      "difficulty": "easy",
+      "q": "Which two tastes does mishti doi combine?",
+      "options": ["Bitter and salty", "Hot and sour", "Sweet and mildly tangy", "Smoky and bitter"],
+      "answer": 2,
+      "explanation": "The sugar gives sweetness, and the fermentation of the curd leaves a gentle tang."
+    },
+    {
+      "id": "mishti-doi-q08",
+      "difficulty": "easy",
+      "q": "Mishti doi is usually eaten at which point of a Bengali meal?",
+      "options": ["With the fish course", "At the very start", "At the end, as a sweet", "Only at breakfast"],
+      "answer": 2,
+      "explanation": "Bengal's feasts traditionally close with sweets, and mishti doi is among the most loved."
+    },
+    {
+      "id": "mishti-doi-q09",
+      "difficulty": "easy",
+      "q": "What is curd called in Hindi, as doi is in Bengali?",
+      "options": ["Malai", "Dahi", "Dudh", "Ghee"],
+      "answer": 1,
+      "explanation": "Doi is the Bengali form of dahi, the common name for curd across northern India."
+    },
+    {
+      "id": "mishti-doi-q10",
+      "difficulty": "easy",
+      "q": "In winter, Bengal's mishti doi is often sweetened with nolen gur, a jaggery made from which sap?",
+      "options": ["Date palm", "Coconut palm", "Sugarcane", "Maple"],
+      "answer": 0,
+      "explanation": "Nolen gur, the new date-palm jaggery of the Bengal winter, gives mishti doi a deeper colour and smoky sweetness."
+    },
+    {
+      "id": "mishti-doi-q11",
+      "difficulty": "medium",
+      "q": "Why is mishti doi traditionally set in unglazed earthen pots?",
+      "options": ["Clay adds a saffron colour", "Clay absorbs water and firms the curd", "Clay keeps the curd hot", "Clay turns the sugar to caramel"],
+      "answer": 1,
+      "explanation": "The porous clay soaks up water from the curd, so it sets thick and creamy."
+    },
+    {
+      "id": "mishti-doi-q12",
+      "difficulty": "medium",
+      "q": "What is added to lukewarm sweetened milk to set it into mishti doi?",
+      "options": ["A spoonful of old curd", "Vinegar", "Tamarind water", "Lemon juice"],
+      "answer": 0,
+      "explanation": "A little curd from an earlier batch acts as the starter, whose live cultures ferment the milk into curd."
+    },
+    {
+      "id": "mishti-doi-q13",
+      "difficulty": "medium",
+      "q": "Before the starter is added, what temperature should the sweetened milk have reached?",
+      "options": ["Boiling hot", "Cooled to lukewarm", "Ice cold", "Fully frozen"],
+      "answer": 1,
+      "explanation": "Milk is simmered first, but must cool to lukewarm, since a hot milk would kill the culture."
+    },
+    {
+      "id": "mishti-doi-q14",
+      "difficulty": "medium",
+      "q": "What is done to the milk before mishti doi is set?",
+      "options": ["It is churned to butter", "It is simmered down until thicker", "It is frozen", "It is curdled with lemon"],
+      "answer": 1,
+      "explanation": "Simmering reduces the milk, which makes the curd richer and thicker."
+    },
+    {
+      "id": "mishti-doi-q15",
+      "difficulty": "medium",
+      "q": "Which sweetened strained curd of Gujarat and Maharashtra is a western cousin of mishti doi?",
+      "options": ["Phirni", "Basundi", "Shrikhand", "Rabri"],
+      "answer": 2,
+      "explanation": "Shrikhand is strained curd sweetened and flavoured with saffron and cardamom, often eaten with puri."
+    },
+    {
+      "id": "mishti-doi-q16",
+      "difficulty": "medium",
+      "q": "Bhapa doi, another Bengali sweet curd, is set by which method?",
+      "options": ["Steaming", "Frying", "Smoking", "Freezing"],
+      "answer": 0,
+      "explanation": "Bhapa means steamed, and the sweetened curd is steamed until it sets."
+    },
+    {
+      "id": "mishti-doi-q17",
+      "difficulty": "medium",
+      "q": "Bogurar doi, a famous earthen-pot curd, comes from a town in which country?",
+      "options": ["Sri Lanka", "Nepal", "Bangladesh", "Myanmar"],
+      "answer": 2,
+      "explanation": "Bogura, in northern Bangladesh, is renowned for its sweet curd set in clay pots."
+    },
+    {
+      "id": "mishti-doi-q18",
+      "difficulty": "medium",
+      "q": "After the starter is stirred in, where is mishti doi left to set?",
+      "options": ["Over a low fire", "In the fridge overnight", "In a pot of cold water", "In a warm place for some hours"],
+      "answer": 3,
+      "explanation": "Curd sets best at warm room temperature, so the pots of mishti doi are kept covered in a warm corner for hours."
+    },
+    {
+      "id": "mishti-doi-q19",
+      "difficulty": "medium",
+      "q": "What texture should well-set mishti doi have?",
+      "options": ["Thick enough to hold a spoon", "Light and fizzy", "Thin and pourable", "Grainy and dry"],
+      "answer": 0,
+      "explanation": "Reduced milk and the porous clay pot give mishti doi a thick, creamy set that can be scooped out in firm spoonfuls."
+    },
+    {
+      "id": "mishti-doi-q20",
+      "difficulty": "medium",
+      "q": "Doi maach is a Bengali dish of fish cooked in a gravy of what?",
+      "options": ["Curd", "Tamarind", "Coconut milk", "Mustard paste"],
+      "answer": 0,
+      "explanation": "Doi maach simmers fish in a spiced yoghurt gravy and is eaten with rice."
+    },
+    {
+      "id": "mishti-doi-q21",
+      "difficulty": "medium",
+      "q": "Payesh, Bengal's festive pudding, is made by cooking milk with which grain?",
+      "options": ["Wheat", "Barley", "Ragi", "Rice"],
+      "answer": 3,
+      "explanation": "Payesh is the Bengali kheer, cooked from milk and rice, and often sweetened with nolen gur in winter."
+    },
+    {
+      "id": "mishti-doi-q22",
+      "difficulty": "medium",
+      "q": "In Bengal, what is plain, unsweetened curd called, as against mishti doi?",
+      "options": ["Tok doi", "Ghol", "Kheer", "Bhapa doi"],
+      "answer": 0,
+      "explanation": "Tok doi means sour curd, the everyday plain curd, while mishti doi is the sweetened, caramel-coloured kind."
+    },
+    {
+      "id": "mishti-doi-q23",
+      "difficulty": "hard",
+      "q": "What is the deeper, reddish-brown style of Bengal's sweet curd commonly called?",
+      "options": ["Lal doi", "Bhapa doi", "Kancha doi", "Shada doi"],
+      "answer": 0,
+      "explanation": "Lal doi, red curd, gets its darker colour from milk reduced longer and from caramelised sugar or jaggery."
+    },
+    {
+      "id": "mishti-doi-q24",
+      "difficulty": "hard",
+      "q": "Which aromatic Bengali rice is the usual choice for payesh?",
+      "options": ["Sona masuri", "Gobindobhog", "Basmati", "Ponni"],
+      "answer": 1,
+      "explanation": "Small, fragrant Gobindobhog rice is the classic rice for payesh and festive khichuri."
+    },
+    {
+      "id": "mishti-doi-q25",
+      "difficulty": "hard",
+      "q": "Patishapta, made in Bengal at Poush Sankranti, is a thin rice-flour crepe filled with coconut and what?",
+      "options": ["Lentils", "Fish", "Cheese", "Jaggery or kheer"],
+      "answer": 3,
+      "explanation": "Patishapta crepes are rolled around a sweet filling of coconut and jaggery, or of thickened milk."
+    },
+    {
+      "id": "mishti-doi-q26",
+      "difficulty": "hard",
+      "q": "Jamai Shashthi is a Bengali custom of feasting which relative?",
+      "options": ["The maternal uncle", "The son-in-law", "The daughter-in-law", "The eldest son"],
+      "answer": 1,
+      "explanation": "Falling in the summer month of Jyeshtha, it sees the son-in-law welcomed with a feast of sweets, fish and mangoes."
+    },
+    {
+      "id": "mishti-doi-q27",
+      "difficulty": "hard",
+      "q": "In most home recipes, bhapa doi mixes hung curd with which sweetened dairy before steaming?",
+      "options": ["Whey", "Evaporated cream", "Condensed milk", "Buttermilk"],
+      "answer": 2,
+      "explanation": "Hung curd and sweetened condensed milk are whisked together, then steamed until set."
+    },
+    {
+      "id": "mishti-doi-q28",
+      "difficulty": "hard",
+      "q": "In Bengali, which word is used for a traditional sweetmaker?",
+      "options": ["Kansar", "Pujari", "Malakar", "Moira"],
+      "answer": 3,
+      "explanation": "A Bengali sweet-shop owner is called a moira, and the sweets are mishti."
+    },
+    {
+      "id": "mishti-doi-q29",
+      "difficulty": "hard",
+      "q": "A traditional Bengali meal begins with which taste, in a dish such as shukto?",
+      "options": ["Salty", "Sour", "Sweet", "Bitter"],
+      "answer": 3,
+      "explanation": "A Bengali meal traditionally begins with bitter dishes, moves through fish and meat, and ends with chutney, curd and sweets."
+    },
+    {
+      "id": "mishti-doi-q30",
+      "difficulty": "hard",
+      "q": "The Bengali custom of exchanging sweets and greetings called Bijoya follows which festival?",
+      "options": ["Kali Puja", "Holi", "Poila Boishakh", "Durga Puja"],
+      "answer": 3,
+      "explanation": "After Durga Puja ends on Vijaya Dashami, families visit, embrace and share sweets for Bijoya."
+    }
+  ]
+}

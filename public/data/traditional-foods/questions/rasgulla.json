@@ -1,0 +1,245 @@
+{
+  "cardId": "rasgulla",
+  "questions": [
+    {
+      "id": "rasgulla-q01",
+      "difficulty": "easy",
+      "q": "Rasgulla is made from balls of which fresh curdled-milk product?",
+      "options": ["Khoya", "Chhena", "Rabri", "Malai"],
+      "answer": 1,
+      "explanation": "Rasgulla is made of chhena, the soft curds of milk, kneaded smooth and shaped into balls."
+    },
+    {
+      "id": "rasgulla-q02",
+      "difficulty": "easy",
+      "q": "In what is rasgulla cooked?",
+      "options": ["Light sugar syrup", "Coconut oil", "Hot ghee", "Thick milk"],
+      "answer": 0,
+      "explanation": "The chhena balls are simmered in light sugar syrup, which they soak up."
+    },
+    {
+      "id": "rasgulla-q03",
+      "difficulty": "easy",
+      "q": "Which states are known for a long-running dispute over the origin of rasgulla?",
+      "options": ["Punjab and Haryana", "Gujarat and Rajasthan", "Kerala and Karnataka", "West Bengal and Odisha"],
+      "answer": 3,
+      "explanation": "Both Bengal and Odisha claim the sweet, and each holds a GI tag for its own version."
+    },
+    {
+      "id": "rasgulla-q04",
+      "difficulty": "easy",
+      "q": "What is the texture of a well-made rasgulla?",
+      "options": ["Dry and crumbly", "Soft and spongy", "Hard and crunchy", "Crisp and flaky"],
+      "answer": 1,
+      "explanation": "A good rasgulla is spongy and juicy, so that it releases syrup when pressed."
+    },
+    {
+      "id": "rasgulla-q05",
+      "difficulty": "easy",
+      "q": "What colour is a classic Bengali rasgulla?",
+      "options": ["Snow white", "Bright red", "Deep brown", "Green"],
+      "answer": 0,
+      "explanation": "Bengali rosogolla is white, as chhena is simmered in clear, light syrup."
+    },
+    {
+      "id": "rasgulla-q06",
+      "difficulty": "easy",
+      "q": "What is rasgulla called in Bengali?",
+      "options": ["Rosogolla", "Rajbhog", "Chomchom", "Rasmalai"],
+      "answer": 0,
+      "explanation": "Rosogolla is the Bengali name, and Odia has its own version, Rasagola."
+    },
+    {
+      "id": "rasgulla-q07",
+      "difficulty": "easy",
+      "q": "Which state received a GI tag for its rasgulla first, in 2017?",
+      "options": ["Odisha", "Gujarat", "West Bengal", "Assam"],
+      "answer": 2,
+      "explanation": "Banglar Rosogolla was granted a GI tag in 2017, and Odisha Rasagola followed in 2019."
+    },
+    {
+      "id": "rasgulla-q08",
+      "difficulty": "easy",
+      "q": "What is rasgulla called in Odisha?",
+      "options": ["Rasmalai", "Rasabali", "Chhena gaja", "Rasagola"],
+      "answer": 3,
+      "explanation": "In Odisha the sweet is known as Rasagola, and it too carries a GI tag."
+    },
+    {
+      "id": "rasgulla-q09",
+      "difficulty": "easy",
+      "q": "How is rasgulla commonly served?",
+      "options": ["Deep-fried and hot", "Dried as powder", "Chilled, in syrup", "Baked"],
+      "answer": 2,
+      "explanation": "Rasgulla is generally eaten cold or at room temperature in its sweet syrup."
+    },
+    {
+      "id": "rasgulla-q10",
+      "difficulty": "easy",
+      "q": "What is the shape of a rasgulla?",
+      "options": ["A long roll", "A square slab", "A flat disc", "A round ball"],
+      "answer": 3,
+      "explanation": "The kneaded chhena is rolled into smooth round balls before being cooked."
+    },
+    {
+      "id": "rasgulla-q11",
+      "difficulty": "medium",
+      "q": "In the name rasgulla, what do ras and gulla mean?",
+      "options": ["Cheese and cream", "Sugar and flour", "Syrup and ball", "Milk and sweet"],
+      "answer": 2,
+      "explanation": "Ras means juice or syrup and gulla means ball, a ball in syrup."
+    },
+    {
+      "id": "rasgulla-q12",
+      "difficulty": "medium",
+      "q": "Which ritual at the Jagannath Temple in Puri features an offering of rasagola, in Odisha's tradition?",
+      "options": ["Pahandi", "Niladri Bije", "Snana Yatra", "Chhera Pahanra"],
+      "answer": 1,
+      "explanation": "Odisha's tradition links rasagola with the Niladri Bije ritual at Puri, and cites this in its claim to the sweet."
+    },
+    {
+      "id": "rasgulla-q13",
+      "difficulty": "medium",
+      "q": "Pahala, famed for its rasagola, lies on the highway between Cuttack and which city?",
+      "options": ["Berhampur", "Puri", "Rourkela", "Bhubaneswar"],
+      "answer": 3,
+      "explanation": "Pahala, on the road between Cuttack and Bhubaneswar, is famous for its roadside rasagola shops."
+    },
+    {
+      "id": "rasgulla-q14",
+      "difficulty": "medium",
+      "q": "Gulab jamun, unlike rasgulla, is fried and made from which milk base?",
+      "options": ["Chhena", "Khoya", "Curd", "Paneer"],
+      "answer": 1,
+      "explanation": "Gulab jamun is fried from a khoya dough and soaked in syrup, while rasgulla is boiled chhena."
+    },
+    {
+      "id": "rasgulla-q15",
+      "difficulty": "medium",
+      "q": "In which year did Odisha Rasagola get its GI tag?",
+      "options": ["2015", "2017", "2019", "2021"],
+      "answer": 2,
+      "explanation": "Odisha Rasagola was granted a GI tag in 2019, two years after Banglar Rosogolla."
+    },
+    {
+      "id": "rasgulla-q16",
+      "difficulty": "medium",
+      "q": "What happens to the chhena balls as they boil in syrup to become rasgulla?",
+      "options": ["They shrink and harden", "They swell and turn spongy", "They dissolve into the syrup", "They turn golden brown"],
+      "answer": 1,
+      "explanation": "As the balls cook in boiling syrup they swell to nearly twice their size and soak up syrup, turning spongy."
+    },
+    {
+      "id": "rasgulla-q17",
+      "difficulty": "medium",
+      "q": "Which Bengal winter jaggery is sometimes used in place of sugar in the syrup of rosogolla?",
+      "options": ["Nolen gur", "Honey", "Jaggery from sugarcane", "Rock sugar"],
+      "answer": 0,
+      "explanation": "Nolen gurer rosogolla, made with new date-palm jaggery syrup, is a winter speciality."
+    },
+    {
+      "id": "rasgulla-q18",
+      "difficulty": "medium",
+      "q": "Which sweet is made of chhena patties in thickened, saffron-scented milk?",
+      "options": ["Sandesh", "Rasgulla", "Pantua", "Rasmalai"],
+      "answer": 3,
+      "explanation": "Rasmalai has flattened chhena discs floating in thickened, flavoured milk."
+    },
+    {
+      "id": "rasgulla-q19",
+      "difficulty": "medium",
+      "q": "Which Odisha sweet is fried flat chhena patties soaked in thickened milk?",
+      "options": ["Chhena poda", "Rasabali", "Khaja", "Pitha"],
+      "answer": 1,
+      "explanation": "Rasabali, associated with Kendrapara, is fried chhena patties soaked in sweet thickened milk."
+    },
+    {
+      "id": "rasgulla-q20",
+      "difficulty": "medium",
+      "q": "What is the difference between chhena and paneer?",
+      "options": ["Chhena is always fried", "Chhena is made from cream", "Paneer is fermented", "Paneer is pressed firm"],
+      "answer": 3,
+      "explanation": "Both come from curdled milk, but paneer is pressed under weight until firm, and chhena is left soft."
+    },
+    {
+      "id": "rasgulla-q21",
+      "difficulty": "medium",
+      "q": "Which sweet is a fried chhena ball soaked in syrup, close to gulab jamun?",
+      "options": ["Pantua", "Sandesh", "Chomchom", "Rasmalai"],
+      "answer": 0,
+      "explanation": "Pantua is dark, fried and dense, unlike the white boiled rasgulla."
+    },
+    {
+      "id": "rasgulla-q22",
+      "difficulty": "medium",
+      "q": "Which baked chhena sweet of Odisha has a caramelised brown crust?",
+      "options": ["Chhena gaja", "Pantua", "Chhena poda", "Rasabali"],
+      "answer": 2,
+      "explanation": "Chhena poda is chhena sweetened and baked for hours until its outside caramelises."
+    },
+    {
+      "id": "rasgulla-q23",
+      "difficulty": "hard",
+      "q": "Which Kolkata confectioner is traditionally credited by Bengal with creating the rosogolla?",
+      "options": ["Nobin Chandra Das", "Girish Chandra Dey", "Bhim Chandra Nag", "Dwarkanath Ghosh"],
+      "answer": 0,
+      "explanation": "Bengal's account credits Nobin Chandra Das of Kolkata, in the 19th century, though Odisha disputes this."
+    },
+    {
+      "id": "rasgulla-q24",
+      "difficulty": "hard",
+      "q": "Besides Pahala, which Odisha town is famed for its rasagola?",
+      "options": ["Sambalpur", "Salepur", "Koraput", "Nayagarh"],
+      "answer": 1,
+      "explanation": "Salepur, near Cuttack, is famous for the rasagola of its sweet shops, a rival to the roadside sweets of Pahala."
+    },
+    {
+      "id": "rasgulla-q25",
+      "difficulty": "hard",
+      "q": "Which son of Nobin Chandra Das is associated with canning rasgulla?",
+      "options": ["Surendranath Das", "Bhim Chandra Das", "Krishna Chandra Das", "Ashutosh Das"],
+      "answer": 2,
+      "explanation": "K. C. Das is credited with canning rasgulla, which let the sweet travel across India and abroad."
+    },
+    {
+      "id": "rasgulla-q26",
+      "difficulty": "hard",
+      "q": "In which Kolkata neighbourhood was Nobin Chandra Das's shop traditionally placed?",
+      "options": ["Salt Lake", "Bagbazar", "Park Street", "Alipore"],
+      "answer": 1,
+      "explanation": "Bengal's account places Nobin Chandra Das's shop in Bagbazar, in north Kolkata."
+    },
+    {
+      "id": "rasgulla-q27",
+      "difficulty": "hard",
+      "q": "Puri's famous khaja, a layered fried sweet, is made from which flour?",
+      "options": ["Rice flour", "Ragi flour", "Refined wheat flour", "Gram flour"],
+      "answer": 2,
+      "explanation": "Khaja is made of flaky layers of refined wheat flour, fried in ghee and soaked in sugar syrup."
+    },
+    {
+      "id": "rasgulla-q28",
+      "difficulty": "hard",
+      "q": "Odisha celebrates the rasagola each year with a day called what?",
+      "options": ["Rasagola Dibasa", "Chhena Poda Day", "Rasabali Utsav", "Pakhala Dibasa"],
+      "answer": 0,
+      "explanation": "Rasagola Dibasa is observed in Odisha on the day of Niladri Bije, with the sweet shared across the state."
+    },
+    {
+      "id": "rasgulla-q29",
+      "difficulty": "hard",
+      "q": "Kamalabhog, a variant of rasgulla, is flavoured with which fruit?",
+      "options": ["Lychee", "Pineapple", "Mango", "Orange"],
+      "answer": 3,
+      "explanation": "Kamala means orange in Bengali, and kamalabhog is a rasgulla tinted and flavoured with orange."
+    },
+    {
+      "id": "rasgulla-q30",
+      "difficulty": "hard",
+      "q": "Chhena for rasgulla is preferably made from which animal's milk?",
+      "options": ["Cow", "Camel", "Goat", "Buffalo"],
+      "answer": 0,
+      "explanation": "Cow's milk gives a softer, finer chhena than buffalo milk, which suits the spongy texture of rasgulla."
+    }
+  ]
+}

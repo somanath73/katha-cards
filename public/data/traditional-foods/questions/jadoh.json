@@ -1,0 +1,245 @@
+{
+  "cardId": "jadoh",
+  "questions": [
+    {
+      "id": "jadoh-q01",
+      "difficulty": "easy",
+      "q": "Jadoh is a traditional dish of which north-eastern state?",
+      "options": ["Meghalaya", "Nagaland", "Assam", "Sikkim"],
+      "answer": 0,
+      "explanation": "Jadoh is the rice-and-meat dish of the Khasi people of Meghalaya."
+    },
+    {
+      "id": "jadoh-q02",
+      "difficulty": "easy",
+      "q": "How is the rice for jadoh traditionally cooked?",
+      "options": ["Boiled separately and set aside", "Together with the meat in one pot", "Ground into flour first", "Fried into crisp puffs"],
+      "answer": 1,
+      "explanation": "Jadoh is a one-pot dish in which the rice cooks along with the meat and its seasonings, soaking up their flavour."
+    },
+    {
+      "id": "jadoh-q03",
+      "difficulty": "easy",
+      "q": "Which meat is traditionally cooked with the rice in jadoh?",
+      "options": ["Turkey", "Mutton", "Pork", "Duck"],
+      "answer": 2,
+      "explanation": "Pork is the classic meat of jadoh, cooked together with rice, ginger, turmeric and black pepper."
+    },
+    {
+      "id": "jadoh-q04",
+      "difficulty": "easy",
+      "q": "Jadoh belongs to the cooking of which community?",
+      "options": ["The Khasi", "The Mizo", "The Bodo", "The Naga"],
+      "answer": 0,
+      "explanation": "Jadoh is a staple of Khasi cooking, eaten at home meals and at gatherings."
+    },
+    {
+      "id": "jadoh-q05",
+      "difficulty": "easy",
+      "q": "Which pungent spice is used to season jadoh?",
+      "options": ["Black pepper", "Asafoetida", "Fenugreek", "Panch phoron"],
+      "answer": 0,
+      "explanation": "Black pepper is one of the few spices in jadoh, which is known for being simply seasoned."
+    },
+    {
+      "id": "jadoh-q06",
+      "difficulty": "easy",
+      "q": "Which golden spice is used in jadoh?",
+      "options": ["Turmeric", "Saffron", "Paprika", "Annatto"],
+      "answer": 0,
+      "explanation": "Turmeric is cooked in with the rice and pork, along with ginger and black pepper."
+    },
+    {
+      "id": "jadoh-q07",
+      "difficulty": "easy",
+      "q": "Which pungent root is cooked into jadoh?",
+      "options": ["Carrot", "Ginger", "Turnip", "Radish"],
+      "answer": 1,
+      "explanation": "Ginger, with turmeric and black pepper, is the main seasoning of jadoh."
+    },
+    {
+      "id": "jadoh-q08",
+      "difficulty": "easy",
+      "q": "What is the staple grain of Khasi meals?",
+      "options": ["Wheat", "Rice", "Ragi", "Maize"],
+      "answer": 1,
+      "explanation": "Rice is the base of Khasi meals, and jadoh builds the meat and seasoning right into it."
+    },
+    {
+      "id": "jadoh-q09",
+      "difficulty": "easy",
+      "q": "Why is jadoh NOT a vegetarian dish?",
+      "options": ["It is cooked with pork", "It is cooked with gelatin", "It is cooked in fish stock", "It is topped with egg"],
+      "answer": 0,
+      "explanation": "Pork is the central ingredient of jadoh, so it is not vegetarian."
+    },
+    {
+      "id": "jadoh-q10",
+      "difficulty": "easy",
+      "q": "Jadoh takes its name from which language?",
+      "options": ["Garo", "Hindi", "Khasi", "Bengali"],
+      "answer": 2,
+      "explanation": "Jadoh is a Khasi word, combining ja, rice, and doh, meat."
+    },
+    {
+      "id": "jadoh-q11",
+      "difficulty": "medium",
+      "q": "In Khasi, what does doh, as in jadoh, mean?",
+      "options": ["Spice", "Meat", "Pot", "Salt"],
+      "answer": 1,
+      "explanation": "Doh means meat, and ja means rice, so jadoh is literally rice with meat."
+    },
+    {
+      "id": "jadoh-q12",
+      "difficulty": "medium",
+      "q": "Dohkhlieh, often served with jadoh, is a Khasi salad made from which meat?",
+      "options": ["Duck", "Pork", "Chicken", "Mutton"],
+      "answer": 1,
+      "explanation": "Dohkhlieh is chopped boiled pork tossed with onion, chilli and lime, often served beside rice dishes."
+    },
+    {
+      "id": "jadoh-q13",
+      "difficulty": "medium",
+      "q": "Doh-neiiong is a Khasi pork dish cooked with which dark seed?",
+      "options": ["Poppy", "Nigella", "Black sesame", "Mustard"],
+      "answer": 2,
+      "explanation": "Doh-neiiong pairs pork with a paste of black sesame, a favourite Khasi curry."
+    },
+    {
+      "id": "jadoh-q14",
+      "difficulty": "medium",
+      "q": "Tungrymbai, a Khasi dish, is made by fermenting what?",
+      "options": ["Bamboo shoot", "Mustard leaves", "Soybeans", "Rice"],
+      "answer": 2,
+      "explanation": "Tungrymbai is made from fermented soybeans and is often cooked with pork."
+    },
+    {
+      "id": "jadoh-q15",
+      "difficulty": "medium",
+      "q": "In Khasi, what does ja, as in jadoh, mean?",
+      "options": ["Pepper", "Rice", "Pot", "Feast"],
+      "answer": 1,
+      "explanation": "Jadoh joins ja, rice, and doh, meat: a dish of rice cooked with meat, usually pork."
+    },
+    {
+      "id": "jadoh-q16",
+      "difficulty": "medium",
+      "q": "Pumaloi is a Khasi dish made by steaming what?",
+      "options": ["Wheat dough", "Smoked pork", "Rice powder", "Fermented soybeans"],
+      "answer": 2,
+      "explanation": "Pumaloi is a traditional Khasi dish of steamed rice powder."
+    },
+    {
+      "id": "jadoh-q17",
+      "difficulty": "medium",
+      "q": "Lakadong, grown in the Jaintia Hills of Meghalaya, is famed for which spice?",
+      "options": ["Saffron", "Black pepper", "Cardamom", "Turmeric"],
+      "answer": 3,
+      "explanation": "Lakadong turmeric is prized for its deep colour and is among Meghalaya's best-known farm products."
+    },
+    {
+      "id": "jadoh-q18",
+      "difficulty": "medium",
+      "q": "Jadoh is often eaten with tungtap, a Khasi chutney made from what?",
+      "options": ["Fermented pork fat", "Pickled bamboo", "Fermented dried fish", "Roasted soybeans"],
+      "answer": 2,
+      "explanation": "Tungtap is a pungent Khasi relish of fermented dried fish, a common partner of jadoh and rice."
+    },
+    {
+      "id": "jadoh-q19",
+      "difficulty": "medium",
+      "q": "How is Khasi cooking generally described?",
+      "options": ["Mild, with simple seasoning", "Heavy with cream and ghee", "Rich in coconut and tamarind", "Deep-fried and syrupy"],
+      "answer": 0,
+      "explanation": "Khasi food depends on fresh ingredients and a light touch with spices, and jadoh is a good example."
+    },
+    {
+      "id": "jadoh-q20",
+      "difficulty": "medium",
+      "q": "Pukhlein, a Khasi sweet snack, is made from rice flour and which sweetener?",
+      "options": ["Sugar syrup", "Condensed milk", "Honey", "Jaggery"],
+      "answer": 3,
+      "explanation": "Pukhlein is a fried sweet of rice flour and jaggery, made at festivals and for tea."
+    },
+    {
+      "id": "jadoh-q21",
+      "difficulty": "medium",
+      "q": "Which citrus fruit grown in the Khasi Hills is known by the community's name?",
+      "options": ["Kachai lemon", "Nagpur orange", "Coorg orange", "Khasi mandarin"],
+      "answer": 3,
+      "explanation": "Khasi mandarins are the sweet oranges grown in the hills of Meghalaya."
+    },
+    {
+      "id": "jadoh-q22",
+      "difficulty": "medium",
+      "q": "Along with ginger and turmeric, which bulb is usually fried with the meat for jadoh?",
+      "options": ["Leek", "Kohlrabi", "Fennel", "Onion"],
+      "answer": 3,
+      "explanation": "Onions are fried with the meat, ginger and turmeric before the rice goes in."
+    },
+    {
+      "id": "jadoh-q23",
+      "difficulty": "hard",
+      "q": "Jadoh snam, a richer version of jadoh, is cooked with what?",
+      "options": ["Pork blood", "Chicken stock", "Fermented fish", "Coconut milk"],
+      "answer": 0,
+      "explanation": "Jadoh snam adds pork blood to the rice and pork, giving a darker, richer dish."
+    },
+    {
+      "id": "jadoh-q24",
+      "difficulty": "hard",
+      "q": "When jadoh is cooked in its single pot, what usually goes in first?",
+      "options": ["The greens", "The meat with spices", "The rice", "The water"],
+      "answer": 1,
+      "explanation": "The pork is fried first with onion, ginger and turmeric, and the rice is then stirred in to cook in its juices."
+    },
+    {
+      "id": "jadoh-q25",
+      "difficulty": "hard",
+      "q": "Jadoh is traditionally made with pork, but which meat is used in its best-known variant?",
+      "options": ["Fish", "Duck", "Chicken", "Crab"],
+      "answer": 2,
+      "explanation": "Pork is the classic meat of jadoh, but a chicken version is also popular in Meghalaya."
+    },
+    {
+      "id": "jadoh-q26",
+      "difficulty": "hard",
+      "q": "Jadoh, rice cooked with meat and spices in one pot, is often likened to which dish of the plains?",
+      "options": ["Khichdi", "Lemon rice", "Curd rice", "Pulao"],
+      "answer": 3,
+      "explanation": "Jadoh is often described as a Khasi pulao, though it is seasoned more simply, with pepper, ginger and turmeric."
+    },
+    {
+      "id": "jadoh-q27",
+      "difficulty": "hard",
+      "q": "Jadoh is counted among the signature dishes of which hill city?",
+      "options": ["Aizawl", "Shillong", "Gangtok", "Kohima"],
+      "answer": 1,
+      "explanation": "Jadoh is one of the best-loved dishes of Shillong, served in small eateries across the city."
+    },
+    {
+      "id": "jadoh-q28",
+      "difficulty": "hard",
+      "q": "Kinema, a fermented soybean food, belongs to the cuisine of which north-eastern state?",
+      "options": ["Sikkim", "Meghalaya", "Nagaland", "Mizoram"],
+      "answer": 0,
+      "explanation": "Kinema is Sikkim's fermented soybean, eaten as a curry with rice."
+    },
+    {
+      "id": "jadoh-q29",
+      "difficulty": "hard",
+      "q": "In Khasi, what does khlieh mean in dohkhlieh, the pork salad often served with jadoh?",
+      "options": ["Cold", "Raw", "Smoked", "Head"],
+      "answer": 3,
+      "explanation": "Dohkhlieh is made from boiled pig's head meat, tossed with onion, ginger and chilli."
+    },
+    {
+      "id": "jadoh-q30",
+      "difficulty": "hard",
+      "q": "Berma, used in Tripuri cooking, is which kind of food?",
+      "options": ["Fermented bamboo shoot", "Pickled soybean", "Smoked pork", "Fermented dried fish"],
+      "answer": 3,
+      "explanation": "Berma is the fermented dried fish central to Tripuri cuisine."
+    }
+  ]
+}

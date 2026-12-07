@@ -1,0 +1,245 @@
+{
+  "cardId": "khandvi",
+  "questions": [
+    {
+      "id": "khandvi-q01",
+      "difficulty": "easy",
+      "q": "Khandvi is a well-known snack of which state?",
+      "options": ["Gujarat", "Odisha", "Punjab", "Karnataka"],
+      "answer": 0,
+      "explanation": "Khandvi is one of Gujarat's best-loved farsan, or savoury snacks, now eaten across India."
+    },
+    {
+      "id": "khandvi-q02",
+      "difficulty": "easy",
+      "q": "Which flour is the main ingredient of khandvi?",
+      "options": ["Semolina", "Gram flour", "Rice flour", "Wheat flour"],
+      "answer": 1,
+      "explanation": "Khandvi is made from gram flour, called besan, ground from chickpeas."
+    },
+    {
+      "id": "khandvi-q03",
+      "difficulty": "easy",
+      "q": "Which dairy liquid is whisked with gram flour to make khandvi batter?",
+      "options": ["Ghee", "Cream", "Buttermilk", "Coconut milk"],
+      "answer": 2,
+      "explanation": "Sour buttermilk gives khandvi its gentle tang, and the batter is cooked until thick."
+    },
+    {
+      "id": "khandvi-q04",
+      "difficulty": "easy",
+      "q": "What shape is khandvi when it is served?",
+      "options": ["Triangles", "Flat discs", "Round balls", "Small rolls"],
+      "answer": 3,
+      "explanation": "The thin sheet of set batter is cut into strips and rolled up into neat bite-sized scrolls."
+    },
+    {
+      "id": "khandvi-q05",
+      "difficulty": "easy",
+      "q": "Which seeds are sizzled in oil and poured over khandvi?",
+      "options": ["Poppy seeds", "Mustard seeds", "Ajwain seeds", "Fennel seeds"],
+      "answer": 1,
+      "explanation": "A tempering of mustard seeds, often with sesame and curry leaves, finishes the rolls."
+    },
+    {
+      "id": "khandvi-q06",
+      "difficulty": "easy",
+      "q": "Which spice gives khandvi its yellow colour?",
+      "options": ["Paprika", "Turmeric", "Saffron", "Cardamom"],
+      "answer": 1,
+      "explanation": "Turmeric is stirred into the batter, giving khandvi its sunny yellow colour."
+    },
+    {
+      "id": "khandvi-q07",
+      "difficulty": "easy",
+      "q": "Which fresh grated topping is sprinkled over khandvi?",
+      "options": ["Cabbage", "Cheese", "Coconut", "Carrot"],
+      "answer": 2,
+      "explanation": "Fresh grated coconut, with chopped coriander, is the classic garnish."
+    },
+    {
+      "id": "khandvi-q08",
+      "difficulty": "easy",
+      "q": "Which fresh green herb is sprinkled over khandvi along with grated coconut?",
+      "options": ["Dill", "Basil", "Mint", "Coriander"],
+      "answer": 3,
+      "explanation": "Chopped coriander adds a fresh colour and flavour to the yellow rolls."
+    },
+    {
+      "id": "khandvi-q09",
+      "difficulty": "easy",
+      "q": "How would you describe the texture of well-made khandvi?",
+      "options": ["Chewy and thick", "Dry and crumbly", "Hard and crunchy", "Soft and silky"],
+      "answer": 3,
+      "explanation": "Khandvi should be tender and silken, melting easily in the mouth."
+    },
+    {
+      "id": "khandvi-q10",
+      "difficulty": "easy",
+      "q": "Khandvi is typically eaten as which kind of dish?",
+      "options": ["A rice dish", "A soup", "A dessert", "A snack"],
+      "answer": 3,
+      "explanation": "Khandvi is served as a teatime snack or a starter at a Gujarati meal."
+    },
+    {
+      "id": "khandvi-q11",
+      "difficulty": "medium",
+      "q": "What is khandvi called in Maharashtra, where it is a popular snack?",
+      "options": ["Kothimbir vadi", "Sabudana vada", "Suralichi vadi", "Alu vadi"],
+      "answer": 2,
+      "explanation": "Suralichi vadi is the Marathi name for the same rolled gram-flour snack."
+    },
+    {
+      "id": "khandvi-q12",
+      "difficulty": "medium",
+      "q": "How is khandvi batter cooked before it is spread?",
+      "options": ["Deep-fried in oil", "Fermented and then steamed", "Stirred over heat until thick", "Baked in an oven"],
+      "answer": 2,
+      "explanation": "The batter is cooked on the stove, stirred continuously until it turns thick and glossy."
+    },
+    {
+      "id": "khandvi-q13",
+      "difficulty": "medium",
+      "q": "On what is hot khandvi batter spread to set?",
+      "options": ["A wet cloth", "A greased flat surface", "A hot griddle", "A steamer basket"],
+      "answer": 1,
+      "explanation": "The batter is spread thinly on a greased plate or counter and left to cool and set before it is cut and rolled."
+    },
+    {
+      "id": "khandvi-q14",
+      "difficulty": "medium",
+      "q": "Why must the khandvi batter be spread while it is still hot?",
+      "options": ["It sets firm as it cools", "It goes sour when cold", "It needs steam to rise", "It must be fried at once"],
+      "answer": 0,
+      "explanation": "Cooked gram-flour batter stiffens quickly as it cools, so it has to be spread thin right away."
+    },
+    {
+      "id": "khandvi-q15",
+      "difficulty": "medium",
+      "q": "What is buttermilk, the souring ingredient in khandvi, called in Gujarati?",
+      "options": ["Chaas", "Thandai", "Rasam", "Sharbat"],
+      "answer": 0,
+      "explanation": "Chaas is thin, lightly sour buttermilk, popular in Gujarat and drunk with meals."
+    },
+    {
+      "id": "khandvi-q16",
+      "difficulty": "medium",
+      "q": "Gram flour is ground from which pulse?",
+      "options": ["Pigeon pea", "Green gram", "Black gram", "Chickpea"],
+      "answer": 3,
+      "explanation": "Besan is made from chickpeas, usually the split Bengal gram, and is widely used in Gujarati snacks."
+    },
+    {
+      "id": "khandvi-q17",
+      "difficulty": "medium",
+      "q": "Which pungent root is ground with green chillies and added to khandvi batter?",
+      "options": ["Ginger", "Turmeric root", "Galangal", "Horseradish"],
+      "answer": 0,
+      "explanation": "A paste of ginger and green chilli gives khandvi its gentle heat."
+    },
+    {
+      "id": "khandvi-q18",
+      "difficulty": "medium",
+      "q": "What is the Gujarati word for savoury snacks such as khandvi?",
+      "options": ["Mithai", "Farsan", "Achar", "Chutney"],
+      "answer": 1,
+      "explanation": "Farsan covers Gujarat's savoury snacks, from khandvi to dhokla, and is a vital part of the thali."
+    },
+    {
+      "id": "khandvi-q19",
+      "difficulty": "medium",
+      "q": "Which spongy Gujarati snack is steamed from a fermented batter rather than rolled?",
+      "options": ["Dhokla", "Thepla", "Fafda", "Gathiya"],
+      "answer": 0,
+      "explanation": "Dhokla is a soft, steamed cake of fermented batter, and the most famous Gujarati cousin of khandvi among snacks."
+    },
+    {
+      "id": "khandvi-q20",
+      "difficulty": "medium",
+      "q": "Which Gujarati curry also combines gram flour with sour buttermilk or curd?",
+      "options": ["Sambar", "Rasam", "Dal tadka", "Kadhi"],
+      "answer": 3,
+      "explanation": "Gujarati kadhi is a sweet-and-sour curry thickened with gram flour and curd."
+    },
+    {
+      "id": "khandvi-q21",
+      "difficulty": "medium",
+      "q": "Which savoury Gujarati cake combines ground rice, lentils and bottle gourd?",
+      "options": ["Handvo", "Muthia", "Dhokla", "Khaman"],
+      "answer": 0,
+      "explanation": "Handvo is a baked or pan-cooked savoury cake of rice, lentils and grated bottle gourd."
+    },
+    {
+      "id": "khandvi-q22",
+      "difficulty": "medium",
+      "q": "Which thin, crisp roasted flatbread is a popular Gujarati travel snack?",
+      "options": ["Papad", "Bhakri", "Khakhra", "Puri"],
+      "answer": 2,
+      "explanation": "Khakhra is a thin, crisp wheat flatbread, roasted on a griddle and eaten with tea or chutney."
+    },
+    {
+      "id": "khandvi-q23",
+      "difficulty": "hard",
+      "q": "Which Gujarati snack is made by rolling colocasia leaves with spiced gram-flour paste?",
+      "options": ["Handvo", "Patra", "Locho", "Muthia"],
+      "answer": 1,
+      "explanation": "Patra is made of colocasia leaves smeared with besan paste, rolled, steamed and sliced."
+    },
+    {
+      "id": "khandvi-q24",
+      "difficulty": "hard",
+      "q": "What is the curry leaf, often used in the khandvi tempering, called in Gujarati?",
+      "options": ["Pudino", "Methi", "Limdo", "Kothmir"],
+      "answer": 2,
+      "explanation": "Limdo, the curry leaf, is also called mitho limdo and is a common tempering ingredient in Gujarati cooking."
+    },
+    {
+      "id": "khandvi-q25",
+      "difficulty": "hard",
+      "q": "What is the Marathi word for tempering, as used to season suralichi vadi?",
+      "options": ["Bhakri", "Pithla", "Misal", "Phodni"],
+      "answer": 3,
+      "explanation": "Phodni is the Marathi tempering of mustard, curry leaves and chillies in hot oil."
+    },
+    {
+      "id": "khandvi-q26",
+      "difficulty": "hard",
+      "q": "Which Rajasthani curry uses gram-flour dumplings simmered in a curd gravy?",
+      "options": ["Gatte ki sabzi", "Ker sangri", "Dal baati", "Laal maas"],
+      "answer": 0,
+      "explanation": "Gatte are besan dough rolls, boiled, sliced and cooked in a spiced curd gravy."
+    },
+    {
+      "id": "khandvi-q27",
+      "difficulty": "hard",
+      "q": "Which Maharashtrian dish is a thick savoury preparation of cooked gram flour, often eaten with bhakri?",
+      "options": ["Amti", "Pithla", "Varan", "Usal"],
+      "answer": 1,
+      "explanation": "Pithla is a quick, thick besan dish, a staple of everyday Maharashtrian meals."
+    },
+    {
+      "id": "khandvi-q28",
+      "difficulty": "hard",
+      "q": "In Gujarati, what does the word nasto mean?",
+      "options": ["A sweet dish", "A festival meal", "A light snack", "A spice mix"],
+      "answer": 2,
+      "explanation": "Nasto is a light snack or breakfast, like khandvi or thepla, often taken with tea."
+    },
+    {
+      "id": "khandvi-q29",
+      "difficulty": "hard",
+      "q": "Which Rajasthani city is famed for bhujia, a crisp fried snack of thin strands?",
+      "options": ["Jaisalmer", "Bikaner", "Udaipur", "Ajmer"],
+      "answer": 1,
+      "explanation": "Bikaneri bhujia, made with gram flour and moth bean flour, is a celebrated namkeen from Bikaner."
+    },
+    {
+      "id": "khandvi-q30",
+      "difficulty": "hard",
+      "q": "Which white seeds are often sprinkled into the mustard tempering of khandvi?",
+      "options": ["Sesame", "Fennel", "Nigella", "Fenugreek"],
+      "answer": 0,
+      "explanation": "Sesame seeds are a common tempering partner for mustard seeds on Gujarati snacks such as khandvi."
+    }
+  ]
+}

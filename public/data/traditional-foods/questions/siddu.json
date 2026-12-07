@@ -1,0 +1,245 @@
+{
+  "cardId": "siddu",
+  "questions": [
+    {
+      "id": "siddu-q01",
+      "difficulty": "easy",
+      "q": "Siddu is a steamed bread of which Indian state?",
+      "options": ["Himachal Pradesh", "Jammu and Kashmir", "Uttarakhand", "Punjab"],
+      "answer": 0,
+      "explanation": "Siddu is a speciality of the hills of Himachal Pradesh, especially around Shimla and Kullu."
+    },
+    {
+      "id": "siddu-q02",
+      "difficulty": "easy",
+      "q": "Which flour is the base of siddu dough?",
+      "options": ["Maize", "Buckwheat", "Rice", "Wheat"],
+      "answer": 3,
+      "explanation": "Siddu is made from a wheat flour dough that is allowed to rise before it is filled."
+    },
+    {
+      "id": "siddu-q03",
+      "difficulty": "easy",
+      "q": "How is siddu cooked?",
+      "options": ["Deep-fried", "Roasted on a tawa", "Steamed", "Baked in a tandoor"],
+      "answer": 2,
+      "explanation": "The filled dough is steamed until soft, giving siddu its pillowy texture."
+    },
+    {
+      "id": "siddu-q04",
+      "difficulty": "easy",
+      "q": "Which agent is used to leaven siddu dough?",
+      "options": ["Yeast", "Egg", "Baking soda", "Ghee"],
+      "answer": 0,
+      "explanation": "Siddu dough is raised with yeast, which makes it fluffy and slightly tangy after fermenting."
+    },
+    {
+      "id": "siddu-q05",
+      "difficulty": "easy",
+      "q": "Which seeds are a classic filling for siddu?",
+      "options": ["Poppy seeds", "Flax seeds", "Mustard seeds", "Sesame seeds"],
+      "answer": 0,
+      "explanation": "A paste of ground poppy seeds is the most traditional stuffing for siddu."
+    },
+    {
+      "id": "siddu-q06",
+      "difficulty": "easy",
+      "q": "Which nut is another popular filling in siddu?",
+      "options": ["Walnut", "Peanut", "Coconut", "Cashew"],
+      "answer": 0,
+      "explanation": "Walnuts, ground with spices, make a rich filling for siddu, and are grown widely in the Himalayan hills."
+    },
+    {
+      "id": "siddu-q07",
+      "difficulty": "easy",
+      "q": "What is siddu traditionally eaten with?",
+      "options": ["Ghee", "Jam", "Honey", "Sugar syrup"],
+      "answer": 0,
+      "explanation": "Siddu is eaten hot, split open and dripping with ghee."
+    },
+    {
+      "id": "siddu-q08",
+      "difficulty": "easy",
+      "q": "Which Himalayan steamed dumplings are a look-alike of siddu in spirit?",
+      "options": ["Samosas", "Pakoras", "Parathas", "Momos"],
+      "answer": 3,
+      "explanation": "Like momos, siddu is steamed; but it is a larger, bread-like bun with its filling inside."
+    },
+    {
+      "id": "siddu-q09",
+      "difficulty": "easy",
+      "q": "Which South Indian steamed rice cake is another example of a steamed food?",
+      "options": ["Dosa", "Idli", "Uttapam", "Vada"],
+      "answer": 1,
+      "explanation": "Idli, like siddu, is a fermented batter cooked by steam, though it is made from rice and urad dal."
+    },
+    {
+      "id": "siddu-q10",
+      "difficulty": "easy",
+      "q": "In which season is siddu especially popular in the hills?",
+      "options": ["Summer", "Winter", "Spring", "Monsoon"],
+      "answer": 1,
+      "explanation": "Hot, filling siddu is especially welcome in the cold Himachali winter."
+    },
+    {
+      "id": "siddu-q11",
+      "difficulty": "medium",
+      "q": "In some Himachali homes, which meat is used to fill a non-vegetarian siddu?",
+      "options": ["Fish", "Crab", "Mutton", "Prawn"],
+      "answer": 2,
+      "explanation": "Mutton-filled siddu is eaten in some Himachali homes, alongside the vegetarian poppy and walnut versions."
+    },
+    {
+      "id": "siddu-q12",
+      "difficulty": "medium",
+      "q": "Which pulse paste is also used to stuff siddu?",
+      "options": ["Chickpea", "Green gram", "Black gram", "Pigeon pea"],
+      "answer": 2,
+      "explanation": "A spiced paste of black gram, or urad, is another popular siddu filling in the hills."
+    },
+    {
+      "id": "siddu-q13",
+      "difficulty": "medium",
+      "q": "What is done to siddu dough before it is shaped and steamed?",
+      "options": ["It is smoked", "It is fried", "It is left to rise", "It is boiled"],
+      "answer": 2,
+      "explanation": "The yeasted dough is rested until it puffs up, which gives siddu its soft crumb."
+    },
+    {
+      "id": "siddu-q14",
+      "difficulty": "medium",
+      "q": "Which Ladakhi steamed bread is a close cousin of siddu?",
+      "options": ["Khambir", "Tingmo", "Chhutagi", "Paba"],
+      "answer": 1,
+      "explanation": "Tingmo is a soft steamed roll eaten with stews in Ladakh, much like siddu in Himachal."
+    },
+    {
+      "id": "siddu-q15",
+      "difficulty": "medium",
+      "q": "Which Kerala steamed dish is made of layers of rice flour and coconut in a cylinder?",
+      "options": ["Appam", "Puttu", "Idiyappam", "Kozhukattai"],
+      "answer": 1,
+      "explanation": "Puttu is steamed in a cylindrical mould, layering rice flour with grated coconut."
+    },
+    {
+      "id": "siddu-q16",
+      "difficulty": "medium",
+      "q": "Which steamed Gujarati snack is made of fermented gram flour batter?",
+      "options": ["Thepla", "Dhokla", "Fafda", "Handvo"],
+      "answer": 1,
+      "explanation": "Dhokla is a spongy steamed cake of fermented gram flour batter, a Gujarati favourite."
+    },
+    {
+      "id": "siddu-q17",
+      "difficulty": "medium",
+      "q": "Which Maharashtrian steamed dumpling with a coconut and jaggery filling is offered to Ganesha?",
+      "options": ["Puran poli", "Karanji", "Shankarpali", "Ukadiche modak"],
+      "answer": 3,
+      "explanation": "Ukadiche modak is a rice-flour dumpling stuffed with coconut and jaggery and steamed."
+    },
+    {
+      "id": "siddu-q18",
+      "difficulty": "medium",
+      "q": "Which Kullu fried bread is stuffed with black gram paste, unlike steamed siddu?",
+      "options": ["Babru", "Luchi", "Kulcha", "Bhatura"],
+      "answer": 0,
+      "explanation": "Babru is a fried bread, so it is a crisper cousin of the soft steamed siddu."
+    },
+    {
+      "id": "siddu-q19",
+      "difficulty": "medium",
+      "q": "Which Bengali steamed rice cake is cooked in winter?",
+      "options": ["Sandesh", "Bhapa pitha", "Rosogolla", "Mishti doi"],
+      "answer": 1,
+      "explanation": "Bhapa pitha is a steamed rice-flour cake with a coconut-jaggery filling, made at Poush Sankranti."
+    },
+    {
+      "id": "siddu-q20",
+      "difficulty": "medium",
+      "q": "Which Himachali yoghurt-based chickpea gravy is the signature of dham?",
+      "options": ["Raita", "Kadhi", "Korma", "Madra"],
+      "answer": 3,
+      "explanation": "Madra is the best-known gravy of a Himachali dham, where chickpeas cook in spiced yoghurt."
+    },
+    {
+      "id": "siddu-q21",
+      "difficulty": "medium",
+      "q": "How is the filling put into siddu?",
+      "options": ["It is kneaded into the dough", "It is injected after steaming", "It is spread on top like a pizza", "The dough is rolled, filled and sealed"],
+      "answer": 3,
+      "explanation": "A round of dough is rolled out, the filling placed on it, and the edges sealed into a bun before steaming."
+    },
+    {
+      "id": "siddu-q22",
+      "difficulty": "medium",
+      "q": "Which Tamil steamed rice dumplings are stuffed with coconut and jaggery?",
+      "options": ["Kozhukattai", "Appam", "Idiyappam", "Uttapam"],
+      "answer": 0,
+      "explanation": "Kozhukattai is a steamed rice-flour dumpling with a sweet coconut-jaggery filling, eaten in Tamil Nadu especially at Vinayaka Chaturthi."
+    },
+    {
+      "id": "siddu-q23",
+      "difficulty": "hard",
+      "q": "What is poppy seed called in Hindi?",
+      "options": ["Khus khus", "Saunf", "Kalonji", "Ajwain"],
+      "answer": 0,
+      "explanation": "Khus khus is poppy seed, ground to a paste for fillings like that of siddu."
+    },
+    {
+      "id": "siddu-q24",
+      "difficulty": "hard",
+      "q": "What is a walnut called in Hindi?",
+      "options": ["Chilgoza", "Akhrot", "Badam", "Pista"],
+      "answer": 1,
+      "explanation": "Akhrot is the walnut, a nut of the Himalayan hills used in sweets, chutneys and fillings."
+    },
+    {
+      "id": "siddu-q25",
+      "difficulty": "hard",
+      "q": "Kuttu atta, used in fasting foods and hill cooking, is flour made from which grain?",
+      "options": ["Barley", "Buckwheat", "Amaranth", "Sorghum"],
+      "answer": 1,
+      "explanation": "Kuttu is buckwheat, grown in the Himalayan hills and eaten during fasts."
+    },
+    {
+      "id": "siddu-q26",
+      "difficulty": "hard",
+      "q": "Which Chinese steamed bun is siddu often compared with?",
+      "options": ["Spring roll", "Chow mein", "Bao", "Dim sum"],
+      "answer": 2,
+      "explanation": "Siddu is often likened to the Chinese bao, a soft yeast-leavened steamed bun with a filling."
+    },
+    {
+      "id": "siddu-q27",
+      "difficulty": "hard",
+      "q": "Besides ghee, what is siddu commonly served with?",
+      "options": ["Custard", "Sugar syrup", "Green chutney", "Tomato ketchup"],
+      "answer": 2,
+      "explanation": "Hot siddu is usually eaten with ghee and a green chutney of coriander or mint, sometimes with dal."
+    },
+    {
+      "id": "siddu-q28",
+      "difficulty": "hard",
+      "q": "Chilgoza, prized pine nuts, are famously gathered in which Himachal district?",
+      "options": ["Bilaspur", "Una", "Kinnaur", "Chamba"],
+      "answer": 2,
+      "explanation": "Chilgoza pine nuts grow in the dry forests of Kinnaur and are a costly Himalayan delicacy."
+    },
+    {
+      "id": "siddu-q29",
+      "difficulty": "hard",
+      "q": "In Himachali, the word chha is commonly used for which dairy product?",
+      "options": ["Ghee", "Paneer", "Khoa", "Buttermilk"],
+      "answer": 3,
+      "explanation": "Chha is buttermilk in the hills, and the word appears in the name of dishes such as chha gosht."
+    },
+    {
+      "id": "siddu-q30",
+      "difficulty": "hard",
+      "q": "Which Goan steamed rice cake, traditionally leavened with toddy, is eaten with sorpotel?",
+      "options": ["Poi", "Bhakri", "Pao", "Sanna"],
+      "answer": 3,
+      "explanation": "Sanna is a soft, fluffy steamed rice cake of Goa, often paired with sorpotel and other curries."
+    }
+  ]
+}

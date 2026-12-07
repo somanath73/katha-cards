@@ -1,0 +1,245 @@
+{
+  "cardId": "dhupa",
+  "questions": [
+    {
+      "id": "dhupa-q01",
+      "difficulty": "easy",
+      "q": "In the five-element reading of the panchopachara, which element does the dhupa offering of incense stand for?",
+      "options": ["Earth", "Air", "Fire", "Water"],
+      "answer": 1,
+      "explanation": "Dhupa is linked with air (vayu), while the lamp of deepa stands for fire; the fragrant smoke travels on the air to the deity."
+    },
+    {
+      "id": "dhupa-q02",
+      "difficulty": "easy",
+      "q": "What is offered to the deity in the step of worship called dhupa?",
+      "options": ["Cooked food", "Betel leaves", "A lit lamp", "Fragrant smoke"],
+      "answer": 3,
+      "explanation": "Dhupa is the waving of fragrant smoke, from incense sticks or from resins such as guggul and sambrani sprinkled on live coals."
+    },
+    {
+      "id": "dhupa-q03",
+      "difficulty": "easy",
+      "q": "During which festival do Bengali dancers sway with smoking clay incense burners called dhunuchi?",
+      "options": ["Durga Puja", "Pongal", "Bihu", "Onam"],
+      "answer": 0,
+      "explanation": "The dhunuchi naach is danced before the goddess during Durga Puja, the clay burners heaped with smouldering coconut husk and resin."
+    },
+    {
+      "id": "dhupa-q04",
+      "difficulty": "easy",
+      "q": "What is the everyday Hindi name for the incense stick often lit for dhupa?",
+      "options": ["Kalash", "Ghanta", "Diya", "Agarbatti"],
+      "answer": 3,
+      "explanation": "The agarbatti is the familiar incense stick; a diya is a lamp, a kalash a water pot and a ghanta a bell."
+    },
+    {
+      "id": "dhupa-q05",
+      "difficulty": "easy",
+      "q": "In the five-fold panchopachara, which offering comes immediately after dhupa?",
+      "options": ["Deepa", "Tambula", "Pushpa", "Gandha"],
+      "answer": 0,
+      "explanation": "The panchopachara runs gandha, pushpa, dhupa, deepa and naivedya, so the incense is followed by the showing of the lamp."
+    },
+    {
+      "id": "dhupa-q06",
+      "difficulty": "easy",
+      "q": "In the five-fold panchopachara, which offering comes immediately before dhupa?",
+      "options": ["Deepa", "Naivedya", "Tambula", "Pushpa"],
+      "answer": 3,
+      "explanation": "Flowers (pushpa) are offered just before the incense in the sequence gandha, pushpa, dhupa, deepa, naivedya."
+    },
+    {
+      "id": "dhupa-q07",
+      "difficulty": "easy",
+      "q": "Which of these is a tree resin sprinkled on live coals as dhupa?",
+      "options": ["Akshata", "Guggul", "Kumkum", "Haldi"],
+      "answer": 1,
+      "explanation": "Guggul is an aromatic gum resin; kumkum is red powder, akshata is unbroken rice and haldi is turmeric."
+    },
+    {
+      "id": "dhupa-q08",
+      "difficulty": "easy",
+      "q": "By common custom, what does the worshipper ring with the left hand while waving incense with the right?",
+      "options": ["A conch", "A bell", "Cymbals", "A drum"],
+      "answer": 1,
+      "explanation": "The hand bell, or ghanta, is commonly rung during dhupa and deepa, its sound accompanying the offering."
+    },
+    {
+      "id": "dhupa-q09",
+      "difficulty": "easy",
+      "q": "What is the thin core of a typical agarbatti made of?",
+      "options": ["Teak", "Neem", "Bamboo", "Banana stem"],
+      "answer": 2,
+      "explanation": "Incense paste is rolled onto a thin bamboo splint; dhoop sticks and cones, by contrast, are solid incense with no core."
+    },
+    {
+      "id": "dhupa-q10",
+      "difficulty": "easy",
+      "q": "Which fragrant wood, called chandan, is a classic scent of Indian incense?",
+      "options": ["Sandalwood", "Deodar", "Teak", "Rosewood"],
+      "answer": 0,
+      "explanation": "Sandalwood is one of the best-loved incense fragrances, and Mysuru in Karnataka has long been famed for both sandalwood and agarbattis."
+    },
+    {
+      "id": "dhupa-q11",
+      "difficulty": "medium",
+      "q": "Sambrani, burnt on live coals in South Indian homes and temples, is a name for which resin?",
+      "options": ["Turpentine", "Camphor", "Asafoetida", "Benzoin"],
+      "answer": 3,
+      "explanation": "Sambrani is benzoin, a sweet, vanilla-scented resin burnt on coals in homes and temples."
+    },
+    {
+      "id": "dhupa-q12",
+      "difficulty": "medium",
+      "q": "Guggul comes from a tree closely related to the source of which resin famous from the Bible?",
+      "options": ["Rosin", "Mastic", "Myrrh", "Amber"],
+      "answer": 2,
+      "explanation": "Guggul and myrrh both come from trees of the genus Commiphora, and both are aromatic gum resins."
+    },
+    {
+      "id": "dhupa-q13",
+      "difficulty": "medium",
+      "q": "Which Sanskrit formula is commonly recited while offering dhupa?",
+      "options": ["Dhupam aghrapayami", "Naivedyam nivedayami", "Deepam darshayami", "Tambulam samarpayami"],
+      "answer": 0,
+      "explanation": "Aghrapayami means 'I cause to smell', so the incense is offered for the deity to enjoy its fragrance; the other formulas belong to other steps."
+    },
+    {
+      "id": "dhupa-q14",
+      "difficulty": "medium",
+      "q": "What is the full sixteen-step form of worship, which includes dhupa, called?",
+      "options": ["Panchopachara", "Shodashopachara", "Rajopachara", "Ashtottara"],
+      "answer": 1,
+      "explanation": "Shodasha means sixteen; the shodashopachara adds steps such as avahana, snana and vastra to the five core offerings."
+    },
+    {
+      "id": "dhupa-q15",
+      "difficulty": "medium",
+      "q": "What is the five-fold core of worship made up of gandha, pushpa, dhupa, deepa and naivedya called?",
+      "options": ["Panchagavya", "Panchayatana", "Panchamrita", "Panchopachara"],
+      "answer": 3,
+      "explanation": "Pancha means five and upachara means service; panchamrita is a five-part bath, panchagavya five cow products and panchayatana five-deity worship."
+    },
+    {
+      "id": "dhupa-q16",
+      "difficulty": "medium",
+      "q": "Which offering opens the panchopachara, two steps before dhupa?",
+      "options": ["Achamana", "Arghya", "Gandha", "Pushpa"],
+      "answer": 2,
+      "explanation": "The panchopachara begins with gandha, the fragrant sandal paste, then flowers, then incense."
+    },
+    {
+      "id": "dhupa-q17",
+      "difficulty": "medium",
+      "q": "In many South Indian homes, sambrani smoke is also traditionally used for what?",
+      "options": ["Curing pickles", "Dyeing silk", "Ripening bananas", "Drying and scenting hair"],
+      "answer": 3,
+      "explanation": "After an oil bath, women's hair is often dried over sambrani smoke, which leaves it fragrant; babies are sometimes given the smoke too."
+    },
+    {
+      "id": "dhupa-q18",
+      "difficulty": "medium",
+      "q": "What is a dhupadani, used in worship?",
+      "options": ["A flower basket", "A water spoon", "A lamp stand", "An incense burner"],
+      "answer": 3,
+      "explanation": "The dhupadani, often of brass with a handle, holds live coals and resin so that the smoke can be waved before the deity."
+    },
+    {
+      "id": "dhupa-q19",
+      "difficulty": "medium",
+      "q": "To the beat of which drum do dancers perform the dhunuchi naach during Durga Puja?",
+      "options": ["Dhak", "Mridangam", "Chenda", "Dhol"],
+      "answer": 0,
+      "explanation": "The dhak, a large drum played with sticks, is the sound of Durga Puja in Bengal, and the dhunuchi dancers move to its rhythm."
+    },
+    {
+      "id": "dhupa-q20",
+      "difficulty": "medium",
+      "q": "The guggul tree grows wild mainly in the arid lands of which Indian state, among others?",
+      "options": ["Rajasthan", "Assam", "Meghalaya", "Kerala"],
+      "answer": 0,
+      "explanation": "Commiphora wightii, the guggul tree, is a thorny shrub of dry, rocky country in Rajasthan and Gujarat."
+    },
+    {
+      "id": "dhupa-q21",
+      "difficulty": "medium",
+      "q": "How is guggul obtained from its tree?",
+      "options": ["As dried flower heads", "As powder from the roots", "As gum resin from the bark", "As oil from the seeds"],
+      "answer": 2,
+      "explanation": "Guggul oozes as a fragrant gum resin from cuts in the bark and hardens into the lumps that are burnt as dhupa."
+    },
+    {
+      "id": "dhupa-q22",
+      "difficulty": "medium",
+      "q": "Besides incense, what does the Hindi word dhoop most commonly mean in everyday speech?",
+      "options": ["Rainfall", "Wind", "Sunshine", "Moonlight"],
+      "answer": 2,
+      "explanation": "In Hindi, dhoop means both incense and sunshine; dhoop-batti is an incense stick, while dhoop mein baithna is to sit in the sun."
+    },
+    {
+      "id": "dhupa-q23",
+      "difficulty": "hard",
+      "q": "Guggul is the resin of a tree in which botanical genus?",
+      "options": ["Santalum", "Commiphora", "Shorea", "Boswellia"],
+      "answer": 1,
+      "explanation": "Guggul is from Commiphora wightii; Boswellia gives frankincense, Shorea gives sal resin and Santalum is sandalwood."
+    },
+    {
+      "id": "dhupa-q24",
+      "difficulty": "hard",
+      "q": "Benzoin, the resin known as sambrani, is tapped from trees of which genus?",
+      "options": ["Acacia", "Pinus", "Styrax", "Ficus"],
+      "answer": 2,
+      "explanation": "Benzoin is the balsamic resin of Styrax trees that grow mainly in Southeast Asia, from where it was long traded to India."
+    },
+    {
+      "id": "dhupa-q25",
+      "difficulty": "hard",
+      "q": "Which bija syllable accompanies dhupa when the five offerings are linked to the five elements?",
+      "options": ["Ram", "Yam", "Lam", "Vam"],
+      "answer": 1,
+      "explanation": "Yam is the seed syllable of air, so dhupa is offered with it; lam goes with gandha (earth) and ram with deepa (fire)."
+    },
+    {
+      "id": "dhupa-q26",
+      "difficulty": "hard",
+      "q": "Dhuno, the resin smoked in a Bengali dhunuchi, comes mainly from which tree?",
+      "options": ["Banyan", "Sal", "Teak", "Neem"],
+      "answer": 1,
+      "explanation": "Dhuno is the resin of the sal tree, Shorea robusta, which gives thick, fragrant smoke when heaped on the coals of a dhunuchi."
+    },
+    {
+      "id": "dhupa-q27",
+      "difficulty": "hard",
+      "q": "Aguru, the agarwood prized in ancient Indian incense, comes from trees of which genus?",
+      "options": ["Aquilaria", "Dalbergia", "Pterocarpus", "Santalum"],
+      "answer": 0,
+      "explanation": "Agarwood forms in the heartwood of Aquilaria trees, including those of Assam; Santalum is sandalwood and Pterocarpus red sanders."
+    },
+    {
+      "id": "dhupa-q28",
+      "difficulty": "hard",
+      "q": "Dashanga dhupa, a traditional blended incense, is named for having how many ingredients?",
+      "options": ["Sixteen", "Ten", "Eight", "Five"],
+      "answer": 1,
+      "explanation": "Dasha means ten and anga means part, so dashanga dhupa is a compound incense of ten fragrant ingredients."
+    },
+    {
+      "id": "dhupa-q29",
+      "difficulty": "hard",
+      "q": "In the five-element reading of the panchopachara, where dhupa stands for air, which element does gandha stand for?",
+      "options": ["Fire", "Water", "Earth", "Space"],
+      "answer": 2,
+      "explanation": "Gandha, the sandal paste, is linked with earth, whose quality is smell, while the flowers of pushpa stand for space."
+    },
+    {
+      "id": "dhupa-q30",
+      "difficulty": "hard",
+      "q": "The dhupa verse 'Vanaspati rasodbhuto' describes the incense as born from what?",
+      "options": ["The sap of trees", "The milk of the cow", "The ashes of the fire", "The churning of the ocean"],
+      "answer": 0,
+      "explanation": "The verse calls the incense the finest fragrance, sprung from the juice of trees (vanaspati rasa), fit to be smelt by all the gods."
+    }
+  ]
+}

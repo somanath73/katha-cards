@@ -1,0 +1,245 @@
+{
+  "cardId": "purohit-yajamana",
+  "questions": [
+    {
+      "id": "purohit-yajamana-q01",
+      "difficulty": "easy",
+      "q": "In a Hindu rite, who is the purohit?",
+      "options": ["The priest who conducts it", "The deity who receives it", "The musician who plays during it", "The guest who watches it"],
+      "answer": 0,
+      "explanation": "The purohit conducts the rite, reciting the mantras and guiding each step on behalf of the family."
+    },
+    {
+      "id": "purohit-yajamana-q02",
+      "difficulty": "easy",
+      "q": "In a Hindu rite, who is the yajamana?",
+      "options": ["The guest who watches it", "The householder for whom it is performed", "The cook who makes the prasad", "The temple's trustee"],
+      "answer": 1,
+      "explanation": "The yajamana is the patron on whose behalf the rite is done, and the rite is performed for his or her family."
+    },
+    {
+      "id": "purohit-yajamana-q03",
+      "difficulty": "easy",
+      "q": "By tradition, to whom does the merit of a rite go?",
+      "options": ["The temple", "The village", "The yajamana", "The purohit"],
+      "answer": 2,
+      "explanation": "The merit of the rite belongs to the yajamana, while the priest acts as the conductor on his behalf."
+    },
+    {
+      "id": "purohit-yajamana-q04",
+      "difficulty": "easy",
+      "q": "What is the gift or fee given to the priest after a rite called?",
+      "options": ["Dakshina", "Prasada", "Archana", "Naivedya"],
+      "answer": 0,
+      "explanation": "Dakshina is the offering given to the priest and teacher at the close of a rite, an expression of gratitude."
+    },
+    {
+      "id": "purohit-yajamana-q05",
+      "difficulty": "easy",
+      "q": "Who stands or sits beside the yajamana in a traditional rite for a householder?",
+      "options": ["His teacher", "His wife", "His brother", "His neighbour"],
+      "answer": 1,
+      "explanation": "In a householder's rite the couple sit together, as the wife shares in the rite as the sahadharmini."
+    },
+    {
+      "id": "purohit-yajamana-q06",
+      "difficulty": "easy",
+      "q": "Which resolve at the start of a rite names the yajamana, his gotra and the purpose?",
+      "options": ["Arati", "Visarjana", "Sankalpa", "Pradakshina"],
+      "answer": 2,
+      "explanation": "In the sankalpa the priest has the yajamana state the place, time, gotra, name and aim of the rite."
+    },
+    {
+      "id": "purohit-yajamana-q07",
+      "difficulty": "easy",
+      "q": "Which sage is traditionally the family priest of the Ikshvaku kings of Ayodhya?",
+      "options": ["Vasishtha", "Bharadvaja", "Agastya", "Vishvamitra"],
+      "answer": 0,
+      "explanation": "Vasishtha is the purohit of Dasharatha and the Ikshvaku line in the Ramayana."
+    },
+    {
+      "id": "purohit-yajamana-q08",
+      "difficulty": "easy",
+      "q": "What is a yajamana called in Hindi, a word used for a priest's patron?",
+      "options": ["Jajman", "Jamadar", "Jagirdar", "Zamindar"],
+      "answer": 0,
+      "explanation": "Jajman is the Hindi form of yajamana and names the family a priest serves."
+    },
+    {
+      "id": "purohit-yajamana-q09",
+      "difficulty": "easy",
+      "q": "Which Sanskrit word names the sacrifice or worship conducted by priests for a yajamana?",
+      "options": ["Yajna", "Yatra", "Yoga", "Yantra"],
+      "answer": 0,
+      "explanation": "Yajna is the Vedic ritual of offerings, and yajamana, the patron of the yajna, comes from the same root."
+    },
+    {
+      "id": "purohit-yajamana-q10",
+      "difficulty": "easy",
+      "q": "The word purohit literally suggests a person placed where?",
+      "options": ["In front", "Above", "Behind", "Beneath"],
+      "answer": 0,
+      "explanation": "Purohita is explained as puras plus hita, one placed in front, as a king's chief priest was."
+    },
+    {
+      "id": "purohit-yajamana-q11",
+      "difficulty": "medium",
+      "q": "Which of the four main Vedic priests recites verses from the Rigveda?",
+      "options": ["The Hotri", "The Adhvaryu", "The Udgatri", "The Brahman"],
+      "answer": 0,
+      "explanation": "The Hotri invokes the gods with Rigvedic verses, while the Udgatri sings Sama chants."
+    },
+    {
+      "id": "purohit-yajamana-q12",
+      "difficulty": "medium",
+      "q": "Which Vedic priest sings the chants of the Samaveda?",
+      "options": ["The Hotri", "The Brahman", "The Udgatri", "The Adhvaryu"],
+      "answer": 2,
+      "explanation": "The Udgatri is the singer of the Sama chants during Soma sacrifices."
+    },
+    {
+      "id": "purohit-yajamana-q13",
+      "difficulty": "medium",
+      "q": "Who is the purohit of the devas, according to tradition?",
+      "options": ["Shukracharya", "Brihaspati", "Dhaumya", "Narada"],
+      "answer": 1,
+      "explanation": "Brihaspati, the preceptor of the gods, is the model of the purohit, as Shukracharya is for the asuras."
+    },
+    {
+      "id": "purohit-yajamana-q14",
+      "difficulty": "medium",
+      "q": "Which preceptor served as guru to the asuras?",
+      "options": ["Vasishtha", "Parashara", "Brihaspati", "Shukracharya"],
+      "answer": 3,
+      "explanation": "Shukracharya, also called Ushanas, is the guru of the asuras, the counterpart of Brihaspati."
+    },
+    {
+      "id": "purohit-yajamana-q15",
+      "difficulty": "medium",
+      "q": "Who served as family priest of the Pandavas in the Mahabharata?",
+      "options": ["Vyasa", "Dhaumya", "Durvasa", "Kripa"],
+      "answer": 1,
+      "explanation": "Sage Dhaumya was the purohit of the Pandavas and accompanied them during their exile."
+    },
+    {
+      "id": "purohit-yajamana-q16",
+      "difficulty": "medium",
+      "q": "What is the traditional jajmani system?",
+      "options": ["A hereditary bond between patrons and those who serve them", "A yearly calendar of vows and fasts", "A rule against marrying within the gotra", "A levy collected on temple lands"],
+      "answer": 0,
+      "explanation": "Under the jajmani arrangement a family, the jajman, and its priest or craftsmen served each other across generations."
+    },
+    {
+      "id": "purohit-yajamana-q17",
+      "difficulty": "medium",
+      "q": "In which royal Vedic rite is a consecrated horse released to roam, with the king as yajamana?",
+      "options": ["Rajasuya", "Ashvamedha", "Vajapeya", "Agnihotra"],
+      "answer": 1,
+      "explanation": "In the Ashvamedha, a horse is released to wander and the king is the yajamana, as Rama is in the Ramayana."
+    },
+    {
+      "id": "purohit-yajamana-q18",
+      "difficulty": "medium",
+      "q": "In the Uttara Kanda, Rama sits beside what in the Ashvamedha when Sita is absent?",
+      "options": ["A golden image of Ganesha", "A silver throne", "A golden image of Sita", "A golden bow"],
+      "answer": 2,
+      "explanation": "The rite required a wife beside the yajamana, so Rama had a golden image of Sita made."
+    },
+    {
+      "id": "purohit-yajamana-q19",
+      "difficulty": "medium",
+      "q": "What is a yajamana who has been consecrated for a Vedic rite called?",
+      "options": ["Sannyasi", "Vanaprastha", "Brahmachari", "Dikshita"],
+      "answer": 3,
+      "explanation": "The yajamana consecrated for a sacrifice undergoes diksha and is called dikshita for the duration of the rite."
+    },
+    {
+      "id": "purohit-yajamana-q20",
+      "difficulty": "medium",
+      "q": "In a temple, which priest conducts the daily worship of the deity?",
+      "options": ["Sadhaka", "Acharya", "Archaka", "Dikshita"],
+      "answer": 2,
+      "explanation": "The archaka performs the daily worship in a temple, following the agama of that shrine."
+    },
+    {
+      "id": "purohit-yajamana-q21",
+      "difficulty": "medium",
+      "q": "From which source does a purohit usually find the auspicious time for a rite?",
+      "options": ["The Manusmriti", "The Upanishads", "The Mahabharata", "The panchanga"],
+      "answer": 3,
+      "explanation": "The priest consults the almanac, the panchanga, to fix tithi and muhurta for a rite."
+    },
+    {
+      "id": "purohit-yajamana-q22",
+      "difficulty": "medium",
+      "q": "In the Ramayana, which sage did King Dasharatha engage to conduct the rite that brought him sons?",
+      "options": ["Vishvamitra", "Gautama", "Bharadvaja", "Rishyashringa"],
+      "answer": 3,
+      "explanation": "Dasharatha was the yajamana and Rishyashringa the officiating sage of the putrakameshti, after which Rama and his brothers were born."
+    },
+    {
+      "id": "purohit-yajamana-q23",
+      "difficulty": "hard",
+      "q": "With which word does the very first hymn of the Rigveda begin?",
+      "options": ["Indram", "Agnim", "Varunam", "Soma"],
+      "answer": 1,
+      "explanation": "The Rigveda begins Agnim ile purohitam, with Agni praised as the purohita, the priest placed foremost."
+    },
+    {
+      "id": "purohit-yajamana-q24",
+      "difficulty": "hard",
+      "q": "How many priests are traditionally required in the great Soma sacrifices?",
+      "options": ["Eight", "Four", "Twenty-four", "Sixteen"],
+      "answer": 3,
+      "explanation": "The great Soma rites need sixteen officiating priests, in four groups of four, headed by the Hotri, Adhvaryu, Udgatri and Brahman."
+    },
+    {
+      "id": "purohit-yajamana-q25",
+      "difficulty": "hard",
+      "q": "What general Sanskrit word names an officiating priest in a Vedic sacrifice?",
+      "options": ["Rishi", "Shishya", "Ritvij", "Sutradhara"],
+      "answer": 2,
+      "explanation": "Ritvij means officiating priest, while the yajamana is the patron who engages him."
+    },
+    {
+      "id": "purohit-yajamana-q26",
+      "difficulty": "hard",
+      "q": "Which Vedic priest chiefly performs the physical acts of the rite and utters the Yajurveda formulas?",
+      "options": ["The Hotri", "The Udgatri", "The Brahman", "The Adhvaryu"],
+      "answer": 3,
+      "explanation": "The Adhvaryu carries out the offering and manual acts with Yajurveda mantras."
+    },
+    {
+      "id": "purohit-yajamana-q27",
+      "difficulty": "hard",
+      "q": "Which of the four main priests oversees the whole sacrifice and is linked with the Atharvaveda?",
+      "options": ["The Udgatri", "The Brahman", "The Adhvaryu", "The Hotri"],
+      "answer": 1,
+      "explanation": "The Brahman priest silently supervises the rite and corrects errors, and is associated with the Atharvaveda."
+    },
+    {
+      "id": "purohit-yajamana-q28",
+      "difficulty": "hard",
+      "q": "Which hereditary priests of pilgrim towns like Haridwar and Gaya are known for keeping family registers?",
+      "options": ["Dikshitars", "Thantris", "Archakas", "Pandas"],
+      "answer": 3,
+      "explanation": "The pandas of the pilgrim towns keep long registers of the families that visit, which they trace for pilgrims."
+    },
+    {
+      "id": "purohit-yajamana-q29",
+      "difficulty": "hard",
+      "q": "Which law text advises a king to appoint a purohit and officiating priests?",
+      "options": ["Bhagavad Gita", "Manusmriti", "Natyashastra", "Yoga Sutras"],
+      "answer": 1,
+      "explanation": "The Manusmriti, in its chapter on kings, advises appointing a family priest and priests for the sacrifices."
+    },
+    {
+      "id": "purohit-yajamana-q30",
+      "difficulty": "hard",
+      "q": "In Kerala temples, which hereditary authority prescribes the ritual and performs consecrations?",
+      "options": ["Melshanti", "Warrier", "Thantri", "Kazhakam"],
+      "answer": 2,
+      "explanation": "The thantri is the high priest who holds ritual authority over a Kerala temple, with a shanti or melshanti doing the daily rites."
+    }
+  ]
+}

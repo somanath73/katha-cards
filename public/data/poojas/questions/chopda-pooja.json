@@ -1,0 +1,245 @@
+{
+  "cardId": "chopda-pooja",
+  "questions": [
+    {
+      "id": "chopda-pooja-q01",
+      "difficulty": "easy",
+      "q": "What is worshipped in Chopda Pooja?",
+      "options": ["New shop keys", "New weighing scales", "New account books", "New vehicles"],
+      "answer": 2,
+      "explanation": "Traders worship fresh ledgers, called chopda, at Diwali before using them in the new business year."
+    },
+    {
+      "id": "chopda-pooja-q02",
+      "difficulty": "easy",
+      "q": "Which auspicious symbol is drawn on the first page of the account book in Chopda Pooja?",
+      "options": ["The lotus", "The wheel", "The trident", "The swastika"],
+      "answer": 3,
+      "explanation": "The swastika, a sign of well-being, is drawn in vermilion beside the words Shubh and Labh."
+    },
+    {
+      "id": "chopda-pooja-q03",
+      "difficulty": "easy",
+      "q": "Which goddess is the main deity of Chopda Pooja?",
+      "options": ["Lakshmi", "Durga", "Annapurna", "Parvati"],
+      "answer": 0,
+      "explanation": "Lakshmi, goddess of wealth, is worshipped with Ganesha as the account books are blessed."
+    },
+    {
+      "id": "chopda-pooja-q04",
+      "difficulty": "easy",
+      "q": "In the words Shubh and Labh written in the account book, what does Labh mean?",
+      "options": ["Prayer", "Debt", "Loss", "Profit"],
+      "answer": 3,
+      "explanation": "Labh means gain or profit, while Shubh means auspicious, together a wish for honest, blessed earnings."
+    },
+    {
+      "id": "chopda-pooja-q05",
+      "difficulty": "easy",
+      "q": "Chopda Pooja is especially associated with traders of which two communities?",
+      "options": ["Bengalis and Odias", "Tamils and Malayalis", "Assamese and Manipuris", "Gujaratis and Marwaris"],
+      "answer": 3,
+      "explanation": "Gujarati and Marwari merchant families have long kept the custom of worshipping their account books at Diwali."
+    },
+    {
+      "id": "chopda-pooja-q06",
+      "difficulty": "easy",
+      "q": "Chopda Pooja is part of which festival?",
+      "options": ["Makar Sankranti", "Navaratri", "Diwali", "Holi"],
+      "answer": 2,
+      "explanation": "Chopda Pooja is held around Diwali, as the traders' business year begins."
+    },
+    {
+      "id": "chopda-pooja-q07",
+      "difficulty": "easy",
+      "q": "Chopda Pooja marks the start of what for many traditional business families?",
+      "options": ["The monsoon", "The school year", "The new business year", "The harvest season"],
+      "answer": 2,
+      "explanation": "For Gujarati and Marwari traders the business year starts after Diwali, so new ledgers are opened with worship."
+    },
+    {
+      "id": "chopda-pooja-q08",
+      "difficulty": "easy",
+      "q": "On Diwali evening, Indian stock exchanges hold a brief ceremonial trading session called what?",
+      "options": ["Samvat auction", "Shubh session", "Muhurat trading", "Labh trading"],
+      "answer": 2,
+      "explanation": "Muhurat trading, held for about an hour in the evening, is a traditional start to the new Samvat year."
+    },
+    {
+      "id": "chopda-pooja-q09",
+      "difficulty": "easy",
+      "q": "Which elephant-headed deity is worshipped along with Lakshmi in Chopda Pooja?",
+      "options": ["Ganesha", "Brahma", "Hanuman", "Kartikeya"],
+      "answer": 0,
+      "explanation": "Ganesha is invoked first in any new undertaking, and he is worshipped with Lakshmi over the new ledgers."
+    },
+    {
+      "id": "chopda-pooja-q10",
+      "difficulty": "easy",
+      "q": "What does Shubh mean in the words Shubh and Labh?",
+      "options": ["Ancient", "Silent", "Auspicious", "Honest"],
+      "answer": 2,
+      "explanation": "Shubh means auspicious, and the pair Shubh and Labh is also drawn on doors and shops at Diwali."
+    },
+    {
+      "id": "chopda-pooja-q11",
+      "difficulty": "medium",
+      "q": "Shubh and Labh are popularly regarded as the sons of which deity?",
+      "options": ["Kubera", "Vishnu", "Ganesha", "Shiva"],
+      "answer": 2,
+      "explanation": "Popular belief makes Shubh and Labh the sons of Ganesha, which is why their names are written with his blessing."
+    },
+    {
+      "id": "chopda-pooja-q12",
+      "difficulty": "medium",
+      "q": "In Gujarat, which day, five days into the new year, is when shops traditionally reopen after Diwali?",
+      "options": ["Labh Pancham", "Bestu Varas", "Dhan Teras", "Bhai Beej"],
+      "answer": 0,
+      "explanation": "Labh Pancham, on the fifth day of the bright fortnight, is the traditional day for traders to resume work and open new accounts."
+    },
+    {
+      "id": "chopda-pooja-q13",
+      "difficulty": "medium",
+      "q": "A traditional ledger of Indian merchants, bound in red cloth, is called what?",
+      "options": ["Panchang", "Bahi-khata", "Jantri", "Pothi"],
+      "answer": 1,
+      "explanation": "The bahi-khata is the traditional account book, and it is worshipped in Chopda Pooja when a new one is begun."
+    },
+    {
+      "id": "chopda-pooja-q14",
+      "difficulty": "medium",
+      "q": "Gujarati traders pick the moment for Chopda Pooja from which almanac table of day and night time-slots?",
+      "options": ["Gulika", "Panchak", "Bhadra", "Choghadiya"],
+      "answer": 3,
+      "explanation": "The choghadiya splits day and night into eight slots each, and slots named Labh, Amrit and Shubh are favoured for Chopda Pujan."
+    },
+    {
+      "id": "chopda-pooja-q15",
+      "difficulty": "medium",
+      "q": "What is the Gujarati new year's day, the day after Diwali when the new ledgers come into use, called?",
+      "options": ["Kali Chaudas", "Bestu Varas", "Dhan Teras", "Labh Pancham"],
+      "answer": 1,
+      "explanation": "Bestu Varas opens the Gujarati new year with Saal Mubarak greetings, and many traders begin the year's accounts in the new books."
+    },
+    {
+      "id": "chopda-pooja-q16",
+      "difficulty": "medium",
+      "q": "Sharada, honoured in Sharada Pujan, the ledger worship of some regions, is a name of which goddess?",
+      "options": ["Ganga", "Saraswati", "Annapurna", "Kali"],
+      "answer": 1,
+      "explanation": "Sharada is Saraswati, goddess of learning, honoured so that accounts are kept with knowledge."
+    },
+    {
+      "id": "chopda-pooja-q17",
+      "difficulty": "medium",
+      "q": "The word muhurat in Muhurat trading means what?",
+      "options": ["A year of trade", "An auspicious time", "A market price", "A closing bell"],
+      "answer": 1,
+      "explanation": "A muhurat is an auspicious moment chosen for starting something, and the Diwali trading hour follows that idea."
+    },
+    {
+      "id": "chopda-pooja-q18",
+      "difficulty": "medium",
+      "q": "Which treasurer of the gods is also invoked with Lakshmi by traders at Diwali?",
+      "options": ["Varuna", "Indra", "Agni", "Kubera"],
+      "answer": 3,
+      "explanation": "Kubera, lord of wealth, is worshipped with Lakshmi and Ganesha in many Diwali poojas."
+    },
+    {
+      "id": "chopda-pooja-q19",
+      "difficulty": "medium",
+      "q": "With which red powder is the swastika traditionally drawn on a new ledger?",
+      "options": ["Kumkum", "Haldi", "Kajal", "Bhasma"],
+      "answer": 0,
+      "explanation": "Kumkum, the auspicious red powder, is used for the swastika and tilak in poojas."
+    },
+    {
+      "id": "chopda-pooja-q20",
+      "difficulty": "medium",
+      "q": "The word swastika comes from the Sanskrit for what?",
+      "options": ["Well-being", "The circle", "Victory", "Fire"],
+      "answer": 0,
+      "explanation": "Su-asti means it is well, and the swastika is drawn as a sign of well-being and good fortune."
+    },
+    {
+      "id": "chopda-pooja-q21",
+      "difficulty": "medium",
+      "q": "For Jains, Diwali marks the nirvana of which Tirthankara?",
+      "options": ["Parshvanatha", "Neminatha", "Mahavira", "Rishabhanatha"],
+      "answer": 2,
+      "explanation": "Jains remember Mahavira's attainment of liberation at Diwali, and many Jain traders also worship their ledgers."
+    },
+    {
+      "id": "chopda-pooja-q22",
+      "difficulty": "medium",
+      "q": "Labh Pancham is known among Jains as which day for worshipping sacred books?",
+      "options": ["Gyan Panchami", "Nag Panchami", "Vasant Panchami", "Rishi Panchami"],
+      "answer": 0,
+      "explanation": "Jnana or Gyan Panchami is the Jain day for honouring knowledge and sacred texts."
+    },
+    {
+      "id": "chopda-pooja-q23",
+      "difficulty": "hard",
+      "q": "At which town in Bihar is Mahavira traditionally said to have attained nirvana?",
+      "options": ["Pavapuri", "Rajgir", "Vaishali", "Bodh Gaya"],
+      "answer": 0,
+      "explanation": "Pavapuri, in Nalanda district, is where Jains believe Mahavira was liberated, and a water temple marks the spot."
+    },
+    {
+      "id": "chopda-pooja-q24",
+      "difficulty": "hard",
+      "q": "Which chief disciple of Mahavira is said to have attained omniscience soon after his nirvana?",
+      "options": ["Bhadrabahu", "Sudharma Swami", "Jambu Swami", "Gautama Swami"],
+      "answer": 3,
+      "explanation": "Jain tradition says Indrabhuti Gautama attained omniscience at Diwali, which is why he is also worshipped by Jain traders."
+    },
+    {
+      "id": "chopda-pooja-q25",
+      "difficulty": "hard",
+      "q": "In traditional bookkeeping, what does rokad, as in rokad-bahi, mean?",
+      "options": ["Credit", "Cash", "Interest", "Gold"],
+      "answer": 1,
+      "explanation": "Rokad means cash, and the rokad-bahi is the cash book among the merchant's ledgers."
+    },
+    {
+      "id": "chopda-pooja-q26",
+      "difficulty": "hard",
+      "q": "The Vikram Samvat era, followed by Gujarati traders, is named after which king?",
+      "options": ["Harsha", "Vikramaditya", "Ashoka", "Kanishka"],
+      "answer": 1,
+      "explanation": "The Vikram Samvat is tied by tradition to King Vikramaditya, and its years are counted from 57 BCE."
+    },
+    {
+      "id": "chopda-pooja-q27",
+      "difficulty": "hard",
+      "q": "Which divine scribe, Yama's accountant, is said to keep a ledger of every soul's deeds?",
+      "options": ["Brihaspati", "Chitragupta", "Vyasa", "Narada"],
+      "answer": 1,
+      "explanation": "Chitragupta is the heavenly record-keeper, worshipped by some communities with pens and account books."
+    },
+    {
+      "id": "chopda-pooja-q28",
+      "difficulty": "hard",
+      "q": "Which third day of the bright fortnight of Vaishakha is, like Dhanteras, an auspicious day for buying gold?",
+      "options": ["Hariyali Teej", "Kajari Teej", "Hartalika Teej", "Akshaya Tritiya"],
+      "answer": 3,
+      "explanation": "Akshaya Tritiya is regarded as an auspicious day to begin ventures and to buy gold."
+    },
+    {
+      "id": "chopda-pooja-q29",
+      "difficulty": "hard",
+      "q": "Which festival, mainly in South India, sees tools, instruments and vehicles worshipped in the same spirit?",
+      "options": ["Ayudha Pooja", "Nag Panchami", "Hartalika Teej", "Karva Chauth"],
+      "answer": 0,
+      "explanation": "Ayudha Pooja, on the ninth day of Navaratri, honours the tools of one's trade, much as Chopda Pooja honours ledgers."
+    },
+    {
+      "id": "chopda-pooja-q30",
+      "difficulty": "hard",
+      "q": "In the Gujarati calendar, the new year after Diwali begins which month?",
+      "options": ["Chaitra", "Kartika", "Vaishakha", "Ashvina"],
+      "answer": 1,
+      "explanation": "In Gujarat the Vikram Samvat year begins on the first day of Kartika, the day after Diwali."
+    }
+  ]
+}

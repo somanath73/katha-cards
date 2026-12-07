@@ -1,0 +1,245 @@
+{
+  "cardId": "abhisheka",
+  "questions": [
+    {
+      "id": "abhisheka-q01",
+      "difficulty": "easy",
+      "q": "What is abhisheka?",
+      "options": ["The circling of a shrine", "The ceremonial bathing of a deity", "The offering of cooked food", "The waving of a lamp before a deity"],
+      "answer": 1,
+      "explanation": "In abhisheka, water and other sacred liquids are poured over the image of the deity while mantras are chanted."
+    },
+    {
+      "id": "abhisheka-q02",
+      "difficulty": "easy",
+      "q": "Which sacred image is especially honoured with abhisheka?",
+      "options": ["The sacred fire", "The Tulsi plant", "The Shiva linga", "The conch shell"],
+      "answer": 2,
+      "explanation": "Devotees of Shiva pour water, milk and other liquids over the linga, and abhisheka is the heart of Shaiva worship."
+    },
+    {
+      "id": "abhisheka-q03",
+      "difficulty": "easy",
+      "q": "Which sweet golden liquid, made by bees, is used in abhisheka?",
+      "options": ["Honey", "Curd", "Milk", "Ghee"],
+      "answer": 0,
+      "explanation": "Honey is among the liquids poured over the deity, along with milk, curd and ghee."
+    },
+    {
+      "id": "abhisheka-q04",
+      "difficulty": "easy",
+      "q": "Which mixture of milk, curd, ghee, honey and sugar is used in abhisheka?",
+      "options": ["Panchagavya", "Panchamrita", "Panchanga", "Panchaloha"],
+      "answer": 1,
+      "explanation": "Panchamrita means five nectars, and it is also eaten as prasada after the abhisheka."
+    },
+    {
+      "id": "abhisheka-q05",
+      "difficulty": "easy",
+      "q": "On which night do many devotees hold abhisheka for Shiva through the hours of darkness?",
+      "options": ["Diwali", "Maha Shivaratri", "Navaratri", "Holi"],
+      "answer": 1,
+      "explanation": "On Maha Shivaratri worshippers keep vigil and bathe the linga, often in four watches, with water, milk, curd, honey and ghee."
+    },
+    {
+      "id": "abhisheka-q06",
+      "difficulty": "easy",
+      "q": "Abhisheka is also the word for which royal ceremony?",
+      "options": ["A military parade", "A hunting expedition", "A wedding procession", "A coronation"],
+      "answer": 3,
+      "explanation": "The anointing of a king with sacred water is rajyabhisheka, and the same word is used for the bathing of a deity."
+    },
+    {
+      "id": "abhisheka-q07",
+      "difficulty": "easy",
+      "q": "What follows the sacred bath of the deity in a full pooja?",
+      "options": ["The first sip of water", "Offering fresh clothes", "The sankalpa", "The farewell to the deity"],
+      "answer": 1,
+      "explanation": "After the bath the deity is wiped dry and offered clothes and ornaments, vastra and alankara."
+    },
+    {
+      "id": "abhisheka-q08",
+      "difficulty": "easy",
+      "q": "In images of Gajalakshmi, what do the elephants beside the goddess do?",
+      "options": ["Fan her with their ears", "Carry her on a litter", "Offer her sugarcane", "Pour water over her"],
+      "answer": 3,
+      "explanation": "Elephants pouring water from pots on the goddess Lakshmi make a picture of her own abhisheka."
+    },
+    {
+      "id": "abhisheka-q09",
+      "difficulty": "easy",
+      "q": "The three-lobed leaves of which tree are placed on the linga along with the bath?",
+      "options": ["Peepal", "Banyan", "Neem", "Bilva"],
+      "answer": 3,
+      "explanation": "Bilva leaves are held dear to Shiva and are laid on the linga during and after the abhisheka."
+    },
+    {
+      "id": "abhisheka-q10",
+      "difficulty": "easy",
+      "q": "In the month of Shravan, kanwariyas carry holy water for abhisheka from which river?",
+      "options": ["The Godavari", "The Narmada", "The Yamuna", "The Ganga"],
+      "answer": 3,
+      "explanation": "Kanwar pilgrims carry Ganga water from places such as Haridwar and Gaumukh to pour over Shiva lingas in their home towns."
+    },
+    {
+      "id": "abhisheka-q11",
+      "difficulty": "medium",
+      "q": "Which five products of the cow are mixed in panchagavya?",
+      "options": ["Milk, butter, cream, whey and cheese", "Milk, curd, ghee, honey and sugar", "Milk, curd, ghee, urine and dung", "Milk, ghee, oil, honey and water"],
+      "answer": 2,
+      "explanation": "Panchagavya, the five products of the cow, is used in purification rites, while panchamrita uses honey and sugar rather than urine and dung."
+    },
+    {
+      "id": "abhisheka-q12",
+      "difficulty": "medium",
+      "q": "Which Vedic hymn is traditionally recited during the Rudrabhisheka of Shiva?",
+      "options": ["Sri Rudram", "Purusha Sukta", "Nasadiya Sukta", "Sri Sukta"],
+      "answer": 0,
+      "explanation": "Sri Rudram, from the Yajurveda, is chanted while the linga is bathed, in a rite called Rudrabhisheka."
+    },
+    {
+      "id": "abhisheka-q13",
+      "difficulty": "medium",
+      "q": "Which Rigvedic hymn is chanted in the abhisheka of Vishnu in many traditions?",
+      "options": ["Nasadiya Sukta", "Purusha Sukta", "Hiranyagarbha Sukta", "Sri Rudram"],
+      "answer": 1,
+      "explanation": "The Purusha Sukta, in the tenth book of the Rigveda, is commonly used in the worship of Vishnu."
+    },
+    {
+      "id": "abhisheka-q14",
+      "difficulty": "medium",
+      "q": "The Sri Sukta is chanted in the abhisheka of which goddess?",
+      "options": ["Lakshmi", "Durga", "Kali", "Saraswati"],
+      "answer": 0,
+      "explanation": "The Sri Sukta, from the Rigvedic appendix, praises Lakshmi and is used in her worship."
+    },
+    {
+      "id": "abhisheka-q15",
+      "difficulty": "medium",
+      "q": "What is the vessel with a small hole, hung over the linga to drip water continuously, called?",
+      "options": ["Arghyapatra", "Kalasha", "Panchapatra", "Dharapatra"],
+      "answer": 3,
+      "explanation": "The dharapatra lets water fall drop by drop upon the linga, a form of abhisheka that is called dhara."
+    },
+    {
+      "id": "abhisheka-q16",
+      "difficulty": "medium",
+      "q": "Pradosha abhisheka is performed on which lunar day?",
+      "options": ["Chaturthi", "Purnima", "Trayodashi", "Ekadashi"],
+      "answer": 2,
+      "explanation": "Pradosha falls on the thirteenth day of each lunar fortnight, in the evening twilight."
+    },
+    {
+      "id": "abhisheka-q17",
+      "difficulty": "medium",
+      "q": "What is the Tamil word for the sacred bath of a deity, commonly used in Vaishnava temples?",
+      "options": ["Nivedanam", "Tirumanjanam", "Vahanam", "Archanai"],
+      "answer": 1,
+      "explanation": "Tirumanjanam means the holy bathing, and is the name given to the abhisheka of Perumal in the Tamil tradition."
+    },
+    {
+      "id": "abhisheka-q18",
+      "difficulty": "medium",
+      "q": "At which hill temple is the weekly Friday abhishekam of Venkateswara a well-known service?",
+      "options": ["Palani", "Srisailam", "Simhachalam", "Tirumala"],
+      "answer": 3,
+      "explanation": "The Friday abhishekam at Tirumala is one of the temple's well-known weekly services."
+    },
+    {
+      "id": "abhisheka-q19",
+      "difficulty": "medium",
+      "q": "Which colossal statue in Karnataka is best known for its Mahamastakabhisheka, held at long intervals?",
+      "options": ["The Nandi at Lepakshi", "The Ganesha at Idagunji", "Bahubali at Shravanabelagola", "The Narasimha at Hampi"],
+      "answer": 2,
+      "explanation": "The Jain statue of Bahubali at Shravanabelagola is bathed from scaffolding with milk, saffron and other substances about once in twelve years."
+    },
+    {
+      "id": "abhisheka-q20",
+      "difficulty": "medium",
+      "q": "Which sage conducted the coronation of Rama at Ayodhya?",
+      "options": ["Vishwamitra", "Agastya", "Bharadvaja", "Vasishtha"],
+      "answer": 3,
+      "explanation": "Vasishtha, the family preceptor of the Ikshvakus, performed the abhisheka of Rama as king."
+    },
+    {
+      "id": "abhisheka-q21",
+      "difficulty": "medium",
+      "q": "What is the ceremony of consecration in which water from sacred pots is poured over a temple's tower called in Tamil Nadu?",
+      "options": ["Rathotsavam", "Teppotsavam", "Kumbhabhishekam", "Brahmotsavam"],
+      "answer": 2,
+      "explanation": "In Kumbhabhishekam, kalasha water is poured over the vimana and gopuram, and the deity is consecrated afresh."
+    },
+    {
+      "id": "abhisheka-q22",
+      "difficulty": "medium",
+      "q": "Abhisheka with plain water alone is called what?",
+      "options": ["Jalabhisheka", "Ghritabhisheka", "Dugdhabhisheka", "Kshirabhisheka"],
+      "answer": 0,
+      "explanation": "Jala means water, and a jalabhisheka is the simplest bath, sometimes with Ganga water."
+    },
+    {
+      "id": "abhisheka-q23",
+      "difficulty": "hard",
+      "q": "Which Varanasi scholar officiated at the 1674 coronation of Shivaji?",
+      "options": ["Raghunath Pandit", "Gaga Bhatta", "Samarth Ramdas", "Balaji Vishwanath"],
+      "answer": 1,
+      "explanation": "Gaga Bhatta, a Brahmin scholar of Varanasi, performed the Vedic coronation of Shivaji at Raigad as Chhatrapati."
+    },
+    {
+      "id": "abhisheka-q24",
+      "difficulty": "hard",
+      "q": "At Chidambaram, the grand bathing of Nataraja in the month of Ani is known as what?",
+      "options": ["Arudra Darshanam", "Panguni Uttiram", "Ani Tirumanjanam", "Vaikasi Visakam"],
+      "answer": 2,
+      "explanation": "Ani Tirumanjanam is one of the two great annual abhishekas of Nataraja at Chidambaram."
+    },
+    {
+      "id": "abhisheka-q25",
+      "difficulty": "hard",
+      "q": "Which Ganga minister is credited with the Bahubali statue at Shravanabelagola?",
+      "options": ["Hemachandra", "Chavundaraya", "Vishnuvardhana", "Amoghavarsha"],
+      "answer": 1,
+      "explanation": "Chavundaraya, minister and general of the Western Ganga kings, is traditionally credited with commissioning the statue."
+    },
+    {
+      "id": "abhisheka-q26",
+      "difficulty": "hard",
+      "q": "Sri Rudram has two parts; Namakam is the first, which is the second?",
+      "options": ["Chamakam", "Pavamanam", "Rakshoghnam", "Mantrapushpam"],
+      "answer": 0,
+      "explanation": "The Chamakam, a long series of requests with the refrain cha me, follows the Namakam in the Rudram."
+    },
+    {
+      "id": "abhisheka-q27",
+      "difficulty": "hard",
+      "q": "To which Veda does Sri Rudram belong?",
+      "options": ["Atharvaveda", "Samaveda", "Krishna Yajurveda", "Rigveda"],
+      "answer": 2,
+      "explanation": "Sri Rudram is in the Taittiriya Samhita of the Krishna Yajurveda, and is also found in the Shukla Yajurveda."
+    },
+    {
+      "id": "abhisheka-q28",
+      "difficulty": "hard",
+      "q": "The opening salutation Namaste Rudra manyave of Sri Rudram honours which quality of Rudra?",
+      "options": ["His wrath", "His stillness", "His compassion", "His beauty"],
+      "answer": 0,
+      "explanation": "Manyu means fury, and the first verse bows to Rudra's wrath and to his arrow before asking for his grace."
+    },
+    {
+      "id": "abhisheka-q29",
+      "difficulty": "hard",
+      "q": "At which city's Mahakaleshwar temple is the pre-dawn bhasma aarti performed?",
+      "options": ["Ujjain", "Omkareshwar", "Nashik", "Pune"],
+      "answer": 0,
+      "explanation": "The Mahakaleshwar jyotirlinga at Ujjain is honoured in the early hours with an aarti using sacred ash."
+    },
+    {
+      "id": "abhisheka-q30",
+      "difficulty": "hard",
+      "q": "Kanwariyas of the Shravani Mela carry water from Sultanganj to which Shiva temple town?",
+      "options": ["Deoghar", "Rishikesh", "Haridwar", "Varanasi"],
+      "answer": 0,
+      "explanation": "Water drawn from the Ganga at Sultanganj in Bihar is carried to the Baidyanath temple at Deoghar, in Jharkhand."
+    }
+  ]
+}

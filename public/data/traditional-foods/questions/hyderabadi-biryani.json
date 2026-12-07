@@ -1,0 +1,245 @@
+{
+  "cardId": "hyderabadi-biryani",
+  "questions": [
+    {
+      "id": "hyderabadi-biryani-q01",
+      "difficulty": "easy",
+      "q": "Hyderabadi biryani is associated with the royal kitchens of which rulers?",
+      "options": ["The Nawabs of Awadh", "The Maharajas of Mysore", "The Mughal emperors", "The Nizams"],
+      "answer": 3,
+      "explanation": "The Nizams of Hyderabad were great patrons of cooking, and their kitchens are credited with the famous biryani of the city."
+    },
+    {
+      "id": "hyderabadi-biryani-q02",
+      "difficulty": "easy",
+      "q": "Which long-grained aromatic rice is used for Hyderabadi biryani?",
+      "options": ["Sona masuri", "Basmati", "Ambemohar", "Matta rice"],
+      "answer": 1,
+      "explanation": "Basmati's long, fragrant grains stay separate and fluffy when cooked in the pot with the meat."
+    },
+    {
+      "id": "hyderabadi-biryani-q03",
+      "difficulty": "easy",
+      "q": "In Hyderabad's famous kacchi biryani, what does kacchi mean?",
+      "options": ["Raw", "Spicy", "Royal", "Layered"],
+      "answer": 0,
+      "explanation": "In the kacchi method the marinated meat goes into the pot raw and cooks together with the rice under a sealed lid."
+    },
+    {
+      "id": "hyderabadi-biryani-q04",
+      "difficulty": "easy",
+      "q": "How is Hyderabadi biryani finally cooked?",
+      "options": ["Roasting on skewers", "Slow steaming in a sealed pot", "Frying on a griddle", "Boiling in an open pot"],
+      "answer": 1,
+      "explanation": "The pot is covered and cooked slowly, a method called dum, so the meat and rice steam in their own juices."
+    },
+    {
+      "id": "hyderabadi-biryani-q05",
+      "difficulty": "easy",
+      "q": "Which melted fat is poured over the layers of Hyderabadi biryani before the pot is sealed?",
+      "options": ["Sesame oil", "Coconut oil", "Mustard oil", "Ghee"],
+      "answer": 3,
+      "explanation": "Ghee drizzled over the layers, with saffron milk and fried onions, enriches the rice as it steams."
+    },
+    {
+      "id": "hyderabadi-biryani-q06",
+      "difficulty": "easy",
+      "q": "Which curry of chillies in a nutty, tangy gravy is the classic partner of Hyderabadi biryani?",
+      "options": ["Chana masala", "Mirchi ka salan", "Dal makhani", "Baingan bharta"],
+      "answer": 1,
+      "explanation": "Mirchi ka salan is cooked from long green chillies in a rich, nutty gravy."
+    },
+    {
+      "id": "hyderabadi-biryani-q07",
+      "difficulty": "easy",
+      "q": "Which cooling side of spiced yogurt is eaten with biryani?",
+      "options": ["Sambar", "Raita", "Aviyal", "Rasam"],
+      "answer": 1,
+      "explanation": "Raita, a yogurt side with onions and cucumber, balances the spice of the biryani."
+    },
+    {
+      "id": "hyderabadi-biryani-q08",
+      "difficulty": "easy",
+      "q": "Which crisp topping of golden slices is layered into the biryani?",
+      "options": ["Fried chillies", "Fried peanuts", "Fried curry leaves", "Fried onions"],
+      "answer": 3,
+      "explanation": "Fried onions, called birista, are scattered between the layers and over the top."
+    },
+    {
+      "id": "hyderabadi-biryani-q09",
+      "difficulty": "easy",
+      "q": "Which costly spice is used to colour and scent the rice of Hyderabadi biryani?",
+      "options": ["Asafoetida", "Saffron", "Star anise", "Poppy seeds"],
+      "answer": 1,
+      "explanation": "Saffron, often soaked in warm milk, gives the rice its golden streaks and perfume."
+    },
+    {
+      "id": "hyderabadi-biryani-q10",
+      "difficulty": "easy",
+      "q": "Which fresh herb is layered between rice and meat for fragrance?",
+      "options": ["Fenugreek leaves", "Dill", "Curry leaves", "Mint"],
+      "answer": 3,
+      "explanation": "Mint and coriander leaves are layered through the pot, adding freshness to the biryani."
+    },
+    {
+      "id": "hyderabadi-biryani-q11",
+      "difficulty": "medium",
+      "q": "In pakki biryani, what is done to the meat before layering?",
+      "options": ["It is cooked first", "It is deep-fried whole", "It is left raw", "It is boiled in milk"],
+      "answer": 0,
+      "explanation": "In the pakki, or cooked, method the meat is cooked before it is layered with rice, unlike kacchi."
+    },
+    {
+      "id": "hyderabadi-biryani-q12",
+      "difficulty": "medium",
+      "q": "What is the lid of the biryani pot traditionally sealed with?",
+      "options": ["Wax", "Clay", "Dough", "Banana leaf"],
+      "answer": 2,
+      "explanation": "A ribbon of dough seals the lid so that the steam stays inside during dum cooking."
+    },
+    {
+      "id": "hyderabadi-biryani-q13",
+      "difficulty": "medium",
+      "q": "Which city's Awadhi biryani is known for the pakki method of layering cooked meat and rice?",
+      "options": ["Kolkata", "Lucknow", "Thalassery", "Hyderabad"],
+      "answer": 1,
+      "explanation": "Lucknow's Awadhi biryani follows the pakki method, in contrast to Hyderabad's kacchi."
+    },
+    {
+      "id": "hyderabadi-biryani-q14",
+      "difficulty": "medium",
+      "q": "Which vegetable is a famous part of the biryani of Kolkata?",
+      "options": ["Okra", "Brinjal", "Potato", "Cauliflower"],
+      "answer": 2,
+      "explanation": "Kolkata biryani is known for its whole potato, a feature of the city's style."
+    },
+    {
+      "id": "hyderabadi-biryani-q15",
+      "difficulty": "medium",
+      "q": "Which Malabar town's biryani uses small, fragrant khaima rice?",
+      "options": ["Thalassery", "Kollam", "Calicut", "Alappuzha"],
+      "answer": 0,
+      "explanation": "Thalassery biryani, from northern Kerala, is made with short-grained khaima rice."
+    },
+    {
+      "id": "hyderabadi-biryani-q16",
+      "difficulty": "medium",
+      "q": "Which short-grained rice is used for the biryani of Ambur in Tamil Nadu?",
+      "options": ["Ponni", "Matta", "Seeraga samba", "Basmati"],
+      "answer": 2,
+      "explanation": "Seeraga samba, a small aromatic rice, gives the Ambur biryani its particular character."
+    },
+    {
+      "id": "hyderabadi-biryani-q17",
+      "difficulty": "medium",
+      "q": "Which wide-mouthed pot is used for cooking biryani?",
+      "options": ["Tava", "Kadhai", "Idli stand", "Handi"],
+      "answer": 3,
+      "explanation": "The round, heavy-bottomed handi holds heat evenly for the slow dum cooking of biryani."
+    },
+    {
+      "id": "hyderabadi-biryani-q18",
+      "difficulty": "medium",
+      "q": "Which sour fruit pulp is used in mirchi ka salan?",
+      "options": ["Pomegranate seeds", "Kokum", "Tamarind", "Raw mango"],
+      "answer": 2,
+      "explanation": "Tamarind pulp gives the peanut and sesame gravy of mirchi ka salan its tang."
+    },
+    {
+      "id": "hyderabadi-biryani-q19",
+      "difficulty": "medium",
+      "q": "Which garlic-flavoured yogurt side is often served with Hyderabadi biryani?",
+      "options": ["Burani raita", "Cucumber raita", "Pineapple raita", "Boondi raita"],
+      "answer": 0,
+      "explanation": "Burani raita is yogurt tempered with garlic and spices, a classic partner of biryani in Hyderabad."
+    },
+    {
+      "id": "hyderabadi-biryani-q20",
+      "difficulty": "medium",
+      "q": "Which dairy product forms the main marinade for the meat in Hyderabadi biryani?",
+      "options": ["Cream", "Yogurt", "Paneer", "Khoya"],
+      "answer": 1,
+      "explanation": "Yogurt tenderises the meat and carries the spices during marination."
+    },
+    {
+      "id": "hyderabadi-biryani-q21",
+      "difficulty": "medium",
+      "q": "In the kacchi method, how is the rice boiled before layering?",
+      "options": ["Not boiled at all", "Only partly cooked", "Fully cooked", "Fried first"],
+      "answer": 1,
+      "explanation": "The rice is part-boiled and finishes cooking in the sealed pot with the meat."
+    },
+    {
+      "id": "hyderabadi-biryani-q22",
+      "difficulty": "medium",
+      "q": "In Hindi and Urdu, what does dawat mean?",
+      "options": ["A feast", "A fast", "A kitchen", "A recipe"],
+      "answer": 0,
+      "explanation": "Dawat means a feast or invitation, and biryani is the centrepiece of many Hyderabadi dawats."
+    },
+    {
+      "id": "hyderabadi-biryani-q23",
+      "difficulty": "hard",
+      "q": "In the term dum pukht, what does pukht mean?",
+      "options": ["Cooked", "Slow", "Sealed", "Layered"],
+      "answer": 0,
+      "explanation": "Dum pukht means cooked on dum, in steam, and is linked with Awadhi cooking."
+    },
+    {
+      "id": "hyderabadi-biryani-q24",
+      "difficulty": "hard",
+      "q": "Which Hyderabadi dessert is made of fried bread soaked in saffron milk?",
+      "options": ["Double ka meetha", "Gil-e-firdaus", "Sheer khurma", "Khubani ka meetha"],
+      "answer": 0,
+      "explanation": "Double ka meetha is bread fried in ghee and soaked in sweetened milk, a favourite at Hyderabadi feasts."
+    },
+    {
+      "id": "hyderabadi-biryani-q25",
+      "difficulty": "hard",
+      "q": "Bagara baingan, a Hyderabadi curry, is made from which vegetable?",
+      "options": ["Potato", "Pumpkin", "Okra", "Brinjal"],
+      "answer": 3,
+      "explanation": "Bagara baingan is small brinjals cooked in a nutty tamarind gravy."
+    },
+    {
+      "id": "hyderabadi-biryani-q26",
+      "difficulty": "hard",
+      "q": "Pathar ka gosht, a Hyderabadi dish, is meat cooked on what?",
+      "options": ["A skewer over embers", "A clay tandoor", "A hot stone slab", "A banana leaf"],
+      "answer": 2,
+      "explanation": "Pathar ka gosht is thinly sliced meat grilled on a heated stone slab."
+    },
+    {
+      "id": "hyderabadi-biryani-q27",
+      "difficulty": "hard",
+      "q": "Which dessert of dried apricots traditionally closes Hyderabadi wedding feasts?",
+      "options": ["Qubani ka meetha", "Double ka meetha", "Phirni", "Shahi tukda"],
+      "answer": 0,
+      "explanation": "Qubani ka meetha is stewed dried apricots served with cream or custard."
+    },
+    {
+      "id": "hyderabadi-biryani-q28",
+      "difficulty": "hard",
+      "q": "Rumali roti, a bread served with Hyderabadi curries, is cooked on what?",
+      "options": ["A flat stone", "A clay pot", "An inverted wok", "A banana leaf"],
+      "answer": 2,
+      "explanation": "The rumali roti, whose name means handkerchief bread, is stretched thin and cooked on an upturned iron wok."
+    },
+    {
+      "id": "hyderabadi-biryani-q29",
+      "difficulty": "hard",
+      "q": "The word basmati is often translated as what?",
+      "options": ["Golden", "Royal", "Long-grained", "Fragrant"],
+      "answer": 3,
+      "explanation": "Basmati is usually translated as fragrant or full of aroma."
+    },
+    {
+      "id": "hyderabadi-biryani-q30",
+      "difficulty": "hard",
+      "q": "Basmati rice is traditionally grown in the foothills of which mountain range?",
+      "options": ["The Vindhyas", "The Aravallis", "The Himalayas", "The Western Ghats"],
+      "answer": 2,
+      "explanation": "Basmati comes from the plains below the Himalayas in northern India and Pakistan."
+    }
+  ]
+}
