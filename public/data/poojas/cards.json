@@ -18,7 +18,8 @@
       "type": "pooja",
       "emblem": "elephant",
       "palette": "flame",
-      "description": "The worship of a clay Ganesha installed on the fourth day of the bright half of Bhadrapada, offered modaks and durva grass, and immersed up to ten days later on Anant Chaturdashi."
+      "description": "The worship of a clay Ganesha installed on the fourth day of the bright half of Bhadrapada, offered modaks and durva grass, and immersed up to ten days later on Anant Chaturdashi.",
+      "image": "art/ganesh-chaturthi-pooja.webp"
     },
     {
       "id": "lakshmi-pooja-diwali",
@@ -28,7 +29,8 @@
       "type": "pooja",
       "emblem": "lotus",
       "palette": "dawn",
-      "description": "The worship of Lakshmi with Ganesha on the new-moon night of Diwali, when homes are cleaned and lit with rows of lamps to welcome the goddess of wealth."
+      "description": "The worship of Lakshmi with Ganesha on the new-moon night of Diwali, when homes are cleaned and lit with rows of lamps to welcome the goddess of wealth.",
+      "image": "art/lakshmi-pooja-diwali.webp"
     },
     {
       "id": "dhanteras-pooja",
@@ -38,7 +40,8 @@
       "type": "pooja",
       "emblem": "vessel",
       "palette": "dawn",
-      "description": "The first day of Diwali, on the thirteenth lunar day of the dark fortnight, when Dhanvantari, Lakshmi and Kubera are honoured and gold, silver or new utensils are bought."
+      "description": "The first day of Diwali, on the thirteenth lunar day of the dark fortnight, when Dhanvantari, Lakshmi and Kubera are honoured and gold, silver or new utensils are bought.",
+      "image": "art/dhanteras-pooja.webp"
     },
     {
       "id": "naraka-chaturdashi",
@@ -48,7 +51,8 @@
       "type": "pooja",
       "emblem": "chakra",
       "palette": "dusk",
-      "description": "The day before Diwali's new moon, marking Krishna's slaying of the demon Narakasura; it is kept with an oil bath before sunrise, called abhyanga snana."
+      "description": "The day before Diwali's new moon, marking Krishna's slaying of the demon Narakasura; it is kept with an oil bath before sunrise, called abhyanga snana.",
+      "image": "art/naraka-chaturdashi.webp"
     },
     {
       "id": "govardhan-pooja",
@@ -58,7 +62,8 @@
       "type": "pooja",
       "emblem": "mountain",
       "palette": "forest",
-      "description": "The day after Diwali, recalling Krishna lifting Mount Govardhan to shelter Vrindavan from Indra's storm; a 'mountain of food', the Annakut, is offered."
+      "description": "The day after Diwali, recalling Krishna lifting Mount Govardhan to shelter Vrindavan from Indra's storm; a 'mountain of food', the Annakut, is offered.",
+      "image": "art/govardhan-pooja.webp"
     },
     {
       "id": "bhai-dooj",
@@ -68,7 +73,8 @@
       "type": "pooja",
       "emblem": "star",
       "palette": "flame",
-      "description": "The second lunar day after Diwali's new moon, when sisters mark their brothers' foreheads with a tilak and pray for their long life; tied to the story of Yama and his sister Yamuna."
+      "description": "The second lunar day after Diwali's new moon, when sisters mark their brothers' foreheads with a tilak and pray for their long life; tied to the story of Yama and his sister Yamuna.",
+      "image": "art/bhai-dooj.webp"
     },
     {
       "id": "chopda-pooja",
@@ -88,7 +94,8 @@
       "type": "pooja",
       "emblem": "trident",
       "palette": "flame",
-      "description": "The autumn worship of Durga as slayer of the buffalo-demon Mahishasura, celebrated above all in Bengal from Shashthi to Dashami with pandals, dhak drums and immersion."
+      "description": "The autumn worship of Durga as slayer of the buffalo-demon Mahishasura, celebrated above all in Bengal from Shashthi to Dashami with pandals, dhak drums and immersion.",
+      "image": "art/durga-pooja.webp"
     },
     {
       "id": "ghatasthapana",
@@ -98,7 +105,8 @@
       "type": "pooja",
       "emblem": "vessel",
       "palette": "forest",
-      "description": "The installing of a sacred pot, often with barley sown in soil around it, that opens the nine nights of Navaratri, during which nine forms of Durga are worshipped."
+      "description": "The installing of a sacred pot, often with barley sown in soil around it, that opens the nine nights of Navaratri, during which nine forms of Durga are worshipped.",
+      "image": "art/ghatasthapana.webp"
     },
     {
       "id": "kanya-pooja",
@@ -108,7 +116,8 @@
       "type": "pooja",
       "emblem": "lotus",
       "palette": "dawn",
-      "description": "The Navaratri rite, on Ashtami or Navami, in which young girls are worshipped as forms of the goddess, their feet washed, and fed puri, chana and halwa."
+      "description": "The Navaratri rite, on Ashtami or Navami, in which young girls are worshipped as forms of the goddess, their feet washed, and fed puri, chana and halwa.",
+      "image": "art/kanya-pooja.webp"
     },
     {
       "id": "ayudha-pooja",
@@ -118,7 +127,8 @@
       "type": "pooja",
       "emblem": "sword",
       "palette": "royal",
-      "description": "The ninth day of Navaratri in South India, when tools, vehicles, instruments and books are cleaned, decorated and worshipped."
+      "description": "The ninth day of Navaratri in South India, when tools, vehicles, instruments and books are cleaned, decorated and worshipped.",
+      "image": "art/ayudha-pooja.webp"
     },
     {
       "id": "vijayadashami-pooja",
@@ -128,7 +138,8 @@
       "type": "pooja",
       "emblem": "bow",
       "palette": "flame",
-      "description": "The day after Navaratri, marking Durga's victory over Mahishasura and Rama's over Ravana, kept with Ravana effigies, worship of the shami tree and children's first letters."
+      "description": "The day after Navaratri, marking Durga's victory over Mahishasura and Rama's over Ravana, kept with Ravana effigies, worship of the shami tree and children's first letters.",
+      "image": "art/vijayadashami-pooja.webp"
     },
     {
       "id": "navaratri-golu",
@@ -138,7 +149,8 @@
       "type": "pooja",
       "emblem": "palace",
       "palette": "dusk",
-      "description": "The Navaratri display of dolls on an odd number of steps in South Indian homes — Golu or Kolu in Tamil, Bommala Koluvu in Telugu and Gombe Habba in Kannada."
+      "description": "The Navaratri display of dolls on an odd number of steps in South Indian homes — Golu or Kolu in Tamil, Bommala Koluvu in Telugu and Gombe Habba in Kannada.",
+      "image": "art/navaratri-golu.webp"
     },
     {
       "id": "kojagari-lakshmi-pooja",
@@ -148,7 +160,8 @@
       "type": "pooja",
       "emblem": "moon",
       "palette": "ocean",
-      "description": "The worship of Lakshmi on the full moon of Ashwin, Sharad Purnima, chiefly in Bengal, Odisha and Assam; the goddess is said to ask 'Who is awake?'"
+      "description": "The worship of Lakshmi on the full moon of Ashwin, Sharad Purnima, chiefly in Bengal, Odisha and Assam; the goddess is said to ask 'Who is awake?'",
+      "image": "art/kojagari-lakshmi-pooja.webp"
     },
     {
       "id": "kali-pooja",
@@ -158,7 +171,8 @@
       "type": "pooja",
       "emblem": "sword",
       "palette": "dusk",
-      "description": "The worship of Kali on the new-moon night of Diwali in Bengal, Odisha and Assam, performed at midnight with offerings of red hibiscus."
+      "description": "The worship of Kali on the new-moon night of Diwali in Bengal, Odisha and Assam, performed at midnight with offerings of red hibiscus.",
+      "image": "art/kali-pooja.webp"
     },
     {
       "id": "saraswati-pooja",
@@ -168,7 +182,8 @@
       "type": "pooja",
       "emblem": "scroll",
       "palette": "dawn",
-      "description": "The worship of the goddess of learning on Vasant Panchami, the fifth day of bright Magha, when people wear yellow and books and instruments are placed before her."
+      "description": "The worship of the goddess of learning on Vasant Panchami, the fifth day of bright Magha, when people wear yellow and books and instruments are placed before her.",
+      "image": "art/saraswati-pooja.webp"
     },
     {
       "id": "maha-shivaratri",
@@ -178,7 +193,8 @@
       "type": "pooja",
       "emblem": "trident",
       "palette": "dusk",
-      "description": "The night-long worship of Shiva on the fourteenth night of the dark fortnight before the new moon of late winter, with fasting, a vigil and abhisheka in each of the night's four watches."
+      "description": "The night-long worship of Shiva on the fourteenth night of the dark fortnight before the new moon of late winter, with fasting, a vigil and abhisheka in each of the night's four watches.",
+      "image": "art/maha-shivaratri.webp"
     },
     {
       "id": "rudrabhishek",
@@ -198,7 +214,8 @@
       "type": "pooja",
       "emblem": "flute",
       "palette": "royal",
-      "description": "The celebration of Krishna's birth on the eighth day of the dark fortnight, with a fast broken at midnight, the rocking of the infant god's cradle and Dahi Handi."
+      "description": "The celebration of Krishna's birth on the eighth day of the dark fortnight, with a fast broken at midnight, the rocking of the infant god's cradle and Dahi Handi.",
+      "image": "art/janmashtami-pooja.webp"
     },
     {
       "id": "rama-navami-pooja",
@@ -208,7 +225,8 @@
       "type": "pooja",
       "emblem": "bow",
       "palette": "dawn",
-      "description": "The celebration of Rama's birth at noon on the ninth day of bright Chaitra, closing the spring Navaratri, with readings of the Ramayana and, in the south, offerings of panakam."
+      "description": "The celebration of Rama's birth at noon on the ninth day of bright Chaitra, closing the spring Navaratri, with readings of the Ramayana and, in the south, offerings of panakam.",
+      "image": "art/rama-navami-pooja.webp"
     },
     {
       "id": "hanuman-jayanti-pooja",
@@ -218,7 +236,8 @@
       "type": "pooja",
       "emblem": "mace",
       "palette": "flame",
-      "description": "The celebration of Hanuman's birth, kept on the full moon of Chaitra in much of India, with offerings of sindoor and recitation of the Hanuman Chalisa and Sundara Kanda."
+      "description": "The celebration of Hanuman's birth, kept on the full moon of Chaitra in much of India, with offerings of sindoor and recitation of the Hanuman Chalisa and Sundara Kanda.",
+      "image": "art/hanuman-jayanti-pooja.webp"
     },
     {
       "id": "guru-purnima-pooja",
@@ -228,7 +247,8 @@
       "type": "pooja",
       "emblem": "moon",
       "palette": "royal",
-      "description": "The full moon of Ashadha, kept as the birthday of the sage Vyasa and so called Vyasa Purnima, when disciples honour their gurus; Buddhists recall the Buddha's first sermon."
+      "description": "The full moon of Ashadha, kept as the birthday of the sage Vyasa and so called Vyasa Purnima, when disciples honour their gurus; Buddhists recall the Buddha's first sermon.",
+      "image": "art/guru-purnima-pooja.webp"
     },
     {
       "id": "nag-panchami-pooja",
@@ -238,7 +258,8 @@
       "type": "pooja",
       "emblem": "serpent",
       "palette": "forest",
-      "description": "The worship of snakes and serpent deities on the fifth day of bright Shravana, with offerings of milk at images and anthills."
+      "description": "The worship of snakes and serpent deities on the fifth day of bright Shravana, with offerings of milk at images and anthills.",
+      "image": "art/nag-panchami-pooja.webp"
     },
     {
       "id": "raksha-bandhan-pooja",
@@ -248,7 +269,8 @@
       "type": "pooja",
       "emblem": "chakra",
       "palette": "dawn",
-      "description": "The full moon of Shravana, when sisters tie a rakhi on their brothers' wrists after an aarti and a tilak, and receive a promise of protection and a gift."
+      "description": "The full moon of Shravana, when sisters tie a rakhi on their brothers' wrists after an aarti and a tilak, and receive a promise of protection and a gift.",
+      "image": "art/raksha-bandhan-pooja.webp"
     },
     {
       "id": "holika-dahan",
@@ -258,7 +280,8 @@
       "type": "pooja",
       "emblem": "fire",
       "palette": "flame",
-      "description": "The bonfire lit on the full-moon night of Phalguna, the eve of Holi, recalling how the devotee Prahlada survived the fire that burnt the demoness Holika."
+      "description": "The bonfire lit on the full-moon night of Phalguna, the eve of Holi, recalling how the devotee Prahlada survived the fire that burnt the demoness Holika.",
+      "image": "art/holika-dahan.webp"
     },
     {
       "id": "makar-sankranti-pooja",
@@ -268,7 +291,8 @@
       "type": "pooja",
       "emblem": "sun",
       "palette": "dawn",
-      "description": "The solar festival of mid-January marking the Sun's entry into Capricorn, kept with holy dips, worship of Surya, sesame-and-jaggery sweets and kite-flying."
+      "description": "The solar festival of mid-January marking the Sun's entry into Capricorn, kept with holy dips, worship of Surya, sesame-and-jaggery sweets and kite-flying.",
+      "image": "art/makar-sankranti-pooja.webp"
     },
     {
       "id": "thai-pongal",
@@ -278,7 +302,8 @@
       "type": "pooja",
       "emblem": "bowl",
       "palette": "dawn",
-      "description": "Tamil Nadu's four-day harvest festival in mid-January, when new rice is boiled with milk and jaggery in a decorated pot until it overflows, in thanks to the Sun."
+      "description": "Tamil Nadu's four-day harvest festival in mid-January, when new rice is boiled with milk and jaggery in a decorated pot until it overflows, in thanks to the Sun.",
+      "image": "art/thai-pongal.webp"
     },
     {
       "id": "ratha-saptami",
@@ -288,7 +313,8 @@
       "type": "pooja",
       "emblem": "chariot",
       "palette": "flame",
-      "description": "The seventh day of bright Magha, kept as the birthday of Surya, when the Sun's seven-horsed chariot is said to turn north; bathers place arka leaves on the head."
+      "description": "The seventh day of bright Magha, kept as the birthday of Surya, when the Sun's seven-horsed chariot is said to turn north; bathers place arka leaves on the head.",
+      "image": "art/ratha-saptami.webp"
     },
     {
       "id": "akshaya-tritiya",
@@ -308,7 +334,8 @@
       "type": "pooja",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The lunar new year on the first day of Chaitra: Ugadi in Karnataka, Andhra and Telangana with its six-taste pachadi, Gudi Padwa in Maharashtra with a gudi raised outside the home."
+      "description": "The lunar new year on the first day of Chaitra: Ugadi in Karnataka, Andhra and Telangana with its six-taste pachadi, Gudi Padwa in Maharashtra with a gudi raised outside the home.",
+      "image": "art/ugadi-gudi-padwa.webp"
     },
     {
       "id": "vishukkani",
@@ -318,7 +345,8 @@
       "type": "pooja",
       "emblem": "eye",
       "palette": "dawn",
-      "description": "Kerala's new-year rite in mid-April: an arrangement of golden konna flowers, fruit, rice, gold, a mirror and a lit lamp before Krishna, seen first thing on waking."
+      "description": "Kerala's new-year rite in mid-April: an arrangement of golden konna flowers, fruit, rice, gold, a mirror and a lit lamp before Krishna, seen first thing on waking.",
+      "image": "art/vishukkani.webp"
     },
     {
       "id": "onam-pooja",
@@ -328,7 +356,8 @@
       "type": "pooja",
       "emblem": "crown",
       "palette": "forest",
-      "description": "Kerala's ten-day harvest festival in the month of Chingam, welcoming the yearly visit of the good king Mahabali with flower carpets called pookkalam and the Onasadya feast."
+      "description": "Kerala's ten-day harvest festival in the month of Chingam, welcoming the yearly visit of the good king Mahabali with flower carpets called pookkalam and the Onasadya feast.",
+      "image": "art/onam-pooja.webp"
     },
     {
       "id": "bathukamma",
@@ -338,7 +367,8 @@
       "type": "pooja",
       "emblem": "lotus",
       "palette": "flame",
-      "description": "Telangana's nine-day festival before Dussehra, in which women stack seasonal flowers into a cone, sing and dance around it, and float it on water in honour of Goddess Gauri."
+      "description": "Telangana's nine-day festival before Dussehra, in which women stack seasonal flowers into a cone, sing and dance around it, and float it on water in honour of Goddess Gauri.",
+      "image": "art/bathukamma.webp"
     },
     {
       "id": "bonalu",
@@ -348,7 +378,8 @@
       "type": "pooja",
       "emblem": "vessel",
       "palette": "flame",
-      "description": "The Ashadha festival of Hyderabad and Secunderabad, in which women carry decorated pots of rice cooked with milk and jaggery on their heads to the goddess Mahakali."
+      "description": "The Ashadha festival of Hyderabad and Secunderabad, in which women carry decorated pots of rice cooked with milk and jaggery on their heads to the goddess Mahakali.",
+      "image": "art/bonalu.webp"
     },
     {
       "id": "chhath-pooja",
@@ -358,7 +389,8 @@
       "type": "pooja",
       "emblem": "sun",
       "palette": "flame",
-      "description": "The four-day worship of the Sun and Chhathi Maiya, rooted in Bihar, Jharkhand and eastern Uttar Pradesh, with a long waterless fast and offerings to the setting and the rising sun."
+      "description": "The four-day worship of the Sun and Chhathi Maiya, rooted in Bihar, Jharkhand and eastern Uttar Pradesh, with a long waterless fast and offerings to the setting and the rising sun.",
+      "image": "art/chhath-pooja.webp"
     },
     {
       "id": "vishwakarma-pooja",
@@ -368,7 +400,8 @@
       "type": "pooja",
       "emblem": "palace",
       "palette": "royal",
-      "description": "The worship of Vishwakarma, craftsman of the gods, by artisans, engineers and factory workers, who honour their tools and machines; it falls in mid-September."
+      "description": "The worship of Vishwakarma, craftsman of the gods, by artisans, engineers and factory workers, who honour their tools and machines; it falls in mid-September.",
+      "image": "art/vishwakarma-pooja.webp"
     },
     {
       "id": "tulsi-vivah",
@@ -378,7 +411,8 @@
       "type": "pooja",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The ceremonial marriage of the tulsi plant to Vishnu in the form of the Shaligrama, held from Prabodhini Ekadashi in Kartik; it opens the Hindu wedding season."
+      "description": "The ceremonial marriage of the tulsi plant to Vishnu in the form of the Shaligrama, held from Prabodhini Ekadashi in Kartik; it opens the Hindu wedding season.",
+      "image": "art/tulsi-vivah.webp"
     },
     {
       "id": "kartik-purnima",
@@ -388,7 +422,8 @@
       "type": "pooja",
       "emblem": "moon",
       "palette": "ocean",
-      "description": "The full moon of Kartik, sacred for river bathing and lamp-lighting; Varanasi's ghats blaze with lamps for Dev Deepawali, and Shiva is honoured as destroyer of Tripura."
+      "description": "The full moon of Kartik, sacred for river bathing and lamp-lighting; Varanasi's ghats blaze with lamps for Dev Deepawali, and Shiva is honoured as destroyer of Tripura.",
+      "image": "art/kartik-purnima.webp"
     },
     {
       "id": "karthigai-deepam",
@@ -398,7 +433,8 @@
       "type": "pooja",
       "emblem": "lamp",
       "palette": "flame",
-      "description": "The Tamil festival of lamps in the month of Karthigai, when homes are lined with oil lamps and a great beacon is lit on Arunachala hill at Tiruvannamalai."
+      "description": "The Tamil festival of lamps in the month of Karthigai, when homes are lined with oil lamps and a great beacon is lit on Arunachala hill at Tiruvannamalai.",
+      "image": "art/karthigai-deepam.webp"
     },
     {
       "id": "skanda-shashti",
@@ -408,7 +444,8 @@
       "type": "pooja",
       "emblem": "spear",
       "palette": "flame",
-      "description": "The six-day observance in the Tamil month of Aippasi marking Murugan's victory over the demon Surapadman, re-enacted as the Soorasamharam at Tiruchendur."
+      "description": "The six-day observance in the Tamil month of Aippasi marking Murugan's victory over the demon Surapadman, re-enacted as the Soorasamharam at Tiruchendur.",
+      "image": "art/skanda-shashti.webp"
     },
     {
       "id": "thaipusam",
@@ -418,7 +455,8 @@
       "type": "pooja",
       "emblem": "spear",
       "palette": "dawn",
-      "description": "The Tamil festival of Murugan in the month of Thai, recalling the day Parvati gave him the Vel, his spear; devotees carry kavadi burdens as acts of penance."
+      "description": "The Tamil festival of Murugan in the month of Thai, recalling the day Parvati gave him the Vel, his spear; devotees carry kavadi burdens as acts of penance.",
+      "image": "art/thaipusam.webp"
     },
     {
       "id": "vaikuntha-ekadashi",
@@ -428,7 +466,8 @@
       "type": "pooja",
       "emblem": "conch",
       "palette": "ocean",
-      "description": "The Ekadashi of the Tamil month of Margazhi, when Vishnu temples open a special door called the Vaikuntha Dwaram or Paramapada Vasal; grandest at Srirangam."
+      "description": "The Ekadashi of the Tamil month of Margazhi, when Vishnu temples open a special door called the Vaikuntha Dwaram or Paramapada Vasal; grandest at Srirangam.",
+      "image": "art/vaikuntha-ekadashi.webp"
     },
     {
       "id": "anant-chaturdashi",
@@ -438,7 +477,8 @@
       "type": "pooja",
       "emblem": "serpent",
       "palette": "royal",
-      "description": "The fourteenth day of bright Bhadrapada, when Vishnu is worshipped as Ananta and a thread of fourteen knots is tied on the arm; also the day of Ganesha's immersion."
+      "description": "The fourteenth day of bright Bhadrapada, when Vishnu is worshipped as Ananta and a thread of fourteen knots is tied on the arm; also the day of Ganesha's immersion.",
+      "image": "art/anant-chaturdashi.webp"
     },
     {
       "id": "gowri-habba",
@@ -448,7 +488,8 @@
       "type": "pooja",
       "emblem": "lotus",
       "palette": "dawn",
-      "description": "The worship of Goddess Gauri by married women in Karnataka on the day before Ganesh Chaturthi, the same day as Hartalika Teej in the north."
+      "description": "The worship of Goddess Gauri by married women in Karnataka on the day before Ganesh Chaturthi, the same day as Hartalika Teej in the north.",
+      "image": "art/gowri-habba.webp"
     },
     {
       "id": "gangaur",
@@ -458,7 +499,8 @@
       "type": "pooja",
       "emblem": "crown",
       "palette": "flame",
-      "description": "Rajasthan's festival of Gauri and Isar (Shiva), kept by women for some eighteen days beginning the day after Holi, with clay images, songs and processions."
+      "description": "Rajasthan's festival of Gauri and Isar (Shiva), kept by women for some eighteen days beginning the day after Holi, with clay images, songs and processions.",
+      "image": "art/gangaur.webp"
     },
     {
       "id": "satyanarayan-pooja",
@@ -468,7 +510,8 @@
       "type": "pooja",
       "emblem": "conch",
       "palette": "dawn",
-      "description": "The popular household worship of Vishnu as Lord of Truth, often held on a full moon or after a happy event, with the reading of a katha and a sweet prasad."
+      "description": "The popular household worship of Vishnu as Lord of Truth, often held on a full moon or after a happy event, with the reading of a katha and a sweet prasad.",
+      "image": "art/satyanarayan-pooja.webp"
     },
     {
       "id": "griha-pravesh",
@@ -478,7 +521,8 @@
       "type": "pooja",
       "emblem": "palace",
       "palette": "dawn",
-      "description": "The house-warming rite, usually with a Vastu Shanti and a havan, in which milk is boiled until it overflows and the family enters at an auspicious moment."
+      "description": "The house-warming rite, usually with a Vastu Shanti and a havan, in which milk is boiled until it overflows and the family enters at an auspicious moment.",
+      "image": "art/griha-pravesh.webp"
     },
     {
       "id": "bhoomi-pooja",
@@ -488,7 +532,8 @@
       "type": "pooja",
       "emblem": "tree",
       "palette": "forest",
-      "description": "The worship of Mother Earth and the Vastu Purusha before construction starts, usually at the north-east corner of the plot, where the first digging is done."
+      "description": "The worship of Mother Earth and the Vastu Purusha before construction starts, usually at the north-east corner of the plot, where the first digging is done.",
+      "image": "art/bhoomi-pooja.webp"
     },
     {
       "id": "vahana-pooja",
@@ -498,7 +543,8 @@
       "type": "pooja",
       "emblem": "chariot",
       "palette": "royal",
-      "description": "The blessing of a new vehicle with a garland, kumkum and a swastika, a broken coconut, and lemons placed under the wheels to be crushed as it first moves."
+      "description": "The blessing of a new vehicle with a garland, kumkum and a swastika, a broken coconut, and lemons placed under the wheels to be crushed as it first moves.",
+      "image": "art/vahana-pooja.webp"
     },
     {
       "id": "navagraha-pooja",
@@ -508,7 +554,8 @@
       "type": "pooja",
       "emblem": "star",
       "palette": "dusk",
-      "description": "The worship of the nine grahas — Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu — to soften their influence, each with its own grain, colour and gem."
+      "description": "The worship of the nine grahas — Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu — to soften their influence, each with its own grain, colour and gem.",
+      "image": "art/navagraha-pooja.webp"
     },
     {
       "id": "shani-pooja",
@@ -518,7 +565,8 @@
       "type": "pooja",
       "emblem": "star",
       "palette": "dusk",
-      "description": "The Saturday worship of Shani with sesame oil, black sesame and dark cloth, done to ease the planet's hard phases such as the seven-and-a-half-year Sade Sati."
+      "description": "The Saturday worship of Shani with sesame oil, black sesame and dark cloth, done to ease the planet's hard phases such as the seven-and-a-half-year Sade Sati.",
+      "image": "art/shani-pooja.webp"
     },
     {
       "id": "go-pooja",
@@ -528,7 +576,8 @@
       "type": "pooja",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The worship of the cow, revered as Gomata and linked with the wish-granting Kamadhenu, done on Gopashtami, on Govatsa Dwadashi and at house-warmings."
+      "description": "The worship of the cow, revered as Gomata and linked with the wish-granting Kamadhenu, done on Gopashtami, on Govatsa Dwadashi and at house-warmings.",
+      "image": "art/go-pooja.webp"
     },
     {
       "id": "ganga-aarti",
@@ -538,7 +587,8 @@
       "type": "pooja",
       "emblem": "lamp",
       "palette": "ocean",
-      "description": "The evening offering of many-tiered lamps to the river Ganga, famous at Dashashwamedh Ghat in Varanasi, Har Ki Pauri in Haridwar and Triveni Ghat in Rishikesh."
+      "description": "The evening offering of many-tiered lamps to the river Ganga, famous at Dashashwamedh Ghat in Varanasi, Har Ki Pauri in Haridwar and Triveni Ghat in Rishikesh.",
+      "image": "art/ganga-aarti.webp"
     },
     {
       "id": "suprabhatam",
@@ -568,7 +618,8 @@
       "type": "pooja",
       "emblem": "temple",
       "palette": "royal",
-      "description": "The grand consecration of a South Indian temple, traditionally renewed about every twelve years, in which sanctified water from pots is poured over the finials of its towers."
+      "description": "The grand consecration of a South Indian temple, traditionally renewed about every twelve years, in which sanctified water from pots is poured over the finials of its towers.",
+      "image": "art/kumbhabhishekam.webp"
     },
     {
       "id": "brahmotsavam",
@@ -578,7 +629,8 @@
       "type": "pooja",
       "emblem": "garuda",
       "palette": "dawn",
-      "description": "The chief annual festival of a South Indian temple, said to have first been conducted by Brahma; at Tirumala it runs nine days, the Lord riding out on a different vahana each time."
+      "description": "The chief annual festival of a South Indian temple, said to have first been conducted by Brahma; at Tirumala it runs nine days, the Lord riding out on a different vahana each time.",
+      "image": "art/brahmotsavam.webp"
     },
     {
       "id": "avani-avittam",
@@ -618,7 +670,8 @@
       "type": "vrat",
       "emblem": "moon",
       "palette": "flame",
-      "description": "The day-long waterless fast kept by married women in North India for their husbands' long life, four days after Sharad Purnima, broken on seeing the moon through a sieve."
+      "description": "The day-long waterless fast kept by married women in North India for their husbands' long life, four days after Sharad Purnima, broken on seeing the moon through a sieve.",
+      "image": "art/karva-chauth.webp"
     },
     {
       "id": "vat-savitri",
@@ -628,7 +681,8 @@
       "type": "vrat",
       "emblem": "tree",
       "palette": "forest",
-      "description": "The fast in which married women tie threads round a banyan tree, honouring Savitri, who won her husband Satyavan back from Yama, the god of death."
+      "description": "The fast in which married women tie threads round a banyan tree, honouring Savitri, who won her husband Satyavan back from Yama, the god of death.",
+      "image": "art/vat-savitri.webp"
     },
     {
       "id": "teej",
@@ -638,7 +692,8 @@
       "type": "vrat",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The women's festivals of the monsoon — Hariyali, Kajari and Hartalika Teej — honouring Parvati's union with Shiva, with swings, green bangles, mehndi and strict fasts."
+      "description": "The women's festivals of the monsoon — Hariyali, Kajari and Hartalika Teej — honouring Parvati's union with Shiva, with swings, green bangles, mehndi and strict fasts.",
+      "image": "art/teej.webp"
     },
     {
       "id": "ekadashi-vrat",
@@ -698,7 +753,8 @@
       "type": "vrat",
       "emblem": "lotus",
       "palette": "dawn",
-      "description": "The vow kept by married women in South India on the Friday before the full moon of Shravana, worshipping Lakshmi in a decorated kalasha and tying on a sacred yellow thread."
+      "description": "The vow kept by married women in South India on the Friday before the full moon of Shravana, worshipping Lakshmi in a decorated kalasha and tying on a sacred yellow thread.",
+      "image": "art/varalakshmi-vratam.webp"
     },
     {
       "id": "santoshi-maa-vrat",
@@ -728,7 +784,8 @@
       "type": "vrat",
       "emblem": "garuda",
       "palette": "forest",
-      "description": "The strict waterless fast kept by mothers in Bihar, Jharkhand, eastern Uttar Pradesh and Nepal for their children's long life, tied to the story of Jimutavahana."
+      "description": "The strict waterless fast kept by mothers in Bihar, Jharkhand, eastern Uttar Pradesh and Nepal for their children's long life, tied to the story of Jimutavahana.",
+      "image": "art/jitiya-vrat.webp"
     },
     {
       "id": "weekday-vrats",
@@ -748,7 +805,8 @@
       "type": "vrat",
       "emblem": "mountain",
       "palette": "forest",
-      "description": "The forty-one days of austerity kept by Sabarimala pilgrims — black or blue clothes, a bead mala, celibacy, bare feet and simple food — before the climb to Ayyappa."
+      "description": "The forty-one days of austerity kept by Sabarimala pilgrims — black or blue clothes, a bead mala, celibacy, bare feet and simple food — before the climb to Ayyappa.",
+      "image": "art/mandala-vratam.webp"
     },
     {
       "id": "chaturmas",
@@ -768,7 +826,8 @@
       "type": "homa",
       "emblem": "elephant",
       "palette": "flame",
-      "description": "The fire ritual to Ganesha performed, usually at dawn, before new ventures and house-warmings; in Kerala its offering is the ashtadravya, a mixture of eight ingredients."
+      "description": "The fire ritual to Ganesha performed, usually at dawn, before new ventures and house-warmings; in Kerala its offering is the ashtadravya, a mixture of eight ingredients.",
+      "image": "art/ganapati-homa.webp"
     },
     {
       "id": "mahamrityunjaya-homa",
@@ -798,7 +857,8 @@
       "type": "homa",
       "emblem": "chakra",
       "palette": "royal",
-      "description": "The fire ritual invoking Sudarshana, the personified discus of Vishnu, performed for protection from enemies, illness and ill fortune."
+      "description": "The fire ritual invoking Sudarshana, the personified discus of Vishnu, performed for protection from enemies, illness and ill fortune.",
+      "image": "art/sudarshana-homa.webp"
     },
     {
       "id": "ayush-homa",
@@ -828,7 +888,8 @@
       "type": "homa",
       "emblem": "garuda",
       "palette": "flame",
-      "description": "The great Vedic fire ritual of Kerala's Nambudiri Brahmins, lasting twelve days around a brick altar shaped like a bird; a 1975 performance at Panjal was famously documented."
+      "description": "The great Vedic fire ritual of Kerala's Nambudiri Brahmins, lasting twelve days around a brick altar shaped like a bird; a 1975 performance at Panjal was famously documented.",
+      "image": "art/athirathram.webp"
     },
     {
       "id": "sixteen-samskaras",
@@ -868,7 +929,8 @@
       "type": "samskara",
       "emblem": "bowl",
       "palette": "dawn",
-      "description": "The baby's first solid food, usually sweet rice or kheer, given at around six months; called mukhe bhaat in Bengal and choroonu in Kerala."
+      "description": "The baby's first solid food, usually sweet rice or kheer, given at around six months; called mukhe bhaat in Bengal and choroonu in Kerala.",
+      "image": "art/annaprashana.webp"
     },
     {
       "id": "mundan",
@@ -878,7 +940,8 @@
       "type": "samskara",
       "emblem": "river",
       "palette": "ocean",
-      "description": "The chudakarana, a child's first shaving of the head, usually in the first or third year, often done at a pilgrimage place with the hair offered to the deity."
+      "description": "The chudakarana, a child's first shaving of the head, usually in the first or third year, often done at a pilgrimage place with the hair offered to the deity.",
+      "image": "art/mundan.webp"
     },
     {
       "id": "vidyarambham",
@@ -888,7 +951,8 @@
       "type": "samskara",
       "emblem": "scroll",
       "palette": "royal",
-      "description": "The initiation into learning, in which a child traces the first letters in rice or sand; in Kerala it is held on Vijayadashami and called Ezhuthiniruthu."
+      "description": "The initiation into learning, in which a child traces the first letters in rice or sand; in Kerala it is held on Vijayadashami and called Ezhuthiniruthu.",
+      "image": "art/vidyarambham.webp"
     },
     {
       "id": "upanayana",
@@ -898,7 +962,8 @@
       "type": "samskara",
       "emblem": "sun",
       "palette": "flame",
-      "description": "The initiation in which a boy receives the sacred thread and is taught the Gayatri mantra, becoming 'twice-born' and beginning his life as a student."
+      "description": "The initiation in which a boy receives the sacred thread and is taught the Gayatri mantra, becoming 'twice-born' and beginning his life as a student.",
+      "image": "art/upanayana.webp"
     },
     {
       "id": "vivaha",
@@ -908,7 +973,8 @@
       "type": "samskara",
       "emblem": "fire",
       "palette": "flame",
-      "description": "The marriage samskara, performed with the sacred fire as witness, with rites such as the exchange of garlands, panigrahana (taking the hand) and the seven steps."
+      "description": "The marriage samskara, performed with the sacred fire as witness, with rites such as the exchange of garlands, panigrahana (taking the hand) and the seven steps.",
+      "image": "art/vivaha.webp"
     },
     {
       "id": "kanyadaan",
@@ -918,7 +984,8 @@
       "type": "samskara",
       "emblem": "lotus",
       "palette": "royal",
-      "description": "The wedding rite in which the bride's father places her hand in the groom's and entrusts her to him, counted among the greatest of all gifts."
+      "description": "The wedding rite in which the bride's father places her hand in the groom's and entrusts her to him, counted among the greatest of all gifts.",
+      "image": "art/kanyadaan.webp"
     },
     {
       "id": "saptapadi",
@@ -928,7 +995,8 @@
       "type": "samskara",
       "emblem": "fire",
       "palette": "dawn",
-      "description": "The seven steps taken together by bride and groom, each with a vow; under the Hindu Marriage Act of 1955 a marriage that includes the rite is complete and binding at the seventh step."
+      "description": "The seven steps taken together by bride and groom, each with a vow; under the Hindu Marriage Act of 1955 a marriage that includes the rite is complete and binding at the seventh step.",
+      "image": "art/saptapadi.webp"
     },
     {
       "id": "mangalsutra",
@@ -938,7 +1006,8 @@
       "type": "samskara",
       "emblem": "star",
       "palette": "royal",
-      "description": "The necklace the groom ties round the bride's neck, typically of black beads and gold; the South Indian thali or mangalyam is tied with three knots."
+      "description": "The necklace the groom ties round the bride's neck, typically of black beads and gold; the South Indian thali or mangalyam is tied with three knots.",
+      "image": "art/mangalsutra.webp"
     },
     {
       "id": "haldi-ceremony",
@@ -948,7 +1017,8 @@
       "type": "samskara",
       "emblem": "sun",
       "palette": "dawn",
-      "description": "The pre-wedding rite in which turmeric paste is smeared on the bride and groom to purify and beautify them; called gaye holud in Bengal and pithi in Gujarat."
+      "description": "The pre-wedding rite in which turmeric paste is smeared on the bride and groom to purify and beautify them; called gaye holud in Bengal and pithi in Gujarat.",
+      "image": "art/haldi-ceremony.webp"
     },
     {
       "id": "shashtiabdapurti",
@@ -958,7 +1028,8 @@
       "type": "samskara",
       "emblem": "crown",
       "palette": "dusk",
-      "description": "The rite marking the completion of sixty years, when the sixty-year cycle of named years comes back to that of one's birth; the couple often renew their marriage vows."
+      "description": "The rite marking the completion of sixty years, when the sixty-year cycle of named years comes back to that of one's birth; the couple often renew their marriage vows.",
+      "image": "art/shashtiabdapurti.webp"
     },
     {
       "id": "shraddha",
@@ -968,7 +1039,8 @@
       "type": "samskara",
       "emblem": "river",
       "palette": "dusk",
-      "description": "The rites for departed ancestors, with offerings of rice balls called pinda and of water with sesame (tarpana), kept especially in the dark fortnight called Pitru Paksha."
+      "description": "The rites for departed ancestors, with offerings of rice balls called pinda and of water with sesame (tarpana), kept especially in the dark fortnight called Pitru Paksha.",
+      "image": "art/shraddha.webp"
     },
     {
       "id": "kanwar-yatra",
@@ -978,7 +1050,8 @@
       "type": "yatra",
       "emblem": "river",
       "palette": "flame",
-      "description": "The Shravana pilgrimage in which saffron-clad kanwariyas carry Ganga water on shoulder poles from places such as Haridwar, Gaumukh and Sultanganj to pour on a Shiva linga."
+      "description": "The Shravana pilgrimage in which saffron-clad kanwariyas carry Ganga water on shoulder poles from places such as Haridwar, Gaumukh and Sultanganj to pour on a Shiva linga.",
+      "image": "art/kanwar-yatra.webp"
     },
     {
       "id": "kumbh-mela-snan",
@@ -988,7 +1061,8 @@
       "type": "yatra",
       "emblem": "vessel",
       "palette": "ocean",
-      "description": "The vast bathing festival held in rotation at Prayagraj, Haridwar, Ujjain and Nashik, where drops of the nectar of immortality are said to have fallen; a full Kumbh comes every twelve years."
+      "description": "The vast bathing festival held in rotation at Prayagraj, Haridwar, Ujjain and Nashik, where drops of the nectar of immortality are said to have fallen; a full Kumbh comes every twelve years.",
+      "image": "art/kumbh-mela-snan.webp"
     },
     {
       "id": "puri-rath-yatra",
@@ -998,7 +1072,8 @@
       "type": "yatra",
       "emblem": "chariot",
       "palette": "flame",
-      "description": "The festival of Puri in which Jagannath, Balabhadra and Subhadra ride three giant wooden chariots, built anew each year, to the Gundicha temple."
+      "description": "The festival of Puri in which Jagannath, Balabhadra and Subhadra ride three giant wooden chariots, built anew each year, to the Gundicha temple.",
+      "image": "art/puri-rath-yatra.webp"
     },
     {
       "id": "pandharpur-wari",
@@ -1008,7 +1083,8 @@
       "type": "yatra",
       "emblem": "flute",
       "palette": "dawn",
-      "description": "Maharashtra's centuries-old foot pilgrimage, in which Warkaris walk for about three weeks with the palkhis of Dnyaneshwar and Tukaram to reach Pandharpur on Ashadhi Ekadashi."
+      "description": "Maharashtra's centuries-old foot pilgrimage, in which Warkaris walk for about three weeks with the palkhis of Dnyaneshwar and Tukaram to reach Pandharpur on Ashadhi Ekadashi.",
+      "image": "art/pandharpur-wari.webp"
     }
   ]
 }

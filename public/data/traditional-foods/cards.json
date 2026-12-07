@@ -18,7 +18,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "The aromatic lamb curry of Kashmir, a centrepiece of the wazwan feast, whose deep red comes from mild Kashmiri chillies and, traditionally, the root called ratan jot."
+      "description": "The aromatic lamb curry of Kashmir, a centrepiece of the wazwan feast, whose deep red comes from mild Kashmiri chillies and, traditionally, the root called ratan jot.",
+      "image": "art/rogan-josh.webp"
     },
     {
       "id": "wazwan",
@@ -28,7 +29,8 @@
       "type": "main",
       "emblem": "crown",
       "palette": "royal",
-      "description": "Kashmir's ceremonial multi-course feast, said to run to thirty-six dishes, cooked by master chefs called wazas and eaten from a shared platter, the trami; it ends with gushtaba."
+      "description": "Kashmir's ceremonial multi-course feast, said to run to thirty-six dishes, cooked by master chefs called wazas and eaten from a shared platter, the trami; it ends with gushtaba.",
+      "image": "art/wazwan.webp"
     },
     {
       "id": "kahwa",
@@ -38,7 +40,8 @@
       "type": "drink",
       "emblem": "cup",
       "palette": "dawn",
-      "description": "The green tea of Kashmir brewed with saffron, cardamom and cinnamon, served with slivered almonds and traditionally made in a samovar."
+      "description": "The green tea of Kashmir brewed with saffron, cardamom and cinnamon, served with slivered almonds and traditionally made in a samovar.",
+      "image": "art/kahwa.webp"
     },
     {
       "id": "skyu",
@@ -58,7 +61,8 @@
       "type": "drink",
       "emblem": "cup",
       "palette": "dusk",
-      "description": "The salted tea of Ladakh, churned with butter in a tall wooden cylinder and known locally as gur gur cha, after the sound of the churning."
+      "description": "The salted tea of Ladakh, churned with butter in a tall wooden cylinder and known locally as gur gur cha, after the sound of the churning.",
+      "image": "art/butter-tea.webp"
     },
     {
       "id": "himachali-dham",
@@ -68,7 +72,8 @@
       "type": "main",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The festive midday meal of Himachal Pradesh, cooked by hereditary Brahmin cooks called botis and served on leaf plates to guests seated on the floor, with rice, dals and the yoghurt-based madra."
+      "description": "The festive midday meal of Himachal Pradesh, cooked by hereditary Brahmin cooks called botis and served on leaf plates to guests seated on the floor, with rice, dals and the yoghurt-based madra.",
+      "image": "art/himachali-dham.webp"
     },
     {
       "id": "siddu",
@@ -78,7 +83,8 @@
       "type": "bread",
       "emblem": "mountain",
       "palette": "dawn",
-      "description": "A steamed, yeast-leavened wheat bread from the hills of Himachal Pradesh, stuffed with fillings such as poppy seeds or walnuts and eaten hot with ghee."
+      "description": "A steamed, yeast-leavened wheat bread from the hills of Himachal Pradesh, stuffed with fillings such as poppy seeds or walnuts and eaten hot with ghee.",
+      "image": "art/siddu.webp"
     },
     {
       "id": "kafuli",
@@ -98,7 +104,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dusk",
-      "description": "The fudge of roasted khoya from Almora in Uttarakhand, chocolate-brown in colour and coated with tiny white sugar balls."
+      "description": "The fudge of roasted khoya from Almora in Uttarakhand, chocolate-brown in colour and coated with tiny white sugar balls.",
+      "image": "art/bal-mithai.webp"
     },
     {
       "id": "sarson-da-saag",
@@ -108,7 +115,8 @@
       "type": "main",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "Punjab's winter dish of slow-cooked mustard greens, eaten with makki di roti — a flatbread of maize flour — and a knob of white butter."
+      "description": "Punjab's winter dish of slow-cooked mustard greens, eaten with makki di roti — a flatbread of maize flour — and a knob of white butter.",
+      "image": "art/sarson-da-saag.webp"
     },
     {
       "id": "amritsari-kulcha",
@@ -118,7 +126,8 @@
       "type": "bread",
       "emblem": "fire",
       "palette": "flame",
-      "description": "The crisp, flaky stuffed flatbread of Amritsar, baked in a tandoor, brushed with butter and served with chole and a tangy onion chutney."
+      "description": "The crisp, flaky stuffed flatbread of Amritsar, baked in a tandoor, brushed with butter and served with chole and a tangy onion chutney.",
+      "image": "art/amritsari-kulcha.webp"
     },
     {
       "id": "lassi",
@@ -128,7 +137,8 @@
       "type": "drink",
       "emblem": "cup",
       "palette": "dawn",
-      "description": "The churned yoghurt drink of Punjab, served sweet or salted, traditionally in a tall glass or clay cup and often topped with a layer of malai."
+      "description": "The churned yoghurt drink of Punjab, served sweet or salted, traditionally in a tall glass or clay cup and often topped with a layer of malai.",
+      "image": "art/lassi.webp"
     },
     {
       "id": "bajra-khichdi",
@@ -148,7 +158,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "Tandoori chicken in a silky tomato, butter and cream gravy, created at the Moti Mahal restaurant in Daryaganj, Delhi, in the years after Partition; also called murgh makhani."
+      "description": "Tandoori chicken in a silky tomato, butter and cream gravy, created at the Moti Mahal restaurant in Daryaganj, Delhi, in the years after Partition; also called murgh makhani.",
+      "image": "art/butter-chicken.webp"
     },
     {
       "id": "chole-bhature",
@@ -158,7 +169,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "dawn",
-      "description": "Spiced chickpeas served with bhature — puffed, deep-fried bread of leavened maida — a Punjabi dish that became the signature breakfast of Delhi."
+      "description": "Spiced chickpeas served with bhature — puffed, deep-fried bread of leavened maida — a Punjabi dish that became the signature breakfast of Delhi.",
+      "image": "art/chole-bhature.webp"
     },
     {
       "id": "paranthe-wali-gali",
@@ -168,7 +180,8 @@
       "type": "bread",
       "emblem": "fire",
       "palette": "flame",
-      "description": "The narrow lane off Chandni Chowk in Old Delhi, famous since the 1870s for shops selling stuffed paranthas fried in ghee, with fillings from potato to rabri."
+      "description": "The narrow lane off Chandni Chowk in Old Delhi, famous since the 1870s for shops selling stuffed paranthas fried in ghee, with fillings from potato to rabri.",
+      "image": "art/paranthe-wali-gali.webp"
     },
     {
       "id": "daulat-ki-chaat",
@@ -178,7 +191,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "A feather-light sweet of whipped milk foam topped with saffron, khoya and nuts, sold in Old Delhi only in winter; Varanasi's malaiyo and Lucknow's makkhan malai are its cousins."
+      "description": "A feather-light sweet of whipped milk foam topped with saffron, khoya and nuts, sold in Old Delhi only in winter; Varanasi's malaiyo and Lucknow's makkhan malai are its cousins.",
+      "image": "art/daulat-ki-chaat.webp"
     },
     {
       "id": "galouti-kebab",
@@ -188,7 +202,8 @@
       "type": "main",
       "emblem": "fire",
       "palette": "royal",
-      "description": "The melt-in-the-mouth minced-meat kebab of Lucknow, by legend created for an ageing nawab who had lost his teeth; its name means 'soft' or 'melting'."
+      "description": "The melt-in-the-mouth minced-meat kebab of Lucknow, by legend created for an ageing nawab who had lost his teeth; its name means 'soft' or 'melting'.",
+      "image": "art/galouti-kebab.webp"
     },
     {
       "id": "awadhi-biryani",
@@ -198,7 +213,8 @@
       "type": "main",
       "emblem": "palace",
       "palette": "royal",
-      "description": "The fragrant, delicately spiced biryani of Lucknow, in which partly cooked meat and rice are layered and finished in a sealed pot by the slow 'dum pukht' method."
+      "description": "The fragrant, delicately spiced biryani of Lucknow, in which partly cooked meat and rice are layered and finished in a sealed pot by the slow 'dum pukht' method.",
+      "image": "art/awadhi-biryani.webp"
     },
     {
       "id": "agra-petha",
@@ -208,7 +224,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "The soft, translucent candy of Agra, made by soaking pieces of ash gourd in lime water and cooking them in sugar syrup."
+      "description": "The soft, translucent candy of Agra, made by soaking pieces of ash gourd in lime water and cooking them in sugar syrup.",
+      "image": "art/agra-petha.webp"
     },
     {
       "id": "mathura-peda",
@@ -218,7 +235,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "flame",
-      "description": "The caramel-brown sweet of Mathura, made from slowly roasted khoya and sugar and rolled in powdered sugar; offered to Krishna, above all at Janmashtami."
+      "description": "The caramel-brown sweet of Mathura, made from slowly roasted khoya and sugar and rolled in powdered sugar; offered to Krishna, above all at Janmashtami.",
+      "image": "art/mathura-peda.webp"
     },
     {
       "id": "banarasi-paan",
@@ -228,7 +246,8 @@
       "type": "snack",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The betel-leaf preparation of Varanasi, folded around areca nut, slaked lime, catechu and sweet fillings such as gulkand, and eaten after a meal."
+      "description": "The betel-leaf preparation of Varanasi, folded around areca nut, slaked lime, catechu and sweet fillings such as gulkand, and eaten after a meal.",
+      "image": "art/banarasi-paan.webp"
     },
     {
       "id": "thandai",
@@ -238,7 +257,8 @@
       "type": "drink",
       "emblem": "cup",
       "palette": "dawn",
-      "description": "A chilled milk drink flavoured with a paste of almonds, fennel, melon seeds, pepper, cardamom, rose and saffron, tied to Holi and Maha Shivaratri and famous in Varanasi and Mathura."
+      "description": "A chilled milk drink flavoured with a paste of almonds, fennel, melon seeds, pepper, cardamom, rose and saffron, tied to Holi and Maha Shivaratri and famous in Varanasi and Mathura.",
+      "image": "art/thandai.webp"
     },
     {
       "id": "dal-baati-churma",
@@ -248,7 +268,8 @@
       "type": "main",
       "emblem": "fire",
       "palette": "flame",
-      "description": "Rajasthan's signature meal: hard wheat balls (baati) baked over embers and dunked in ghee, eaten with a mixed-lentil dal and churma, a sweet of crushed baati."
+      "description": "Rajasthan's signature meal: hard wheat balls (baati) baked over embers and dunked in ghee, eaten with a mixed-lentil dal and churma, a sweet of crushed baati.",
+      "image": "art/dal-baati-churma.webp"
     },
     {
       "id": "laal-maas",
@@ -258,7 +279,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "The fiery red mutton curry of Rajasthan, coloured and heated by Mathania chillies from the Jodhpur region; said to have begun as a dish of royal hunting parties."
+      "description": "The fiery red mutton curry of Rajasthan, coloured and heated by Mathania chillies from the Jodhpur region; said to have begun as a dish of royal hunting parties.",
+      "image": "art/laal-maas.webp"
     },
     {
       "id": "ker-sangri",
@@ -268,7 +290,8 @@
       "type": "main",
       "emblem": "tree",
       "palette": "dusk",
-      "description": "A tangy dry dish of the Thar desert made from ker, a wild berry, and sangri, the dried bean pods of the khejri tree, cooked in oil with spices."
+      "description": "A tangy dry dish of the Thar desert made from ker, a wild berry, and sangri, the dried bean pods of the khejri tree, cooked in oil with spices.",
+      "image": "art/ker-sangri.webp"
     },
     {
       "id": "ghevar",
@@ -278,7 +301,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "A disc-shaped Rajasthani sweet with a lacy honeycomb texture, made by pouring thin batter into hot ghee and then soaking it in sugar syrup; a favourite of Teej and Raksha Bandhan."
+      "description": "A disc-shaped Rajasthani sweet with a lacy honeycomb texture, made by pouring thin batter into hot ghee and then soaking it in sugar syrup; a favourite of Teej and Raksha Bandhan.",
+      "image": "art/ghevar.webp"
     },
     {
       "id": "pyaaz-kachori",
@@ -288,7 +312,8 @@
       "type": "snack",
       "emblem": "sun",
       "palette": "flame",
-      "description": "A flaky deep-fried pastry stuffed with spiced onions, a breakfast speciality of Jodhpur in Rajasthan, eaten with tamarind and mint chutneys."
+      "description": "A flaky deep-fried pastry stuffed with spiced onions, a breakfast speciality of Jodhpur in Rajasthan, eaten with tamarind and mint chutneys.",
+      "image": "art/pyaaz-kachori.webp"
     },
     {
       "id": "dhokla",
@@ -298,7 +323,8 @@
       "type": "snack",
       "emblem": "sun",
       "palette": "dawn",
-      "description": "The soft, spongy steamed cake of Gujarat, made from a fermented batter of rice and split chickpeas and finished with a tempering of mustard seeds; khaman is its gram-flour cousin."
+      "description": "The soft, spongy steamed cake of Gujarat, made from a fermented batter of rice and split chickpeas and finished with a tempering of mustard seeds; khaman is its gram-flour cousin.",
+      "image": "art/dhokla.webp"
     },
     {
       "id": "thepla",
@@ -308,7 +334,8 @@
       "type": "bread",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The thin spiced flatbread of Gujarat, made of wheat flour kneaded with fenugreek leaves and yoghurt; it keeps for days, which makes it the classic food for journeys."
+      "description": "The thin spiced flatbread of Gujarat, made of wheat flour kneaded with fenugreek leaves and yoghurt; it keeps for days, which makes it the classic food for journeys.",
+      "image": "art/thepla.webp"
     },
     {
       "id": "undhiyu",
@@ -318,7 +345,8 @@
       "type": "main",
       "emblem": "vessel",
       "palette": "forest",
-      "description": "The mixed winter-vegetable dish of Surat in Gujarat, traditionally cooked upside down in sealed clay pots buried under a fire; its name comes from 'undhu', meaning upside down."
+      "description": "The mixed winter-vegetable dish of Surat in Gujarat, traditionally cooked upside down in sealed clay pots buried under a fire; its name comes from 'undhu', meaning upside down.",
+      "image": "art/undhiyu.webp"
     },
     {
       "id": "khandvi",
@@ -328,7 +356,8 @@
       "type": "snack",
       "emblem": "sun",
       "palette": "dawn",
-      "description": "Soft, bite-sized rolls of Gujarat made from a cooked batter of gram flour and buttermilk, spread thin, rolled up and topped with mustard seeds, coconut and coriander."
+      "description": "Soft, bite-sized rolls of Gujarat made from a cooked batter of gram flour and buttermilk, spread thin, rolled up and topped with mustard seeds, coconut and coriander.",
+      "image": "art/khandvi.webp"
     },
     {
       "id": "fafda-jalebi",
@@ -338,7 +367,8 @@
       "type": "snack",
       "emblem": "sweet",
       "palette": "flame",
-      "description": "Gujarat's pairing of fafda, crisp strips of fried gram flour, with hot syrupy jalebi, eaten with papaya chutney and fried chillies — above all on Dussehra morning."
+      "description": "Gujarat's pairing of fafda, crisp strips of fried gram flour, with hot syrupy jalebi, eaten with papaya chutney and fried chillies — above all on Dussehra morning.",
+      "image": "art/fafda-jalebi.webp"
     },
     {
       "id": "vada-pav",
@@ -348,7 +378,8 @@
       "type": "snack",
       "emblem": "fire",
       "palette": "flame",
-      "description": "Mumbai's street snack of a spiced potato fritter tucked into a soft bread roll with dry garlic chutney; widely credited to Ashok Vaidya, who sold it outside Dadar station in 1966."
+      "description": "Mumbai's street snack of a spiced potato fritter tucked into a soft bread roll with dry garlic chutney; widely credited to Ashok Vaidya, who sold it outside Dadar station in 1966.",
+      "image": "art/vada-pav.webp"
     },
     {
       "id": "pav-bhaji",
@@ -358,7 +389,8 @@
       "type": "snack",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "A buttery mash of mixed vegetables cooked on a large griddle and eaten with toasted bread rolls; a Mumbai street dish said to have begun as a quick meal for textile-mill workers."
+      "description": "A buttery mash of mixed vegetables cooked on a large griddle and eaten with toasted bread rolls; a Mumbai street dish said to have begun as a quick meal for textile-mill workers.",
+      "image": "art/pav-bhaji.webp"
     },
     {
       "id": "misal-pav",
@@ -368,7 +400,8 @@
       "type": "snack",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "A spicy Maharashtrian curry of sprouted moth beans topped with crunchy farsan, onion and lemon and eaten with bread rolls; Kolhapur, Pune and Nashik each have their own style."
+      "description": "A spicy Maharashtrian curry of sprouted moth beans topped with crunchy farsan, onion and lemon and eaten with bread rolls; Kolhapur, Pune and Nashik each have their own style.",
+      "image": "art/misal-pav.webp"
     },
     {
       "id": "puran-poli",
@@ -378,7 +411,8 @@
       "type": "sweet",
       "emblem": "sun",
       "palette": "dawn",
-      "description": "A soft flatbread stuffed with a sweet filling of chana dal and jaggery, made in Maharashtra for Holi and Gudi Padwa; known as holige or obbattu in Karnataka."
+      "description": "A soft flatbread stuffed with a sweet filling of chana dal and jaggery, made in Maharashtra for Holi and Gudi Padwa; known as holige or obbattu in Karnataka.",
+      "image": "art/puran-poli.webp"
     },
     {
       "id": "ukadiche-modak",
@@ -388,7 +422,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "flame",
-      "description": "Steamed rice-flour dumplings filled with fresh coconut and jaggery and pleated to a peak; Ganesha's favourite sweet, offered to him on Ganesh Chaturthi, often twenty-one at a time."
+      "description": "Steamed rice-flour dumplings filled with fresh coconut and jaggery and pleated to a peak; Ganesha's favourite sweet, offered to him on Ganesh Chaturthi, often twenty-one at a time.",
+      "image": "art/ukadiche-modak.webp"
     },
     {
       "id": "goan-fish-curry",
@@ -398,7 +433,8 @@
       "type": "main",
       "emblem": "river",
       "palette": "ocean",
-      "description": "Goa's everyday staple of fish simmered in a coconut gravy soured with kokum or tamarind and eaten with rice — the pairing Goans call xitt kodi."
+      "description": "Goa's everyday staple of fish simmered in a coconut gravy soured with kokum or tamarind and eaten with rice — the pairing Goans call xitt kodi.",
+      "image": "art/goan-fish-curry.webp"
     },
     {
       "id": "vindaloo",
@@ -408,7 +444,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "A tangy, fiery Goan curry, classically of pork, marinated in vinegar and garlic; its name comes from the Portuguese dish carne de vinha d'alhos."
+      "description": "A tangy, fiery Goan curry, classically of pork, marinated in vinegar and garlic; its name comes from the Portuguese dish carne de vinha d'alhos.",
+      "image": "art/vindaloo.webp"
     },
     {
       "id": "bebinca",
@@ -418,7 +455,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "The many-layered Goan pudding of coconut milk, egg yolks, sugar, flour and ghee, baked patiently one layer at a time; a Christmas tradition."
+      "description": "The many-layered Goan pudding of coconut milk, egg yolks, sugar, flour and ghee, baked patiently one layer at a time; a Christmas tradition.",
+      "image": "art/bebinca.webp"
     },
     {
       "id": "indori-poha",
@@ -428,7 +466,8 @@
       "type": "snack",
       "emblem": "sun",
       "palette": "dawn",
-      "description": "Indore's breakfast of steamed flattened rice, lightly sweet and sour, topped with sev, onion and the spice mix jeeravan, and often eaten with jalebi."
+      "description": "Indore's breakfast of steamed flattened rice, lightly sweet and sour, topped with sev, onion and the spice mix jeeravan, and often eaten with jalebi.",
+      "image": "art/indori-poha.webp"
     },
     {
       "id": "bhutte-ka-kees",
@@ -448,7 +487,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "The Malwa cousin of dal baati: wheat-dough balls that are first boiled and then baked, soaked in ghee and eaten with dal."
+      "description": "The Malwa cousin of dal baati: wheat-dough balls that are first boiled and then baked, soaked in ghee and eaten with dal.",
+      "image": "art/dal-bafla.webp"
     },
     {
       "id": "fara",
@@ -478,7 +518,8 @@
       "type": "main",
       "emblem": "fire",
       "palette": "flame",
-      "description": "Bihar's signature dish: wheat-dough balls stuffed with spiced sattu and roasted over coals, eaten with chokha, a mash of roasted brinjal, tomato and potato."
+      "description": "Bihar's signature dish: wheat-dough balls stuffed with spiced sattu and roasted over coals, eaten with chokha, a mash of roasted brinjal, tomato and potato.",
+      "image": "art/litti-chokha.webp"
     },
     {
       "id": "thekua",
@@ -488,7 +529,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "A hard, crisp biscuit of wheat flour, jaggery and ghee, pressed in a carved wooden mould and deep-fried; the essential prasad of Bihar's Chhath Pooja."
+      "description": "A hard, crisp biscuit of wheat flour, jaggery and ghee, pressed in a carved wooden mould and deep-fried; the essential prasad of Bihar's Chhath Pooja.",
+      "image": "art/thekua.webp"
     },
     {
       "id": "silao-khaja",
@@ -498,7 +540,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "royal",
-      "description": "The crisp, many-layered wheat-flour sweet of Silao, a town near Nalanda in Bihar, fried and dipped in sugar syrup; it holds a GI tag."
+      "description": "The crisp, many-layered wheat-flour sweet of Silao, a town near Nalanda in Bihar, fried and dipped in sugar syrup; it holds a GI tag.",
+      "image": "art/silao-khaja.webp"
     },
     {
       "id": "sattu-sharbat",
@@ -518,7 +561,8 @@
       "type": "snack",
       "emblem": "sun",
       "palette": "flame",
-      "description": "A deep-fried savoury bread of Jharkhand made from a ground batter of rice and chana dal, eaten hot with ghugni or a potato curry."
+      "description": "A deep-fried savoury bread of Jharkhand made from a ground batter of rice and chana dal, eaten hot with ghugni or a potato curry.",
+      "image": "art/dhuska.webp"
     },
     {
       "id": "mishti-doi",
@@ -528,7 +572,8 @@
       "type": "sweet",
       "emblem": "vessel",
       "palette": "dawn",
-      "description": "Bengal's sweetened yoghurt, made by setting thickened milk with caramelised sugar or jaggery in unglazed earthen pots, which draw out water and firm it up."
+      "description": "Bengal's sweetened yoghurt, made by setting thickened milk with caramelised sugar or jaggery in unglazed earthen pots, which draw out water and firm it up.",
+      "image": "art/mishti-doi.webp"
     },
     {
       "id": "sandesh",
@@ -538,7 +583,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "The delicate Bengali sweet of fresh chhena kneaded with sugar and pressed in moulds; in winter it is made with nolen gur, the new date-palm jaggery."
+      "description": "The delicate Bengali sweet of fresh chhena kneaded with sugar and pressed in moulds; in winter it is made with nolen gur, the new date-palm jaggery.",
+      "image": "art/sandesh.webp"
     },
     {
       "id": "shorshe-ilish",
@@ -548,7 +594,8 @@
       "type": "main",
       "emblem": "river",
       "palette": "ocean",
-      "description": "Hilsa, the most prized fish of Bengal, cooked in a pungent paste of mustard seeds with green chillies and mustard oil, and eaten with plain rice."
+      "description": "Hilsa, the most prized fish of Bengal, cooked in a pungent paste of mustard seeds with green chillies and mustard oil, and eaten with plain rice.",
+      "image": "art/shorshe-ilish.webp"
     },
     {
       "id": "kathi-roll",
@@ -558,7 +605,8 @@
       "type": "snack",
       "emblem": "fire",
       "palette": "flame",
-      "description": "Skewer-grilled kebab wrapped in a paratha, the street food born at the Nizam's restaurant in Kolkata; 'kathi' refers to the bamboo skewers on which the meat was grilled."
+      "description": "Skewer-grilled kebab wrapped in a paratha, the street food born at the Nizam's restaurant in Kolkata; 'kathi' refers to the bamboo skewers on which the meat was grilled.",
+      "image": "art/kathi-roll.webp"
     },
     {
       "id": "kolkata-biryani",
@@ -568,7 +616,8 @@
       "type": "main",
       "emblem": "palace",
       "palette": "royal",
-      "description": "The mild, fragrant biryani of Kolkata, known for its whole potato and often a boiled egg; it descends from the Awadhi kitchens of Nawab Wajid Ali Shah, exiled to Metiabruz in 1856."
+      "description": "The mild, fragrant biryani of Kolkata, known for its whole potato and often a boiled egg; it descends from the Awadhi kitchens of Nawab Wajid Ali Shah, exiled to Metiabruz in 1856.",
+      "image": "art/kolkata-biryani.webp"
     },
     {
       "id": "phuchka",
@@ -578,7 +627,8 @@
       "type": "snack",
       "emblem": "sun",
       "palette": "flame",
-      "description": "Kolkata's version of pani puri: crisp hollow shells filled with spiced mashed potato and chickpeas and dunked in sharp tamarind water."
+      "description": "Kolkata's version of pani puri: crisp hollow shells filled with spiced mashed potato and chickpeas and dunked in sharp tamarind water.",
+      "image": "art/phuchka.webp"
     },
     {
       "id": "rasgulla",
@@ -588,7 +638,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "The spongy ball of chhena cooked in light sugar syrup, claimed by both Bengal and Odisha; 'Banglar Rosogolla' received a GI tag in 2017 and 'Odisha Rasagola' in 2019."
+      "description": "The spongy ball of chhena cooked in light sugar syrup, claimed by both Bengal and Odisha; 'Banglar Rosogolla' received a GI tag in 2017 and 'Odisha Rasagola' in 2019.",
+      "image": "art/rasgulla.webp"
     },
     {
       "id": "chhena-poda",
@@ -598,7 +649,8 @@
       "type": "sweet",
       "emblem": "fire",
       "palette": "dusk",
-      "description": "Odisha's 'burnt cheese': fresh chhena kneaded with sugar and baked for hours until the outside caramelises brown; it is traced to Nayagarh in the early 20th century."
+      "description": "Odisha's 'burnt cheese': fresh chhena kneaded with sugar and baked for hours until the outside caramelises brown; it is traced to Nayagarh in the early 20th century.",
+      "image": "art/chhena-poda.webp"
     },
     {
       "id": "dalma",
@@ -608,7 +660,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "forest",
-      "description": "Odisha's comforting dish of lentils cooked together with vegetables such as raw banana, pumpkin and brinjal, tempered with whole spices and finished with coconut."
+      "description": "Odisha's comforting dish of lentils cooked together with vegetables such as raw banana, pumpkin and brinjal, tempered with whole spices and finished with coconut.",
+      "image": "art/dalma.webp"
     },
     {
       "id": "pakhala",
@@ -618,7 +671,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "ocean",
-      "description": "Cooked rice soaked and lightly fermented in water, the cooling summer staple of Odisha, eaten with fried fish, badi and greens; Pakhala Dibasa is marked on 20 March."
+      "description": "Cooked rice soaked and lightly fermented in water, the cooling summer staple of Odisha, eaten with fried fish, badi and greens; Pakhala Dibasa is marked on 20 March.",
+      "image": "art/pakhala.webp"
     },
     {
       "id": "dahibara-aloodum",
@@ -628,7 +682,8 @@
       "type": "snack",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "The street food of Cuttack in Odisha: lentil dumplings soaked in thin spiced curd, served with a fiery potato curry and ghuguni and topped with sev and onion."
+      "description": "The street food of Cuttack in Odisha: lentil dumplings soaked in thin spiced curd, served with a fiery potato curry and ghuguni and topped with sev and onion.",
+      "image": "art/dahibara-aloodum.webp"
     },
     {
       "id": "masor-tenga",
@@ -638,7 +693,8 @@
       "type": "main",
       "emblem": "river",
       "palette": "ocean",
-      "description": "Assam's light, tangy fish curry, soured with tomato, lemon or elephant apple and usually made with river fish such as rohu; a summer favourite eaten with rice."
+      "description": "Assam's light, tangy fish curry, soured with tomato, lemon or elephant apple and usually made with river fish such as rohu; a summer favourite eaten with rice.",
+      "image": "art/masor-tenga.webp"
     },
     {
       "id": "khar",
@@ -648,7 +704,8 @@
       "type": "main",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The dish that opens a traditional Assamese meal, cooked with an alkaline liquid filtered through the ashes of sun-dried banana peel, most often with raw papaya."
+      "description": "The dish that opens a traditional Assamese meal, cooked with an alkaline liquid filtered through the ashes of sun-dried banana peel, most often with raw papaya.",
+      "image": "art/khar.webp"
     },
     {
       "id": "assam-tea",
@@ -658,7 +715,8 @@
       "type": "drink",
       "emblem": "cup",
       "palette": "forest",
-      "description": "The strong, malty black tea of the Brahmaputra valley, made from the large-leaved assamica variety of the tea plant, which grows wild in Assam."
+      "description": "The strong, malty black tea of the Brahmaputra valley, made from the large-leaved assamica variety of the tea plant, which grows wild in Assam.",
+      "image": "art/assam-tea.webp"
     },
     {
       "id": "thukpa",
@@ -668,7 +726,8 @@
       "type": "main",
       "emblem": "mountain",
       "palette": "ocean",
-      "description": "The warming noodle soup with vegetables or meat eaten across the eastern Himalaya; of Tibetan origin, it is a staple of the Monpa people of Tawang in Arunachal Pradesh."
+      "description": "The warming noodle soup with vegetables or meat eaten across the eastern Himalaya; of Tibetan origin, it is a staple of the Monpa people of Tawang in Arunachal Pradesh.",
+      "image": "art/thukpa.webp"
     },
     {
       "id": "momo",
@@ -678,7 +737,8 @@
       "type": "snack",
       "emblem": "mountain",
       "palette": "dawn",
-      "description": "Steamed dumplings of thin flour dough filled with minced meat or vegetables and eaten with a fiery tomato-chilli chutney; a Himalayan favourite at the heart of Sikkim's food."
+      "description": "Steamed dumplings of thin flour dough filled with minced meat or vegetables and eaten with a fiery tomato-chilli chutney; a Himalayan favourite at the heart of Sikkim's food.",
+      "image": "art/momo.webp"
     },
     {
       "id": "sel-roti",
@@ -688,7 +748,8 @@
       "type": "bread",
       "emblem": "sun",
       "palette": "flame",
-      "description": "A ring-shaped bread of rice-flour batter deep-fried until crisp outside and soft within, made by Nepali-speaking families of Sikkim and Darjeeling for Dashain and Tihar."
+      "description": "A ring-shaped bread of rice-flour batter deep-fried until crisp outside and soft within, made by Nepali-speaking families of Sikkim and Darjeeling for Dashain and Tihar.",
+      "image": "art/sel-roti.webp"
     },
     {
       "id": "pork-with-bamboo-shoot",
@@ -698,7 +759,8 @@
       "type": "main",
       "emblem": "fire",
       "palette": "forest",
-      "description": "Nagaland's best-known dish: smoked pork cooked with fermented bamboo shoot and fiery local chillies, with little or no oil, and eaten with rice."
+      "description": "Nagaland's best-known dish: smoked pork cooked with fermented bamboo shoot and fiery local chillies, with little or no oil, and eaten with rice.",
+      "image": "art/pork-with-bamboo-shoot.webp"
     },
     {
       "id": "axone",
@@ -708,7 +770,8 @@
       "type": "main",
       "emblem": "leaf",
       "palette": "dusk",
-      "description": "The pungent fermented soybean of Nagaland, also spelt akhuni and linked especially with the Sumi Nagas, used to flavour pork, fish and chutneys."
+      "description": "The pungent fermented soybean of Nagaland, also spelt akhuni and linked especially with the Sumi Nagas, used to flavour pork, fish and chutneys.",
+      "image": "art/axone.webp"
     },
     {
       "id": "eromba",
@@ -718,7 +781,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "A Manipuri dish of boiled vegetables mashed with chillies and ngari, the state's fermented fish, and garnished with herbs."
+      "description": "A Manipuri dish of boiled vegetables mashed with chillies and ngari, the state's fermented fish, and garnished with herbs.",
+      "image": "art/eromba.webp"
     },
     {
       "id": "chak-hao-kheer",
@@ -728,7 +792,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "royal",
-      "description": "A purple pudding made from chak-hao, the aromatic black rice of Manipur, simmered with milk and sugar; the rice holds a GI tag."
+      "description": "A purple pudding made from chak-hao, the aromatic black rice of Manipur, simmered with milk and sugar; the rice holds a GI tag.",
+      "image": "art/chak-hao-kheer.webp"
     },
     {
       "id": "jadoh",
@@ -738,7 +803,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "forest",
-      "description": "The rice-and-meat dish of the Khasi people of Meghalaya, in which rice is cooked with pork, ginger, turmeric and black pepper."
+      "description": "The rice-and-meat dish of the Khasi people of Meghalaya, in which rice is cooked with pork, ginger, turmeric and black pepper.",
+      "image": "art/jadoh.webp"
     },
     {
       "id": "mizo-bai",
@@ -758,7 +824,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "ocean",
-      "description": "The traditional cuisine of the Tripuri people of Tripura, cooked largely without oil and built around berma, a fermented dried fish."
+      "description": "The traditional cuisine of the Tripuri people of Tripura, cooked largely without oil and built around berma, a fermented dried fish.",
+      "image": "art/mui-borok.webp"
     },
     {
       "id": "bisi-bele-bath",
@@ -768,7 +835,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "Karnataka's one-pot dish of rice, toor dal and vegetables cooked with tamarind and a special spice powder; its Kannada name means 'hot lentil rice'."
+      "description": "Karnataka's one-pot dish of rice, toor dal and vegetables cooked with tamarind and a special spice powder; its Kannada name means 'hot lentil rice'.",
+      "image": "art/bisi-bele-bath.webp"
     },
     {
       "id": "mysore-pak",
@@ -778,7 +846,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "royal",
-      "description": "The rich sweet of gram flour, sugar and generous ghee from Mysuru, credited by tradition to Kakasura Madappa, a cook in the palace of Krishnaraja Wodeyar IV."
+      "description": "The rich sweet of gram flour, sugar and generous ghee from Mysuru, credited by tradition to Kakasura Madappa, a cook in the palace of Krishnaraja Wodeyar IV.",
+      "image": "art/mysore-pak.webp"
     },
     {
       "id": "ragi-mudde",
@@ -788,7 +857,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "forest",
-      "description": "Soft steamed balls of finger-millet flour, the staple of rural southern Karnataka, pinched off, dipped in a thin curry called saaru and swallowed rather than chewed."
+      "description": "Soft steamed balls of finger-millet flour, the staple of rural southern Karnataka, pinched off, dipped in a thin curry called saaru and swallowed rather than chewed.",
+      "image": "art/ragi-mudde.webp"
     },
     {
       "id": "masala-dosa",
@@ -798,7 +868,8 @@
       "type": "snack",
       "emblem": "sun",
       "palette": "dawn",
-      "description": "A crisp crepe of fermented rice and urad dal batter wrapped round spiced potato and served with sambar and coconut chutney; its popular form is credited to the Udupi cooks of Karnataka."
+      "description": "A crisp crepe of fermented rice and urad dal batter wrapped round spiced potato and served with sambar and coconut chutney; its popular form is credited to the Udupi cooks of Karnataka.",
+      "image": "art/masala-dosa.webp"
     },
     {
       "id": "pandi-curry",
@@ -808,7 +879,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "dusk",
-      "description": "The dark pork curry of the Kodavas of Coorg in Karnataka, soured with kachampuli, a thick black vinegar made from a local fruit, and eaten with rice dumplings called kadambuttu."
+      "description": "The dark pork curry of the Kodavas of Coorg in Karnataka, soured with kachampuli, a thick black vinegar made from a local fruit, and eaten with rice dumplings called kadambuttu.",
+      "image": "art/pandi-curry.webp"
     },
     {
       "id": "sadya",
@@ -818,7 +890,8 @@
       "type": "main",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "Kerala's vegetarian feast of two dozen or more dishes served on a banana leaf, from avial and sambar to payasam; the grandest is the Onasadya of Onam."
+      "description": "Kerala's vegetarian feast of two dozen or more dishes served on a banana leaf, from avial and sambar to payasam; the grandest is the Onasadya of Onam.",
+      "image": "art/sadya.webp"
     },
     {
       "id": "appam-stew",
@@ -828,7 +901,8 @@
       "type": "bread",
       "emblem": "moon",
       "palette": "dawn",
-      "description": "Kerala's bowl-shaped pancake of fermented rice batter and coconut milk, soft in the centre and lacy at the edge, cooked in a curved pan called an appachatti and paired with a mild coconut-milk stew."
+      "description": "Kerala's bowl-shaped pancake of fermented rice batter and coconut milk, soft in the centre and lacy at the edge, cooked in a curved pan called an appachatti and paired with a mild coconut-milk stew.",
+      "image": "art/appam-stew.webp"
     },
     {
       "id": "puttu-kadala",
@@ -838,7 +912,8 @@
       "type": "main",
       "emblem": "vessel",
       "palette": "forest",
-      "description": "Kerala's breakfast of puttu — cylinders of ground rice steamed in layers with grated coconut — eaten with kadala curry, made from black chickpeas."
+      "description": "Kerala's breakfast of puttu — cylinders of ground rice steamed in layers with grated coconut — eaten with kadala curry, made from black chickpeas.",
+      "image": "art/puttu-kadala.webp"
     },
     {
       "id": "karimeen-pollichathu",
@@ -848,7 +923,8 @@
       "type": "main",
       "emblem": "river",
       "palette": "ocean",
-      "description": "Pearl spot, the fish of Kerala's backwaters, coated in spice paste, wrapped in a banana leaf and pan-roasted; a speciality of Kuttanad and Alappuzha."
+      "description": "Pearl spot, the fish of Kerala's backwaters, coated in spice paste, wrapped in a banana leaf and pan-roasted; a speciality of Kuttanad and Alappuzha.",
+      "image": "art/karimeen-pollichathu.webp"
     },
     {
       "id": "palada-payasam",
@@ -858,7 +934,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "The pale-pink payasam of Kerala, made by slowly simmering milk with sugar and ada, small flakes of steamed rice; the crowning dessert of a sadya."
+      "description": "The pale-pink payasam of Kerala, made by slowly simmering milk with sugar and ada, small flakes of steamed rice; the crowning dessert of a sadya.",
+      "image": "art/palada-payasam.webp"
     },
     {
       "id": "idli-sambar",
@@ -868,7 +945,8 @@
       "type": "snack",
       "emblem": "moon",
       "palette": "dawn",
-      "description": "Soft steamed cakes of fermented rice and urad dal batter, eaten with sambar — a lentil and vegetable stew soured with tamarind — and coconut chutney."
+      "description": "Soft steamed cakes of fermented rice and urad dal batter, eaten with sambar — a lentil and vegetable stew soured with tamarind — and coconut chutney.",
+      "image": "art/idli-sambar.webp"
     },
     {
       "id": "ven-pongal",
@@ -878,7 +956,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "dawn",
-      "description": "A soft dish of rice and moong dal cooked together and tempered in ghee with black pepper, cumin, ginger and cashews; a Tamil breakfast and a temple offering."
+      "description": "A soft dish of rice and moong dal cooked together and tempered in ghee with black pepper, cumin, ginger and cashews; a Tamil breakfast and a temple offering.",
+      "image": "art/ven-pongal.webp"
     },
     {
       "id": "chettinad-chicken",
@@ -888,7 +967,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "flame",
-      "description": "The peppery, aromatic chicken curry of the Chettinad region of Tamil Nadu, home of the Nattukottai Chettiars, made with freshly roasted and ground spices."
+      "description": "The peppery, aromatic chicken curry of the Chettinad region of Tamil Nadu, home of the Nattukottai Chettiars, made with freshly roasted and ground spices.",
+      "image": "art/chettinad-chicken.webp"
     },
     {
       "id": "filter-coffee",
@@ -898,7 +978,8 @@
       "type": "drink",
       "emblem": "cup",
       "palette": "dusk",
-      "description": "South India's coffee, brewed as a strong decoction in a metal drip filter, mixed with hot milk and sugar and served frothy in a steel tumbler set in a davara."
+      "description": "South India's coffee, brewed as a strong decoction in a metal drip filter, mixed with hot milk and sugar and served frothy in a steel tumbler set in a davara.",
+      "image": "art/filter-coffee.webp"
     },
     {
       "id": "tirunelveli-halwa",
@@ -908,7 +989,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dusk",
-      "description": "The glossy, jelly-soft halwa of Tirunelveli in Tamil Nadu, made from the milk of soaked wheat cooked for hours with sugar and ghee; the Iruttukadai shop is its most famous seller."
+      "description": "The glossy, jelly-soft halwa of Tirunelveli in Tamil Nadu, made from the milk of soaked wheat cooked for hours with sugar and ghee; the Iruttukadai shop is its most famous seller.",
+      "image": "art/tirunelveli-halwa.webp"
     },
     {
       "id": "jigarthanda",
@@ -918,7 +1000,8 @@
       "type": "drink",
       "emblem": "cup",
       "palette": "ocean",
-      "description": "The cold drink of Madurai made of milk, almond gum, sarsaparilla syrup and ice cream; its name means 'cool heart'."
+      "description": "The cold drink of Madurai made of milk, almond gum, sarsaparilla syrup and ice cream; its name means 'cool heart'.",
+      "image": "art/jigarthanda.webp"
     },
     {
       "id": "pesarattu",
@@ -928,7 +1011,8 @@
       "type": "snack",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The crisp crepe of Andhra Pradesh made from a batter of whole green gram, which needs no fermenting, served with ginger chutney and often filled with upma."
+      "description": "The crisp crepe of Andhra Pradesh made from a batter of whole green gram, which needs no fermenting, served with ginger chutney and often filled with upma.",
+      "image": "art/pesarattu.webp"
     },
     {
       "id": "pulihora",
@@ -938,7 +1022,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "dawn",
-      "description": "Rice tossed in tamarind, turmeric and a tempering of mustard seeds, peanuts, chillies and curry leaves; a festival dish and a familiar temple prasadam in the Telugu states."
+      "description": "Rice tossed in tamarind, turmeric and a tempering of mustard seeds, peanuts, chillies and curry leaves; a festival dish and a familiar temple prasadam in the Telugu states.",
+      "image": "art/pulihora.webp"
     },
     {
       "id": "gongura-pachadi",
@@ -948,7 +1033,8 @@
       "type": "main",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The tangy chutney of Andhra Pradesh made from the sour leaves of gongura, or roselle, ground with chillies and garlic and eaten with hot rice and ghee."
+      "description": "The tangy chutney of Andhra Pradesh made from the sour leaves of gongura, or roselle, ground with chillies and garlic and eaten with hot rice and ghee.",
+      "image": "art/gongura-pachadi.webp"
     },
     {
       "id": "pootharekulu",
@@ -958,7 +1044,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "The 'paper sweet' of Atreyapuram in Andhra Pradesh: gossamer sheets of rice starch layered with ghee and sugar or jaggery, then folded."
+      "description": "The 'paper sweet' of Atreyapuram in Andhra Pradesh: gossamer sheets of rice starch layered with ghee and sugar or jaggery, then folded.",
+      "image": "art/pootharekulu.webp"
     },
     {
       "id": "tirupati-laddu",
@@ -968,7 +1055,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "flame",
-      "description": "The laddu of gram flour, sugar, ghee, cashews and raisins given as prasadam at the Venkateswara temple of Tirumala; it has held a GI tag since 2009."
+      "description": "The laddu of gram flour, sugar, ghee, cashews and raisins given as prasadam at the Venkateswara temple of Tirumala; it has held a GI tag since 2009.",
+      "image": "art/tirupati-laddu.webp"
     },
     {
       "id": "hyderabadi-biryani",
@@ -978,7 +1066,8 @@
       "type": "main",
       "emblem": "crown",
       "palette": "royal",
-      "description": "The biryani of the Nizams' Hyderabad, in its classic kacchi form made by layering raw marinated meat with part-cooked basmati rice and cooking them together in a sealed pot."
+      "description": "The biryani of the Nizams' Hyderabad, in its classic kacchi form made by layering raw marinated meat with part-cooked basmati rice and cooking them together in a sealed pot.",
+      "image": "art/hyderabadi-biryani.webp"
     },
     {
       "id": "hyderabadi-haleem",
@@ -988,7 +1077,8 @@
       "type": "main",
       "emblem": "vessel",
       "palette": "dusk",
-      "description": "A thick, slow-cooked stew of meat, wheat and lentils pounded to a paste, eaten in Hyderabad above all at Ramzan; Hyderabadi Haleem received a GI tag in 2010."
+      "description": "A thick, slow-cooked stew of meat, wheat and lentils pounded to a paste, eaten in Hyderabad above all at Ramzan; Hyderabadi Haleem received a GI tag in 2010.",
+      "image": "art/hyderabadi-haleem.webp"
     },
     {
       "id": "qubani-ka-meetha",
@@ -998,7 +1088,8 @@
       "type": "sweet",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "The classic dessert of Hyderabadi weddings, made by stewing dried apricots to a thick compote and serving it with cream or custard."
+      "description": "The classic dessert of Hyderabadi weddings, made by stewing dried apricots to a thick compote and serving it with cream or custard.",
+      "image": "art/qubani-ka-meetha.webp"
     },
     {
       "id": "irani-chai",
@@ -1008,7 +1099,8 @@
       "type": "drink",
       "emblem": "cup",
       "palette": "dusk",
-      "description": "The milky tea of Hyderabad's Irani cafes, made by adding a strong decoction to thick sweetened milk, and famously paired with Osmania biscuits."
+      "description": "The milky tea of Hyderabad's Irani cafes, made by adding a strong decoction to thick sweetened milk, and famously paired with Osmania biscuits.",
+      "image": "art/irani-chai.webp"
     }
   ]
 }
