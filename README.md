@@ -34,14 +34,26 @@ src/data/categories.js       # category registry (set live: true to publish)
       "order": 2,
       "title": "Arjuna",
       "subtitle": "The Peerless Archer",
-      "type": "character",        // character | event | place | artifact | concept
-      "emblem": "bow",            // one of 30 glyph keys in src/components/Emblem.jsx
+      "type": "character",        // character | event | place | artifact | concept (or the deck's own, see below)
+      "emblem": "bow",            // one of 37 glyph keys in src/components/Emblem.jsx
       "palette": "royal",         // royal | flame | forest | ocean | dusk | dawn
       "description": "..."
     }
   ]
 }
 ```
+
+A deck whose cards do not fit those five types can bring its own. Add a `types`
+map next to `cards` — type key → the label of its filter chip — and use the keys
+as each card's `type`:
+
+```json
+"types": { "north": "North", "west": "West", "south": "South" }
+```
+
+The deck screen builds its filter chips from this map, the card face prints the
+key, and `scripts/validate-data.mjs` checks every card against it. Temples of
+India (regions), Pooja Vidhi, Poojas & Vrats and Traditional Foods work this way.
 
 Card artwork is generated, not stored: each card renders as an SVG tarot frame
 (emblem glyph + palette + roman numeral), so the whole deck weighs a few KB and
@@ -74,6 +86,42 @@ no code changes — just append to the array.
 
 1. Add an entry in `src/data/categories.js` with `live: true`.
 2. Create `public/data/<id>/cards.json` and `public/data/<id>/questions/*.json`.
+3. Add a cover at `public/covers/<id>.webp` (960×645) and give the deck a group
+   and difficulty in `META` in `src/components/Landing.jsx`.
+
+Card ids must be unique across every deck — progress is stored by card id — and
+a deck should only be `live` once all its banks exist, because the Daily
+Challenge draws from any live deck.
+
+### Writing question banks as text
+
+The newer decks are written as plain-text drafts and compiled, which keeps the
+answer key in one obvious place and deals the answer positions evenly:
+
+```
+.content/<deck>/<cardId>.txt          # draft (git-ignored)
+node scripts/build-questions.mjs <deck> [--cards a,b] [--check]
+node scripts/validate-data.mjs <deck>
+```
+
+A draft is 30 blocks — 10 `@easy`, 12 `@medium`, 8 `@hard` — of six lines each:
+
+```
+@easy
+Q: In which city does the Taj Mahal stand?
+A: Agra
+X: Delhi
+X: Jaipur
+X: Lucknow
+E: The Taj Mahal stands on the south bank of the Yamuna at Agra.
+```
+
+`A:` is the right answer and the three `X:` lines are wrong ones; the build
+script shuffles them (seeded by the question id, so rebuilds are stable), makes
+sure the first three questions — the ones free players always see — have three
+different answer positions, and refuses a bank with the wrong counts, a repeated
+option or an "all of the above". `--check` validates without writing. The card
+lists of these decks come from `scripts/seed-<deck>.mjs`.
 
 ## Player progress
 

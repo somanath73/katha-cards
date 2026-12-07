@@ -6,7 +6,9 @@ import SoundToggle from './SoundToggle'
 import { withV } from '../lib/imgver'
 import { sfx } from '../lib/sound'
 
-const TYPES = ['all', 'character', 'event', 'place', 'artifact', 'concept']
+// The filter chips. Most decks file their cards under these five types; a deck
+// can bring its own vocabulary instead (cards.json `types`: key → chip label).
+const DEFAULT_TYPES = { character: 'characters', event: 'events', place: 'places', artifact: 'artifacts', concept: 'concepts' }
 
 export default function Deck({ category, progress, premium, onUpgrade, onBack }) {
   const [deck, setDeck] = useState(null)
@@ -55,6 +57,8 @@ export default function Deck({ category, progress, premium, onUpgrade, onBack })
   }, [category.id])
 
   const cards = deck?.cards || []
+  // Until the deck has loaded we cannot know its types, so only "All" shows.
+  const chips = useMemo(() => [['all', 'All'], ...(deck ? Object.entries(deck.types || DEFAULT_TYPES) : [])], [deck])
   const shown = useMemo(
     () =>
       cards.filter(
@@ -90,9 +94,9 @@ export default function Deck({ category, progress, premium, onUpgrade, onBack })
       </header>
 
       <div className="chips">
-        {TYPES.map((t) => (
+        {chips.map(([t, label]) => (
           <button key={t} className={`chip ${filter === t ? 'on' : ''}`} onClick={() => { sfx('tap'); setFilter(t) }}>
-            {t === 'all' ? 'All' : `${t}s`}
+            {label}
           </button>
         ))}
         {credits && (
