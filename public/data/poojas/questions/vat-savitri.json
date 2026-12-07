@@ -1,0 +1,245 @@
+{
+  "cardId": "vat-savitri",
+  "questions": [
+    {
+      "id": "vat-savitri-q01",
+      "difficulty": "easy",
+      "q": "Which tree do women worship and circle on Vat Savitri Vrat?",
+      "options": ["Banyan", "Neem", "Mango", "Peepal"],
+      "answer": 0,
+      "explanation": "Vat is the banyan; married women honour it on Vat Savitri and wind thread around its trunk."
+    },
+    {
+      "id": "vat-savitri-q02",
+      "difficulty": "easy",
+      "q": "By legend, Savitri won her husband's life back from which god?",
+      "options": ["Varuna", "Yama", "Indra", "Kubera"],
+      "answer": 1,
+      "explanation": "Savitri followed Yama, the god of death, and won her husband Satyavan back with her devotion and wise words."
+    },
+    {
+      "id": "vat-savitri-q03",
+      "difficulty": "easy",
+      "q": "What do women traditionally wind around the banyan trunk during the Vat Savitri pooja?",
+      "options": ["A jute rope", "A string of beads", "A cotton thread", "A silver chain"],
+      "answer": 2,
+      "explanation": "Women walk around the tree and wrap raw cotton thread round its trunk as part of the pooja."
+    },
+    {
+      "id": "vat-savitri-q04",
+      "difficulty": "easy",
+      "q": "Who was Savitri's husband in the legend behind Vat Savitri?",
+      "options": ["Nala", "Satyavan", "Dushyanta", "Harishchandra"],
+      "answer": 1,
+      "explanation": "Savitri married Satyavan, the son of an exiled king, despite being warned that he was fated to die young."
+    },
+    {
+      "id": "vat-savitri-q05",
+      "difficulty": "easy",
+      "q": "For whose long life do married women keep the Vat Savitri fast?",
+      "options": ["Their husbands'", "Their fathers'", "Their sons'", "Their brothers'"],
+      "answer": 0,
+      "explanation": "Like Savitri, who saved Satyavan, married women keep the fast for their husbands' well-being."
+    },
+    {
+      "id": "vat-savitri-q06",
+      "difficulty": "easy",
+      "q": "In which great epic is the story of Savitri and Satyavan told?",
+      "options": ["The Kathasaritsagara", "The Ramayana", "The Mahabharata", "The Panchatantra"],
+      "answer": 2,
+      "explanation": "The tale appears in the Vana Parva of the Mahabharata, as a story of a devoted wife."
+    },
+    {
+      "id": "vat-savitri-q07",
+      "difficulty": "easy",
+      "q": "Which animal is the traditional mount of Yama, the god of death?",
+      "options": ["A peacock", "An elephant", "A buffalo", "A lion"],
+      "answer": 2,
+      "explanation": "Yama is shown riding a buffalo, as in the story of Savitri who followed him with her husband's soul."
+    },
+    {
+      "id": "vat-savitri-q08",
+      "difficulty": "easy",
+      "q": "Women of which western state keep the full-moon form of this fast, called Vat Purnima?",
+      "options": ["Kerala", "Tamil Nadu", "Assam", "Maharashtra"],
+      "answer": 3,
+      "explanation": "In Maharashtra the banyan is worshipped on the full moon of the same month, under the name Vat Purnima."
+    },
+    {
+      "id": "vat-savitri-q09",
+      "difficulty": "easy",
+      "q": "What was Satyavan doing in the forest when he collapsed, according to the Mahabharata?",
+      "options": ["Fishing in a river", "Ploughing a field", "Hunting deer", "Cutting wood"],
+      "answer": 3,
+      "explanation": "Satyavan was gathering wood in the forest with Savitri when he fell ill and died in her lap."
+    },
+    {
+      "id": "vat-savitri-q10",
+      "difficulty": "easy",
+      "q": "When Yama carried off Satyavan's soul, what did Savitri do?",
+      "options": ["She fled to her father", "She cursed him", "She followed him", "She prayed at a temple"],
+      "answer": 2,
+      "explanation": "Savitri refused to turn back and kept walking behind Yama, pleading and arguing until he was moved."
+    },
+    {
+      "id": "vat-savitri-q11",
+      "difficulty": "medium",
+      "q": "In the Mahabharata, which sage tells Yudhishthira the story of Savitri?",
+      "options": ["Vaishampayana", "Narada", "Vyasa", "Markandeya"],
+      "answer": 3,
+      "explanation": "The sage Markandeya narrates it to Yudhishthira as an example of a woman's steadfast devotion."
+    },
+    {
+      "id": "vat-savitri-q12",
+      "difficulty": "medium",
+      "q": "Savitri was the daughter of King Ashvapati, ruler of which land?",
+      "options": ["Matsya", "Madra", "Kekaya", "Videha"],
+      "answer": 1,
+      "explanation": "Ashvapati ruled the Madra kingdom in the north-west, and Savitri was his much-prayed-for daughter."
+    },
+    {
+      "id": "vat-savitri-q13",
+      "difficulty": "medium",
+      "q": "Satyavan's father Dyumatsena, a blind king who had lost his throne, ruled which land?",
+      "options": ["Shalva", "Panchala", "Magadha", "Kosala"],
+      "answer": 0,
+      "explanation": "Dyumatsena had been king of Shalva before an enemy took it and he went blind and lived in the forest."
+    },
+    {
+      "id": "vat-savitri-q14",
+      "difficulty": "medium",
+      "q": "Which sage warned that Satyavan was fated to die within a year of marriage?",
+      "options": ["Durvasa", "Vasishtha", "Narada", "Vyasa"],
+      "answer": 2,
+      "explanation": "Narada told Ashvapati that Satyavan, though virtuous, had only a year to live, but Savitri stood by her choice."
+    },
+    {
+      "id": "vat-savitri-q15",
+      "difficulty": "medium",
+      "q": "Which boon did Yama grant Savitri along the way, without restoring her husband?",
+      "options": ["Mastery over all beasts", "Sight for her blind father-in-law", "A palace in heaven", "Immortality for herself"],
+      "answer": 1,
+      "explanation": "Yama granted boons that did not include Satyavan's life, among them sight for Dyumatsena, before she tricked him with the last."
+    },
+    {
+      "id": "vat-savitri-q16",
+      "difficulty": "medium",
+      "q": "What final boon did Savitri ask that bound Yama to give Satyavan back?",
+      "options": ["A longer life for herself", "A place in heaven", "Her husband's throne", "Sons of her own"],
+      "answer": 3,
+      "explanation": "Yama promised her sons, and since she could have them only through Satyavan, he had to restore him."
+    },
+    {
+      "id": "vat-savitri-q17",
+      "difficulty": "medium",
+      "q": "By tradition, the banyan is said to hold which three gods?",
+      "options": ["Brahma, Vishnu and Shiva", "Indra, Agni and Vayu", "Ganesha, Kartikeya and Hanuman", "Surya, Chandra and Mangala"],
+      "answer": 0,
+      "explanation": "The roots are linked with Brahma, the trunk with Vishnu and the branches with Shiva, so the tree is held sacred."
+    },
+    {
+      "id": "vat-savitri-q18",
+      "difficulty": "medium",
+      "q": "In Uttar Pradesh and Bihar, on which lunar day is Vat Savitri commonly kept?",
+      "options": ["Amavasya, the new moon", "Ekadashi", "Ashtami", "Chaturthi"],
+      "answer": 0,
+      "explanation": "In much of North India the vrat is kept on the new moon, while Maharashtra and Gujarat keep it on the full moon."
+    },
+    {
+      "id": "vat-savitri-q19",
+      "difficulty": "medium",
+      "q": "In the Mahabharata, how many sons does Yama promise Savitri's father as one boon?",
+      "options": ["A thousand", "Twelve", "A hundred", "Seven"],
+      "answer": 2,
+      "explanation": "Yama grants Ashvapati a hundred sons, and later the same number to Savitri, which brings Satyavan back to life."
+    },
+    {
+      "id": "vat-savitri-q20",
+      "difficulty": "medium",
+      "q": "In Maharashtra's Vat Purnima, women pray to have the same husband for how many births?",
+      "options": ["Twelve", "Three", "Hundred", "Seven"],
+      "answer": 3,
+      "explanation": "Women pray for the same husband through seven lifetimes, a hope echoing Savitri's devotion."
+    },
+    {
+      "id": "vat-savitri-q21",
+      "difficulty": "medium",
+      "q": "Which is a common Hindi name for the banyan?",
+      "options": ["Gular", "Bargad", "Semal", "Pakad"],
+      "answer": 1,
+      "explanation": "Bargad is the banyan in Hindi; the Sanskrit vata gives Vat Savitri its name."
+    },
+    {
+      "id": "vat-savitri-q22",
+      "difficulty": "medium",
+      "q": "Yama is the guardian of which direction in Hindu tradition?",
+      "options": ["South", "North", "West", "East"],
+      "answer": 0,
+      "explanation": "Yama is the dikpala of the south, and the south is the direction of the realm of the dead."
+    },
+    {
+      "id": "vat-savitri-q23",
+      "difficulty": "hard",
+      "q": "Which poet wrote the epic Savitri: A Legend and a Symbol, based on this story?",
+      "options": ["Kalidasa", "Sarojini Naidu", "Rabindranath Tagore", "Sri Aurobindo"],
+      "answer": 3,
+      "explanation": "Sri Aurobindo retold the legend of Savitri and Satyavan in a long English poem on love's victory over death."
+    },
+    {
+      "id": "vat-savitri-q24",
+      "difficulty": "hard",
+      "q": "In which book of the Mahabharata does the Savitri story appear?",
+      "options": ["Virata Parva", "Vana Parva", "Udyoga Parva", "Shanti Parva"],
+      "answer": 1,
+      "explanation": "It comes in the Vana Parva, set during the Pandavas' years of exile in the forest."
+    },
+    {
+      "id": "vat-savitri-q25",
+      "difficulty": "hard",
+      "q": "Which Sanskrit word, besides vata, is a classical name for the banyan?",
+      "options": ["Plaksha", "Ashvattha", "Udumbara", "Nyagrodha"],
+      "answer": 3,
+      "explanation": "Nyagrodha is the banyan; Ashvattha is the peepal and Udumbara is the cluster fig."
+    },
+    {
+      "id": "vat-savitri-q26",
+      "difficulty": "hard",
+      "q": "In Tamil Nadu, which vow retells the Savitri and Satyavan story?",
+      "options": ["Kandha Sashti", "Karadaiyan Nonbu", "Pradosham", "Aadi Perukku"],
+      "answer": 1,
+      "explanation": "Karadaiyan Nonbu is the Tamil vow in which women recall Savitri and offer the savoury or sweet karadai with butter."
+    },
+    {
+      "id": "vat-savitri-q27",
+      "difficulty": "hard",
+      "q": "What do Tamil women offer, with butter, to the goddess in Karadaiyan Nonbu?",
+      "options": ["Sundal, a chickpea snack", "Murukku, a fried snack", "Karadai, a rice cake", "Appam, a rice pancake"],
+      "answer": 2,
+      "explanation": "The karadai is a small steamed rice cake, offered with butter, and a yellow thread is tied on the neck."
+    },
+    {
+      "id": "vat-savitri-q28",
+      "difficulty": "hard",
+      "q": "According to the Mahabharata, what ailment struck Satyavan in the forest?",
+      "options": ["A violent headache", "A snakebite", "A fall from a tree", "A high fever"],
+      "answer": 0,
+      "explanation": "Satyavan was seized by a headache as he cut wood, laid his head in Savitri's lap and died."
+    },
+    {
+      "id": "vat-savitri-q29",
+      "difficulty": "hard",
+      "q": "Which epithet of Yama, used in the Savitri story, means king of dharma?",
+      "options": ["Pashupati", "Dharmaraja", "Dhanapati", "Vritrahan"],
+      "answer": 1,
+      "explanation": "Savitri addresses Yama as Dharmaraja, arguing from righteousness until he grants her wish."
+    },
+    {
+      "id": "vat-savitri-q30",
+      "difficulty": "hard",
+      "q": "In which state's botanical garden does the Great Banyan, famed for its vast spread, stand?",
+      "options": ["West Bengal", "Assam", "Rajasthan", "Punjab"],
+      "answer": 0,
+      "explanation": "The Great Banyan grows in the botanical garden at Howrah, near Kolkata, its aerial roots forming a huge canopy."
+    }
+  ]
+}

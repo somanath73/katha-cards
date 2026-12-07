@@ -1,0 +1,245 @@
+{
+  "cardId": "thaipusam",
+  "questions": [
+    {
+      "id": "thaipusam-q01",
+      "difficulty": "easy",
+      "q": "Thaipusam is a festival of which deity?",
+      "options": ["Hanuman", "Ganesha", "Ayyappa", "Murugan"],
+      "answer": 3,
+      "explanation": "Thaipusam honours Murugan, also called Kartikeya, Skanda and Subramanya, the son of Shiva and Parvati."
+    },
+    {
+      "id": "thaipusam-q02",
+      "difficulty": "easy",
+      "q": "What is the decorated burden that devotees carry on their shoulders at Thaipusam called?",
+      "options": ["Thoranam", "Kolam", "Kavadi", "Pallakku"],
+      "answer": 2,
+      "explanation": "The kavadi, often an arch on a wooden pole decked with peacock feathers and flowers, is carried as an act of penance and devotion."
+    },
+    {
+      "id": "thaipusam-q03",
+      "difficulty": "easy",
+      "q": "Thaipusam recalls the day Parvati gave Murugan which weapon?",
+      "options": ["The Vel, a spear", "The Gada, a mace", "The Chakra, a discus", "The Trishula, a trident"],
+      "answer": 0,
+      "explanation": "By tradition Parvati handed Murugan the Vel on Thaipusam so that he could defeat the demon Surapadman."
+    },
+    {
+      "id": "thaipusam-q04",
+      "difficulty": "easy",
+      "q": "Thaipusam takes its name from which Tamil month?",
+      "options": ["Thai", "Aadi", "Chithirai", "Karthigai"],
+      "answer": 0,
+      "explanation": "Thai is the Tamil month running from mid-January to mid-February, and Pusam is the star on which the festival falls."
+    },
+    {
+      "id": "thaipusam-q05",
+      "difficulty": "easy",
+      "q": "The Batu Caves, famous for their huge Thaipusam crowds, are in which country?",
+      "options": ["Sri Lanka", "Indonesia", "Myanmar", "Malaysia"],
+      "answer": 3,
+      "explanation": "The limestone Batu Caves near Kuala Lumpur hold a Murugan shrine and draw some of the largest Thaipusam gatherings in the world."
+    },
+    {
+      "id": "thaipusam-q06",
+      "difficulty": "easy",
+      "q": "The paal kudam carried by many Thaipusam devotees is a pot of what?",
+      "options": ["Milk", "Water", "Ghee", "Rice"],
+      "answer": 0,
+      "explanation": "Paal means milk in Tamil; the milk carried in these pots is offered to Murugan as abhishekam."
+    },
+    {
+      "id": "thaipusam-q07",
+      "difficulty": "easy",
+      "q": "Which bird is Murugan's vahana, or mount?",
+      "options": ["Eagle", "Swan", "Peacock", "Parrot"],
+      "answer": 2,
+      "explanation": "Murugan rides a peacock, which is why peacock feathers so often decorate the kavadi."
+    },
+    {
+      "id": "thaipusam-q08",
+      "difficulty": "easy",
+      "q": "According to legend, Murugan received the Vel to defeat which demon?",
+      "options": ["Surapadman", "Ravana", "Mahishasura", "Hiranyakashipu"],
+      "answer": 0,
+      "explanation": "Murugan led the gods against the asura Surapadman, and the Vel from Parvati was the weapon that overcame him."
+    },
+    {
+      "id": "thaipusam-q09",
+      "difficulty": "easy",
+      "q": "Thaipusam is usually observed around which phase of the moon?",
+      "options": ["Eleventh day of the waxing moon", "Eighth day of the waning moon", "Full moon", "New moon"],
+      "answer": 2,
+      "explanation": "The festival is usually kept on the full moon of Thai, when the moon is in or near the Pusam star."
+    },
+    {
+      "id": "thaipusam-q10",
+      "difficulty": "easy",
+      "q": "Which harvest festival opens the same Tamil month in which Thaipusam falls?",
+      "options": ["Vishu", "Pongal", "Onam", "Ugadi"],
+      "answer": 1,
+      "explanation": "Thai Pongal is celebrated on the first day of Thai, and Thaipusam follows near the month's full moon."
+    },
+    {
+      "id": "thaipusam-q11",
+      "difficulty": "medium",
+      "q": "The Pusam of Thaipusam is the Tamil name of which nakshatra?",
+      "options": ["Rohini", "Pushya", "Ashwini", "Revati"],
+      "answer": 1,
+      "explanation": "Pusam corresponds to the Sanskrit Pushya nakshatra, one of the twenty-seven lunar mansions."
+    },
+    {
+      "id": "thaipusam-q12",
+      "difficulty": "medium",
+      "q": "Palani is one of Murugan's six sacred abodes, known collectively by what name?",
+      "options": ["Divya Desam", "Arupadai Veedu", "Pancha Sabhai", "Pancha Bhoota Sthalam"],
+      "answer": 1,
+      "explanation": "The Arupadai Veedu are six Tamil Nadu shrines of Murugan, celebrated in the Sangam-age poem Thirumurugatrupadai."
+    },
+    {
+      "id": "thaipusam-q13",
+      "difficulty": "medium",
+      "q": "According to the Palani legend, who carried two hills slung from a pole, giving devotees the model for the kavadi?",
+      "options": ["Jambavan", "Ghatotkacha", "Bhima", "Idumban"],
+      "answer": 3,
+      "explanation": "Idumban carried the hills on a shoulder pole; stopped at Palani by Murugan, he became a devotee, and kavadi bearers follow his example."
+    },
+    {
+      "id": "thaipusam-q14",
+      "difficulty": "medium",
+      "q": "Near which city do the Batu Caves stand?",
+      "options": ["Ipoh", "Penang", "Kuala Lumpur", "Malacca"],
+      "answer": 2,
+      "explanation": "The caves lie just north of Kuala Lumpur, and the Thaipusam procession there sets out from the city the night before."
+    },
+    {
+      "id": "thaipusam-q15",
+      "difficulty": "medium",
+      "q": "Which bird appears on Murugan's banner, the seval kodi?",
+      "options": ["Kite", "Rooster", "Crow", "Owl"],
+      "answer": 1,
+      "explanation": "By Tamil legend the Vel split Surapadman into a peacock, which became Murugan's mount, and a rooster, which became his banner."
+    },
+    {
+      "id": "thaipusam-q16",
+      "difficulty": "medium",
+      "q": "Murugan's two consorts are Deivanai and which other goddess?",
+      "options": ["Kamakshi", "Valli", "Meenakshi", "Andal"],
+      "answer": 1,
+      "explanation": "Valli, the daughter of a hill chieftain, and Deivanai, daughter of Indra, stand on either side of Murugan in many temples."
+    },
+    {
+      "id": "thaipusam-q17",
+      "difficulty": "medium",
+      "q": "Which sweet prasadam is the Palani Murugan temple especially famous for?",
+      "options": ["Payasam", "Panchamritam", "Appam", "Laddu"],
+      "answer": 1,
+      "explanation": "Palani's panchamritam is a thick mix of banana, jaggery, ghee, honey and cardamom, carried home by pilgrims."
+    },
+    {
+      "id": "thaipusam-q18",
+      "difficulty": "medium",
+      "q": "From which temple in the Malaysian capital does a silver chariot carrying Murugan set out for the Batu Caves at Thaipusam?",
+      "options": ["Sri Mahamariamman Temple", "Sri Veeramakaliamman Temple", "Sri Thendayuthapani Temple", "Sri Srinivasa Perumal Temple"],
+      "answer": 0,
+      "explanation": "The chariot leaves the Sri Mahamariamman Temple in the city centre the night before and reaches the Batu Caves by the next morning."
+    },
+    {
+      "id": "thaipusam-q19",
+      "difficulty": "medium",
+      "q": "What giant golden statue stands at the foot of the steps to the Batu Caves temple?",
+      "options": ["Hanuman", "Murugan", "Nandi", "Ganesha"],
+      "answer": 1,
+      "explanation": "A tall golden statue of Murugan stands before the steps up to the cave temple, where Thaipusam devotees gather."
+    },
+    {
+      "id": "thaipusam-q20",
+      "difficulty": "medium",
+      "q": "In which Indian Ocean island nation is Thaipusam, spelt Thaipoosam Cavadee there, a public holiday?",
+      "options": ["Madagascar", "Maldives", "Mauritius", "Seychelles"],
+      "answer": 2,
+      "explanation": "Mauritius, with a large community of Tamil descent, marks Thaipoosam Cavadee with processions and a national holiday."
+    },
+    {
+      "id": "thaipusam-q21",
+      "difficulty": "medium",
+      "q": "Devotees raise the cry Vetrivel at Thaipusam; what does it mean?",
+      "options": ["The six faces", "The sacred hill", "The golden peacock", "The victorious spear"],
+      "answer": 3,
+      "explanation": "Vetrivel combines vetri, victory, and vel, the spear, praising the Vel with which Murugan overcame Surapadman."
+    },
+    {
+      "id": "thaipusam-q22",
+      "difficulty": "medium",
+      "q": "At Palani, Murugan is worshipped as a renunciant holding a staff, in which form?",
+      "options": ["Dandayudhapani", "Senthil Andavar", "Kalyana Subramanya", "Swaminatha"],
+      "answer": 0,
+      "explanation": "Dandayudhapani means the one who holds the staff as his weapon, showing Murugan as an ascetic on the Palani hill."
+    },
+    {
+      "id": "thaipusam-q23",
+      "difficulty": "hard",
+      "q": "According to the Palani legend, for which sage were the two hills, later set down at Palani, being carried south?",
+      "options": ["Sage Vishwamitra", "Sage Narada", "Sage Vasishtha", "Sage Agastya"],
+      "answer": 3,
+      "explanation": "Idumban was bringing the hills for Agastya when they became immovable at Palani, where Murugan stood on one of them."
+    },
+    {
+      "id": "thaipusam-q24",
+      "difficulty": "hard",
+      "q": "In Singapore, the Thaipusam procession ends at which temple on Tank Road?",
+      "options": ["Sri Mariamman Temple", "Sri Krishnan Temple", "Sri Veeramakaliamman Temple", "Sri Thendayuthapani Temple"],
+      "answer": 3,
+      "explanation": "Devotees walk from the Sri Srinivasa Perumal Temple on Serangoon Road to the Sri Thendayuthapani Temple, a Murugan shrine."
+    },
+    {
+      "id": "thaipusam-q25",
+      "difficulty": "hard",
+      "q": "By tradition, which Siddhar fashioned the Palani idol of Murugan from navapashanam, a compound of nine minerals?",
+      "options": ["Thirumoolar", "Bogar", "Agathiyar", "Pambatti Siddhar"],
+      "answer": 1,
+      "explanation": "The Palani idol is traditionally credited to Bogar, one of the eighteen Tamil Siddhars, whose shrine is within the temple."
+    },
+    {
+      "id": "thaipusam-q26",
+      "difficulty": "hard",
+      "q": "Which genre of Tamil devotional folk song is sung by pilgrims as they carry the kavadi?",
+      "options": ["Kavadi Chindu", "Thiruppavai", "Oppari", "Villu Pattu"],
+      "answer": 0,
+      "explanation": "Kavadi Chindu songs, with a lilting rhythm suited to walking and dancing, keep pilgrims going on the climb to Murugan's hill shrines."
+    },
+    {
+      "id": "thaipusam-q27",
+      "difficulty": "hard",
+      "q": "Murugan's victory over Surapadman is re-enacted as Soorasamharam during which festival?",
+      "options": ["Karthigai Deepam", "Panguni Uttiram", "Skanda Shashti", "Aadi Perukku"],
+      "answer": 2,
+      "explanation": "Soorasamharam is staged on the sixth day of Skanda Shashti, most famously on the beach at Tiruchendur."
+    },
+    {
+      "id": "thaipusam-q28",
+      "difficulty": "hard",
+      "q": "Which Tamil festival celebrates the birth of Murugan?",
+      "options": ["Aadi Pooram", "Panguni Uttiram", "Thai Amavasai", "Vaikasi Visakam"],
+      "answer": 3,
+      "explanation": "Murugan is believed to have been born under the Visakam star, so the Visakam day of the month Vaikasi marks his birth."
+    },
+    {
+      "id": "thaipusam-q29",
+      "difficulty": "hard",
+      "q": "At Vadalur, Thai Pusam is marked by the Jyoti Darshan of which saint's Sabha?",
+      "options": ["Vallalar", "Thirumoolar", "Manikkavasagar", "Appar"],
+      "answer": 0,
+      "explanation": "Vallalar, Ramalinga Swamigal, founded the Sathya Gnana Sabha at Vadalur, where the Thai Pusam Jyoti Darshan draws large crowds."
+    },
+    {
+      "id": "thaipusam-q30",
+      "difficulty": "hard",
+      "q": "At which of the six abodes, near Madurai, did Murugan marry Deivanai according to legend?",
+      "options": ["Swamimalai", "Pazhamudircholai", "Thiruparankundram", "Tiruchendur"],
+      "answer": 2,
+      "explanation": "Thiruparankundram, a rock-cut shrine on a hill south of Madurai, is honoured as the place of Murugan's wedding to Deivanai."
+    }
+  ]
+}

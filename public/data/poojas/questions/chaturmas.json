@@ -1,0 +1,245 @@
+{
+  "cardId": "chaturmas",
+  "questions": [
+    {
+      "id": "chaturmas-q01",
+      "difficulty": "easy",
+      "q": "During Chaturmas, which deity is said to sleep?",
+      "options": ["Ganesha", "Shiva", "Vishnu", "Brahma"],
+      "answer": 2,
+      "explanation": "Hindu tradition holds that Vishnu goes to sleep at the start of Chaturmas, which is why the period is a time of vows and restraint."
+    },
+    {
+      "id": "chaturmas-q02",
+      "difficulty": "easy",
+      "q": "Chaturmas lasts for how many months?",
+      "options": ["Three", "Four", "Six", "Two"],
+      "answer": 1,
+      "explanation": "Chatur means four and mas means month, so Chaturmas is the period of four months."
+    },
+    {
+      "id": "chaturmas-q03",
+      "difficulty": "easy",
+      "q": "Which kind of event is traditionally not held during Chaturmas?",
+      "options": ["Pilgrimages", "Funerals", "Harvest festivals", "Weddings"],
+      "answer": 3,
+      "explanation": "By custom auspicious ceremonies such as weddings and house-warmings wait until Chaturmas ends, when Vishnu is said to wake."
+    },
+    {
+      "id": "chaturmas-q04",
+      "difficulty": "easy",
+      "q": "Chaturmas begins on which Ekadashi?",
+      "options": ["Nirjala Ekadashi", "Devshayani Ekadashi", "Vaikuntha Ekadashi", "Mokshada Ekadashi"],
+      "answer": 1,
+      "explanation": "Devshayani Ekadashi, the day Vishnu is said to fall asleep, opens Chaturmas, and it falls in the bright fortnight of Ashadha."
+    },
+    {
+      "id": "chaturmas-q05",
+      "difficulty": "easy",
+      "q": "Chaturmas ends on which Ekadashi, when Vishnu is said to awaken?",
+      "options": ["Putrada Ekadashi", "Prabodhini Ekadashi", "Jaya Ekadashi", "Papmochani Ekadashi"],
+      "answer": 1,
+      "explanation": "Prabodhini, or Dev Uthani, Ekadashi falls in the bright fortnight of Kartik and marks the awakening of Vishnu."
+    },
+    {
+      "id": "chaturmas-q06",
+      "difficulty": "easy",
+      "q": "Chaturmas falls during which season of the year?",
+      "options": ["Spring", "Winter", "Summer", "The monsoon"],
+      "answer": 3,
+      "explanation": "The four months cover the rainy season, when travel was once difficult and people stayed at home and kept vows."
+    },
+    {
+      "id": "chaturmas-q07",
+      "difficulty": "easy",
+      "q": "What do Jain monks and nuns and many Hindu sannyasis traditionally do during Chaturmas?",
+      "options": ["Stay in one place", "Travel more widely", "Move to the mountains", "Take up a new order"],
+      "answer": 0,
+      "explanation": "Ascetics stay in one place for the rains and give discourses, rather than wandering from village to village."
+    },
+    {
+      "id": "chaturmas-q08",
+      "difficulty": "easy",
+      "q": "Which Maharashtra town draws lakhs of pilgrims on foot on Ashadhi Ekadashi?",
+      "options": ["Pune", "Nashik", "Kolhapur", "Pandharpur"],
+      "answer": 3,
+      "explanation": "The Ashadhi Wari ends at Pandharpur, where the deity Vitthal is worshipped on Devshayani Ekadashi."
+    },
+    {
+      "id": "chaturmas-q09",
+      "difficulty": "easy",
+      "q": "Which ceremony, the symbolic marriage of a plant to Vishnu, follows Prabodhini Ekadashi?",
+      "options": ["Gangaur", "Mangala Gauri", "Tulsi Vivah", "Vat Savitri"],
+      "answer": 2,
+      "explanation": "Tulsi Vivah, the wedding of the tulsi plant to Vishnu, is held after Vishnu wakes and is often taken as the start of the wedding season."
+    },
+    {
+      "id": "chaturmas-q10",
+      "difficulty": "easy",
+      "q": "Which serpent serves as Vishnu's bed while he sleeps?",
+      "options": ["Kaliya", "Vasuki", "Takshaka", "Shesha"],
+      "answer": 3,
+      "explanation": "Vishnu reclines on the coils of the serpent Shesha, also called Ananta, on the cosmic ocean."
+    },
+    {
+      "id": "chaturmas-q11",
+      "difficulty": "medium",
+      "q": "Which full-moon day honouring teachers falls four days after Devshayani Ekadashi?",
+      "options": ["Guru Purnima", "Sharad Purnima", "Kartik Purnima", "Buddha Purnima"],
+      "answer": 0,
+      "explanation": "Guru Purnima, also called Vyasa Purnima, is observed soon after Chaturmas begins and honours teachers, especially the sage Vyasa."
+    },
+    {
+      "id": "chaturmas-q12",
+      "difficulty": "medium",
+      "q": "Prabodhini Ekadashi is also called by which other name?",
+      "options": ["Mokshada Ekadashi", "Dev Uthani Ekadashi", "Putrada Ekadashi", "Nirjala Ekadashi"],
+      "answer": 1,
+      "explanation": "Dev Uthani means the rising of the god, a name that matches Prabodhini, meaning awakening."
+    },
+    {
+      "id": "chaturmas-q13",
+      "difficulty": "medium",
+      "q": "What is the Buddhist counterpart of Chaturmas, the monsoon retreat of monks, called?",
+      "options": ["Poson", "Uposatha", "Vassa", "Kathina"],
+      "answer": 2,
+      "explanation": "Vassa is the Buddhist rains retreat, when monks and nuns stay in one place; Kathina is a robe-offering festival that follows it."
+    },
+    {
+      "id": "chaturmas-q14",
+      "difficulty": "medium",
+      "q": "Which major festival of lights falls within Chaturmas?",
+      "options": ["Makar Sankranti", "Diwali", "Maha Shivaratri", "Holi"],
+      "answer": 1,
+      "explanation": "Diwali, along with festivals such as Raksha Bandhan and Navaratri, falls before Prabodhini Ekadashi ends Chaturmas."
+    },
+    {
+      "id": "chaturmas-q15",
+      "difficulty": "medium",
+      "q": "Why do monks traditionally stay in one place during the rains?",
+      "options": ["To collect alms in bulk", "To wait for pilgrims", "To sow the fields", "To avoid harming small life"],
+      "answer": 3,
+      "explanation": "The rains bring up insects and small creatures, so ascetics stay in one place to avoid trampling them, a practice tied to ahimsa."
+    },
+    {
+      "id": "chaturmas-q16",
+      "difficulty": "medium",
+      "q": "Vishnu is said to sleep on Shesha upon which cosmic ocean?",
+      "options": ["The ocean of sugarcane juice", "The ocean of curds", "The ocean of ghee", "The ocean of milk"],
+      "answer": 3,
+      "explanation": "Vishnu reclines on Shesha on Kshira Sagara, the ocean of milk, the same ocean that the devas and asuras churned for amrita."
+    },
+    {
+      "id": "chaturmas-q17",
+      "difficulty": "medium",
+      "q": "In which month's bright fortnight does Prabodhini Ekadashi fall?",
+      "options": ["Bhadrapad", "Kartik", "Ashwin", "Margashirsha"],
+      "answer": 1,
+      "explanation": "Prabodhini Ekadashi is the eleventh day of the bright half of Kartik, which is the same fortnight in both the northern and the southern month systems."
+    },
+    {
+      "id": "chaturmas-q18",
+      "difficulty": "medium",
+      "q": "The pilgrims who walk to Pandharpur for Ashadhi Ekadashi are called what?",
+      "options": ["Warkaris", "Yatris", "Kanwariyas", "Dandis"],
+      "answer": 0,
+      "explanation": "The Warkaris follow the Varkari tradition of devotion to Vitthal, carrying palanquins of saints on the long walk."
+    },
+    {
+      "id": "chaturmas-q19",
+      "difficulty": "medium",
+      "q": "Devshayani Ekadashi is also known by which other name?",
+      "options": ["Nirjala Ekadashi", "Ashadhi Ekadashi", "Vaikuntha Ekadashi", "Mokshada Ekadashi"],
+      "answer": 1,
+      "explanation": "Devshayani Ekadashi is called Ashadhi Ekadashi in Maharashtra after the month of its occurrence."
+    },
+    {
+      "id": "chaturmas-q20",
+      "difficulty": "medium",
+      "q": "Which festival of lamps at Varanasi's ghats falls four days after Prabodhini Ekadashi?",
+      "options": ["Dev Deepawali", "Govardhan Puja", "Kali Puja", "Chhath"],
+      "answer": 0,
+      "explanation": "Dev Deepawali, the festival of the gods' lamps, is celebrated at the Ganga ghats of Varanasi on the full moon four days after Prabodhini Ekadashi."
+    },
+    {
+      "id": "chaturmas-q21",
+      "difficulty": "medium",
+      "q": "By the Pandharpur legend, which devotee made Vitthal wait standing on a brick?",
+      "options": ["Pundalik", "Prahlada", "Ambarisha", "Dhruva"],
+      "answer": 0,
+      "explanation": "Pundalik was serving his parents when the Lord came to him, so he threw a brick for Vitthal to stand on, as the deity does at Pandharpur."
+    },
+    {
+      "id": "chaturmas-q22",
+      "difficulty": "medium",
+      "q": "In Prabodhini Ekadashi, what does the word Prabodhini refer to?",
+      "options": ["Awakening", "Fasting", "Offering", "Sleeping"],
+      "answer": 0,
+      "explanation": "Prabodhini means awakening, since the day is believed to mark Vishnu waking from sleep."
+    },
+    {
+      "id": "chaturmas-q23",
+      "difficulty": "hard",
+      "q": "Which saint's palanquin sets out from Alandi for the Ashadhi Wari to Pandharpur?",
+      "options": ["Janabai", "Eknath", "Namdev", "Dnyaneshwar"],
+      "answer": 3,
+      "explanation": "Sant Dnyaneshwar's palkhi starts from Alandi near Pune, while Sant Tukaram's palkhi starts from Dehu."
+    },
+    {
+      "id": "chaturmas-q24",
+      "difficulty": "hard",
+      "q": "At Pandharpur, which Wari coincides with Prabodhini Ekadashi at the end of Chaturmas?",
+      "options": ["Shravani", "Chaitri", "Kartiki", "Maghi"],
+      "answer": 2,
+      "explanation": "Pandharpur has four main Waris, and the Kartiki Wari falls on Prabodhini Ekadashi, the day Chaturmas ends."
+    },
+    {
+      "id": "chaturmas-q25",
+      "difficulty": "hard",
+      "q": "According to one legend of Devshayani Ekadashi, Vishnu spends Chaturmas as the guest of which king in Patala?",
+      "options": ["Prahlada", "Bali", "Hiranyakashipu", "Ravana"],
+      "answer": 1,
+      "explanation": "In this tradition, Vishnu in the Vamana form promised to stay with King Bali in the nether world, and the four months recall that promise."
+    },
+    {
+      "id": "chaturmas-q26",
+      "difficulty": "hard",
+      "q": "Which Ekadashi, in the middle of Chaturmas, is said to mark Vishnu turning on his side in sleep?",
+      "options": ["Mokshada Ekadashi", "Vijaya Ekadashi", "Parivartini Ekadashi", "Putrada Ekadashi"],
+      "answer": 2,
+      "explanation": "Parivartini, also called Parsva Ekadashi, falls in the bright fortnight of Bhadrapad, and parivartini means turning over."
+    },
+    {
+      "id": "chaturmas-q27",
+      "difficulty": "hard",
+      "q": "In the legend of Tulsi, she was originally the wife of which demon king?",
+      "options": ["Jalandhara", "Hiranyakashipu", "Ravana", "Bali"],
+      "answer": 0,
+      "explanation": "Vrinda, who became the tulsi plant, was Jalandhara's devoted wife, and Tulsi Vivah honours her marriage to Vishnu."
+    },
+    {
+      "id": "chaturmas-q28",
+      "difficulty": "hard",
+      "q": "Which Vedic sacrifice belongs to the Chaturmasya rites performed at the junctions of the seasons?",
+      "options": ["Varunapraghasa", "Rajasuya", "Agnishtoma", "Ashvamedha"],
+      "answer": 0,
+      "explanation": "The Vedic Chaturmasya has three parvans: Vaishvadeva, Varunapraghasa and Sakamedha, performed at the seasonal junctions."
+    },
+    {
+      "id": "chaturmas-q29",
+      "difficulty": "hard",
+      "q": "Vishnu's cosmic sleep is called what?",
+      "options": ["Dhyana", "Samadhi", "Yoga nidra", "Tapas"],
+      "answer": 2,
+      "explanation": "Yoga nidra is the divine sleep in which Vishnu rests on the cosmic ocean, and Chaturmas recalls it."
+    },
+    {
+      "id": "chaturmas-q30",
+      "difficulty": "hard",
+      "q": "How long does the Buddhist rains retreat, Vassa, traditionally last?",
+      "options": ["Four months", "Six months", "Three months", "One month"],
+      "answer": 2,
+      "explanation": "Vassa lasts three months, shorter than Chaturmas, and ends with festivals such as Kathina."
+    }
+  ]
+}

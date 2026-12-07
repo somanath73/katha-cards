@@ -1,0 +1,245 @@
+{
+  "cardId": "sixteen-samskaras",
+  "questions": [
+    {
+      "id": "sixteen-samskaras-q01",
+      "difficulty": "easy",
+      "q": "Hindu life-cycle rites from conception to cremation are traditionally counted as how many samskaras?",
+      "options": ["Twenty-four", "Sixteen", "Twelve", "Ten"],
+      "answer": 1,
+      "explanation": "The shodasha samskaras are the sixteen sacraments that mark a Hindu life from before birth to the funeral fire."
+    },
+    {
+      "id": "sixteen-samskaras-q02",
+      "difficulty": "easy",
+      "q": "The word samskara is best understood as meaning what?",
+      "options": ["Pilgrimage or journey", "Fasting or restraint", "Sacrifice or offering", "Refinement or perfecting"],
+      "answer": 3,
+      "explanation": "A samskara is a rite that refines and sanctifies a person at a threshold of life."
+    },
+    {
+      "id": "sixteen-samskaras-q03",
+      "difficulty": "easy",
+      "q": "The last of the sixteen samskaras, Antyeshti, is the rite of what?",
+      "options": ["Initiation", "Naming", "Cremation", "Marriage"],
+      "answer": 2,
+      "explanation": "Antyeshti is the funeral rite that closes the series, so the sixteen run from conception to the pyre."
+    },
+    {
+      "id": "sixteen-samskaras-q04",
+      "difficulty": "easy",
+      "q": "Which samskara marks the baby's first solid food, often sweet rice?",
+      "options": ["Jatakarma", "Annaprashana", "Namakarana", "Karnavedha"],
+      "answer": 1,
+      "explanation": "Annaprashana is the first feeding of grain to the child, usually around the sixth month."
+    },
+    {
+      "id": "sixteen-samskaras-q05",
+      "difficulty": "easy",
+      "q": "Which samskara gives a boy the sacred thread and teaches him the Gayatri mantra?",
+      "options": ["Samavartana", "Upanayana", "Chudakarana", "Vivaha"],
+      "answer": 1,
+      "explanation": "Upanayana is the initiation that begins a boy's student life under a teacher."
+    },
+    {
+      "id": "sixteen-samskaras-q06",
+      "difficulty": "easy",
+      "q": "Which samskara is the first shaving of a child's head?",
+      "options": ["Chudakarana", "Karnavedha", "Keshanta", "Nishkramana"],
+      "answer": 0,
+      "explanation": "Chudakarana, also called mundan, is the tonsure of a young child, often done in the first or third year."
+    },
+    {
+      "id": "sixteen-samskaras-q07",
+      "difficulty": "easy",
+      "q": "Which samskara is the Hindu wedding?",
+      "options": ["Vivaha", "Antyeshti", "Upanayana", "Garbhadhana"],
+      "answer": 0,
+      "explanation": "Vivaha, performed with the sacred fire as witness, is the samskara that begins the householder's life."
+    },
+    {
+      "id": "sixteen-samskaras-q08",
+      "difficulty": "easy",
+      "q": "Which of the sixteen samskaras is the piercing of the ears?",
+      "options": ["Vedarambha", "Simantonnayana", "Karnavedha", "Chudakarana"],
+      "answer": 2,
+      "explanation": "Karnavedha, from karna meaning ear and vedha meaning piercing, is the ear-boring rite of childhood."
+    },
+    {
+      "id": "sixteen-samskaras-q09",
+      "difficulty": "easy",
+      "q": "The detailed procedure for the household samskaras is set out in which class of ancient texts?",
+      "options": ["Grihya Sutras", "Brahma Sutras", "Shulba Sutras", "Yoga Sutras"],
+      "answer": 0,
+      "explanation": "The Grihya Sutras, attached to the Vedic schools, give the rules for domestic rites from pregnancy to the funeral."
+    },
+    {
+      "id": "sixteen-samskaras-q10",
+      "difficulty": "easy",
+      "q": "Which samskara is the naming of the baby?",
+      "options": ["Nishkramana", "Namakarana", "Annaprashana", "Jatakarma"],
+      "answer": 1,
+      "explanation": "Namakarana is held some days after birth, traditionally on the eleventh or twelfth day."
+    },
+    {
+      "id": "sixteen-samskaras-q11",
+      "difficulty": "medium",
+      "q": "Which samskara is traditionally listed first, before the child is even conceived?",
+      "options": ["Simantonnayana", "Garbhadhana", "Pumsavana", "Jatakarma"],
+      "answer": 1,
+      "explanation": "Garbhadhana is the rite of conception, the opening samskara in most lists."
+    },
+    {
+      "id": "sixteen-samskaras-q12",
+      "difficulty": "medium",
+      "q": "Which samskara stands second in the usual list, between Garbhadhana and Simantonnayana?",
+      "options": ["Pumsavana", "Jatakarma", "Nishkramana", "Namakarana"],
+      "answer": 0,
+      "explanation": "Pumsavana is a prenatal rite held in early pregnancy, followed later by Simantonnayana."
+    },
+    {
+      "id": "sixteen-samskaras-q13",
+      "difficulty": "medium",
+      "q": "Simantonnayana, the parting of the hair, is a rite of which stage of life?",
+      "options": ["Old age", "Infancy", "Pregnancy", "Student life"],
+      "answer": 2,
+      "explanation": "Simantonnayana is the prenatal rite in which the husband parts the expectant mother's hair; Seemantham and godh bharai continue it."
+    },
+    {
+      "id": "sixteen-samskaras-q14",
+      "difficulty": "medium",
+      "q": "Which samskara marks the moment of birth itself?",
+      "options": ["Nishkramana", "Annaprashana", "Jatakarma", "Namakarana"],
+      "answer": 2,
+      "explanation": "Jatakarma is performed on the birth of the child, before the later rites of naming and first outing."
+    },
+    {
+      "id": "sixteen-samskaras-q15",
+      "difficulty": "medium",
+      "q": "Nishkramana is the samskara of which event in a baby's early life?",
+      "options": ["First outing from the house", "First taste of rice", "First haircut", "First letters"],
+      "answer": 0,
+      "explanation": "Nishkramana means going out; the infant is taken outside the home for the first time in a small ceremony."
+    },
+    {
+      "id": "sixteen-samskaras-q16",
+      "difficulty": "medium",
+      "q": "Which samskara marks the start of a child's formal study of the Vedas?",
+      "options": ["Vedarambha", "Annaprashana", "Karnavedha", "Keshanta"],
+      "answer": 0,
+      "explanation": "Vedarambha, the beginning of Vedic study, follows the thread ceremony in the traditional order."
+    },
+    {
+      "id": "sixteen-samskaras-q17",
+      "difficulty": "medium",
+      "q": "Which samskara marks the end of studentship and the student's return home?",
+      "options": ["Karnavedha", "Upanayana", "Samavartana", "Vedarambha"],
+      "answer": 2,
+      "explanation": "Samavartana means returning; in the old gurukula scheme the graduate took a ritual bath and went home."
+    },
+    {
+      "id": "sixteen-samskaras-q18",
+      "difficulty": "medium",
+      "q": "Which samskara marks a youth's first shave of the beard?",
+      "options": ["Karnavedha", "Samavartana", "Keshanta", "Chudakarana"],
+      "answer": 2,
+      "explanation": "Keshanta, the end of the hair, is traditionally performed around the sixteenth year."
+    },
+    {
+      "id": "sixteen-samskaras-q19",
+      "difficulty": "medium",
+      "q": "The upanayana is said to make a person dvija; what does dvija mean?",
+      "options": ["Well-born", "Self-born", "Twice-born", "Fire-born"],
+      "answer": 2,
+      "explanation": "Dvija means born twice, once physically and again through initiation into Vedic learning."
+    },
+    {
+      "id": "sixteen-samskaras-q20",
+      "difficulty": "medium",
+      "q": "By what other name is the Chudakarana samskara known?",
+      "options": ["Annaprashana", "Chaula", "Karnavedha", "Jatakarma"],
+      "answer": 1,
+      "explanation": "Chaula or choula is the old name for the tonsure rite, close to mundan, its present-day name."
+    },
+    {
+      "id": "sixteen-samskaras-q21",
+      "difficulty": "medium",
+      "q": "Which law book's second chapter deals with the samskaras and the student's life?",
+      "options": ["Arthashastra", "Kama Sutra", "Natya Shastra", "Manusmriti"],
+      "answer": 3,
+      "explanation": "The Manusmriti sets out the rites from conception onward in its second chapter, along with the rules for the student."
+    },
+    {
+      "id": "sixteen-samskaras-q22",
+      "difficulty": "medium",
+      "q": "Which stage of life, or ashrama, begins with the Vivaha samskara?",
+      "options": ["Grihastha", "Vanaprastha", "Brahmacharya", "Sannyasa"],
+      "answer": 0,
+      "explanation": "Marriage opens the householder's stage, grihastha, the second of the four ashramas."
+    },
+    {
+      "id": "sixteen-samskaras-q23",
+      "difficulty": "hard",
+      "q": "The Grihya Sutra of Gobhila belongs to the school of which Veda?",
+      "options": ["Rigveda", "Samaveda", "Yajurveda", "Atharvaveda"],
+      "answer": 1,
+      "explanation": "Gobhila's Grihya Sutra is a Samaveda text and is cited for domestic rites such as marriage."
+    },
+    {
+      "id": "sixteen-samskaras-q24",
+      "difficulty": "hard",
+      "q": "The Grihya Sutra of Ashvalayana is a text of which Veda?",
+      "options": ["Samaveda", "Atharvaveda", "Yajurveda", "Rigveda"],
+      "answer": 3,
+      "explanation": "Ashvalayana's Grihya Sutra belongs to the Rigveda school and is a key source for the samskaras."
+    },
+    {
+      "id": "sixteen-samskaras-q25",
+      "difficulty": "hard",
+      "q": "What does Antyeshti literally mean?",
+      "options": ["Last journey", "Final blessing", "Closing prayer", "Last sacrifice"],
+      "answer": 3,
+      "explanation": "Antyeshti, from antya meaning last and ishti meaning sacrifice, names the funeral as the final offering of a life."
+    },
+    {
+      "id": "sixteen-samskaras-q26",
+      "difficulty": "hard",
+      "q": "Which ancient Dharmasutra is known for listing forty samskaras?",
+      "options": ["Apastamba Dharmasutra", "Baudhayana Dharmasutra", "Vasishtha Dharmasutra", "Gautama Dharmasutra"],
+      "answer": 3,
+      "explanation": "Gautama's list of forty samskaras, with eight good qualities, is older than the later standard list of sixteen."
+    },
+    {
+      "id": "sixteen-samskaras-q27",
+      "difficulty": "hard",
+      "q": "By what other name, linked with the gift of a cow, is the Keshanta samskara known in the Grihya Sutras?",
+      "options": ["Goshala", "Gopalana", "Gopuja", "Godana"],
+      "answer": 3,
+      "explanation": "Godana, the gift of a cow, gives the shaving rite of youth its alternative name in some texts."
+    },
+    {
+      "id": "sixteen-samskaras-q28",
+      "difficulty": "hard",
+      "q": "According to Manusmriti, the marriage rite stands for women in place of which samskara?",
+      "options": ["Namakarana", "Samavartana", "Annaprashana", "Upanayana"],
+      "answer": 3,
+      "explanation": "Manu describes the wedding as the Vedic samskara of women, equivalent to the thread ceremony of men."
+    },
+    {
+      "id": "sixteen-samskaras-q29",
+      "difficulty": "hard",
+      "q": "What does Garbhadhana literally mean?",
+      "options": ["Placing of the embryo", "Parting of the hair", "First outing", "Rite of birth"],
+      "answer": 0,
+      "explanation": "Garbha is the womb or embryo and adhana is placing, so the name denotes the rite of conception."
+    },
+    {
+      "id": "sixteen-samskaras-q30",
+      "difficulty": "hard",
+      "q": "In the Jatakarma samskara of the Grihya Sutras, the newborn is traditionally given a taste of which two foods?",
+      "options": ["Milk and rice", "Honey and ghee", "Sesame and jaggery", "Curd and sugar"],
+      "answer": 1,
+      "explanation": "Honey and ghee are given to the baby at birth in the classic description, with mantras for long life."
+    }
+  ]
+}

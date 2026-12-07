@@ -1,0 +1,245 @@
+{
+  "cardId": "griha-pravesh",
+  "questions": [
+    {
+      "id": "griha-pravesh-q01",
+      "difficulty": "easy",
+      "q": "What is traditionally boiled in the new kitchen until it overflows at Griha Pravesh?",
+      "options": ["Milk", "Water", "Oil", "Tea"],
+      "answer": 0,
+      "explanation": "Boiling milk until it overflows is a sign of abundance, and the first drink is often shared with family and guests."
+    },
+    {
+      "id": "griha-pravesh-q02",
+      "difficulty": "easy",
+      "q": "What does the Sanskrit word griha mean?",
+      "options": ["Temple", "House", "Garden", "Village"],
+      "answer": 1,
+      "explanation": "Griha means house or home, and pravesh means entry, so Griha Pravesh is the entering of a new house."
+    },
+    {
+      "id": "griha-pravesh-q03",
+      "difficulty": "easy",
+      "q": "Which fire ritual is usually performed at a house-warming?",
+      "options": ["Pushpanjali", "Tulabharam", "Havan", "Rathotsava"],
+      "answer": 2,
+      "explanation": "The havan, with offerings of ghee and grain into a sacred fire, is usually part of the pooja at Griha Pravesh."
+    },
+    {
+      "id": "griha-pravesh-q04",
+      "difficulty": "easy",
+      "q": "The doorway of a new home is traditionally hung with a string of which leaves?",
+      "options": ["Mango", "Banyan", "Neem", "Tulsi"],
+      "answer": 0,
+      "explanation": "A toran of mango leaves, often with marigold flowers, is hung over the door as a sign of welcome."
+    },
+    {
+      "id": "griha-pravesh-q05",
+      "difficulty": "easy",
+      "q": "Vastu Shanti is a rite connected with the traditional Indian science of what?",
+      "options": ["Building and dwellings", "Medicine", "Grammar", "Astronomy"],
+      "answer": 0,
+      "explanation": "Vastu Shastra deals with the design of buildings, and Vastu Shanti is a rite to calm and bless the site."
+    },
+    {
+      "id": "griha-pravesh-q06",
+      "difficulty": "easy",
+      "q": "What is the auspicious time for entering the new home called?",
+      "options": ["Muhurat", "Sankalpa", "Pradakshina", "Nakshatra"],
+      "answer": 0,
+      "explanation": "A muhurat is chosen on the advice of a priest or astrologer, and the family enters at that moment."
+    },
+    {
+      "id": "griha-pravesh-q07",
+      "difficulty": "easy",
+      "q": "Which almanac do priests consult to fix the muhurat?",
+      "options": ["Mahabharata", "Arthashastra", "Panchang", "Manusmriti"],
+      "answer": 2,
+      "explanation": "The Panchang lists the tithi, weekday, nakshatra, yoga and karana, from which auspicious timings are chosen."
+    },
+    {
+      "id": "griha-pravesh-q08",
+      "difficulty": "easy",
+      "q": "What is the pot of water, topped with mango leaves and a coconut, called?",
+      "options": ["Thali", "Diya", "Chowki", "Kalasha"],
+      "answer": 3,
+      "explanation": "The kalasha, also called purna kumbha, stands for fullness and prosperity and is placed at the pooja or carried in."
+    },
+    {
+      "id": "griha-pravesh-q09",
+      "difficulty": "easy",
+      "q": "Which deity is invoked first in the pooja at a house-warming?",
+      "options": ["Kartikeya", "Ganesha", "Hanuman", "Surya"],
+      "answer": 1,
+      "explanation": "Ganesha, the remover of obstacles, is worshipped first so that the rest of the rites may go without hindrance."
+    },
+    {
+      "id": "griha-pravesh-q10",
+      "difficulty": "easy",
+      "q": "Which god of fire is the witness of the havan?",
+      "options": ["Vayu", "Varuna", "Surya", "Agni"],
+      "answer": 3,
+      "explanation": "Agni carries the offerings to the other gods, which is why a sacred fire marks so many Hindu rites."
+    },
+    {
+      "id": "griha-pravesh-q11",
+      "difficulty": "medium",
+      "q": "Vastu Shanti propitiates which presiding spirit of the site?",
+      "options": ["Vastu Purusha", "Yama", "Nandi", "Kubera"],
+      "answer": 0,
+      "explanation": "Vastu Purusha is the spirit of the plot and the dwelling, honoured so that the house may be peaceful."
+    },
+    {
+      "id": "griha-pravesh-q12",
+      "difficulty": "medium",
+      "q": "Which four-month period, when Vishnu is said to sleep, is generally avoided for house-entry?",
+      "options": ["Chaturmas", "Vasant Ritu", "Uttarayana", "Navaratri"],
+      "answer": 0,
+      "explanation": "Chaturmas, the monsoon months of Vishnu's sleep, is traditionally avoided for house-entry, though customs vary."
+    },
+    {
+      "id": "griha-pravesh-q13",
+      "difficulty": "medium",
+      "q": "In many South Indian families, which animals are led into the new home first, as an auspicious sign?",
+      "options": ["A horse", "A cow and calf", "A pair of goats", "An elephant"],
+      "answer": 1,
+      "explanation": "Leading a cow with her calf in is a custom in several families, as the cow is regarded as sacred."
+    },
+    {
+      "id": "griha-pravesh-q14",
+      "difficulty": "medium",
+      "q": "Which Vishnu pooja is often held along with the house-warming?",
+      "options": ["Ahoi Ashtami", "Gangaur", "Hartalika Teej", "Satyanarayan Pooja"],
+      "answer": 3,
+      "explanation": "Satyanarayan Pooja is a common household thanksgiving, so many families hold it with the house-warming."
+    },
+    {
+      "id": "griha-pravesh-q15",
+      "difficulty": "medium",
+      "q": "Which of these is one of the five limbs of the Panchang?",
+      "options": ["Gotra", "Tithi", "Dasha", "Bhava"],
+      "answer": 1,
+      "explanation": "The five limbs of the Panchang are tithi, vara, nakshatra, yoga and karana."
+    },
+    {
+      "id": "griha-pravesh-q16",
+      "difficulty": "medium",
+      "q": "Before stepping in, the family often worships which part of the new house?",
+      "options": ["The threshold", "The roof", "The back wall", "The terrace"],
+      "answer": 0,
+      "explanation": "Dehali pooja honours the threshold, and a rangoli at the door welcomes Lakshmi."
+    },
+    {
+      "id": "griha-pravesh-q17",
+      "difficulty": "medium",
+      "q": "Which clarified butter is poured into the havan fire?",
+      "options": ["Honey", "Ghee", "Oil", "Milk"],
+      "answer": 1,
+      "explanation": "Ghee is the chief oblation in a havan, poured with a ladle while mantras are chanted."
+    },
+    {
+      "id": "griha-pravesh-q18",
+      "difficulty": "medium",
+      "q": "Sticks of which tree's wood are commonly used as samidha for the havan fire?",
+      "options": ["Rosewood", "Bamboo", "Mango", "Teak"],
+      "answer": 2,
+      "explanation": "Mango, peepal and palash are among the woods used for the sacred fire, while bamboo is avoided."
+    },
+    {
+      "id": "griha-pravesh-q19",
+      "difficulty": "medium",
+      "q": "In Vastu tradition, in which corner is the kitchen ideally placed, the corner of Agni?",
+      "options": ["South-west", "North-east", "North-west", "South-east"],
+      "answer": 3,
+      "explanation": "Vastu assigns the south-east to Agni, the god of fire, so the kitchen is traditionally placed there."
+    },
+    {
+      "id": "griha-pravesh-q20",
+      "difficulty": "medium",
+      "q": "In Vastu tradition, which corner is favoured for the pooja room?",
+      "options": ["North-west", "South-east", "South-west", "North-east"],
+      "answer": 3,
+      "explanation": "The north-east, called Ishanya, is regarded as the holiest corner of the house and is favoured for the pooja room."
+    },
+    {
+      "id": "griha-pravesh-q21",
+      "difficulty": "medium",
+      "q": "Who is the divine architect of the gods, linked with Vastu and craftsmanship?",
+      "options": ["Brihaspati", "Kubera", "Vishwakarma", "Maya"],
+      "answer": 2,
+      "explanation": "Vishwakarma is honoured as the architect of the gods and the patron of craftsmen and builders."
+    },
+    {
+      "id": "griha-pravesh-q22",
+      "difficulty": "medium",
+      "q": "Which pooja of the nine planets is often performed along with Vastu Shanti at a house-warming?",
+      "options": ["Mangala Gauri", "Garuda Pooja", "Navagraha Pooja", "Ganga Aarti"],
+      "answer": 2,
+      "explanation": "Navagraha Pooja, with offerings to the Sun, Moon and other grahas, is often held at Griha Pravesh to invoke peace."
+    },
+    {
+      "id": "griha-pravesh-q23",
+      "difficulty": "hard",
+      "q": "Which Purana tells the origin of Vastu Purusha, a giant pinned down by the gods?",
+      "options": ["Agni Purana", "Vayu Purana", "Matsya Purana", "Bhagavata Purana"],
+      "answer": 2,
+      "explanation": "The Matsya Purana tells how Vastu Purusha was pinned down by the gods, who then entered the site in his body."
+    },
+    {
+      "id": "griha-pravesh-q24",
+      "difficulty": "hard",
+      "q": "Which text on building and sculpture is attributed to the asura architect Maya?",
+      "options": ["Mayamata", "Samarangana Sutradhara", "Manasara", "Vishwakarma Prakasha"],
+      "answer": 0,
+      "explanation": "The Mayamata is a treatise on architecture, houses and temples that is attributed to Maya."
+    },
+    {
+      "id": "griha-pravesh-q25",
+      "difficulty": "hard",
+      "q": "In Vastu Shastra, the site is mapped on a mandala of which shape?",
+      "options": ["Circle", "Square", "Triangle", "Hexagon"],
+      "answer": 1,
+      "explanation": "The Vastu Purusha mandala is a square grid, with deities assigned to its squares and directions."
+    },
+    {
+      "id": "griha-pravesh-q26",
+      "difficulty": "hard",
+      "q": "Which deity presides over the central space of the Vastu mandala, called Brahmasthana?",
+      "options": ["Shiva", "Brahma", "Vishnu", "Indra"],
+      "answer": 1,
+      "explanation": "Brahmasthana is named for Brahma, and the centre of the dwelling is traditionally kept open."
+    },
+    {
+      "id": "griha-pravesh-q27",
+      "difficulty": "hard",
+      "q": "Which deity guards the east in the system of Dikpalas?",
+      "options": ["Varuna", "Kubera", "Indra", "Yama"],
+      "answer": 2,
+      "explanation": "Indra guards the east, Yama the south, Varuna the west and Kubera the north."
+    },
+    {
+      "id": "griha-pravesh-q28",
+      "difficulty": "hard",
+      "q": "Which festival marks the start of Uttarayana, the sun's northward journey, often held auspicious for new beginnings?",
+      "options": ["Vasant Panchami", "Ratha Saptami", "Ugadi", "Makar Sankranti"],
+      "answer": 3,
+      "explanation": "Makar Sankranti marks the sun's entry into Makara, and the Uttarayana period that follows is considered auspicious."
+    },
+    {
+      "id": "griha-pravesh-q29",
+      "difficulty": "hard",
+      "q": "Which Upaveda, the auxiliary Veda of the arts, deals with architecture?",
+      "options": ["Ayurveda", "Dhanurveda", "Gandharvaveda", "Sthapatyaveda"],
+      "answer": 3,
+      "explanation": "Sthapatyaveda, the science of building, is traditionally listed with Ayurveda, Dhanurveda and Gandharvaveda as an Upaveda."
+    },
+    {
+      "id": "griha-pravesh-q30",
+      "difficulty": "hard",
+      "q": "The word Vastu comes from a Sanskrit root meaning to do what?",
+      "options": ["Build", "Dwell", "Worship", "Measure"],
+      "answer": 1,
+      "explanation": "Vastu derives from the root vas, to dwell, so it denotes a dwelling place."
+    }
+  ]
+}

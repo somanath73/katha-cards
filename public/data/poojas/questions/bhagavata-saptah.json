@@ -1,0 +1,245 @@
+{
+  "cardId": "bhagavata-saptah",
+  "questions": [
+    {
+      "id": "bhagavata-saptah-q01",
+      "difficulty": "easy",
+      "q": "Which text is recited and explained over seven days in a Bhagavata Saptah?",
+      "options": ["The Devi Mahatmya", "The Bhagavata Purana", "The Shiva Purana", "The Bhagavad Gita"],
+      "answer": 1,
+      "explanation": "The Saptah is a week-long reading and exposition of the Bhagavata Purana, the great Purana of Vishnu and Krishna."
+    },
+    {
+      "id": "bhagavata-saptah-q02",
+      "difficulty": "easy",
+      "q": "Which sage first narrated the Bhagavata Purana to King Parikshit, the model for the Saptah?",
+      "options": ["Vasishtha", "Vishwamitra", "Narada", "Shuka"],
+      "answer": 3,
+      "explanation": "Shukadeva, the son of Vyasa, recited the Bhagavata to Parikshit, and every Saptah recalls that first telling."
+    },
+    {
+      "id": "bhagavata-saptah-q03",
+      "difficulty": "easy",
+      "q": "Why did King Parikshit have only seven days left when he heard the Bhagavata?",
+      "options": ["He was cursed to die of a snakebite", "He had fallen gravely ill in battle", "He was told the world would end", "He had vowed to give up his throne"],
+      "answer": 0,
+      "explanation": "A sage's son cursed Parikshit to die of a serpent's bite within seven days, so he spent them hearing the Bhagavata."
+    },
+    {
+      "id": "bhagavata-saptah-q04",
+      "difficulty": "easy",
+      "q": "What does saptah mean in Bhagavata Saptah?",
+      "options": ["A garland", "A week", "A recital", "A vow"],
+      "answer": 1,
+      "explanation": "Saptah, from sapta meaning seven, is a period of seven days, matching the seven days Parikshit had left."
+    },
+    {
+      "id": "bhagavata-saptah-q05",
+      "difficulty": "easy",
+      "q": "Which god's life and deeds form the best-loved part of the Bhagavata Purana heard at a Saptah?",
+      "options": ["Ganesha", "Krishna", "Rama", "Shiva"],
+      "answer": 1,
+      "explanation": "The story of Krishna's birth, his childhood in Vrindavan and his later life is the heart of most Saptahs."
+    },
+    {
+      "id": "bhagavata-saptah-q06",
+      "difficulty": "easy",
+      "q": "Which serpent king, according to the Bhagavata, bit King Parikshit on the seventh day?",
+      "options": ["Vasuki", "Adisesha", "Takshaka", "Kaliya"],
+      "answer": 2,
+      "explanation": "Takshaka fulfilled the curse, after Parikshit had heard the whole Bhagavata and turned his mind to the Lord."
+    },
+    {
+      "id": "bhagavata-saptah-q07",
+      "difficulty": "easy",
+      "q": "King Parikshit, who heard the first Bhagavata recital, was the grandson of which Pandava?",
+      "options": ["Arjuna", "Yudhishthira", "Bhima", "Nakula"],
+      "answer": 0,
+      "explanation": "Parikshit was the son of Abhimanyu and Uttara, and so the grandson of Arjuna; he ruled at Hastinapura after the Pandavas."
+    },
+    {
+      "id": "bhagavata-saptah-q08",
+      "difficulty": "easy",
+      "q": "Who is traditionally credited with composing the Bhagavata Purana recited at a Saptah?",
+      "options": ["Valmiki", "Jayadeva", "Vyasa", "Kalidasa"],
+      "answer": 2,
+      "explanation": "Tradition ascribes the Bhagavata to Vyasa, who is said to have taught it to his son Shuka."
+    },
+    {
+      "id": "bhagavata-saptah-q09",
+      "difficulty": "easy",
+      "q": "In North India, what is the speaker who expounds the Bhagavata at a Saptah commonly called?",
+      "options": ["Kathavachak", "Ojha", "Hotr", "Pujari"],
+      "answer": 0,
+      "explanation": "The kathavachak reads the verses and explains them, often with songs, to the listeners gathered over the seven days."
+    },
+    {
+      "id": "bhagavata-saptah-q10",
+      "difficulty": "easy",
+      "q": "What is the raised seat from which the Bhagavata is expounded at a Saptah called?",
+      "options": ["Yagnavedi", "Vyasapeetha", "Garbhagriha", "Simhasana"],
+      "answer": 1,
+      "explanation": "The speaker's seat is the vyasapeetha, named after Vyasa, and the speaker is honoured as Vyasa's representative."
+    },
+    {
+      "id": "bhagavata-saptah-q11",
+      "difficulty": "medium",
+      "q": "Into how many skandhas, or books, is the Bhagavata Purana divided?",
+      "options": ["Eighteen", "Seven", "Ten", "Twelve"],
+      "answer": 3,
+      "explanation": "The twelve skandhas are spread across the seven days of a Saptah, the book on Krishna's life taking the largest share."
+    },
+    {
+      "id": "bhagavata-saptah-q12",
+      "difficulty": "medium",
+      "q": "Why did Parikshit earn the curse that led to the first Bhagavata recital?",
+      "options": ["He insulted his own guru", "He killed a sacred cow", "He draped a dead snake on a sage", "He stole a sage's cow"],
+      "answer": 2,
+      "explanation": "Angered at a silent, meditating sage, Parikshit laid a dead snake on his shoulders, and the sage's son cursed him."
+    },
+    {
+      "id": "bhagavata-saptah-q13",
+      "difficulty": "medium",
+      "q": "Which sage's son pronounced the curse on King Parikshit?",
+      "options": ["Shamika", "Gautama", "Kashyapa", "Durvasa"],
+      "answer": 0,
+      "explanation": "Shringi, son of the sage Shamika, cursed the king for insulting his father, though Shamika himself regretted it."
+    },
+    {
+      "id": "bhagavata-saptah-q14",
+      "difficulty": "medium",
+      "q": "In the Bhagavata Mahatmya, which ghost was freed by hearing a Bhagavata Saptah read by his brother Gokarna?",
+      "options": ["Jada Bharata", "Gajendra", "Dhundhukari", "Ajamila"],
+      "answer": 2,
+      "explanation": "Dhundhukari sat in a seven-jointed bamboo, and one joint split each day of the Saptah until he was released."
+    },
+    {
+      "id": "bhagavata-saptah-q15",
+      "difficulty": "medium",
+      "q": "In the Bhagavata Mahatmya, Bhakti appears as a young woman whose two sons are which pair?",
+      "options": ["Nara and Narayana", "Jnana and Vairagya", "Lava and Kusha", "Dharma and Artha"],
+      "answer": 1,
+      "explanation": "Bhakti's aged, weary sons Jnana and Vairagya are revived when the Sanaka sages recite the Bhagavata to Narada."
+    },
+    {
+      "id": "bhagavata-saptah-q16",
+      "difficulty": "medium",
+      "q": "In which book of the Bhagavata Purana is Krishna's life told?",
+      "options": ["The first", "The tenth", "The twelfth", "The fifth"],
+      "answer": 1,
+      "explanation": "The tenth skandha, the longest, covers Krishna's birth, his boyhood in Vraja and his later life in Mathura and Dwarka."
+    },
+    {
+      "id": "bhagavata-saptah-q17",
+      "difficulty": "medium",
+      "q": "The five chapters of the Bhagavata on Krishna's dance with the gopis are known as what?",
+      "options": ["Rasa Panchadhyayi", "Gopika Gita", "Uddhava Gita", "Kapila Gita"],
+      "answer": 0,
+      "explanation": "The Rasa Panchadhyayi in the tenth skandha describes the Rasa Lila, and is a high point of many Saptahs."
+    },
+    {
+      "id": "bhagavata-saptah-q18",
+      "difficulty": "medium",
+      "q": "Which sage-poet, in the Bhagavata's frame, retells Shuka's narration to the sages of the Naimisha forest?",
+      "options": ["Agastya", "Suta", "Markandeya", "Bhrigu"],
+      "answer": 1,
+      "explanation": "Suta, also called Ugrashravas, had heard Shuka recite to Parikshit and repeated the Purana to Shaunaka and the sages at Naimisharanya."
+    },
+    {
+      "id": "bhagavata-saptah-q19",
+      "difficulty": "medium",
+      "q": "Which Sanskrit poem condensing the Bhagavata, composed at Guruvayur, is beloved in Kerala?",
+      "options": ["Mukundamala", "Krishna Karnamritam", "Gita Govinda", "Narayaniyam"],
+      "answer": 3,
+      "explanation": "Melpathur Narayana Bhattathiri composed the Narayaniyam in the 16th century, praying to the Guruvayur deity."
+    },
+    {
+      "id": "bhagavata-saptah-q20",
+      "difficulty": "medium",
+      "q": "Which child devotee, saved by Vishnu as Narasimha, is a story told at a Bhagavata Saptah?",
+      "options": ["Dhruva", "Nachiketa", "Markandeya", "Prahlada"],
+      "answer": 3,
+      "explanation": "The seventh skandha tells of Prahlada, whose faith in Vishnu brought Narasimha out of a pillar to slay Hiranyakashipu."
+    },
+    {
+      "id": "bhagavata-saptah-q21",
+      "difficulty": "medium",
+      "q": "Which elephant king, freed from a crocodile when he called on Vishnu, features in the Bhagavata?",
+      "options": ["Gajendra", "Airavata", "Supratika", "Kuvalayapida"],
+      "answer": 0,
+      "explanation": "The Gajendra Moksha of the eighth skandha tells of the elephant whose prayer brought Vishnu riding on Garuda to save him."
+    },
+    {
+      "id": "bhagavata-saptah-q22",
+      "difficulty": "medium",
+      "q": "Parikshit was saved in his mother's womb by Krishna from whose weapon?",
+      "options": ["Duryodhana", "Jayadratha", "Ashwatthama", "Karna"],
+      "answer": 2,
+      "explanation": "Ashwatthama turned the Brahmastra on the unborn heir of the Pandavas, and Krishna protected the child in Uttara's womb."
+    },
+    {
+      "id": "bhagavata-saptah-q23",
+      "difficulty": "hard",
+      "q": "What is the vow of fasting unto death, which Parikshit took on the bank of the Ganga, called?",
+      "options": ["Chaturmasya", "Sallekhana", "Ekadashi vrata", "Prayopavesha"],
+      "answer": 3,
+      "explanation": "Parikshit sat in prayopavesha by the Ganga, renouncing food, and there Shuka came to recite the Bhagavata."
+    },
+    {
+      "id": "bhagavata-saptah-q24",
+      "difficulty": "hard",
+      "q": "With which words does the first verse of the Bhagavata Purana begin?",
+      "options": ["Om namo bhagavate", "Vasudeva sutam devam", "Shuklambaradharam", "Janmadyasya yatah"],
+      "answer": 3,
+      "explanation": "Janmadyasya yatah, from whom the birth and so on of this world proceed, opens the Bhagavata, echoing the Brahma Sutras."
+    },
+    {
+      "id": "bhagavata-saptah-q25",
+      "difficulty": "hard",
+      "q": "Which teaching of Krishna to a friend and devotee, in the eleventh skandha of the Bhagavata, is known as a Gita in its own right?",
+      "options": ["Uddhava Gita", "Ashtavakra Gita", "Anu Gita", "Vyadha Gita"],
+      "answer": 0,
+      "explanation": "Krishna's last teaching to Uddhava before leaving the world fills much of the eleventh skandha and is known as the Uddhava Gita."
+    },
+    {
+      "id": "bhagavata-saptah-q26",
+      "difficulty": "hard",
+      "q": "Which sage, an avatar of Vishnu, teaches his mother Devahuti in the third skandha of the Bhagavata?",
+      "options": ["Narada", "Dattatreya", "Kapila", "Rishabha"],
+      "answer": 2,
+      "explanation": "The Kapila Gita is the teaching of Kapila to Devahuti on devotion and the nature of reality."
+    },
+    {
+      "id": "bhagavata-saptah-q27",
+      "difficulty": "hard",
+      "q": "Who rendered the Bhagavata Purana into Telugu verse as the Andhra Maha Bhagavatamu?",
+      "options": ["Tikkana", "Nannaya", "Annamacharya", "Bammera Pothana"],
+      "answer": 3,
+      "explanation": "Pothana's Telugu Bhagavatamu of the 15th century is among the best-loved works of Telugu devotional poetry."
+    },
+    {
+      "id": "bhagavata-saptah-q28",
+      "difficulty": "hard",
+      "q": "Who wrote the Odia Bhagabata, a version of the Bhagavata recited in villages across Odisha?",
+      "options": ["Jayadeva", "Jagannatha Dasa", "Sarala Dasa", "Upendra Bhanja"],
+      "answer": 1,
+      "explanation": "Jagannatha Dasa's 16th-century Odia Bhagabata became so loved that village reading houses, called Bhagabata Tungi, grew up around it."
+    },
+    {
+      "id": "bhagavata-saptah-q29",
+      "difficulty": "hard",
+      "q": "In the Bhagavata Mahatmya, Gokarna and Dhundhukari are the sons of which Brahmin?",
+      "options": ["Ajamila", "Sudama", "Atmadeva", "Kardama"],
+      "answer": 2,
+      "explanation": "The childless Atmadeva was given a blessed fruit that his wife fed to a cow; Gokarna was born of the cow, and Dhundhukari was raised as her son."
+    },
+    {
+      "id": "bhagavata-saptah-q30",
+      "difficulty": "hard",
+      "q": "Which Marathi commentary by a 16th-century saint expounds the eleventh skandha of the Bhagavata?",
+      "options": ["Eknathi Bhagavat", "Dasbodh", "Amritanubhav", "Dnyaneshwari"],
+      "answer": 0,
+      "explanation": "Sant Eknath of Paithan wrote the Eknathi Bhagavat on the eleventh skandha, a classic of the Varkari tradition."
+    }
+  ]
+}

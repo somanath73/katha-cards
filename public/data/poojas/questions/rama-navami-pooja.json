@@ -1,0 +1,245 @@
+{
+  "cardId": "rama-navami-pooja",
+  "questions": [
+    {
+      "id": "rama-navami-pooja-q01",
+      "difficulty": "easy",
+      "q": "Rama Navami celebrates the birth of which deity?",
+      "options": ["Krishna", "Rama", "Hanuman", "Narasimha"],
+      "answer": 1,
+      "explanation": "Rama Navami marks the birth of Rama, the hero of the Ramayana and an avatar of Vishnu in tradition."
+    },
+    {
+      "id": "rama-navami-pooja-q02",
+      "difficulty": "easy",
+      "q": "At what time of day is Rama's birth celebrated on Rama Navami?",
+      "options": ["Midnight", "Dusk", "Dawn", "Noon"],
+      "answer": 3,
+      "explanation": "Rama is said to have been born at midday, so the main worship and cradle rites take place at noon."
+    },
+    {
+      "id": "rama-navami-pooja-q03",
+      "difficulty": "easy",
+      "q": "In which city, by tradition, was Rama born?",
+      "options": ["Ayodhya", "Mathura", "Dwarka", "Ujjain"],
+      "answer": 0,
+      "explanation": "Ayodhya, on the Saryu river, was the capital of the Ikshvaku kings and is Rama's birthplace in tradition."
+    },
+    {
+      "id": "rama-navami-pooja-q04",
+      "difficulty": "easy",
+      "q": "Which cooling drink of jaggery water, dry ginger and cardamom is offered on Rama Navami in South India?",
+      "options": ["Thandai", "Panakam", "Badam milk", "Lassi"],
+      "answer": 1,
+      "explanation": "Panakam, made of jaggery, dry ginger and cardamom, is offered as prasad on Rama Navami in Andhra, Telangana and Tamil Nadu."
+    },
+    {
+      "id": "rama-navami-pooja-q05",
+      "difficulty": "easy",
+      "q": "Who was Rama's mother, the senior queen of King Dasharatha?",
+      "options": ["Mandodari", "Kausalya", "Kaikeyi", "Sumitra"],
+      "answer": 1,
+      "explanation": "Kausalya, the eldest queen of Dasharatha, was Rama's mother, and she is honoured in Rama Navami songs."
+    },
+    {
+      "id": "rama-navami-pooja-q06",
+      "difficulty": "easy",
+      "q": "Rama is regarded as an avatar of which god?",
+      "options": ["Shiva", "Vishnu", "Brahma", "Indra"],
+      "answer": 1,
+      "explanation": "Rama is the seventh of Vishnu's ten avatars in the usual list."
+    },
+    {
+      "id": "rama-navami-pooja-q07",
+      "difficulty": "easy",
+      "q": "Readings of which epic mark Rama Navami?",
+      "options": ["The Shiva Purana", "The Bhagavata Purana", "The Ramayana", "The Mahabharata"],
+      "answer": 2,
+      "explanation": "Families and temples read the Ramayana, often in nine days, on the days leading to Rama Navami."
+    },
+    {
+      "id": "rama-navami-pooja-q08",
+      "difficulty": "easy",
+      "q": "Who is Rama's wife?",
+      "options": ["Draupadi", "Rukmini", "Sita", "Radha"],
+      "answer": 2,
+      "explanation": "Sita, daughter of King Janaka of Mithila, is Rama's wife, and the pair are worshipped together in homes and temples."
+    },
+    {
+      "id": "rama-navami-pooja-q09",
+      "difficulty": "easy",
+      "q": "Which devoted monkey-hero is worshipped beside Rama?",
+      "options": ["Angada", "Hanuman", "Sugriva", "Jambavan"],
+      "answer": 1,
+      "explanation": "Hanuman, the greatest devotee of Rama, is shown kneeling at his feet in many temples and pictures."
+    },
+    {
+      "id": "rama-navami-pooja-q10",
+      "difficulty": "easy",
+      "q": "Rama Navami falls in which season?",
+      "options": ["Winter", "Spring", "Monsoon", "Autumn"],
+      "answer": 1,
+      "explanation": "Rama Navami falls in the bright half of Chaitra, in spring."
+    },
+    {
+      "id": "rama-navami-pooja-q11",
+      "difficulty": "medium",
+      "q": "At which Telangana temple on the Godavari is a grand wedding of Sita and Rama enacted on Rama Navami?",
+      "options": ["Vemulawada", "Bhadrachalam", "Basar", "Yadagirigutta"],
+      "answer": 1,
+      "explanation": "At Bhadrachalam the celestial wedding of Sita and Rama, Sita Rama Kalyanam, is held on Rama Navami with great crowds."
+    },
+    {
+      "id": "rama-navami-pooja-q12",
+      "difficulty": "medium",
+      "q": "Which sacrifice for sons produced the sacred payasam shared among Dasharatha's queens, in the Ramayana?",
+      "options": ["Putrakameshti", "Vajapeya", "Rajasuya", "Agnishtoma"],
+      "answer": 0,
+      "explanation": "After the Putrakameshti, a divine being brought payasam which the queens ate, and Rama and his brothers were born."
+    },
+    {
+      "id": "rama-navami-pooja-q13",
+      "difficulty": "medium",
+      "q": "Which queen of Dasharatha was the mother of Lakshmana and Shatrughna?",
+      "options": ["Kausalya", "Mandavi", "Sumitra", "Kaikeyi"],
+      "answer": 2,
+      "explanation": "Sumitra bore the twins Lakshmana and Shatrughna, the two brothers closest to Rama and Bharata in the epic."
+    },
+    {
+      "id": "rama-navami-pooja-q14",
+      "difficulty": "medium",
+      "q": "Which brother ruled Ayodhya in Rama's name, keeping Rama's sandals on the throne?",
+      "options": ["Vibhishana", "Bharata", "Lakshmana", "Shatrughna"],
+      "answer": 1,
+      "explanation": "Bharata refused the throne, placing Rama's sandals upon it and ruling as his regent through the years of exile."
+    },
+    {
+      "id": "rama-navami-pooja-q15",
+      "difficulty": "medium",
+      "q": "Which sage was the family priest and guru of the Ikshvaku kings of Ayodhya?",
+      "options": ["Vasishtha", "Agastya", "Vishwamitra", "Bharadvaja"],
+      "answer": 0,
+      "explanation": "Vasishtha counselled Dasharatha and taught the princes, and presided over Rama's coronation."
+    },
+    {
+      "id": "rama-navami-pooja-q16",
+      "difficulty": "medium",
+      "q": "In which language did Tulsidas compose the Ramcharitmanas?",
+      "options": ["Maithili", "Bhojpuri", "Braj", "Awadhi"],
+      "answer": 3,
+      "explanation": "Tulsidas wrote the Ramcharitmanas in Awadhi, the spoken language of the Ayodhya region, in the sixteenth century."
+    },
+    {
+      "id": "rama-navami-pooja-q17",
+      "difficulty": "medium",
+      "q": "Which Tamil poet composed the Ramayana epic known as the Ramavataram?",
+      "options": ["Andal", "Thiruvalluvar", "Kambar", "Ilango Adigal"],
+      "answer": 2,
+      "explanation": "Kambar's Tamil Ramayana, also called Kamba Ramayanam, is a landmark of medieval Tamil literature."
+    },
+    {
+      "id": "rama-navami-pooja-q18",
+      "difficulty": "medium",
+      "q": "Which Bengali poet composed the best-known Bengali Ramayana?",
+      "options": ["Chandidas", "Jayadeva", "Ramprasad Sen", "Krittivasa Ojha"],
+      "answer": 3,
+      "explanation": "Krittivasa's fifteenth-century Bengali Ramayana, called the Krittivasi Ramayana, is read widely in Bengal."
+    },
+    {
+      "id": "rama-navami-pooja-q19",
+      "difficulty": "medium",
+      "q": "To which royal line, said to descend from the Sun, did Rama belong?",
+      "options": ["The Maurya dynasty", "The Lunar dynasty", "The Nanda dynasty", "The Solar dynasty"],
+      "answer": 3,
+      "explanation": "Rama was born in the Suryavamsha, the Solar line of the Ikshvaku kings of Ayodhya."
+    },
+    {
+      "id": "rama-navami-pooja-q20",
+      "difficulty": "medium",
+      "q": "In the usual list of Vishnu's ten avatars, Rama is which?",
+      "options": ["The seventh", "The eighth", "The fifth", "The sixth"],
+      "answer": 0,
+      "explanation": "Rama follows Parashurama and precedes Krishna in the usual order."
+    },
+    {
+      "id": "rama-navami-pooja-q21",
+      "difficulty": "medium",
+      "q": "Which soaked split moong dal, served with panakam, is a Rama Navami offering in the Telugu states?",
+      "options": ["Vadapappu", "Pulihora", "Garelu", "Pesarattu"],
+      "answer": 0,
+      "explanation": "Vadapappu, soaked and lightly seasoned moong dal, is shared with panakam as prasad."
+    },
+    {
+      "id": "rama-navami-pooja-q22",
+      "difficulty": "medium",
+      "q": "Which Carnatic composer wrote hundreds of kritis praising Rama?",
+      "options": ["Syama Sastri", "Purandara Dasa", "Muthuswami Dikshitar", "Tyagaraja"],
+      "answer": 3,
+      "explanation": "Tyagaraja, saint-composer of Thiruvaiyaru, composed many kritis in praise of Rama."
+    },
+    {
+      "id": "rama-navami-pooja-q23",
+      "difficulty": "hard",
+      "q": "Which devotee, a tax collector said to have spent state revenue on the temple, is credited with building the Bhadrachalam temple?",
+      "options": ["Tyagaraja", "Purandara Dasa", "Annamacharya", "Bhadrachala Ramadasu"],
+      "answer": 3,
+      "explanation": "Kancherla Gopanna, called Bhadrachala Ramadasu, is traditionally credited with building the temple in the seventeenth century."
+    },
+    {
+      "id": "rama-navami-pooja-q24",
+      "difficulty": "hard",
+      "q": "Rama is said in Valmiki's account to have been born under which nakshatra?",
+      "options": ["Uttara Phalguni", "Ashlesha", "Punarvasu", "Rohini"],
+      "answer": 2,
+      "explanation": "Valmiki places Rama's birth on Navami under Punarvasu, while Krishna was born under Rohini and Lakshmana under Ashlesha."
+    },
+    {
+      "id": "rama-navami-pooja-q25",
+      "difficulty": "hard",
+      "q": "Which sage is traditionally credited with composing the Rama Raksha Stotra?",
+      "options": ["Budha Kaushika", "Valmiki", "Vasishtha", "Agastya"],
+      "answer": 0,
+      "explanation": "The stotra's colophon names Budha Kaushika as its sage, and it is widely recited for protection."
+    },
+    {
+      "id": "rama-navami-pooja-q26",
+      "difficulty": "hard",
+      "q": "In the verse Sri Rama Rama Rameti, Shiva tells Parvati that saying Rama's name three times equals what?",
+      "options": ["Reciting the Vishnu Sahasranama", "Reading the Ramayana", "Bathing in the Ganga", "Reciting the Gayatri Mantra"],
+      "answer": 0,
+      "explanation": "According to the verse, the name Rama said three times equals a thousand names of Vishnu, and so devotees repeat it often."
+    },
+    {
+      "id": "rama-navami-pooja-q27",
+      "difficulty": "hard",
+      "q": "In which kanda of Valmiki's Ramayana is Rama's birth told?",
+      "options": ["Kishkindha Kanda", "Ayodhya Kanda", "Bala Kanda", "Aranya Kanda"],
+      "answer": 2,
+      "explanation": "The Bala Kanda, the first book, tells of Rama's birth and childhood and his marriage to Sita."
+    },
+    {
+      "id": "rama-navami-pooja-q28",
+      "difficulty": "hard",
+      "q": "Which 17th-century saint-poet of Maharashtra, a devotee of Rama, wrote the Dasbodh?",
+      "options": ["Samarth Ramdas", "Tukaram", "Namdev", "Eknath"],
+      "answer": 0,
+      "explanation": "Samarth Ramdas, who founded Hanuman temples across Maharashtra, wrote the Dasbodh and was a great devotee of Rama."
+    },
+    {
+      "id": "rama-navami-pooja-q29",
+      "difficulty": "hard",
+      "q": "By tradition, Tulsidas began composing the Ramcharitmanas on which day?",
+      "options": ["Diwali", "Vijayadashami", "Hanuman Jayanti", "Rama Navami"],
+      "answer": 3,
+      "explanation": "Tulsidas says in the text that he began the work in Ayodhya on the ninth of Chaitra, which is Rama Navami."
+    },
+    {
+      "id": "rama-navami-pooja-q30",
+      "difficulty": "hard",
+      "q": "Which Sanskrit poet wrote the Raghuvamsha, the story of Rama's dynasty?",
+      "options": ["Sriharsha", "Bharavi", "Kalidasa", "Magha"],
+      "answer": 2,
+      "explanation": "Kalidasa's Raghuvamsha tells the story of the Ikshvaku line, with Rama as its greatest king."
+    }
+  ]
+}

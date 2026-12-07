@@ -1,0 +1,245 @@
+{
+  "cardId": "vivaha",
+  "questions": [
+    {
+      "id": "vivaha-q01",
+      "difficulty": "easy",
+      "q": "Which element is the witness at a Hindu wedding?",
+      "options": ["The river Ganga", "The sacred fire", "The Moon", "The sacred tulsi"],
+      "answer": 1,
+      "explanation": "The sacred fire, Agni, is the witness, and the couple's vows are made before it."
+    },
+    {
+      "id": "vivaha-q02",
+      "difficulty": "easy",
+      "q": "The exchange of garlands between bride and groom is commonly called what?",
+      "options": ["Jaimala", "Vidai", "Sindoor daan", "Kanyadaan"],
+      "answer": 0,
+      "explanation": "Jaimala, also called varmala, is the exchange of garlands that marks the couple's acceptance of each other."
+    },
+    {
+      "id": "vivaha-q03",
+      "difficulty": "easy",
+      "q": "What is the rite of seven steps taken together by the bride and groom called?",
+      "options": ["Panigrahana", "Mangalashtak", "Pradakshina", "Saptapadi"],
+      "answer": 3,
+      "explanation": "Saptapadi means seven steps; the couple take them together, and the marriage is regarded as complete with the seventh."
+    },
+    {
+      "id": "vivaha-q04",
+      "difficulty": "easy",
+      "q": "What does panigrahana, a rite of the Vivaha, mean?",
+      "options": ["Giving the garland", "Taking the hand", "Showing the star", "Lighting the lamp"],
+      "answer": 1,
+      "explanation": "Pani is the hand and grahana is taking, as the groom takes the bride's hand in the rite."
+    },
+    {
+      "id": "vivaha-q05",
+      "difficulty": "easy",
+      "q": "What auspicious necklace does a groom tie around the bride's neck in many communities?",
+      "options": ["A rakhi", "A rudraksha", "A mangalsutra", "A janeu"],
+      "answer": 2,
+      "explanation": "The mangalsutra, auspicious thread, or thali as it is called in Tamil Nadu, is the sign of a married woman in many communities."
+    },
+    {
+      "id": "vivaha-q06",
+      "difficulty": "easy",
+      "q": "Which turmeric ceremony is held for bride and groom before the wedding in many families?",
+      "options": ["Sangeet", "Haldi", "Mehendi", "Baraat"],
+      "answer": 1,
+      "explanation": "Haldi is the ritual of applying turmeric paste to the bride and groom, a custom observed in many regions."
+    },
+    {
+      "id": "vivaha-q07",
+      "difficulty": "easy",
+      "q": "What is the groom's wedding procession called in much of northern India?",
+      "options": ["Baraat", "Milni", "Doli", "Vidai"],
+      "answer": 0,
+      "explanation": "The baraat is the groom's procession, often with music and a horse, which arrives at the bride's home."
+    },
+    {
+      "id": "vivaha-q08",
+      "difficulty": "easy",
+      "q": "In many northern communities, the groom applies which red powder to the parting of the bride's hair?",
+      "options": ["Mehendi", "Alta", "Gulal", "Sindoor"],
+      "answer": 3,
+      "explanation": "Sindoor, vermilion, is applied to the parting of the hair of a married woman, and is applied by the groom at the wedding."
+    },
+    {
+      "id": "vivaha-q09",
+      "difficulty": "easy",
+      "q": "Which star is shown to the couple after the wedding, as a sign of steadfastness?",
+      "options": ["The Moon", "Sirius", "The Pole Star", "The Sun"],
+      "answer": 2,
+      "explanation": "The Pole Star, Dhruva, is shown to the newlyweds as a sign of the constancy they hope to have."
+    },
+    {
+      "id": "vivaha-q10",
+      "difficulty": "easy",
+      "q": "In Kanyadaan, who traditionally places the bride's hand in the groom's?",
+      "options": ["Her father", "The priest", "Her brother", "The groom's mother"],
+      "answer": 0,
+      "explanation": "Kanyadaan means the gift of a daughter, in which the bride's father places her hand in the groom's."
+    },
+    {
+      "id": "vivaha-q11",
+      "difficulty": "medium",
+      "q": "With what is the groom welcomed in the madhuparka offering at the start of the wedding?",
+      "options": ["Flowers and fruit", "Sugar and ghee", "Milk and rice", "Honey and curd"],
+      "answer": 3,
+      "explanation": "Madhuparka is a welcome offering of honey and curd to an honoured guest, here the groom."
+    },
+    {
+      "id": "vivaha-q12",
+      "difficulty": "medium",
+      "q": "In the lajahoma, what is offered into the sacred fire?",
+      "options": ["Puffed rice", "Ghee alone", "Barley", "Sesame seeds"],
+      "answer": 0,
+      "explanation": "Laja means puffed or parched grain, and the bride offers it into the fire, with her brother pouring it into her hands."
+    },
+    {
+      "id": "vivaha-q13",
+      "difficulty": "medium",
+      "q": "In a Bengali wedding, what is used to cover the couple's faces during Subho Drishti?",
+      "options": ["A silk veil", "Banana leaves", "Mango leaves", "Betel leaves"],
+      "answer": 3,
+      "explanation": "At Subho Drishti the bride, carried round the groom on a stool, looks at him from behind betel leaves."
+    },
+    {
+      "id": "vivaha-q14",
+      "difficulty": "medium",
+      "q": "With the shankha, a white conch-shell bangle, a Bengali bride wears which red bangle?",
+      "options": ["Bajuband", "Kada", "Chooda", "Pola"],
+      "answer": 3,
+      "explanation": "The shankha and the red pola, traditionally of coral and now often of lac, are worn together by Bengali brides and married women."
+    },
+    {
+      "id": "vivaha-q15",
+      "difficulty": "medium",
+      "q": "In a Maharashtrian wedding, the cloth held between the couple while the mangalashtak is sung is called what?",
+      "options": ["Pagdi", "Antarpat", "Mundavalya", "Pallu"],
+      "answer": 1,
+      "explanation": "The antarpat is a cloth held between bride and groom until the mangalashtak verses end, when it is withdrawn."
+    },
+    {
+      "id": "vivaha-q16",
+      "difficulty": "medium",
+      "q": "In a Telugu wedding, which two items are mixed into a paste and placed on each other's heads at the auspicious moment?",
+      "options": ["Turmeric and lime", "Sandal and saffron", "Cumin and jaggery", "Rice and curd"],
+      "answer": 2,
+      "explanation": "The jeelakarra bellam paste, cumin and jaggery, is placed on the heads of the bride and groom at the muhurtham."
+    },
+    {
+      "id": "vivaha-q17",
+      "difficulty": "medium",
+      "q": "In a Tamil wedding, the couple sit on a swing while women sing. What is this ritual called?",
+      "options": ["Paalikai", "Oonjal", "Nichayathartham", "Kasi Yatra"],
+      "answer": 1,
+      "explanation": "Oonjal is the swing ceremony, in which the couple are fed milk and banana as women sing."
+    },
+    {
+      "id": "vivaha-q18",
+      "difficulty": "medium",
+      "q": "In the Kasi Yatra of many South Indian Brahmin weddings, the groom pretends to set off for which city?",
+      "options": ["Kashi", "Puri", "Rameswaram", "Haridwar"],
+      "answer": 0,
+      "explanation": "The groom feigns leaving as a student for Kashi, until the bride's father persuades him to marry his daughter."
+    },
+    {
+      "id": "vivaha-q19",
+      "difficulty": "medium",
+      "q": "In Kerala, what is the central ritual of tying the thali around the bride's neck called?",
+      "options": ["Thalikettu", "Choroonu", "Pulikudi", "Thiruvathira"],
+      "answer": 0,
+      "explanation": "Thalikettu, tying the thali, is the central rite of many Kerala weddings."
+    },
+    {
+      "id": "vivaha-q20",
+      "difficulty": "medium",
+      "q": "Which festival, the symbolic marriage of tulsi and Vishnu, marks the start of the wedding season in much of north India?",
+      "options": ["Karwa Chauth", "Vasant Panchami", "Tulsi Vivah", "Vat Savitri"],
+      "answer": 2,
+      "explanation": "Tulsi Vivah is the ritual wedding of the tulsi plant to Vishnu, after which weddings are traditionally resumed."
+    },
+    {
+      "id": "vivaha-q21",
+      "difficulty": "medium",
+      "q": "Whose celestial wedding is celebrated at the Meenakshi Temple of Madurai?",
+      "options": ["Vishnu and Lakshmi", "Krishna and Rukmini", "Rama and Sita", "Meenakshi and Sundareswarar"],
+      "answer": 3,
+      "explanation": "The Thirukalyanam at Madurai celebrates Meenakshi's marriage to Shiva as Sundareswarar."
+    },
+    {
+      "id": "vivaha-q22",
+      "difficulty": "medium",
+      "q": "At the Triyuginarayan temple in Uttarakhand, whose wedding is believed to have taken place?",
+      "options": ["Rama and Sita", "Krishna and Radha", "Shiva and Parvati", "Nala and Damayanti"],
+      "answer": 2,
+      "explanation": "Tradition holds that Shiva and Parvati were wed before the sacred fire at Triyuginarayan, where a flame is said to burn continually."
+    },
+    {
+      "id": "vivaha-q23",
+      "difficulty": "hard",
+      "q": "In the Vivaha, the ashmarohana is the bride's stepping on what?",
+      "options": ["A garland", "A lamp", "A stone", "A lotus"],
+      "answer": 2,
+      "explanation": "In ashmarohana the bride steps on a stone, a symbol of firmness, as the groom recites a verse."
+    },
+    {
+      "id": "vivaha-q24",
+      "difficulty": "hard",
+      "q": "In the Saptapadi verse, the groom says Sakha saptapadi bhava; what does sakha mean?",
+      "options": ["Wife", "Friend", "Goddess", "Mother"],
+      "answer": 1,
+      "explanation": "The verse asks the bride to be a friend with the seven steps, making friendship the root of marriage."
+    },
+    {
+      "id": "vivaha-q25",
+      "difficulty": "hard",
+      "q": "How many forms of marriage do the Dharmashastras list?",
+      "options": ["Twelve", "Six", "Four", "Eight"],
+      "answer": 3,
+      "explanation": "The Manusmriti lists eight forms, from Brahma at one end to Paishacha at the other."
+    },
+    {
+      "id": "vivaha-q26",
+      "difficulty": "hard",
+      "q": "Which form of marriage, a union by mutual consent, is illustrated by Dushyanta and Shakuntala?",
+      "options": ["Gandharva", "Asura", "Rakshasa", "Brahma"],
+      "answer": 0,
+      "explanation": "The Gandharva vivaha is a union by mutual consent, as in the Mahabharata's story of Dushyanta and Shakuntala."
+    },
+    {
+      "id": "vivaha-q27",
+      "difficulty": "hard",
+      "q": "The wedding hymn Surya Sukta, source of many marriage mantras, belongs to which Veda?",
+      "options": ["Atharvaveda", "Samaveda", "Rigveda", "Yajurveda"],
+      "answer": 2,
+      "explanation": "The Surya Sukta is the eighty-fifth hymn of the tenth book of the Rigveda, the Vedic wedding hymn."
+    },
+    {
+      "id": "vivaha-q28",
+      "difficulty": "hard",
+      "q": "Along with the Pole Star, the couple are shown Arundhati, the wife of which sage?",
+      "options": ["Agastya", "Vasishtha", "Bhrigu", "Atri"],
+      "answer": 1,
+      "explanation": "Arundhati, the wife of the sage Vasishtha, is a model of marital loyalty."
+    },
+    {
+      "id": "vivaha-q29",
+      "difficulty": "hard",
+      "q": "At Sita's swayamvara in Mithila, which bow did Rama break?",
+      "options": ["Shiva's bow", "Arjuna's Gandiva", "Vishnu's Sharanga", "Indra's bow"],
+      "answer": 0,
+      "explanation": "Rama strung and broke the great bow of Shiva, won Sita's hand, and the wedding was held at Mithila."
+    },
+    {
+      "id": "vivaha-q30",
+      "difficulty": "hard",
+      "q": "At Draupadi's swayamvara, who pierced the target and won her hand?",
+      "options": ["Karna", "Arjuna", "Yudhishthira", "Bhima"],
+      "answer": 1,
+      "explanation": "Arjuna pierced the rotating target by looking at its reflection in water, and Draupadi was won by him."
+    }
+  ]
+}

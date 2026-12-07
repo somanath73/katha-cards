@@ -1,0 +1,245 @@
+{
+  "cardId": "jagran",
+  "questions": [
+    {
+      "id": "jagran-q01",
+      "difficulty": "easy",
+      "q": "What does a Jagran, as a form of worship, involve?",
+      "options": ["A day-long fast", "A night-long vigil", "A foot pilgrimage", "A vow of silence"],
+      "answer": 1,
+      "explanation": "Jagran means staying awake, and the rite keeps the devotees singing and awake through the night."
+    },
+    {
+      "id": "jagran-q02",
+      "difficulty": "easy",
+      "q": "Songs in a North Indian Jagran are chiefly sung in praise of whom?",
+      "options": ["Ganesha", "Shiva", "Hanuman", "The Mother Goddess"],
+      "answer": 3,
+      "explanation": "A Jagran is also called Mata ka Jagran, since its songs praise the Mother Goddess in her forms such as Durga and Sherawali Mata."
+    },
+    {
+      "id": "jagran-q03",
+      "difficulty": "easy",
+      "q": "What is the shorter, evening form of the Jagran called?",
+      "options": ["Mata ka Doli", "Mata ki Yatra", "Mata ki Chowki", "Mata ka Langar"],
+      "answer": 2,
+      "explanation": "Mata ki Chowki is a few hours' evening session of hymns to the goddess, as against the all-night Jagran."
+    },
+    {
+      "id": "jagran-q04",
+      "difficulty": "easy",
+      "q": "Whose legend, told in the course of a Jagran, is that of a devoted queen?",
+      "options": ["Rani Padmini", "Tara Rani", "Rani Chennamma", "Rani Durgavati"],
+      "answer": 1,
+      "explanation": "The tale of Tara Rani, a queen devoted to the goddess, is traditionally narrated during the night of the Jagran."
+    },
+    {
+      "id": "jagran-q05",
+      "difficulty": "easy",
+      "q": "Which nine-night festival of the goddess is often marked with Jagrans?",
+      "options": ["Raksha Bandhan", "Makar Sankranti", "Navratri", "Ganesh Chaturthi"],
+      "answer": 2,
+      "explanation": "Jagrans are held at Navratri, and also at weddings, housewarmings and as thanksgiving for a wish fulfilled."
+    },
+    {
+      "id": "jagran-q06",
+      "difficulty": "easy",
+      "q": "What is traditionally kept burning through the Jagran night?",
+      "options": ["A torch", "A fire pit", "A bundle of incense", "A lamp"],
+      "answer": 3,
+      "explanation": "An unbroken ghee lamp, the akhand jyot, is kept lit in front of the goddess through the vigil."
+    },
+    {
+      "id": "jagran-q07",
+      "difficulty": "easy",
+      "q": "Which percussion instrument, a pair of iron tongs with jingling discs, is often played at Jagrans?",
+      "options": ["Chimta", "Sarangi", "Shehnai", "Veena"],
+      "answer": 0,
+      "explanation": "The chimta, a pair of iron tongs with jingling discs, is played alongside the dholak and harmonium."
+    },
+    {
+      "id": "jagran-q08",
+      "difficulty": "easy",
+      "q": "Which cry, hailing the mother goddess, is raised again and again at a Jagran?",
+      "options": ["Jai Mata Di", "Bol Bam", "Har Har Mahadev", "Jai Shri Ram"],
+      "answer": 0,
+      "explanation": "Jai Mata Di, victory to the Mother, rings out between the songs, as it does on the pilgrim path to Vaishno Devi."
+    },
+    {
+      "id": "jagran-q09",
+      "difficulty": "easy",
+      "q": "The aarti beginning \"Jai Ambe Gauri\" is sung to which goddess?",
+      "options": ["Durga", "Gayatri", "Annapurna", "Saraswati"],
+      "answer": 0,
+      "explanation": "The Jai Ambe Gauri aarti honours the Mother Goddess as Durga, and it often closes Jagrans and Chowkis."
+    },
+    {
+      "id": "jagran-q10",
+      "difficulty": "easy",
+      "q": "In which part of India is the Jagran especially popular?",
+      "options": ["South India", "North-East India", "North India", "Konkan coast"],
+      "answer": 2,
+      "explanation": "Jagrans and Chowkis are especially common in the Hindi- and Punjabi-speaking belt of northern India."
+    },
+    {
+      "id": "jagran-q11",
+      "difficulty": "medium",
+      "q": "Which singer, who died in 2021, was famous for singing devotional songs at Jagrans?",
+      "options": ["Kishore Kumar", "Hemant Chauhan", "Narendra Chanchal", "Mukesh"],
+      "answer": 2,
+      "explanation": "Narendra Chanchal, famed for songs of the goddess such as Chalo Bulawa Aaya Hai, was among the best-known Jagran singers."
+    },
+    {
+      "id": "jagran-q12",
+      "difficulty": "medium",
+      "q": "On which full-moon night of autumn, called Kojagari, is Lakshmi believed to ask who is awake?",
+      "options": ["Guru Purnima", "Sharad Purnima", "Buddha Purnima", "Holi Purnima"],
+      "answer": 1,
+      "explanation": "Kojagari Purnima, in the Bengali tradition, is a night of vigil and Lakshmi worship when she is believed to ask who is awake."
+    },
+    {
+      "id": "jagran-q13",
+      "difficulty": "medium",
+      "q": "A night vigil is also kept on which night of Shiva?",
+      "options": ["Maha Shivaratri", "Kartik Purnima", "Pradosh", "Mauni Amavasya"],
+      "answer": 0,
+      "explanation": "On Maha Shivaratri devotees keep awake through the night, worshipping Shiva in four watches."
+    },
+    {
+      "id": "jagran-q14",
+      "difficulty": "medium",
+      "q": "The Devi Mahatmya, recited in many goddess rites, is part of which Purana?",
+      "options": ["Vamana Purana", "Shiva Purana", "Agni Purana", "Markandeya Purana"],
+      "answer": 3,
+      "explanation": "The Devi Mahatmya, or Durga Saptashati, forms a section of the Markandeya Purana."
+    },
+    {
+      "id": "jagran-q15",
+      "difficulty": "medium",
+      "q": "Which red cloth, edged with tinsel, is offered to the goddess at a Jagran or Chowki?",
+      "options": ["Angavastram", "Pagri", "Chunari", "Dhoti"],
+      "answer": 2,
+      "explanation": "Offering a red chunari to the goddess, as to a revered married woman, is a familiar part of Jagrans and Chowkis."
+    },
+    {
+      "id": "jagran-q16",
+      "difficulty": "medium",
+      "q": "In Garhwal and Kumaon, what is the ritual called in which a singer invokes a local deity through epic song and drumming?",
+      "options": ["Chowki", "Kirtan", "Satsang", "Jagar"],
+      "answer": 3,
+      "explanation": "Jagar means waking, and in Garhwal and Kumaon the singer narrates the deity's legend until the god is believed to enter a medium."
+    },
+    {
+      "id": "jagran-q17",
+      "difficulty": "medium",
+      "q": "What are the devotional songs addressed to the goddess at a Jagran often called?",
+      "options": ["Ghazals", "Qawwalis", "Bhents", "Thumris"],
+      "answer": 2,
+      "explanation": "Bhents, or bhetein, are the songs of offering to the goddess that fill the night of a Jagran."
+    },
+    {
+      "id": "jagran-q18",
+      "difficulty": "medium",
+      "q": "In Punjab, the all-night vigil for the goddess is commonly called what?",
+      "options": ["Kirtan", "Jagrata", "Langar", "Satsang"],
+      "answer": 1,
+      "explanation": "Mata da Jagrata is the Punjabi name for the Jagran, held through the night with bhents to the goddess."
+    },
+    {
+      "id": "jagran-q19",
+      "difficulty": "medium",
+      "q": "During Kanya Pujan at Navratri, small girls are honoured as forms of which deity?",
+      "options": ["Durga", "Sita", "Radha", "Saraswati"],
+      "answer": 0,
+      "explanation": "Kanya Pujan, held on Ashtami or Navami, worships girls as the living form of Durga and feeds them."
+    },
+    {
+      "id": "jagran-q20",
+      "difficulty": "medium",
+      "q": "Sherawali Mata, the goddess hailed at Jagrans, takes her name from the animal she rides; which is it?",
+      "options": ["A lion", "An elephant", "A bull", "A peacock"],
+      "answer": 0,
+      "explanation": "Sher means lion, and Sherawali is the lion-rider, a popular name for Durga and for Vaishno Devi in North India."
+    },
+    {
+      "id": "jagran-q21",
+      "difficulty": "medium",
+      "q": "Besides Maha Kali and Maha Lakshmi, which is the third rock form, or pindi, at Vaishno Devi?",
+      "options": ["Maha Shakti", "Maha Saraswati", "Maha Annapurna", "Maha Gauri"],
+      "answer": 1,
+      "explanation": "The sanctum of Vaishno Devi holds three natural rock forms, Maha Kali, Maha Lakshmi and Maha Saraswati."
+    },
+    {
+      "id": "jagran-q22",
+      "difficulty": "medium",
+      "q": "The two best-known Navratris of the year fall in which seasons?",
+      "options": ["Monsoon and winter", "Spring and autumn", "Summer and monsoon", "Summer and winter"],
+      "answer": 1,
+      "explanation": "Chaitra Navratri comes in spring and Sharad Navratri in autumn, and Jagrans are held in both."
+    },
+    {
+      "id": "jagran-q23",
+      "difficulty": "hard",
+      "q": "Which founder of T-Series, a devotee of Vaishno Devi, did much to popularise goddess bhajans of the Jagran kind on cassette?",
+      "options": ["Anup Jalota", "Gulshan Kumar", "Hariharan", "Hari Om Sharan"],
+      "answer": 1,
+      "explanation": "Gulshan Kumar sang and released many Mata bhajans, carrying the songs of the Jagran into homes across North India."
+    },
+    {
+      "id": "jagran-q24",
+      "difficulty": "hard",
+      "q": "The decorated altar of the goddess set up for a Jagran is commonly called her what?",
+      "options": ["Chaupal", "Akhara", "Langar", "Darbar"],
+      "answer": 3,
+      "explanation": "The goddess's darbar, her court, is set up with her image, lamps and flowers, and the singers face it through the night."
+    },
+    {
+      "id": "jagran-q25",
+      "difficulty": "hard",
+      "q": "Which demon, each drop of whose blood bore another demon, was destroyed by Kali?",
+      "options": ["Andhaka", "Mahishasura", "Bhasmasura", "Raktabija"],
+      "answer": 3,
+      "explanation": "Kali drank Raktabija's blood before it touched the ground, so no new demons could rise, in the Devi Mahatmya."
+    },
+    {
+      "id": "jagran-q26",
+      "difficulty": "hard",
+      "q": "Families often host a Jagran to give thanks when what has been fulfilled?",
+      "options": ["A court case", "A land tax", "A school term", "A vow, or mannat"],
+      "answer": 3,
+      "explanation": "A Jagran is commonly held on the fulfilment of a mannat, a wish vowed to the goddess, or on a happy family occasion."
+    },
+    {
+      "id": "jagran-q27",
+      "difficulty": "hard",
+      "q": "In the legend of Vaishno Devi, which pursuer did the goddess slay near her cave?",
+      "options": ["Raktabija", "Bhairon Nath", "Shumbha", "Mahishasura"],
+      "answer": 1,
+      "explanation": "By legend, Bhairon Nath followed the girl Vaishnavi to the cave, where she slew him, and a shrine to him lies on the hill above."
+    },
+    {
+      "id": "jagran-q28",
+      "difficulty": "hard",
+      "q": "According to the Shakti Peetha legend, whose discus cut up Sati's body as Shiva carried it?",
+      "options": ["Surya's", "Indra's", "Vishnu's", "Shiva's"],
+      "answer": 2,
+      "explanation": "Vishnu's Sudarshana chakra cut Sati's body into pieces, whose fall places are the Shakti Peethas."
+    },
+    {
+      "id": "jagran-q29",
+      "difficulty": "hard",
+      "q": "Which sage tells the Devi Mahatmya to King Suratha and the merchant Samadhi?",
+      "options": ["Medha", "Markandeya", "Narada", "Vasishtha"],
+      "answer": 0,
+      "explanation": "Sage Medha tells the two dispossessed men the story of the goddess's three great deeds."
+    },
+    {
+      "id": "jagran-q30",
+      "difficulty": "hard",
+      "q": "By what name is the goddess known after she slays the demons Chanda and Munda?",
+      "options": ["Chamunda", "Bhadrakali", "Kaushiki", "Chandika"],
+      "answer": 0,
+      "explanation": "The Devi Mahatmya says she is called Chamunda for slaying Chanda and Munda, and several temples are dedicated to her."
+    }
+  ]
+}
