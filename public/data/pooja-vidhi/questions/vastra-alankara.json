@@ -1,0 +1,245 @@
+{
+  "cardId": "vastra-alankara",
+  "questions": [
+    {
+      "id": "vastra-alankara-q01",
+      "difficulty": "easy",
+      "q": "What is offered in vastra?",
+      "options": ["Fresh clothes", "Fresh flowers", "Cooked food", "Sandal paste"],
+      "answer": 0,
+      "explanation": "Vastra means cloth, and after the bath the deity is offered new clothes, often a piece of cloth or a length of silk."
+    },
+    {
+      "id": "vastra-alankara-q02",
+      "difficulty": "easy",
+      "q": "What does alankara mean in a pooja?",
+      "options": ["Offering of food", "Recitation of the names", "Circling the shrine", "Decoration with ornaments and flowers"],
+      "answer": 3,
+      "explanation": "Alankara is adornment, with garlands, jewels and other ornaments, and follows the offering of clothes."
+    },
+    {
+      "id": "vastra-alankara-q03",
+      "difficulty": "easy",
+      "q": "Which yellow silk garment is especially associated with Vishnu and Krishna?",
+      "options": ["Chunari", "Kasavu", "Pitambara", "Veshti"],
+      "answer": 2,
+      "explanation": "Pitambara means yellow garment, and Vishnu and Krishna are often shown wearing it."
+    },
+    {
+      "id": "vastra-alankara-q04",
+      "difficulty": "easy",
+      "q": "Which feather adorns the crown of Krishna in most images?",
+      "options": ["Peacock", "Swan", "Eagle", "Parrot"],
+      "answer": 0,
+      "explanation": "A peacock feather, or mor pankh, in his crown is the best-known sign of Krishna's adornment."
+    },
+    {
+      "id": "vastra-alankara-q05",
+      "difficulty": "easy",
+      "q": "Besides clothes, which sacred item is offered to the deity in this part of the pooja?",
+      "options": ["The sacred thread", "The sacred fire", "The sacred water", "The sacred lamp"],
+      "answer": 0,
+      "explanation": "The yajnopavita, or sacred thread, is offered along with the clothes in many forms of pooja."
+    },
+    {
+      "id": "vastra-alankara-q06",
+      "difficulty": "easy",
+      "q": "What colour of clothing is the goddess Saraswati usually shown in?",
+      "options": ["White", "Red", "Black", "Blue"],
+      "answer": 0,
+      "explanation": "Saraswati, goddess of learning, is shown in white, with a white lotus seat and the veena."
+    },
+    {
+      "id": "vastra-alankara-q07",
+      "difficulty": "easy",
+      "q": "What is the red scarf traditionally offered to the Mother Goddess called?",
+      "options": ["Angavastra", "Dupatta", "Pagdi", "Chunari"],
+      "answer": 3,
+      "explanation": "A red chunari, often with gota work, is offered at the shrines of the Mother Goddess such as Vaishno Devi."
+    },
+    {
+      "id": "vastra-alankara-q08",
+      "difficulty": "easy",
+      "q": "In the Mahabharata, which character is saved from disrobing by an endless length of cloth?",
+      "options": ["Kunti", "Draupadi", "Gandhari", "Subhadra"],
+      "answer": 1,
+      "explanation": "Krishna's grace supplies Draupadi with unending cloth when Dushasana tries to disrobe her in the Kaurava assembly."
+    },
+    {
+      "id": "vastra-alankara-q09",
+      "difficulty": "easy",
+      "q": "Which service of the pooja comes just before the offering of clothes?",
+      "options": ["The farewell", "The arati", "The sacred bath", "The sandal paste"],
+      "answer": 2,
+      "explanation": "The deity is bathed in abhisheka, wiped dry, and then offered clothes and ornaments."
+    },
+    {
+      "id": "vastra-alankara-q10",
+      "difficulty": "easy",
+      "q": "Which of these is a Sanskrit word for a crown worn by a deity?",
+      "options": ["Kundala", "Keyura", "Nupura", "Kirita"],
+      "answer": 3,
+      "explanation": "Kirita and mukuta are crowns, nupura are anklets, kundala earrings and keyura armlets."
+    },
+    {
+      "id": "vastra-alankara-q11",
+      "difficulty": "medium",
+      "q": "What is the sacred thread called in Tamil households?",
+      "options": ["Janeu", "Kalava", "Mekhala", "Poonool"],
+      "answer": 3,
+      "explanation": "In Tamil Nadu the yajnopavita is called poonool, and in North India janeu."
+    },
+    {
+      "id": "vastra-alankara-q12",
+      "difficulty": "medium",
+      "q": "How many strands make up the yajnopavita, the sacred thread?",
+      "options": ["Three", "One", "Five", "Seven"],
+      "answer": 0,
+      "explanation": "The thread has three strands, often explained as standing for the three Vedas or the three debts."
+    },
+    {
+      "id": "vastra-alankara-q13",
+      "difficulty": "medium",
+      "q": "On which part of the body is the ornament called nupura worn?",
+      "options": ["The neck", "The upper arms", "The ears", "The ankles"],
+      "answer": 3,
+      "explanation": "Nupura are the jingling anklets of goddesses such as Lakshmi and Parvati."
+    },
+    {
+      "id": "vastra-alankara-q14",
+      "difficulty": "medium",
+      "q": "Which serpent king is shown coiled around the neck of Shiva?",
+      "options": ["Takshaka", "Karkotaka", "Shesha", "Vasuki"],
+      "answer": 3,
+      "explanation": "Vasuki, the serpent used as the churning rope in the Samudra Manthan, is wound around Shiva's neck as an ornament."
+    },
+    {
+      "id": "vastra-alankara-q15",
+      "difficulty": "medium",
+      "q": "In Sanskrit poetics, what does alankara refer to?",
+      "options": ["Types of drama", "Rules of grammar", "Figures of speech", "Metres of verse"],
+      "answer": 2,
+      "explanation": "The alankara shastra studies figures such as simile and metaphor, the ornaments of a poem."
+    },
+    {
+      "id": "vastra-alankara-q16",
+      "difficulty": "medium",
+      "q": "In the vastra offering, a lower cloth is often given together with an upper cloth called what?",
+      "options": ["Kanchuka", "Kaupina", "Uttariya", "Ushnisha"],
+      "answer": 2,
+      "explanation": "The deity is offered a pair of cloths, the lower garment and the uttariya, a cloth worn over the shoulders."
+    },
+    {
+      "id": "vastra-alankara-q17",
+      "difficulty": "medium",
+      "q": "Hanuman is customarily adorned by devotees with which red substance mixed in oil?",
+      "options": ["Kumkum water", "Sindoor", "Henna", "Haldi"],
+      "answer": 1,
+      "explanation": "Sindoor with jasmine or sesame oil is a favourite offering to Hanuman, in a story linked with Sita."
+    },
+    {
+      "id": "vastra-alankara-q18",
+      "difficulty": "medium",
+      "q": "Which service at Tirumala adorns Venkateswara with garlands in the early hours?",
+      "options": ["Ekanta Seva", "Thomala Seva", "Suprabhatam", "Kalyanotsavam"],
+      "answer": 1,
+      "explanation": "Thomala Seva, in which the deity is decorated with flower garlands, is among the early morning services."
+    },
+    {
+      "id": "vastra-alankara-q19",
+      "difficulty": "medium",
+      "q": "In which ceremony is a boy invested with the sacred thread?",
+      "options": ["Chudakarana", "Namakarana", "Annaprashana", "Upanayana"],
+      "answer": 3,
+      "explanation": "Upanayana is the rite of initiation in which the yajnopavita is first placed on the young student."
+    },
+    {
+      "id": "vastra-alankara-q20",
+      "difficulty": "medium",
+      "q": "Which jewel does Vishnu wear on his chest?",
+      "options": ["Syamantaka", "Nilamani", "Kaustubha", "Chintamani"],
+      "answer": 2,
+      "explanation": "The Kaustubha, said to arise from the churning of the ocean, is worn by Vishnu on his chest."
+    },
+    {
+      "id": "vastra-alankara-q21",
+      "difficulty": "medium",
+      "q": "How many adornments are there in the traditional solah shringar of a bride?",
+      "options": ["Twenty-one", "Sixteen", "Eight", "Twelve"],
+      "answer": 1,
+      "explanation": "Solah means sixteen, and the list includes bindi, sindoor, kajal, mehndi and bangles."
+    },
+    {
+      "id": "vastra-alankara-q22",
+      "difficulty": "medium",
+      "q": "Which leaf garland is held dear to Vishnu?",
+      "options": ["Tulsi", "Bilva", "Peepal", "Neem"],
+      "answer": 0,
+      "explanation": "A garland of tulsi leaves is Vishnu's favourite adornment, as bilva leaves are Shiva's."
+    },
+    {
+      "id": "vastra-alankara-q23",
+      "difficulty": "hard",
+      "q": "From which town is a garland of Andal sent to Tirumala for the Garuda Seva of the Brahmotsavam?",
+      "options": ["Madurai", "Srivilliputhur", "Srirangam", "Kanchipuram"],
+      "answer": 1,
+      "explanation": "A garland worn by Andal at Srivilliputhur is carried to Tirumala for the Garuda Seva, as a mark of her devotion."
+    },
+    {
+      "id": "vastra-alankara-q24",
+      "difficulty": "hard",
+      "q": "At Puri, what is the golden attire of Jagannath, Balabhadra and Subhadra on the chariots called?",
+      "options": ["Chandana Lagi", "Chhera Pahara", "Suna Besha", "Pahandi"],
+      "answer": 2,
+      "explanation": "Suna Besha, the dressing in gold ornaments, is celebrated on the chariots after the return journey, the Bahuda Yatra."
+    },
+    {
+      "id": "vastra-alankara-q25",
+      "difficulty": "hard",
+      "q": "Which painted cloth hangings stand behind Shrinathji at Nathdwara?",
+      "options": ["Madhubani", "Pichwai", "Kalamkari", "Phad"],
+      "answer": 1,
+      "explanation": "The pichwai, a large cloth painting behind the deity, changes with the season and festival."
+    },
+    {
+      "id": "vastra-alankara-q26",
+      "difficulty": "hard",
+      "q": "In Bengal's Durga Pooja, the silvery foil decoration of the idol is called what?",
+      "options": ["Alpona", "Daker saj", "Patachitra", "Sola pith"],
+      "answer": 1,
+      "explanation": "Daker saj is the ornament of thin silvery foil, often made of tinsel and sola pith, on the goddess."
+    },
+    {
+      "id": "vastra-alankara-q27",
+      "difficulty": "hard",
+      "q": "Which vow did the gopis undertake in Bhagavata Purana before Krishna took away their clothes?",
+      "options": ["The Katyayani vrata", "The Satyanarayana vrata", "The Varalakshmi vrata", "The Ekadashi vrata"],
+      "answer": 0,
+      "explanation": "The gopis worshipped the goddess Katyayani for a month, hoping to win Krishna, and the episode follows it."
+    },
+    {
+      "id": "vastra-alankara-q28",
+      "difficulty": "hard",
+      "q": "The knot that ties the ends of the sacred thread is called what?",
+      "options": ["Brahma granthi", "Vishnu granthi", "Surya granthi", "Rudra granthi"],
+      "answer": 0,
+      "explanation": "The three strands of the yajnopavita are tied with a single knot known as the Brahma granthi."
+    },
+    {
+      "id": "vastra-alankara-q29",
+      "difficulty": "hard",
+      "q": "In which parva of the Mahabharata does the disrobing of Draupadi occur?",
+      "options": ["Udyoga Parva", "Adi Parva", "Sabha Parva", "Virata Parva"],
+      "answer": 2,
+      "explanation": "The Sabha Parva narrates the game of dice and the attempted disrobing of Draupadi in the assembly hall."
+    },
+    {
+      "id": "vastra-alankara-q30",
+      "difficulty": "hard",
+      "q": "Which five-coloured garland of wild flowers is worn by Vishnu and Krishna?",
+      "options": ["Sudarshana", "Vaijayanti", "Kaumodaki", "Panchajanya"],
+      "answer": 1,
+      "explanation": "The Vaijayanti mala is a long garland of flowers of many colours, worn by Vishnu and Krishna."
+    }
+  ]
+}

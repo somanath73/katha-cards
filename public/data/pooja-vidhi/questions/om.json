@@ -1,0 +1,245 @@
+{
+  "cardId": "om",
+  "questions": [
+    {
+      "id": "om-q01",
+      "difficulty": "easy",
+      "q": "By which Sanskrit name is the sacred syllable Om also known?",
+      "options": ["Svadha", "Vashat", "Pranava", "Swaha"],
+      "answer": 2,
+      "explanation": "Om is called the pranava; Swaha, Svadha and Vashat are other ritual calls used when making offerings."
+    },
+    {
+      "id": "om-q02",
+      "difficulty": "easy",
+      "q": "Which Upanishad analyses Om as the three sounds A, U and M followed by silence?",
+      "options": ["Isha Upanishad", "Mandukya Upanishad", "Kena Upanishad", "Katha Upanishad"],
+      "answer": 1,
+      "explanation": "The Mandukya Upanishad, only twelve verses long, reads each of the three sounds and the silence after them as states of consciousness."
+    },
+    {
+      "id": "om-q03",
+      "difficulty": "easy",
+      "q": "Which jyotirlinga stands on an island in the Narmada said to be shaped like the written Om?",
+      "options": ["Omkareshwar", "Somnath", "Trimbakeshwar", "Mahakaleshwar"],
+      "answer": 0,
+      "explanation": "Omkareshwar in Madhya Pradesh is on Mandhata island, whose shape is traditionally likened to the Om symbol."
+    },
+    {
+      "id": "om-q04",
+      "difficulty": "easy",
+      "q": "Which words follow Om at the start of the Gayatri Mantra?",
+      "options": ["Mani padme hum", "Tat sat", "Bhur bhuvah svah", "Namah Shivaya"],
+      "answer": 2,
+      "explanation": "The Gayatri is usually chanted as Om bhur bhuvah svah, naming earth, atmosphere and heaven before the verse itself."
+    },
+    {
+      "id": "om-q05",
+      "difficulty": "easy",
+      "q": "In Sikhism, the opening of the Mool Mantar uses a form of Om in which phrase?",
+      "options": ["Akal Purakh", "Sat Nam", "Ik Onkar", "Waheguru"],
+      "answer": 2,
+      "explanation": "Ik Onkar, One Creator, opens the Mool Mantar; Onkar is the Punjabi form of Omkara."
+    },
+    {
+      "id": "om-q06",
+      "difficulty": "easy",
+      "q": "The chant \"Om Mani Padme Hum\" is most closely associated with which tradition?",
+      "options": ["Sikhism", "Zoroastrianism", "Tibetan Buddhism", "Jainism"],
+      "answer": 2,
+      "explanation": "Om Mani Padme Hum is the mantra of Avalokiteshvara, chanted and carved on prayer wheels across Tibetan Buddhism."
+    },
+    {
+      "id": "om-q07",
+      "difficulty": "easy",
+      "q": "In which script is the familiar Om symbol most commonly written?",
+      "options": ["Tamil", "Devanagari", "Bengali", "Gurmukhi"],
+      "answer": 1,
+      "explanation": "The ॐ sign seen on homes and temples is the Devanagari form, though Om is written in every Indian script."
+    },
+    {
+      "id": "om-q08",
+      "difficulty": "easy",
+      "q": "In the closing chant \"Om shanti shanti shantih\", what does shanti mean?",
+      "options": ["Peace", "Truth", "Light", "Strength"],
+      "answer": 0,
+      "explanation": "Shanti means peace, and many prayers end with Om followed by shanti said three times."
+    },
+    {
+      "id": "om-q09",
+      "difficulty": "easy",
+      "q": "In many traditions, which deity is said to embody Om, his form echoing the written symbol?",
+      "options": ["Hanuman", "Kartikeya", "Indra", "Ganesha"],
+      "answer": 3,
+      "explanation": "Ganesha is widely revered as Omkara-swarupa, the embodiment of Om, and is invoked first in worship."
+    },
+    {
+      "id": "om-q10",
+      "difficulty": "easy",
+      "q": "The mantra \"Om Namo Narayanaya\" is addressed to which deity?",
+      "options": ["Brahma", "Shiva", "Surya", "Vishnu"],
+      "answer": 3,
+      "explanation": "Narayana is a name of Vishnu, and Om Namo Narayanaya is the eight-syllable mantra of the Vaishnava tradition."
+    },
+    {
+      "id": "om-q11",
+      "difficulty": "medium",
+      "q": "In the Mandukya Upanishad, what is the fourth state, beyond A, U and M, called?",
+      "options": ["Kaivalya", "Samadhi", "Nirvana", "Turiya"],
+      "answer": 3,
+      "explanation": "Turiya, literally the fourth, is the silence after the three sounds, beyond waking, dream and deep sleep."
+    },
+    {
+      "id": "om-q12",
+      "difficulty": "medium",
+      "q": "In the Mandukya Upanishad, the sound A of Om corresponds to which state?",
+      "options": ["Meditation", "Waking", "Dreaming", "Deep sleep"],
+      "answer": 1,
+      "explanation": "A stands for the waking state, U for dreaming and M for deep sleep, with silence pointing to Turiya."
+    },
+    {
+      "id": "om-q13",
+      "difficulty": "medium",
+      "q": "The Mandukya Upanishad belongs to which Veda?",
+      "options": ["Yajurveda", "Atharvaveda", "Rigveda", "Samaveda"],
+      "answer": 1,
+      "explanation": "The Mandukya is an Atharvaveda Upanishad, as are the Mundaka and Prashna."
+    },
+    {
+      "id": "om-q14",
+      "difficulty": "medium",
+      "q": "Which teacher wrote the famous Karika, a verse commentary on the Mandukya Upanishad?",
+      "options": ["Madhva", "Vallabha", "Ramanuja", "Gaudapada"],
+      "answer": 3,
+      "explanation": "Gaudapada's Mandukya Karika is a foundational text of Advaita Vedanta."
+    },
+    {
+      "id": "om-q15",
+      "difficulty": "medium",
+      "q": "Which text says that the word expressing Ishvara is the pranava, Om?",
+      "options": ["Natya Shastra", "Yoga Sutras of Patanjali", "Manusmriti", "Arthashastra"],
+      "answer": 1,
+      "explanation": "Yoga Sutra 1.27 states that the word expressing Ishvara is the pranava, the Sanskrit name for Om."
+    },
+    {
+      "id": "om-q16",
+      "difficulty": "medium",
+      "q": "In the Katha Upanishad, who teaches the boy Nachiketa about Om?",
+      "options": ["Brihaspati", "Varuna", "Indra", "Yama"],
+      "answer": 3,
+      "explanation": "Nachiketa goes to the house of Yama, the lord of death, who teaches him about the self and the syllable Om."
+    },
+    {
+      "id": "om-q17",
+      "difficulty": "medium",
+      "q": "In Bhagavad Gita 8.13, Om is called the one-syllable what?",
+      "options": ["Brahman", "Prana", "Dharma", "Yajna"],
+      "answer": 0,
+      "explanation": "Krishna calls Om \"ekaksharam brahma\", the one-syllable Brahman, to be uttered while remembering him."
+    },
+    {
+      "id": "om-q18",
+      "difficulty": "medium",
+      "q": "In Bhagavad Gita chapter 17, Om is part of which threefold designation of Brahman?",
+      "options": ["Om Namah Shivaya", "Om Shanti Om", "Om Tat Sat", "Om Hrim Shrim"],
+      "answer": 2,
+      "explanation": "Gita 17.23 names Om Tat Sat as the threefold designation of Brahman, used to begin acts of sacrifice, charity and austerity."
+    },
+    {
+      "id": "om-q19",
+      "difficulty": "medium",
+      "q": "Why is Om often written AUM?",
+      "options": ["M is silent in Sanskrit", "A and U combine into O", "It marks a long chant", "It is a Tamil spelling"],
+      "answer": 1,
+      "explanation": "By Sanskrit sound rules a and u merge into o, so A-U-M is pronounced Om."
+    },
+    {
+      "id": "om-q20",
+      "difficulty": "medium",
+      "q": "What is the crescent-and-dot mark on top of the written Om called?",
+      "options": ["Halant", "Nukta", "Visarga", "Chandrabindu"],
+      "answer": 3,
+      "explanation": "The chandrabindu, a moon-shaped curve with a dot, marks the nasal sound and is often read as pointing to the silent fourth state."
+    },
+    {
+      "id": "om-q21",
+      "difficulty": "medium",
+      "q": "The Chandogya Upanishad opens by meditating on Om under which name from Sama Vedic chant?",
+      "options": ["Rathantara", "Stotra", "Udgitha", "Prastava"],
+      "answer": 2,
+      "explanation": "The Chandogya begins by calling Om the udgitha, the chief chant of the Samaveda, and the essence of all essences."
+    },
+    {
+      "id": "om-q22",
+      "difficulty": "medium",
+      "q": "Omkareshwar, linked with the Om-shaped island, is in which state?",
+      "options": ["Madhya Pradesh", "Gujarat", "Rajasthan", "Maharashtra"],
+      "answer": 0,
+      "explanation": "Omkareshwar is on the Narmada in Madhya Pradesh, not far from the other jyotirlinga at Ujjain."
+    },
+    {
+      "id": "om-q23",
+      "difficulty": "hard",
+      "q": "In the Mandukya Upanishad, the self in the dream state, linked to the sound U, is called what?",
+      "options": ["Prajna", "Taijasa", "Sakshin", "Vaishvanara"],
+      "answer": 1,
+      "explanation": "The Mandukya calls the dreaming self Taijasa, the shining one, who knows the inner world of dreams; Prajna is the self in deep sleep."
+    },
+    {
+      "id": "om-q24",
+      "difficulty": "hard",
+      "q": "In the Mandukya Upanishad, what name is given to the waking self, linked to the sound A?",
+      "options": ["Taijasa", "Turiya", "Sutratma", "Vaishvanara"],
+      "answer": 3,
+      "explanation": "Vaishvanara, the self common to all beings, experiences the outer world in the waking state, which A represents."
+    },
+    {
+      "id": "om-q25",
+      "difficulty": "hard",
+      "q": "In Jain tradition, Om is said to be formed from the initials of whom?",
+      "options": ["The five supreme beings", "The three jewels", "The four Jain scriptures", "The twenty-four Tirthankaras"],
+      "answer": 0,
+      "explanation": "Jains read Om as a contraction of the initials of the Panch Parameshthi: Arihantas, Siddhas, Acharyas, Upadhyayas and Munis."
+    },
+    {
+      "id": "om-q26",
+      "difficulty": "hard",
+      "q": "In the Mundaka Upanishad's image, Om is the bow and the self the arrow; what is the target?",
+      "options": ["Brahman", "Liberation from karma", "The sun", "Heaven"],
+      "answer": 0,
+      "explanation": "The Mundaka says Om is the bow, the self is the arrow and Brahman is the target, to be struck with unwavering attention."
+    },
+    {
+      "id": "om-q27",
+      "difficulty": "hard",
+      "q": "Gaudapada, author of the Mandukya Karika, was traditionally the teacher of whose teacher?",
+      "options": ["Adi Shankara", "Madhvacharya", "Nimbarka", "Ramanuja"],
+      "answer": 0,
+      "explanation": "Tradition makes Gaudapada the guru of Govinda Bhagavatpada, who taught Adi Shankara; Shankara also commented on the Karika."
+    },
+    {
+      "id": "om-q28",
+      "difficulty": "hard",
+      "q": "The Mandukya Upanishad opens by declaring that the syllable Om is what?",
+      "options": ["All this world", "The breath of Brahma", "The first Veda", "The voice of Saraswati"],
+      "answer": 0,
+      "explanation": "Its first verse says Om is all this: past, present and future, and whatever lies beyond the three times; the whole Upanishad has only twelve verses."
+    },
+    {
+      "id": "om-q29",
+      "difficulty": "hard",
+      "q": "In Gita 10.25, Krishna says he is Bhrigu among great sages and what among utterances?",
+      "options": ["The Gayatri metre", "The word tat", "The single syllable", "The Samaveda"],
+      "answer": 2,
+      "explanation": "In the tenth chapter Krishna names his glories, saying that among words he is the single syllable, Om."
+    },
+    {
+      "id": "om-q30",
+      "difficulty": "hard",
+      "q": "Patanjali's Yoga Sutras advise repeating the pranava together with what?",
+      "options": ["Holding the breath", "Reflection on its meaning", "Gazing at the sun", "Offering ghee into fire"],
+      "answer": 1,
+      "explanation": "Yoga Sutra 1.28 pairs japa of Om with bhavana, dwelling on its meaning, as a way to turn the mind towards Ishvara."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "pranayama",
+  "questions": [
+    {
+      "id": "pranayama-q01",
+      "difficulty": "easy",
+      "q": "Pranayama is the practice of regulating what?",
+      "options": ["The diet", "The posture", "The speech", "The breath"],
+      "answer": 3,
+      "explanation": "Pranayama is the control of breath, used in yoga and as a short preparatory step before worship or japa."
+    },
+    {
+      "id": "pranayama-q02",
+      "difficulty": "easy",
+      "q": "Which three phases make up a round of pranayama?",
+      "options": ["Puraka, kumbhaka, rechaka", "Asana, mudra, bandha", "Yama, niyama, asana", "Dharana, dhyana, samadhi"],
+      "answer": 0,
+      "explanation": "Puraka is breathing in, kumbhaka holding and rechaka breathing out, the three phases of each round."
+    },
+    {
+      "id": "pranayama-q03",
+      "difficulty": "easy",
+      "q": "Pranayama is done before worship or japa chiefly to do what?",
+      "options": ["Prepare the offerings", "Invite the deity", "Steady the mind", "Declare the vow"],
+      "answer": 2,
+      "explanation": "Slow, regulated breathing calms the restless mind so that the worshipper can attend to the rite that follows."
+    },
+    {
+      "id": "pranayama-q04",
+      "difficulty": "easy",
+      "q": "What is done during kumbhaka?",
+      "options": ["The breath is held", "The breath is drawn in", "The breath is let out", "The breath is sounded"],
+      "answer": 0,
+      "explanation": "Kumbhaka is the pause or retention between the inhalation and the exhalation."
+    },
+    {
+      "id": "pranayama-q05",
+      "difficulty": "easy",
+      "q": "What is done during rechaka?",
+      "options": ["The breath is let out", "The breath is held", "The breath is drawn in", "The breath is hummed"],
+      "answer": 0,
+      "explanation": "Rechaka is the slow exhalation that completes a round of pranayama."
+    },
+    {
+      "id": "pranayama-q06",
+      "difficulty": "easy",
+      "q": "Which rite of sipping water commonly comes just before pranayama at the start of a pooja?",
+      "options": ["Aarti", "Achamana", "Arghya", "Abhisheka"],
+      "answer": 1,
+      "explanation": "The usual opening is achamana, then pranayama, then the sankalpa, before the worship proper begins."
+    },
+    {
+      "id": "pranayama-q07",
+      "difficulty": "easy",
+      "q": "Pranayama is one of the eight limbs of yoga set out by which sage?",
+      "options": ["Valmiki", "Patanjali", "Vyasa", "Vasishtha"],
+      "answer": 1,
+      "explanation": "Patanjali, the compiler of the aphorisms of classical yoga, names eight limbs, and pranayama is one of them."
+    },
+    {
+      "id": "pranayama-q08",
+      "difficulty": "easy",
+      "q": "What does prana mean in the word pranayama?",
+      "options": ["A holy river", "Sacred sound", "Sacred fire", "Vital breath or life force"],
+      "answer": 3,
+      "explanation": "Prana is the breath and the life energy it carries, and ayama is its extension or control."
+    },
+    {
+      "id": "pranayama-q09",
+      "difficulty": "easy",
+      "q": "Which classical text sets out the eight limbs of yoga, pranayama among them?",
+      "options": ["The Narada Bhakti Sutras", "The Kama Sutra", "The Brahma Sutras", "The Yoga Sutras"],
+      "answer": 3,
+      "explanation": "The Yoga Sutras, short aphorisms on the discipline of the mind, list yama, niyama, asana, pranayama and the other limbs."
+    },
+    {
+      "id": "pranayama-q10",
+      "difficulty": "easy",
+      "q": "Besides ritual, pranayama is a central practice of which discipline whose name means union?",
+      "options": ["Ayurveda", "Yoga", "Tantra", "Vedanta"],
+      "answer": 1,
+      "explanation": "Yoga, the discipline of union of body, breath and mind, gives pranayama its fullest development."
+    },
+    {
+      "id": "pranayama-q11",
+      "difficulty": "medium",
+      "q": "Kumbhaka takes its name from kumbha, which means what?",
+      "options": ["A wheel", "A lotus", "A flame", "A pot"],
+      "answer": 3,
+      "explanation": "As a pot holds water, the lungs hold the breath during kumbhaka."
+    },
+    {
+      "id": "pranayama-q12",
+      "difficulty": "medium",
+      "q": "In the traditional ratio, which phase of pranayama is held longest?",
+      "options": ["Puraka", "They are all equal", "Kumbhaka", "Rechaka"],
+      "answer": 2,
+      "explanation": "The classical ratio of puraka to kumbhaka to rechaka is 1:4:2, so the held breath is longest."
+    },
+    {
+      "id": "pranayama-q13",
+      "difficulty": "medium",
+      "q": "In the Vishnu mudra used for alternate-nostril breathing, which fingers of the right hand are folded in?",
+      "options": ["Thumb and index", "Middle and ring", "Index and middle", "Ring and little"],
+      "answer": 2,
+      "explanation": "The folded index and middle fingers rest at the brow while the thumb and ring finger close the nostrils in turn."
+    },
+    {
+      "id": "pranayama-q14",
+      "difficulty": "medium",
+      "q": "In yoga physiology, the ida nadi, running on the left side, is linked with which luminary?",
+      "options": ["The moon", "Saturn", "Mars", "The sun"],
+      "answer": 0,
+      "explanation": "Ida is cool and lunar, pingala on the right is warm and solar, and sushumna runs between them."
+    },
+    {
+      "id": "pranayama-q15",
+      "difficulty": "medium",
+      "q": "Which mantra is commonly recited with pranayama in the Smarta sandhyavandana?",
+      "options": ["The Gayatri mantra", "The Mahamrityunjaya mantra", "The Sri Rudram", "The Purusha Sukta"],
+      "answer": 0,
+      "explanation": "In many Smarta households the Gayatri, with its Om and the vyahritis Bhur, Bhuvah, Suvah, is repeated mentally during pranayama."
+    },
+    {
+      "id": "pranayama-q16",
+      "difficulty": "medium",
+      "q": "The practice of nadi shodhana means purifying what?",
+      "options": ["The sacred thread", "The house", "The speech", "The subtle channels"],
+      "answer": 3,
+      "explanation": "Nadi shodhana, alternate-nostril breathing, is said to cleanse the subtle channels, the nadis."
+    },
+    {
+      "id": "pranayama-q17",
+      "difficulty": "medium",
+      "q": "Where does pranayama fall among the limbs of Patanjali's yoga?",
+      "options": ["Sixth", "First", "Fourth", "Eighth"],
+      "answer": 2,
+      "explanation": "The order is yama, niyama, asana, pranayama, pratyahara, dharana, dhyana and samadhi."
+    },
+    {
+      "id": "pranayama-q18",
+      "difficulty": "medium",
+      "q": "Which of the five pranas, the vital airs, moves downward and governs elimination?",
+      "options": ["Udana", "Apana", "Samana", "Vyana"],
+      "answer": 1,
+      "explanation": "The five are prana, apana, samana, udana and vyana, each with its own region and work."
+    },
+    {
+      "id": "pranayama-q19",
+      "difficulty": "medium",
+      "q": "Which cooling pranayama of the Hatha Yoga Pradipika draws breath through a curled tongue?",
+      "options": ["Ujjayi", "Bhastrika", "Sitali", "Surya Bhedana"],
+      "answer": 2,
+      "explanation": "Sitali takes in breath over the rolled tongue, and is one of the eight kumbhakas listed in the text."
+    },
+    {
+      "id": "pranayama-q20",
+      "difficulty": "medium",
+      "q": "Bhastrika pranayama is named after which blacksmith's tool?",
+      "options": ["The bellows", "The hammer", "The anvil", "The tongs"],
+      "answer": 0,
+      "explanation": "Bhastrika means bellows, for the quick, forceful breaths that pump air like a smith's bellows."
+    },
+    {
+      "id": "pranayama-q21",
+      "difficulty": "medium",
+      "q": "Kapalabhati, a cleansing breathing practice, literally means what?",
+      "options": ["Bellows breath", "Cooling breath", "Humming bee", "Skull shining"],
+      "answer": 3,
+      "explanation": "Kapala is the skull and bhati means shining, the name of a technique of rapid exhalations."
+    },
+    {
+      "id": "pranayama-q22",
+      "difficulty": "medium",
+      "q": "Who is the author of the Hatha Yoga Pradipika?",
+      "options": ["Gheranda", "Svatmarama", "Matsyendranath", "Gorakhnath"],
+      "answer": 1,
+      "explanation": "Svatmarama compiled the Hatha Yoga Pradipika, which treats pranayama at length in its second chapter."
+    },
+    {
+      "id": "pranayama-q23",
+      "difficulty": "hard",
+      "q": "In Patanjali's Yoga Sutra 2.49, pranayama is defined as breaking the flow of what?",
+      "options": ["Sight and sound", "Inhalation and exhalation", "Hunger and thirst", "Thought and memory"],
+      "answer": 1,
+      "explanation": "The sutra says that once posture is mastered, pranayama is the stilling of the movement of inhaling and exhaling."
+    },
+    {
+      "id": "pranayama-q24",
+      "difficulty": "hard",
+      "q": "Which Upanishad, in the form of six questions put to a sage, discusses prana at length?",
+      "options": ["Prashna Upanishad", "Aitareya Upanishad", "Isha Upanishad", "Mandukya Upanishad"],
+      "answer": 0,
+      "explanation": "The Prashna Upanishad, from the Atharvaveda, answers six questions asked of the sage Pippalada, and several concern prana."
+    },
+    {
+      "id": "pranayama-q25",
+      "difficulty": "hard",
+      "q": "Bhramari pranayama, with its humming sound, is named after which creature?",
+      "options": ["The serpent", "The swan", "The cuckoo", "The bee"],
+      "answer": 3,
+      "explanation": "Bhramara means a large black bee, and the exhalation is a low hum like its buzzing."
+    },
+    {
+      "id": "pranayama-q26",
+      "difficulty": "hard",
+      "q": "Which yoga teacher wrote the book Light on Pranayama?",
+      "options": ["Swami Sivananda", "B. K. S. Iyengar", "Paramahansa Yogananda", "T. Krishnamacharya"],
+      "answer": 1,
+      "explanation": "Iyengar followed his classic Light on Yoga with Light on Pranayama in the early 1980s."
+    },
+    {
+      "id": "pranayama-q27",
+      "difficulty": "hard",
+      "q": "The word ujjayi, the name of a pranayama, means what?",
+      "options": ["Lunar", "Ascending", "Victorious", "Hidden"],
+      "answer": 2,
+      "explanation": "Ujjayi, the victorious breath, is made with a soft sound at the throat and is listed in the Hatha Yoga Pradipika."
+    },
+    {
+      "id": "pranayama-q28",
+      "difficulty": "hard",
+      "q": "Which of the five vital airs is associated with upward movement and the throat?",
+      "options": ["Udana", "Apana", "Prana", "Samana"],
+      "answer": 0,
+      "explanation": "Udana rises upward, and is linked with speech and with the soul's departure at death in yogic texts."
+    },
+    {
+      "id": "pranayama-q29",
+      "difficulty": "hard",
+      "q": "In Surya Bhedana, through which nostril is the breath drawn in?",
+      "options": ["The mouth", "The right", "The left", "Both together"],
+      "answer": 1,
+      "explanation": "Surya Bhedana, sun-piercing, inhales through the right nostril, the solar channel, and exhales through the left."
+    },
+    {
+      "id": "pranayama-q30",
+      "difficulty": "hard",
+      "q": "In the Hatha Yoga Pradipika, breath retention that comes of itself without inhalation or exhalation is called what?",
+      "options": ["Murccha", "Plavini", "Kevala kumbhaka", "Sahita kumbhaka"],
+      "answer": 2,
+      "explanation": "The text distinguishes sahita kumbhaka, done with deliberate breathing, from kevala kumbhaka, the spontaneous pause."
+    }
+  ]
+}

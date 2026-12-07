@@ -1,0 +1,245 @@
+{
+  "cardId": "rangoli-kolam",
+  "questions": [
+    {
+      "id": "rangoli-kolam-q01",
+      "difficulty": "easy",
+      "q": "Where are rangoli and kolam traditionally drawn in a home?",
+      "options": ["On the ceiling", "Inside the cupboard", "On the kitchen stove", "At the doorway and courtyard"],
+      "answer": 3,
+      "explanation": "Rangoli and kolam are drawn on the ground at the entrance, the courtyard or before the altar, to welcome guests and the deity."
+    },
+    {
+      "id": "rangoli-kolam-q02",
+      "difficulty": "easy",
+      "q": "In Tamil homes, kolam is traditionally drawn with which material?",
+      "options": ["Turmeric paste", "Rice flour", "Wheat flour", "Wet clay"],
+      "answer": 1,
+      "explanation": "Kolam is drawn in dry rice flour, often at dawn after sweeping and sprinkling the ground with water."
+    },
+    {
+      "id": "rangoli-kolam-q03",
+      "difficulty": "easy",
+      "q": "What is the Bengali form of this floor art, drawn in rice paste, called?",
+      "options": ["Muggu", "Mandana", "Alpana", "Aripan"],
+      "answer": 2,
+      "explanation": "Alpana is the Bengali floor art of white rice-paste designs, drawn for pooja and festivals."
+    },
+    {
+      "id": "rangoli-kolam-q04",
+      "difficulty": "easy",
+      "q": "What is the flower carpet made at Onam in Kerala called?",
+      "options": ["Pookalam", "Rangavalli", "Torana", "Saathiyo"],
+      "answer": 0,
+      "explanation": "Pookalam is the flower carpet laid in the courtyard for the ten days of Onam."
+    },
+    {
+      "id": "rangoli-kolam-q05",
+      "difficulty": "easy",
+      "q": "Which festival of lights is marked by especially elaborate rangoli?",
+      "options": ["Raksha Bandhan", "Lohri", "Holi", "Diwali"],
+      "answer": 3,
+      "explanation": "At Diwali homes are decorated with rangoli at the threshold to welcome Lakshmi and the festive guests."
+    },
+    {
+      "id": "rangoli-kolam-q06",
+      "difficulty": "easy",
+      "q": "Which goddess are rangoli at the door often drawn to welcome?",
+      "options": ["Lakshmi", "Saraswati", "Sheetala", "Kali"],
+      "answer": 0,
+      "explanation": "Rangoli at the threshold are drawn to invite Lakshmi, goddess of wealth and fortune, into the home."
+    },
+    {
+      "id": "rangoli-kolam-q07",
+      "difficulty": "easy",
+      "q": "The word rangoli comes from the Sanskrit rangavalli, which suggests what?",
+      "options": ["Garland of flowers", "Floor of the temple", "Rows of colour", "Light of the lamp"],
+      "answer": 2,
+      "explanation": "Rangavalli joins rang, colour, with avali, a row, and describes the lines and patterns of coloured powder."
+    },
+    {
+      "id": "rangoli-kolam-q08",
+      "difficulty": "easy",
+      "q": "Which Maharashtrian new-year festival is welcomed with a gudi and a rangoli at the door?",
+      "options": ["Vat Purnima", "Gudi Padwa", "Pola", "Narali Purnima"],
+      "answer": 1,
+      "explanation": "Gudi Padwa marks the Marathi new year, when homes raise a gudi and draw rangoli at the entrance."
+    },
+    {
+      "id": "rangoli-kolam-q09",
+      "difficulty": "easy",
+      "q": "Bengali alpana is drawn with a paste of which grain?",
+      "options": ["Barley", "Wheat", "Millet", "Rice"],
+      "answer": 3,
+      "explanation": "Alpana is drawn with a paste of ground rice and water, and is white in colour."
+    },
+    {
+      "id": "rangoli-kolam-q10",
+      "difficulty": "easy",
+      "q": "A common explanation of drawing kolam in rice flour is that it feeds which small creatures?",
+      "options": ["Snails", "Frogs", "Ants", "Bees"],
+      "answer": 2,
+      "explanation": "Tradition says the rice-flour kolam feeds ants and birds, a daily small act of charity."
+    },
+    {
+      "id": "rangoli-kolam-q11",
+      "difficulty": "medium",
+      "q": "What are the dots that form the grid of a kolam called in Tamil?",
+      "options": ["Pottu", "Pulli", "Parai", "Pandal"],
+      "answer": 1,
+      "explanation": "Pulli means dot, and a pulli kolam is drawn by looping lines around a grid of dots."
+    },
+    {
+      "id": "rangoli-kolam-q12",
+      "difficulty": "medium",
+      "q": "Which Tamil month is known for especially elaborate kolams drawn before dawn?",
+      "options": ["Chithirai", "Panguni", "Aadi", "Margazhi"],
+      "answer": 3,
+      "explanation": "In Margazhi, the cool month from mid-December, women draw large kolams in the pre-dawn hours."
+    },
+    {
+      "id": "rangoli-kolam-q13",
+      "difficulty": "medium",
+      "q": "What is the Telugu name for floor patterns drawn at doorsteps?",
+      "options": ["Alpana", "Kolam", "Jhoti", "Muggu"],
+      "answer": 3,
+      "explanation": "Muggu, also called muggulu, is the Telugu name, drawn especially at Sankranti."
+    },
+    {
+      "id": "rangoli-kolam-q14",
+      "difficulty": "medium",
+      "q": "What is the Gujarati name for the floor pattern drawn at the door, often a swastika?",
+      "options": ["Mandana", "Saathiyo", "Aipan", "Pookalam"],
+      "answer": 1,
+      "explanation": "Saathiyo is drawn at the door and for Diwali, and takes its name from the swastika."
+    },
+    {
+      "id": "rangoli-kolam-q15",
+      "difficulty": "medium",
+      "q": "Aripan is the floor art of which northern state?",
+      "options": ["Punjab", "Odisha", "Bihar", "Assam"],
+      "answer": 2,
+      "explanation": "Aripan is drawn in rice paste in Bihar, especially in Mithila, for weddings and festivals."
+    },
+    {
+      "id": "rangoli-kolam-q16",
+      "difficulty": "medium",
+      "q": "What is the Rajasthani floor and wall art, drawn in white, called?",
+      "options": ["Kolam", "Muggu", "Mandana", "Alpana"],
+      "answer": 2,
+      "explanation": "Mandana is drawn in white lime or rice paste on floors and walls, often over a red ochre base."
+    },
+    {
+      "id": "rangoli-kolam-q17",
+      "difficulty": "medium",
+      "q": "What is the Odia rice-paste floor art, drawn especially for Lakshmi worship, called?",
+      "options": ["Alpana", "Jhoti", "Aripan", "Aipan"],
+      "answer": 1,
+      "explanation": "Jhoti, also called chita, is drawn at the threshold and near the altar, notably for Lakshmi worship."
+    },
+    {
+      "id": "rangoli-kolam-q18",
+      "difficulty": "medium",
+      "q": "What is a kolam of one continuous looped line round the dots called?",
+      "options": ["Sikku kolam", "Poo kolam", "Rangoli", "Padi kolam"],
+      "answer": 0,
+      "explanation": "Sikku kolam, also called kambi kolam, is a single looped line woven through the dots without lifting the hand."
+    },
+    {
+      "id": "rangoli-kolam-q19",
+      "difficulty": "medium",
+      "q": "What does the Tamil word 'kolam' also mean, besides the floor art?",
+      "options": ["Festival", "Doorway", "Form or appearance", "Offering"],
+      "answer": 2,
+      "explanation": "Kolam means form, shape or beauty, and the floor art takes its name from it."
+    },
+    {
+      "id": "rangoli-kolam-q20",
+      "difficulty": "medium",
+      "q": "On which day of Onam does the making of the pookalam begin?",
+      "options": ["Uthradam", "Atham", "Thiruvonam", "Moolam"],
+      "answer": 1,
+      "explanation": "The pookalam is begun on Atham, the first of the ten days, and grows through to Thiruvonam."
+    },
+    {
+      "id": "rangoli-kolam-q21",
+      "difficulty": "medium",
+      "q": "Which poet-saint's Tiruppavai is sung in the month of Margazhi?",
+      "options": ["Lalleshwari", "Akka Mahadevi", "Meera", "Andal"],
+      "answer": 3,
+      "explanation": "Andal, the Alvar poetess, composed the thirty verses of the Tiruppavai for Margazhi."
+    },
+    {
+      "id": "rangoli-kolam-q22",
+      "difficulty": "medium",
+      "q": "What is the ritual floor drawing of Uttar Pradesh and Chhattisgarh, often a square, called?",
+      "options": ["Kalamkari", "Rangavalli", "Chowk", "Torana"],
+      "answer": 2,
+      "explanation": "Chowk, or chowk purana, is a square pattern drawn on the floor for rites and festivals in that region."
+    },
+    {
+      "id": "rangoli-kolam-q23",
+      "difficulty": "hard",
+      "q": "Aipan, the floor art of Kumaon, is traditionally drawn in white over which base colour?",
+      "options": ["Yellow", "Black", "Green", "Red ochre"],
+      "answer": 3,
+      "explanation": "Aipan is drawn in white rice paste on a base of red ochre, or geru, on floors and walls."
+    },
+    {
+      "id": "rangoli-kolam-q24",
+      "difficulty": "hard",
+      "q": "The word alpana is traditionally traced to the Sanskrit alimpana, which means what?",
+      "options": ["Plastering or coating", "Pouring", "Weaving", "Painting"],
+      "answer": 0,
+      "explanation": "Alimpana means smearing or coating, referring to the plastered ground on which the designs are drawn."
+    },
+    {
+      "id": "rangoli-kolam-q25",
+      "difficulty": "hard",
+      "q": "In Vedic ritual, what is the square diagram of coloured powders, on which deities are invoked, called?",
+      "options": ["Sarvatobhadra mandala", "Panchayatana", "Ashtadala", "Shri Chakra"],
+      "answer": 0,
+      "explanation": "Sarvatobhadra mandala is a square pattern in coloured powders on which a kalasha or deities are installed in major rites."
+    },
+    {
+      "id": "rangoli-kolam-q26",
+      "difficulty": "hard",
+      "q": "What is the first day of the four-day Pongal festival in Tamil Nadu called?",
+      "options": ["Bhogi", "Thai", "Maattu", "Kaanum"],
+      "answer": 0,
+      "explanation": "Bhogi, the first day, is for discarding old things, with kolam drawn on all four days."
+    },
+    {
+      "id": "rangoli-kolam-q27",
+      "difficulty": "hard",
+      "q": "Which flower is traditionally set on a cow-dung ball placed on the kolam in the Tamil month of Margazhi?",
+      "options": ["Pumpkin", "Sunflower", "Lotus", "Rose"],
+      "answer": 0,
+      "explanation": "In many Tamil homes in Margazhi, a pumpkin flower is set on a ball of cow dung placed on the kolam."
+    },
+    {
+      "id": "rangoli-kolam-q28",
+      "difficulty": "hard",
+      "q": "On which tithi of the month of Chaitra is Gudi Padwa observed?",
+      "options": ["The first (pratipada)", "The full moon", "The eighth", "The fourth"],
+      "answer": 0,
+      "explanation": "Gudi Padwa falls on Chaitra Shukla Pratipada, the first day of the bright fortnight."
+    },
+    {
+      "id": "rangoli-kolam-q29",
+      "difficulty": "hard",
+      "q": "Sanjhi, an art of stencilled flower and colour patterns, is made in the Braj region in honour of which deity?",
+      "options": ["Hanuman", "Krishna", "Ganesha", "Shiva"],
+      "answer": 1,
+      "explanation": "In Mathura and Vrindavan, sanjhi patterns of flowers or coloured powder are made for Radha and Krishna, a tradition kept up in Vrindavan's temples."
+    },
+    {
+      "id": "rangoli-kolam-q30",
+      "difficulty": "hard",
+      "q": "Margazhi corresponds to which Sanskrit-named month when the Sun is in Dhanus?",
+      "options": ["Tula masa", "Dhanurmasa", "Mesha masa", "Kumbhamasa"],
+      "answer": 1,
+      "explanation": "Dhanurmasa is the solar month of Sagittarius, beginning mid-December, when kolam and muggu are drawn in the early dawn."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "sattvic-food",
+  "questions": [
+    {
+      "id": "sattvic-food-q01",
+      "difficulty": "easy",
+      "q": "The Bhagavad Gita sorts food into three classes according to which three qualities of nature?",
+      "options": ["The ashramas", "The gunas", "The purusharthas", "The Vedas"],
+      "answer": 1,
+      "explanation": "In its seventeenth chapter the Gita links foods with sattva, rajas and tamas, the three gunas."
+    },
+    {
+      "id": "sattvic-food-q02",
+      "difficulty": "easy",
+      "q": "Which of these is regarded as a sattvic food in the traditional view?",
+      "options": ["Eggs", "Wine", "Mutton", "Milk"],
+      "answer": 3,
+      "explanation": "Milk, ghee, fruit, grains and fresh vegetables form the core of a sattvic diet, which is vegetarian."
+    },
+    {
+      "id": "sattvic-food-q03",
+      "difficulty": "easy",
+      "q": "Which two kitchen staples are by custom left out of sattvic cooking and temple offerings?",
+      "options": ["Onion and garlic", "Potato and tomato", "Ginger and turmeric", "Radish and carrot"],
+      "answer": 0,
+      "explanation": "Onion and garlic are traditionally held to heat and dull the mind, so they are avoided in offerings and on fasting days."
+    },
+    {
+      "id": "sattvic-food-q04",
+      "difficulty": "easy",
+      "q": "Kuttu atta, much used in fasting dishes during Navratri, is the flour of which seed?",
+      "options": ["Maize", "Buckwheat", "Wheat", "Rice"],
+      "answer": 1,
+      "explanation": "Buckwheat is not a true cereal, so its flour is eaten in many fasts, as in puris and pakoras."
+    },
+    {
+      "id": "sattvic-food-q05",
+      "difficulty": "easy",
+      "q": "Panchamrit offered in pooja combines milk, curd, ghee, honey and what else?",
+      "options": ["Turmeric", "Sugar", "Salt", "Coconut oil"],
+      "answer": 1,
+      "explanation": "The five nectars are milk, curd, ghee, honey and sugar, used to bathe images and then shared as prasad."
+    },
+    {
+      "id": "sattvic-food-q06",
+      "difficulty": "easy",
+      "q": "Sabudana, a favourite fasting food in India, is made from the starch of which root?",
+      "options": ["Yam", "Potato", "Sweet potato", "Tapioca"],
+      "answer": 3,
+      "explanation": "Sabudana pearls are made from tapioca, or cassava, starch and go into khichdi and vada on fast days."
+    },
+    {
+      "id": "sattvic-food-q07",
+      "difficulty": "easy",
+      "q": "Which salt, called sendha namak, is by custom used on fasting days in place of ordinary salt?",
+      "options": ["Sea salt", "Pickling salt", "Table salt", "Rock salt"],
+      "answer": 3,
+      "explanation": "Sendha namak is rock salt, thought of as purer and so preferred for fasts."
+    },
+    {
+      "id": "sattvic-food-q08",
+      "difficulty": "easy",
+      "q": "In the Gita, Krishna says he accepts a leaf, a flower, a fruit or what else offered with devotion?",
+      "options": ["Gold", "Grain", "Incense", "Water"],
+      "answer": 3,
+      "explanation": "Gita 9.26 stresses that devotion, not the costliness of the gift, is what the offering is about."
+    },
+    {
+      "id": "sattvic-food-q09",
+      "difficulty": "easy",
+      "q": "Rajgira flour, eaten on fasting days, comes from which plant?",
+      "options": ["Amaranth", "Millet", "Lentil", "Sorghum"],
+      "answer": 0,
+      "explanation": "Amaranth seeds, called rajgira or ramdana, are not cereals and go into fast-day laddus and rotis."
+    },
+    {
+      "id": "sattvic-food-q10",
+      "difficulty": "easy",
+      "q": "Food offered to a deity and then shared among devotees is called what?",
+      "options": ["Archana", "Prasad", "Dakshina", "Bhiksha"],
+      "answer": 1,
+      "explanation": "Prasad means grace; food received by the deity is distributed as a blessing."
+    },
+    {
+      "id": "sattvic-food-q11",
+      "difficulty": "medium",
+      "q": "In which chapter does the Gita describe sattvic, rajasic and tamasic food?",
+      "options": ["The seventeenth", "The fifteenth", "The ninth", "The second"],
+      "answer": 0,
+      "explanation": "Verses 8 to 10 of chapter 17 describe each of the three classes of food."
+    },
+    {
+      "id": "sattvic-food-q12",
+      "difficulty": "medium",
+      "q": "Food described as stale, tasteless, putrid and left over is dear to which kind of person in the Gita?",
+      "options": ["The yogic", "The tamasic", "The sattvic", "The rajasic"],
+      "answer": 1,
+      "explanation": "Chapter 17, verse 10 says such spoiled or impure food is liked by those of a tamasic nature."
+    },
+    {
+      "id": "sattvic-food-q13",
+      "difficulty": "medium",
+      "q": "In the Gita, food that is excessively bitter, sour, salty, hot and pungent is classed as which kind?",
+      "options": ["Rajasic", "Tamasic", "Yajnic", "Sattvic"],
+      "answer": 0,
+      "explanation": "Verse 9 of chapter 17 says such food, dear to the rajasic, brings pain, grief and disease."
+    },
+    {
+      "id": "sattvic-food-q14",
+      "difficulty": "medium",
+      "q": "In kitchens that avoid onion and garlic, which strong-smelling spice is often used instead?",
+      "options": ["Asafoetida", "Nutmeg", "Cinnamon", "Cardamom"],
+      "answer": 0,
+      "explanation": "Hing, the dried latex of Ferula plants, gives a savoury note to temple and fasting food."
+    },
+    {
+      "id": "sattvic-food-q15",
+      "difficulty": "medium",
+      "q": "Which community's traditional diet, like the sattvic one, excludes onion and garlic and also most root vegetables?",
+      "options": ["Sikh", "Parsi", "Jain", "Syrian Christian"],
+      "answer": 2,
+      "explanation": "Jain food rules, rooted in ahimsa, avoid roots and bulbs as well as meat."
+    },
+    {
+      "id": "sattvic-food-q16",
+      "difficulty": "medium",
+      "q": "In what vessels is the daily offering of the Jagannath Temple in Puri cooked?",
+      "options": ["Copper vessels", "Iron pans", "Earthen pots", "Brass pots"],
+      "answer": 2,
+      "explanation": "The temple kitchen cooks the Mahaprasad over wood in stacked earthen pots, without onion or garlic."
+    },
+    {
+      "id": "sattvic-food-q17",
+      "difficulty": "medium",
+      "q": "Which term for moderate eating is praised in yoga texts such as the Hatha Yoga Pradipika?",
+      "options": ["Ahimsa", "Mitahara", "Pratyahara", "Upavasa"],
+      "answer": 1,
+      "explanation": "Mitahara means measured eating, and it is counted among the rules a yogi keeps."
+    },
+    {
+      "id": "sattvic-food-q18",
+      "difficulty": "medium",
+      "q": "Samak rice, eaten as vrat ke chawal in fasts, is the grain of which millet?",
+      "options": ["Finger millet", "Barnyard millet", "Sorghum", "Pearl millet"],
+      "answer": 1,
+      "explanation": "Samak, or sama, is barnyard millet, a small wild-type grain allowed in many Navratri fasts."
+    },
+    {
+      "id": "sattvic-food-q19",
+      "difficulty": "medium",
+      "q": "What does the Taittiriya Upanishad's phrase annam brahma mean?",
+      "options": ["Food is a burden", "Food is a debt", "Food is Brahman", "Food is a gift"],
+      "answer": 2,
+      "explanation": "The Upanishad reveres food as Brahman, the source and sustainer of life."
+    },
+    {
+      "id": "sattvic-food-q20",
+      "difficulty": "medium",
+      "q": "Which childhood samskara marks a baby's first taste of grain, usually rice?",
+      "options": ["Chudakarana", "Annaprashana", "Namakarana", "Karnavedha"],
+      "answer": 1,
+      "explanation": "Annaprashana, usually held around the sixth month, is the first feeding of grain, often a sweet rice, by custom."
+    },
+    {
+      "id": "sattvic-food-q21",
+      "difficulty": "medium",
+      "q": "Which of these is by custom avoided on Ekadashi in Vaishnava tradition?",
+      "options": ["Coconut water", "Fresh fruit", "Milk", "Rice"],
+      "answer": 3,
+      "explanation": "Many Vaishnavas avoid rice and other grains on Ekadashi and keep to fruit, milk and similar foods."
+    },
+    {
+      "id": "sattvic-food-q22",
+      "difficulty": "medium",
+      "q": "Singhara atta, used in fasts, is the flour of which water fruit?",
+      "options": ["Water chestnut", "Lotus stem", "Arrowroot", "Fox nut"],
+      "answer": 0,
+      "explanation": "The water chestnut, singhara, is dried and ground into a flour popular during Navratri fasts."
+    },
+    {
+      "id": "sattvic-food-q23",
+      "difficulty": "hard",
+      "q": "In Gita 3.13, those who cook only for themselves are said to eat what?",
+      "options": ["Sin", "Debt", "Waste", "Poison"],
+      "answer": 0,
+      "explanation": "The verse says those who eat the remnant of a sacrifice are freed from sin, while those who cook for themselves alone eat sin."
+    },
+    {
+      "id": "sattvic-food-q24",
+      "difficulty": "hard",
+      "q": "By tradition, the 56 dishes of Chhappan Bhog recall Krishna's meals during which feat?",
+      "options": ["Taming Kaliya", "Slaying Kamsa", "Lifting Govardhana", "Stealing butter"],
+      "answer": 2,
+      "explanation": "Krishna, goes the tale, held up Govardhana for seven days, and his eight daily meals over those days make 56."
+    },
+    {
+      "id": "sattvic-food-q25",
+      "difficulty": "hard",
+      "q": "Chapter 17 of the Gita, which classes food, is named for its threefold division of what?",
+      "options": ["Faith", "Knowledge", "Action", "Renunciation"],
+      "answer": 0,
+      "explanation": "Shraddhatraya Vibhaga Yoga treats faith in three kinds, then food, sacrifice, austerity and giving."
+    },
+    {
+      "id": "sattvic-food-q26",
+      "difficulty": "hard",
+      "q": "Which Upanishad says that when food is pure, the mind becomes pure?",
+      "options": ["Kena", "Mandukya", "Chandogya", "Isha"],
+      "answer": 2,
+      "explanation": "Chandogya 7.26.2 says ahara shuddhau sattva shuddhih, tying purity of food to purity of mind."
+    },
+    {
+      "id": "sattvic-food-q27",
+      "difficulty": "hard",
+      "q": "Hing is the dried latex of plants of which genus?",
+      "options": ["Piper", "Curcuma", "Ocimum", "Ferula"],
+      "answer": 3,
+      "explanation": "Asafoetida comes from the resin of Ferula plants, which grow mainly in Iran and Afghanistan rather than India."
+    },
+    {
+      "id": "sattvic-food-q28",
+      "difficulty": "hard",
+      "q": "Which festival, the day after Diwali in much of North India, features a mountain of food offered to Krishna?",
+      "options": ["Bhai Dooj", "Naraka Chaturdashi", "Annakut", "Dhanteras"],
+      "answer": 2,
+      "explanation": "Annakut means mountain of grain and is observed with Govardhan Puja, with a great spread of dishes offered to Krishna."
+    },
+    {
+      "id": "sattvic-food-q29",
+      "difficulty": "hard",
+      "q": "Followers of which sampradaya, founded by Sahajanand Swami, avoid onion and garlic?",
+      "options": ["Lingayat", "Ramanandi", "Sri Vaishnava", "Swaminarayan"],
+      "answer": 3,
+      "explanation": "Sahajanand Swami, known as Swaminarayan, founded a sampradaya whose strict food rules exclude onion and garlic."
+    },
+    {
+      "id": "sattvic-food-q30",
+      "difficulty": "hard",
+      "q": "In the Ramayana's Putrakameshti rite, what does the being from the sacred fire hand Dasharatha for his queens?",
+      "options": ["Panchamrita", "Amrita", "Payasa", "Soma juice"],
+      "answer": 2,
+      "explanation": "The being rises from the fire with a vessel of payasa, which Dasharatha shares among Kausalya, Kaikeyi and Sumitra."
+    }
+  ]
+}

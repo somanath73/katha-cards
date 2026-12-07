@@ -1,0 +1,1013 @@
+{
+  "category": "pooja-vidhi",
+  "name": "Pooja Vidhi",
+  "questionsPerCard": 30,
+  "types": {
+    "step": "Steps",
+    "item": "Samagri",
+    "mantra": "Mantras",
+    "concept": "Concepts"
+  },
+  "cards": [
+    {
+      "id": "sankalpa",
+      "order": 1,
+      "title": "Sankalpa",
+      "subtitle": "The Vow That Begins It",
+      "type": "step",
+      "emblem": "scroll",
+      "palette": "dawn",
+      "description": "The solemn statement of intent that opens a pooja: the worshipper names the time, the place, their gotra and name, and the purpose of the rite, often holding water, rice and flowers in the right hand."
+    },
+    {
+      "id": "achamana",
+      "order": 2,
+      "title": "Achamana",
+      "subtitle": "Three Sips of Purity",
+      "type": "step",
+      "emblem": "vessel",
+      "palette": "ocean",
+      "description": "The purifying rite of sipping water three times from the right palm while reciting three names of Vishnu — Keshava, Narayana and Madhava — done before worship begins."
+    },
+    {
+      "id": "pranayama",
+      "order": 3,
+      "title": "Pranayama",
+      "subtitle": "Stilling the Breath",
+      "type": "step",
+      "emblem": "moon",
+      "palette": "dusk",
+      "description": "The regulated breathing done before worship or japa to steady the mind, in three phases: puraka (breathing in), kumbhaka (holding) and rechaka (breathing out)."
+    },
+    {
+      "id": "vighneshwara-pooja",
+      "order": 4,
+      "title": "Ganesha First",
+      "subtitle": "Vighneshwara Pooja",
+      "type": "step",
+      "emblem": "elephant",
+      "palette": "flame",
+      "description": "The short worship of Ganesha, remover of obstacles, that opens almost every Hindu rite; in the south he is often invoked in a small cone of turmeric paste."
+    },
+    {
+      "id": "dhyana-avahana",
+      "order": 5,
+      "title": "Dhyana & Avahana",
+      "subtitle": "Calling the Deity",
+      "type": "step",
+      "emblem": "eye",
+      "palette": "royal",
+      "description": "The opening services of a full pooja: meditating on the deity's form (dhyana) and then inviting the divine presence into the image, pot or picture (avahana)."
+    },
+    {
+      "id": "asana-padya-arghya",
+      "order": 6,
+      "title": "Asana, Padya, Arghya",
+      "subtitle": "Welcoming the Guest",
+      "type": "step",
+      "emblem": "throne",
+      "palette": "royal",
+      "description": "The services of hospitality offered to the deity as to an honoured guest: a seat (asana), water to wash the feet (padya) and water for the hands (arghya)."
+    },
+    {
+      "id": "abhisheka",
+      "order": 7,
+      "title": "Abhisheka",
+      "subtitle": "The Sacred Bath",
+      "type": "step",
+      "emblem": "river",
+      "palette": "ocean",
+      "description": "The ceremonial bathing of a deity with water, milk, curd, honey, ghee and other liquids while mantras are chanted; the Shiva linga is especially honoured this way."
+    },
+    {
+      "id": "vastra-alankara",
+      "order": 8,
+      "title": "Vastra & Alankara",
+      "subtitle": "Robes and Adornment",
+      "type": "step",
+      "emblem": "crown",
+      "palette": "royal",
+      "description": "The offering of fresh clothes (vastra), the sacred thread and ornaments to the deity after the bath, followed by decoration with flowers and jewels (alankara)."
+    },
+    {
+      "id": "gandha",
+      "order": 9,
+      "title": "Gandha",
+      "subtitle": "The Offering of Sandal Paste",
+      "type": "step",
+      "emblem": "tree",
+      "palette": "forest",
+      "description": "The offering of fragrant sandalwood paste (chandana) to the deity; in the five-fold pooja it stands for the element earth."
+    },
+    {
+      "id": "pushpa",
+      "order": 10,
+      "title": "Pushpa",
+      "subtitle": "The Offering of Flowers",
+      "type": "step",
+      "emblem": "lotus",
+      "palette": "dawn",
+      "description": "The offering of fresh flowers and petals to the deity; in the five-fold pooja flowers stand for the element ether, or akasha."
+    },
+    {
+      "id": "dhupa",
+      "order": 11,
+      "title": "Dhupa",
+      "subtitle": "The Offering of Incense",
+      "type": "step",
+      "emblem": "fire",
+      "palette": "dusk",
+      "description": "The waving of fragrant smoke before the deity — from incense sticks, or from resins such as sambrani and guggul on live coals; it stands for the element air."
+    },
+    {
+      "id": "deepa",
+      "order": 12,
+      "title": "Deepa",
+      "subtitle": "Showing the Lamp",
+      "type": "step",
+      "emblem": "lamp",
+      "palette": "flame",
+      "description": "The showing of a lit ghee or oil lamp to the deity, one of the five core offerings of a pooja; it stands for the element fire."
+    },
+    {
+      "id": "naivedya",
+      "order": 13,
+      "title": "Naivedya",
+      "subtitle": "Food for the Gods",
+      "type": "step",
+      "emblem": "bowl",
+      "palette": "dawn",
+      "description": "The offering of freshly cooked food, fruit or sweets to the deity, never tasted beforehand; once offered it returns to the worshippers as prasada."
+    },
+    {
+      "id": "tambula",
+      "order": 14,
+      "title": "Tambula",
+      "subtitle": "Betel Leaf and Nut",
+      "type": "step",
+      "emblem": "leaf",
+      "palette": "forest",
+      "description": "The offering of betel leaves and areca nut made after the food offering, as one would to a guest after a meal."
+    },
+    {
+      "id": "aarti",
+      "order": 15,
+      "title": "Aarti",
+      "subtitle": "The Circling Flame",
+      "type": "step",
+      "emblem": "lamp",
+      "palette": "flame",
+      "description": "The waving of lit lamps or burning camphor in clockwise circles before the deity while a hymn is sung, after which devotees pass their hands over the flame."
+    },
+    {
+      "id": "pradakshina",
+      "order": 16,
+      "title": "Pradakshina",
+      "subtitle": "Walking Round the Sacred",
+      "type": "step",
+      "emblem": "chakra",
+      "palette": "ocean",
+      "description": "Walking clockwise around a deity, shrine or sacred tree so that it stays always on one's right; also called parikrama."
+    },
+    {
+      "id": "namaskara",
+      "order": 17,
+      "title": "Namaskara",
+      "subtitle": "The Bow of Surrender",
+      "type": "step",
+      "emblem": "star",
+      "palette": "dusk",
+      "description": "The bow that closes worship; in sashtanga ('eight-limbed') namaskara the worshipper lies flat on the ground, while women traditionally perform the five-limbed panchanga form."
+    },
+    {
+      "id": "mantra-pushpanjali",
+      "order": 18,
+      "title": "Mantra Pushpanjali",
+      "subtitle": "Flowers and Forgiveness",
+      "type": "step",
+      "emblem": "lotus",
+      "palette": "royal",
+      "description": "The closing prayers of a pooja: a final handful of flowers offered with Vedic verses, followed by kshama prarthana, a prayer asking pardon for any mistakes in the worship."
+    },
+    {
+      "id": "visarjana",
+      "order": 19,
+      "title": "Visarjana",
+      "subtitle": "The Farewell",
+      "type": "step",
+      "emblem": "river",
+      "palette": "ocean",
+      "description": "The respectful send-off that ends a pooja, releasing the deity invoked into a temporary image; clay images of Ganesha and Durga are then immersed in water."
+    },
+    {
+      "id": "archana",
+      "order": 20,
+      "title": "Archana",
+      "subtitle": "A Name With Every Flower",
+      "type": "step",
+      "emblem": "lotus",
+      "palette": "flame",
+      "description": "Worship by reciting the deity's names — typically the 108 of an ashtottara shatanamavali — offering a flower, a tulsi leaf or a pinch of kumkum with each name."
+    },
+    {
+      "id": "prana-pratishtha",
+      "order": 21,
+      "title": "Prana Pratishtha",
+      "subtitle": "Breathing Life Into the Image",
+      "type": "step",
+      "emblem": "eye",
+      "palette": "dawn",
+      "description": "The consecration rite that establishes the divine presence in a new image; it includes netronmilana, the ceremonial opening of the image's eyes."
+    },
+    {
+      "id": "ahuti-purnahuti",
+      "order": 22,
+      "title": "Ahuti & Purnahuti",
+      "subtitle": "Offerings Into the Fire",
+      "type": "step",
+      "emblem": "fire",
+      "palette": "flame",
+      "description": "The oblations of a fire ritual: each ahuti of ghee or grain is offered into the flames with the word 'svaha', and the purnahuti is the full, final offering that concludes the homa."
+    },
+    {
+      "id": "japa",
+      "order": 23,
+      "title": "Japa",
+      "subtitle": "The Repeated Name",
+      "type": "step",
+      "emblem": "moon",
+      "palette": "dusk",
+      "description": "The meditative repetition of a mantra or divine name, counted on a mala; it may be spoken aloud (vachika), whispered (upamshu) or silent in the mind (manasika)."
+    },
+    {
+      "id": "kalasha",
+      "order": 24,
+      "title": "Kalasha",
+      "subtitle": "The Pot of Plenty",
+      "type": "item",
+      "emblem": "vessel",
+      "palette": "dawn",
+      "description": "A metal or clay pot filled with water, ringed with mango leaves and crowned with a coconut, set up at poojas as a seat for the deity and a sign of abundance."
+    },
+    {
+      "id": "coconut",
+      "order": 25,
+      "title": "Coconut",
+      "subtitle": "Shriphala, the Auspicious Fruit",
+      "type": "item",
+      "emblem": "tree",
+      "palette": "forest",
+      "description": "The 'shriphala' offered whole or broken at almost every rite; its three 'eyes' are popularly linked with three-eyed Shiva, and breaking it is read as the breaking of the ego."
+    },
+    {
+      "id": "toran",
+      "order": 26,
+      "title": "Toran",
+      "subtitle": "The Doorway Garland",
+      "type": "item",
+      "emblem": "leaf",
+      "palette": "forest",
+      "description": "The festoon of fresh mango leaves and marigolds strung across a doorway on auspicious days to welcome gods and guests; also called a bandhanwar."
+    },
+    {
+      "id": "akshata",
+      "order": 27,
+      "title": "Akshata",
+      "subtitle": "Unbroken Rice",
+      "type": "item",
+      "emblem": "bowl",
+      "palette": "dawn",
+      "description": "Whole, unbroken grains of raw rice, usually tinted with turmeric or kumkum, offered in worship and showered as a blessing; the word means 'unbroken'."
+    },
+    {
+      "id": "kumkum",
+      "order": 28,
+      "title": "Kumkum & Sindoor",
+      "subtitle": "The Red of Auspiciousness",
+      "type": "item",
+      "emblem": "sun",
+      "palette": "flame",
+      "description": "The red powder of worship, traditionally made from turmeric treated with slaked lime, offered to goddesses and worn on the forehead; sindoor is worn in the hair parting by married women."
+    },
+    {
+      "id": "haldi",
+      "order": 29,
+      "title": "Haldi",
+      "subtitle": "Sacred Turmeric",
+      "type": "item",
+      "emblem": "sun",
+      "palette": "dawn",
+      "description": "Turmeric, the golden root of auspiciousness: used as powder, paste and whole root in worship, to tint rice and threads, and to anoint the bride and groom before a wedding."
+    },
+    {
+      "id": "vibhuti",
+      "order": 30,
+      "title": "Vibhuti",
+      "subtitle": "The Sacred Ash",
+      "type": "item",
+      "emblem": "trident",
+      "palette": "dusk",
+      "description": "The sacred ash, also called bhasma, worn by devotees of Shiva, typically as three horizontal lines across the forehead known as the tripundra."
+    },
+    {
+      "id": "tilaka",
+      "order": 31,
+      "title": "Tilaka",
+      "subtitle": "The Mark on the Brow",
+      "type": "item",
+      "emblem": "eye",
+      "palette": "flame",
+      "description": "The mark worn on the forehead: Vaishnavas wear the vertical urdhva pundra and Shaivas the three horizontal lines of the tripundra, in sandal paste, kumkum, ash or sacred clay."
+    },
+    {
+      "id": "tulsi",
+      "order": 32,
+      "title": "Tulsi",
+      "subtitle": "The Holy Basil",
+      "type": "item",
+      "emblem": "leaf",
+      "palette": "forest",
+      "description": "The holy basil plant, revered as a goddess and dear to Vishnu and Krishna, grown in a courtyard planter called a Tulsi Vrindavan and offered in their worship."
+    },
+    {
+      "id": "bilva",
+      "order": 33,
+      "title": "Bilva",
+      "subtitle": "The Leaf Dear to Shiva",
+      "type": "item",
+      "emblem": "leaf",
+      "palette": "forest",
+      "description": "The three-lobed leaf of the bael tree (Aegle marmelos), the offering most beloved of Shiva, placed on the linga especially on Mondays and at Maha Shivaratri."
+    },
+    {
+      "id": "durva",
+      "order": 34,
+      "title": "Durva",
+      "subtitle": "The Grass of Ganesha",
+      "type": "item",
+      "emblem": "leaf",
+      "palette": "forest",
+      "description": "The tender blades of durva grass (Cynodon dactylon) offered to Ganesha, traditionally in bunches of twenty-one."
+    },
+    {
+      "id": "diya",
+      "order": 35,
+      "title": "Diya",
+      "subtitle": "The Lamp of Clay",
+      "type": "item",
+      "emblem": "lamp",
+      "palette": "flame",
+      "description": "The small oil or ghee lamp with a cotton wick, of clay or brass, lit before every act of worship and set out in rows at Diwali."
+    },
+    {
+      "id": "karpura",
+      "order": 36,
+      "title": "Karpura",
+      "subtitle": "Camphor",
+      "type": "item",
+      "emblem": "fire",
+      "palette": "dawn",
+      "description": "The white crystalline camphor burnt at the close of worship; it burns away leaving no residue, a symbol of the ego dissolving without trace."
+    },
+    {
+      "id": "ghanta",
+      "order": 37,
+      "title": "Ghanta",
+      "subtitle": "The Pooja Bell",
+      "type": "item",
+      "emblem": "bell",
+      "palette": "royal",
+      "description": "The handbell rung during worship and the larger bell struck on entering a temple; its sound is said to welcome the gods and drown out distracting noise."
+    },
+    {
+      "id": "shankha",
+      "order": 38,
+      "title": "Shankha",
+      "subtitle": "The Conch",
+      "type": "item",
+      "emblem": "conch",
+      "palette": "ocean",
+      "description": "The conch shell blown at the start of worship and used to pour sacred water; the rare right-turning dakshinavarti shankha is prized and linked with Lakshmi."
+    },
+    {
+      "id": "pooja-thali",
+      "order": 39,
+      "title": "Pooja Thali",
+      "subtitle": "The Vessels of Worship",
+      "type": "item",
+      "emblem": "vessel",
+      "palette": "royal",
+      "description": "The tray and small vessels of daily worship: the panchapatra cup and uddharani spoon for holy water, the lamp, bell and incense holder, and bowls of kumkum, rice and flowers."
+    },
+    {
+      "id": "ganga-jal",
+      "order": 40,
+      "title": "Ganga Jal",
+      "subtitle": "Water of the Ganga",
+      "type": "item",
+      "emblem": "river",
+      "palette": "ocean",
+      "description": "Water of the Ganga, carried home from places such as Haridwar, Gangotri and Varanasi and kept for years, sprinkled to purify people and places and given to the dying."
+    },
+    {
+      "id": "mauli",
+      "order": 41,
+      "title": "Mauli",
+      "subtitle": "The Sacred Wrist Thread",
+      "type": "item",
+      "emblem": "chakra",
+      "palette": "flame",
+      "description": "The red-and-yellow cotton thread, also called kalava, tied on the wrist at the start of a rite — by custom on the right wrist for men and the left for married women."
+    },
+    {
+      "id": "yajnopavita",
+      "order": 42,
+      "title": "Yajnopavita",
+      "subtitle": "The Sacred Thread",
+      "type": "item",
+      "emblem": "scroll",
+      "palette": "dawn",
+      "description": "The sacred thread of three strands worn over the left shoulder and across the chest, first received at the upanayana ceremony; called janeu in Hindi and poonal in Tamil."
+    },
+    {
+      "id": "rudraksha",
+      "order": 43,
+      "title": "Rudraksha",
+      "subtitle": "Tears of Shiva",
+      "type": "item",
+      "emblem": "trident",
+      "palette": "dusk",
+      "description": "The seeds of the Elaeocarpus tree, worn as beads by devotees of Shiva and said to have sprung from his tears; they are graded by their number of faces, or mukhis."
+    },
+    {
+      "id": "japa-mala",
+      "order": 44,
+      "title": "Japa Mala",
+      "subtitle": "The String of 108",
+      "type": "item",
+      "emblem": "chakra",
+      "palette": "dusk",
+      "description": "The rosary of 108 beads plus a larger 'meru' or guru bead, which the fingers never cross: on reaching it the chanter turns the mala and goes back."
+    },
+    {
+      "id": "yantra",
+      "order": 45,
+      "title": "Yantra",
+      "subtitle": "Geometry of the Divine",
+      "type": "item",
+      "emblem": "chakra",
+      "palette": "royal",
+      "description": "A sacred geometric diagram used as a focus of worship; the most famous, the Sri Yantra, is built of nine interlocking triangles around a central point, the bindu."
+    },
+    {
+      "id": "shaligrama",
+      "order": 46,
+      "title": "Shaligrama",
+      "subtitle": "The Stone of Vishnu",
+      "type": "item",
+      "emblem": "conch",
+      "palette": "ocean",
+      "description": "The black ammonite fossil stones from the Kali Gandaki river in Nepal, worshipped as natural, uncarved forms of Vishnu."
+    },
+    {
+      "id": "shiva-linga",
+      "order": 47,
+      "title": "Shiva Linga",
+      "subtitle": "The Sign of Shiva",
+      "type": "item",
+      "emblem": "trident",
+      "palette": "dusk",
+      "description": "The aniconic emblem of Shiva: a rounded upright set in a base called the yoni or pitha, whose spout carries off the water of the abhisheka, traditionally towards the north."
+    },
+    {
+      "id": "murti",
+      "order": 48,
+      "title": "Murti",
+      "subtitle": "The Sacred Image",
+      "type": "item",
+      "emblem": "temple",
+      "palette": "royal",
+      "description": "The consecrated image through which a deity is worshipped, made to the rules of the Shilpa Shastras in stone, wood or metal such as panchaloha, the five-metal alloy."
+    },
+    {
+      "id": "rangoli-kolam",
+      "order": 49,
+      "title": "Rangoli & Kolam",
+      "subtitle": "Art at the Threshold",
+      "type": "item",
+      "emblem": "star",
+      "palette": "dawn",
+      "description": "Patterns drawn on the ground at the doorway or before the altar: rangoli in coloured powders, kolam in rice flour in Tamil homes, alpana in rice paste in Bengal."
+    },
+    {
+      "id": "swastika",
+      "order": 50,
+      "title": "Swastika",
+      "subtitle": "The Mark of Well-Being",
+      "type": "item",
+      "emblem": "chakra",
+      "palette": "flame",
+      "description": "The ancient hooked cross drawn in kumkum or turmeric on doorways, pots and account books; its name comes from the Sanskrit 'svasti', meaning well-being."
+    },
+    {
+      "id": "havan-kund",
+      "order": 51,
+      "title": "Havan Kund",
+      "subtitle": "The Fire Altar",
+      "type": "item",
+      "emblem": "fire",
+      "palette": "flame",
+      "description": "The fire pit, of brick or copper, in which a homa is performed; the fire is fed with ghee, a herbal mixture called samagri and sticks of sacred wood known as samidha."
+    },
+    {
+      "id": "ghee",
+      "order": 52,
+      "title": "Ghee",
+      "subtitle": "The Golden Offering",
+      "type": "item",
+      "emblem": "cup",
+      "palette": "dawn",
+      "description": "Clarified butter, the chief fuel of sacred lamps and the principal oblation poured into the homa fire; by tradition ghee from cow's milk is preferred."
+    },
+    {
+      "id": "darbha",
+      "order": 53,
+      "title": "Darbha",
+      "subtitle": "The Purifying Grass",
+      "type": "item",
+      "emblem": "leaf",
+      "palette": "forest",
+      "description": "The sharp-bladed kusha grass used as a purifier in Vedic rites — spread as a seat, laid around the fire and twisted into the ring called a pavitra, worn on the ring finger."
+    },
+    {
+      "id": "panchamrita",
+      "order": 54,
+      "title": "Panchamrita",
+      "subtitle": "The Five Nectars",
+      "type": "item",
+      "emblem": "cup",
+      "palette": "dawn",
+      "description": "The 'five nectars' — milk, curd, ghee, honey and sugar — mixed to bathe the deity in abhisheka and then shared with the worshippers as prasada."
+    },
+    {
+      "id": "tirtha",
+      "order": 55,
+      "title": "Tirtha",
+      "subtitle": "The Holy Water",
+      "type": "item",
+      "emblem": "cup",
+      "palette": "ocean",
+      "description": "The sanctified water given out after worship, often scented with tulsi and camphor and sipped from the right palm; it is called charanamrita when it has washed the deity's feet."
+    },
+    {
+      "id": "prasada",
+      "order": 56,
+      "title": "Prasada",
+      "subtitle": "The Gift Returned",
+      "type": "item",
+      "emblem": "sweet",
+      "palette": "dawn",
+      "description": "Whatever has been offered to the deity and comes back as a blessing to be shared — food, flowers, ash or water; the word means grace or favour."
+    },
+    {
+      "id": "bhog",
+      "order": 57,
+      "title": "Bhog",
+      "subtitle": "The Feast of the Gods",
+      "type": "item",
+      "emblem": "bowl",
+      "palette": "royal",
+      "description": "The cooked meal offered to a deity, at its grandest in the Chhappan Bhog of fifty-six dishes for Krishna and the Mahaprasad of Puri's Jagannath temple."
+    },
+    {
+      "id": "navadhanya",
+      "order": 58,
+      "title": "Navadhanya",
+      "subtitle": "The Nine Grains",
+      "type": "item",
+      "emblem": "bowl",
+      "palette": "forest",
+      "description": "The nine grains and pulses offered in worship of the nine planets, each matched to a graha — wheat for the Sun, rice for the Moon, black sesame for Saturn."
+    },
+    {
+      "id": "nirmalya",
+      "order": 59,
+      "title": "Nirmalya",
+      "subtitle": "Yesterday's Offerings",
+      "type": "item",
+      "emblem": "lotus",
+      "palette": "dusk",
+      "description": "The flowers, leaves and garlands already offered to a deity; removed before fresh worship, they are treated as sacred and returned to a river, a tree or the soil."
+    },
+    {
+      "id": "padma",
+      "order": 60,
+      "title": "Padma",
+      "subtitle": "The Sacred Lotus",
+      "type": "item",
+      "emblem": "lotus",
+      "palette": "dawn",
+      "description": "The lotus, seat of Lakshmi and Brahma and India's national flower, prized in worship as a sign of purity because it rises unstained from muddy water."
+    },
+    {
+      "id": "famous-prasadams",
+      "order": 61,
+      "title": "Famous Prasadams",
+      "subtitle": "A Taste of the Temples",
+      "type": "item",
+      "emblem": "sweet",
+      "palette": "flame",
+      "description": "The offerings that have become bywords for their temples: Tirupati's laddu, Palani's panchamirtham, Sabarimala's aravana payasam and Ambalapuzha's pal payasam."
+    },
+    {
+      "id": "om",
+      "order": 62,
+      "title": "Om",
+      "subtitle": "The Primal Sound",
+      "type": "mantra",
+      "emblem": "sun",
+      "palette": "dawn",
+      "description": "The sacred syllable, also called pranava, that opens most mantras; the Mandukya Upanishad analyses it as the three sounds A, U and M, followed by silence."
+    },
+    {
+      "id": "gayatri-mantra",
+      "order": 63,
+      "title": "Gayatri Mantra",
+      "subtitle": "Mother of the Vedas",
+      "type": "mantra",
+      "emblem": "sun",
+      "palette": "flame",
+      "description": "The verse to the solar deity Savitr from the Rigveda (3.62.10), revealed to the sage Vishvamitra; composed in the Gayatri metre of 24 syllables and chanted at dawn and dusk."
+    },
+    {
+      "id": "mahamrityunjaya-mantra",
+      "order": 64,
+      "title": "Mahamrityunjaya Mantra",
+      "subtitle": "The Death-Conquering Verse",
+      "type": "mantra",
+      "emblem": "trident",
+      "palette": "dusk",
+      "description": "The Rigvedic verse (7.59.12) to Tryambaka, the three-eyed Shiva, attributed to the sage Vasishtha and chanted for health, long life and freedom from the fear of death."
+    },
+    {
+      "id": "shanti-mantra",
+      "order": 65,
+      "title": "Shanti Mantras",
+      "subtitle": "Peace, Peace, Peace",
+      "type": "mantra",
+      "emblem": "moon",
+      "palette": "ocean",
+      "description": "The peace invocations of the Upanishads, such as 'Om sahana vavatu' and 'Om purnamadah purnamidam', each ending with the word shanti said three times."
+    },
+    {
+      "id": "vakratunda-mahakaya",
+      "order": 66,
+      "title": "Vakratunda Mahakaya",
+      "subtitle": "The Prayer Before Beginning",
+      "type": "mantra",
+      "emblem": "elephant",
+      "palette": "flame",
+      "description": "The popular verse to Ganesha recited before starting any work, praising the god of the curved trunk and mighty body who shines like ten million suns."
+    },
+    {
+      "id": "om-jai-jagdish-hare",
+      "order": 67,
+      "title": "Om Jai Jagdish Hare",
+      "subtitle": "The Best-Known Aarti",
+      "type": "mantra",
+      "emblem": "lamp",
+      "palette": "dawn",
+      "description": "The Hindi aarti sung in homes and temples across North India, composed around 1870 by the Punjabi scholar Shardha Ram Phillauri."
+    },
+    {
+      "id": "sahasranama",
+      "order": 68,
+      "title": "Sahasranama",
+      "subtitle": "A Thousand Names",
+      "type": "mantra",
+      "emblem": "scroll",
+      "palette": "royal",
+      "description": "Hymns that praise a deity through a thousand names: the Vishnu Sahasranama is spoken by Bhishma in the Mahabharata, the Lalita Sahasranama comes from the Brahmanda Purana."
+    },
+    {
+      "id": "bija-mantras",
+      "order": 69,
+      "title": "Bija Mantras",
+      "subtitle": "The Seed Syllables",
+      "type": "mantra",
+      "emblem": "star",
+      "palette": "dusk",
+      "description": "The single-syllable 'seed' sounds held to carry a deity's power, such as Shrim for Lakshmi, Aim for Saraswati and Gam for Ganesha."
+    },
+    {
+      "id": "hanuman-chalisa",
+      "order": 70,
+      "title": "Hanuman Chalisa",
+      "subtitle": "Forty Verses to Hanuman",
+      "type": "mantra",
+      "emblem": "mace",
+      "palette": "flame",
+      "description": "The forty-verse hymn in Awadhi to Hanuman, composed by the 16th-century poet-saint Tulsidas and recited especially on Tuesdays and Saturdays."
+    },
+    {
+      "id": "sri-rudram",
+      "order": 71,
+      "title": "Sri Rudram",
+      "subtitle": "Namakam and Chamakam",
+      "type": "mantra",
+      "emblem": "trident",
+      "palette": "ocean",
+      "description": "The Vedic hymn to Rudra from the Krishna Yajurveda, in two parts called Namakam and Chamakam, chanted during the abhisheka of Shiva."
+    },
+    {
+      "id": "vedic-suktas",
+      "order": 72,
+      "title": "Purusha & Sri Sukta",
+      "subtitle": "Two Hymns of Temple Worship",
+      "type": "mantra",
+      "emblem": "scroll",
+      "palette": "dawn",
+      "description": "Two Vedic hymns central to worship: the Purusha Sukta (Rigveda 10.90), on the cosmic being, and the Sri Sukta, in praise of Lakshmi."
+    },
+    {
+      "id": "om-namah-shivaya",
+      "order": 73,
+      "title": "Om Namah Shivaya",
+      "subtitle": "The Five-Syllable Mantra",
+      "type": "mantra",
+      "emblem": "trident",
+      "palette": "dusk",
+      "description": "The best-known mantra of Shiva; without the opening Om its five syllables — na, mah, shi, va, ya — give it the name Panchakshara."
+    },
+    {
+      "id": "shodashopachara",
+      "order": 74,
+      "title": "Shodashopachara",
+      "subtitle": "The Sixteen Services",
+      "type": "concept",
+      "emblem": "throne",
+      "palette": "royal",
+      "description": "The full form of pooja, in which the deity is honoured like a royal guest with sixteen services running from invocation and a seat to the lamp, food and farewell."
+    },
+    {
+      "id": "panchopachara",
+      "order": 75,
+      "title": "Panchopachara",
+      "subtitle": "The Five Offerings",
+      "type": "concept",
+      "emblem": "lotus",
+      "palette": "dawn",
+      "description": "The short daily pooja of five offerings — sandal paste, flowers, incense, lamp and food — each matched to one of the five elements."
+    },
+    {
+      "id": "manasa-pooja",
+      "order": 76,
+      "title": "Manasa Pooja",
+      "subtitle": "Worship in the Mind",
+      "type": "concept",
+      "emblem": "eye",
+      "palette": "dusk",
+      "description": "Worship performed entirely in the imagination, with every offering visualised rather than physical; Adi Shankaracharya's Shiva Manasa Pooja is its best-known hymn."
+    },
+    {
+      "id": "dakshina-dana",
+      "order": 77,
+      "title": "Dakshina & Dana",
+      "subtitle": "The Gift That Completes",
+      "type": "concept",
+      "emblem": "vessel",
+      "palette": "flame",
+      "description": "Dakshina is the offering given to the priest or teacher to complete a rite; dana is charitable giving — of food, cows, land or learning — praised as a householder's duty."
+    },
+    {
+      "id": "agni-deva",
+      "order": 78,
+      "title": "Agni",
+      "subtitle": "The Divine Messenger",
+      "type": "concept",
+      "emblem": "fire",
+      "palette": "flame",
+      "description": "The god of fire, who carries offerings from humans to the gods and witnesses the wedding vows; his consort is Svaha, the word spoken with every oblation."
+    },
+    {
+      "id": "mudras",
+      "order": 79,
+      "title": "Mudras",
+      "subtitle": "Gestures of Worship",
+      "type": "concept",
+      "emblem": "star",
+      "palette": "royal",
+      "description": "The symbolic hand gestures used in worship and seen on images of the gods, from the joined palms of anjali to abhaya, the raised hand that grants fearlessness."
+    },
+    {
+      "id": "bhajan-kirtan",
+      "order": 80,
+      "title": "Bhajan & Kirtan",
+      "subtitle": "Worship in Song",
+      "type": "concept",
+      "emblem": "flute",
+      "palette": "dawn",
+      "description": "Devotional singing: the bhajan is a hymn of praise, while kirtan is call-and-response chanting led by a singer, spread by saints such as Chaitanya Mahaprabhu."
+    },
+    {
+      "id": "muhurta",
+      "order": 81,
+      "title": "Muhurta",
+      "subtitle": "The Auspicious Moment",
+      "type": "concept",
+      "emblem": "sun",
+      "palette": "dawn",
+      "description": "The auspicious time chosen for a rite; as a unit a muhurta is 48 minutes, one-thirtieth of a day, and the Brahma Muhurta before sunrise is prized for prayer."
+    },
+    {
+      "id": "panchanga",
+      "order": 82,
+      "title": "Panchanga",
+      "subtitle": "The Five-Limbed Almanac",
+      "type": "concept",
+      "emblem": "scroll",
+      "palette": "royal",
+      "description": "The Hindu almanac, named for its five 'limbs' — tithi, vara, nakshatra, yoga and karana — consulted to fix festival dates and auspicious times."
+    },
+    {
+      "id": "tithi",
+      "order": 83,
+      "title": "Tithi",
+      "subtitle": "The Lunar Day",
+      "type": "concept",
+      "emblem": "moon",
+      "palette": "ocean",
+      "description": "The lunar day: fifteen in the waxing fortnight (shukla paksha) and fifteen in the waning (krishna paksha), ending in purnima, the full moon, or amavasya, the new moon."
+    },
+    {
+      "id": "rahu-kala",
+      "order": 84,
+      "title": "Rahu Kala",
+      "subtitle": "The Hour to Avoid",
+      "type": "concept",
+      "emblem": "serpent",
+      "palette": "dusk",
+      "description": "A period of about ninety minutes each day, ruled by the shadow planet Rahu, that many — especially in South India — avoid for starting anything new; its timing changes with the weekday."
+    },
+    {
+      "id": "pooja-room",
+      "order": 85,
+      "title": "The Pooja Room",
+      "subtitle": "The Shrine at Home",
+      "type": "concept",
+      "emblem": "temple",
+      "palette": "dawn",
+      "description": "The household shrine; Vastu tradition places it in the north-east corner, called Ishanya, with the worshipper ideally facing east or north."
+    },
+    {
+      "id": "gotra",
+      "order": 86,
+      "title": "Gotra",
+      "subtitle": "The Lineage Named in Worship",
+      "type": "concept",
+      "emblem": "tree",
+      "palette": "forest",
+      "description": "The clan lineage traced to an ancient sage, such as Bharadvaja or Kashyapa, recited in the sankalpa of a rite; marriage within the same gotra is traditionally avoided."
+    },
+    {
+      "id": "purohit-yajamana",
+      "order": 87,
+      "title": "Purohit & Yajamana",
+      "subtitle": "Priest and Patron",
+      "type": "concept",
+      "emblem": "scroll",
+      "palette": "flame",
+      "description": "The two roles in a rite: the purohit is the priest who conducts it, the yajamana the householder on whose behalf it is done and to whom its merit goes."
+    },
+    {
+      "id": "upavasa",
+      "order": 88,
+      "title": "Upavasa",
+      "subtitle": "The Sacred Fast",
+      "type": "concept",
+      "emblem": "moon",
+      "palette": "dusk",
+      "description": "Fasting as a religious observance, from going without any food or water (nirjala) to a diet of fruit and milk (phalahar); the word literally means 'staying near'."
+    },
+    {
+      "id": "darshan",
+      "order": 89,
+      "title": "Darshan",
+      "subtitle": "Seeing and Being Seen",
+      "type": "concept",
+      "emblem": "eye",
+      "palette": "royal",
+      "description": "The heart of temple-going: beholding the deity and being seen in return; the word means 'sight' and is also used for meeting a saint or teacher."
+    },
+    {
+      "id": "temple-parts",
+      "order": 90,
+      "title": "Parts of a Temple",
+      "subtitle": "From Gateway to Sanctum",
+      "type": "concept",
+      "emblem": "temple",
+      "palette": "flame",
+      "description": "The plan of a Hindu temple: the garbhagriha or 'womb chamber' holding the deity, the tower above it, the pillared mandapa hall, the flagstaff and, in the south, the gopuram gateway."
+    },
+    {
+      "id": "agamas",
+      "order": 91,
+      "title": "Agamas",
+      "subtitle": "The Manuals of Worship",
+      "type": "concept",
+      "emblem": "scroll",
+      "palette": "ocean",
+      "description": "The scriptures that lay down temple building, image-making and ritual: the Shaiva Agamas for Shiva temples, the Pancharatra and Vaikhanasa texts for Vishnu temples."
+    },
+    {
+      "id": "number-108",
+      "order": 92,
+      "title": "The Number 108",
+      "subtitle": "The Sacred Count",
+      "type": "concept",
+      "emblem": "chakra",
+      "palette": "royal",
+      "description": "The number that recurs through Hindu worship: 108 beads on a mala, 108 names in an ashtottara, the 108 Divya Desams of Vishnu and the 108 Upanishads of the Muktika canon."
+    },
+    {
+      "id": "vrat-katha",
+      "order": 93,
+      "title": "Vrat Katha",
+      "subtitle": "The Story That Seals the Vow",
+      "type": "concept",
+      "emblem": "scroll",
+      "palette": "dawn",
+      "description": "The story read aloud or heard to complete a fast or pooja, telling how the observance began and what it grants, as in the Satyanarayan Katha."
+    },
+    {
+      "id": "sattvic-food",
+      "order": 94,
+      "title": "Sattvic Food",
+      "subtitle": "The Diet of Worship",
+      "type": "concept",
+      "emblem": "leaf",
+      "palette": "forest",
+      "description": "The pure vegetarian diet thought fit for offering and for fasting days, which avoids meat, eggs, onion and garlic; the Gita classes food as sattvic, rajasic or tamasic."
+    },
+    {
+      "id": "panchayatana-pooja",
+      "order": 95,
+      "title": "Panchayatana Pooja",
+      "subtitle": "Five Deities, One Worship",
+      "type": "concept",
+      "emblem": "star",
+      "palette": "flame",
+      "description": "The Smarta form of worship credited to Adi Shankaracharya, honouring five deities together — Ganesha, Surya, Vishnu, Shiva and Devi — with the chosen one at the centre."
+    },
+    {
+      "id": "atithi-devo-bhava",
+      "order": 96,
+      "title": "Atithi Devo Bhava",
+      "subtitle": "The Guest Is God",
+      "type": "concept",
+      "emblem": "palace",
+      "palette": "dawn",
+      "description": "The teaching of the Taittiriya Upanishad to treat the guest as divine; pooja itself follows this model, receiving the deity as an honoured guest."
+    },
+    {
+      "id": "navadha-bhakti",
+      "order": 97,
+      "title": "Navadha Bhakti",
+      "subtitle": "Nine Ways of Devotion",
+      "type": "concept",
+      "emblem": "flute",
+      "palette": "royal",
+      "description": "The nine forms of devotion taught by Prahlada in the Bhagavata Purana, from hearing and singing of the Lord to worship (archana), friendship and total self-surrender."
+    },
+    {
+      "id": "homa",
+      "order": 98,
+      "title": "Homa",
+      "subtitle": "Worship Through Fire",
+      "type": "concept",
+      "emblem": "fire",
+      "palette": "flame",
+      "description": "The fire ritual, also called havan or yajna, in which offerings are placed in a consecrated fire with mantras, each ending in 'svaha'."
+    },
+    {
+      "id": "utsava-murti",
+      "order": 99,
+      "title": "Utsava Murti",
+      "subtitle": "The God Who Goes Out",
+      "type": "concept",
+      "emblem": "chariot",
+      "palette": "dawn",
+      "description": "The portable festival image of a temple, usually of bronze, carried in procession on palanquins, vahanas and chariots, while the fixed mula murti stays in the sanctum."
+    },
+    {
+      "id": "pancha-mahayajna",
+      "order": 100,
+      "title": "Pancha Mahayajna",
+      "subtitle": "Five Daily Duties",
+      "type": "concept",
+      "emblem": "fire",
+      "palette": "forest",
+      "description": "The five 'great sacrifices' a householder owes each day: to the gods, to the ancestors, to all living creatures, to fellow humans as guests, and to the sages through study."
+    }
+  ]
+}

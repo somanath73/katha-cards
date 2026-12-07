@@ -1,0 +1,245 @@
+{
+  "cardId": "mudras",
+  "questions": [
+    {
+      "id": "mudras-q01",
+      "difficulty": "easy",
+      "q": "Which mudra, with the palms pressed together at the chest, is used in greeting and in prayer?",
+      "options": ["Varada", "Anjali", "Abhaya", "Dhyana"],
+      "answer": 1,
+      "explanation": "Anjali is the joined-palms gesture, also called Namaskara, and it is the gesture behind the greeting Namaste."
+    },
+    {
+      "id": "mudras-q02",
+      "difficulty": "easy",
+      "q": "What does the abhaya mudra, a raised open palm, grant?",
+      "options": ["Victory", "Wealth", "Fearlessness", "Learning"],
+      "answer": 2,
+      "explanation": "Abhaya means without fear, so the raised palm of the deity says \"do not be afraid\"."
+    },
+    {
+      "id": "mudras-q03",
+      "difficulty": "easy",
+      "q": "What does the Sanskrit word mudra mean?",
+      "options": ["A sacred sound", "A fire altar", "A holy thread", "A seal or sign"],
+      "answer": 3,
+      "explanation": "Mudra is a seal or sign, and in worship and art it names a symbolic gesture of the hands."
+    },
+    {
+      "id": "mudras-q04",
+      "difficulty": "easy",
+      "q": "Hands resting in the lap, palms upward, form which mudra of meditation?",
+      "options": ["Varada", "Anjali", "Dhyana", "Abhaya"],
+      "answer": 2,
+      "explanation": "Dhyana mudra is seen on seated images of Shiva, the Buddha and yogis, with the right hand resting on the left."
+    },
+    {
+      "id": "mudras-q05",
+      "difficulty": "easy",
+      "q": "A seated Buddha with his right hand touching the ground is in which mudra?",
+      "options": ["Vitarka", "Bhumisparsha", "Dhyana", "Anjali"],
+      "answer": 1,
+      "explanation": "Bhumisparsha means touching the earth, the gesture by which the Buddha called the earth to witness."
+    },
+    {
+      "id": "mudras-q06",
+      "difficulty": "easy",
+      "q": "In the Jnana or Chin mudra, which two fingertips touch?",
+      "options": ["Index and middle finger", "Thumb and index finger", "Thumb and little finger", "Middle and ring finger"],
+      "answer": 1,
+      "explanation": "The ring made by thumb and index finger is the sign of knowledge, used in meditation and in images of teachers."
+    },
+    {
+      "id": "mudras-q07",
+      "difficulty": "easy",
+      "q": "In which dancing form of Shiva is the raised abhaya hand famously seen?",
+      "options": ["Bhairava", "Pashupati", "Ardhanarishvara", "Nataraja"],
+      "answer": 3,
+      "explanation": "In the bronze Nataraja, one hand is raised in abhaya, telling devotees that the dancing Lord protects them."
+    },
+    {
+      "id": "mudras-q08",
+      "difficulty": "easy",
+      "q": "Which goddess is shown with coins streaming from a lowered, open hand?",
+      "options": ["Lakshmi", "Durga", "Parvati", "Saraswati"],
+      "answer": 0,
+      "explanation": "Lakshmi's lowered hand pours gold coins, to show that she is the giver of prosperity."
+    },
+    {
+      "id": "mudras-q09",
+      "difficulty": "easy",
+      "q": "In classical dance, the hand gestures used to tell a story are called what?",
+      "options": ["Hastas", "Rasas", "Ragas", "Talas"],
+      "answer": 0,
+      "explanation": "Hasta means hand; the Natya Shastra and later works describe the single-hand and double-hand hastas of dance."
+    },
+    {
+      "id": "mudras-q10",
+      "difficulty": "easy",
+      "q": "Which mudra, with the open hand held out palm down, offers a boon?",
+      "options": ["Abhaya", "Varada", "Dhyana", "Bhumisparsha"],
+      "answer": 1,
+      "explanation": "Varada means boon-giving, so the lowered open hand shows that the deity grants wishes."
+    },
+    {
+      "id": "mudras-q11",
+      "difficulty": "medium",
+      "q": "Which mudra recalls the Buddha's first sermon at Sarnath?",
+      "options": ["Bhumisparsha", "Dhyana", "Dharmachakra", "Abhaya"],
+      "answer": 2,
+      "explanation": "Dharmachakra, the turning of the wheel of the Dharma, is shown with both hands before the chest."
+    },
+    {
+      "id": "mudras-q12",
+      "difficulty": "medium",
+      "q": "In which mudra is Shiva as Dakshinamurti usually shown?",
+      "options": ["Bhumisparsha mudra", "Varada mudra", "Chin, or Jnana, mudra", "Anjali mudra"],
+      "answer": 2,
+      "explanation": "Dakshinamurti teaches in silence, with the thumb and index finger of one hand joined in the sign of knowledge."
+    },
+    {
+      "id": "mudras-q13",
+      "difficulty": "medium",
+      "q": "A handful of flowers offered with cupped hands, as on the morning of Durga Puja's Ashtami, is called what?",
+      "options": ["Pushpayaga", "Pushpanjali", "Pushpamala", "Pushpavrishti"],
+      "answer": 1,
+      "explanation": "Pushpanjali joins pushpa, flower, with anjali, cupped hands, and is offered with a mantra."
+    },
+    {
+      "id": "mudras-q14",
+      "difficulty": "medium",
+      "q": "Which Bharatanatyam hasta takes its name from the Sanskrit for flag?",
+      "options": ["Pataka", "Suchi", "Katakamukha", "Shikhara"],
+      "answer": 0,
+      "explanation": "In pataka the fingers are held straight and together, with the thumb bent, like a flag."
+    },
+    {
+      "id": "mudras-q15",
+      "difficulty": "medium",
+      "q": "Which ancient treatise on drama, attributed to Bharata Muni, describes the hand gestures of dance?",
+      "options": ["Gita Govinda", "Arthashastra", "Natya Shastra", "Kama Sutra"],
+      "answer": 2,
+      "explanation": "The Natya Shastra is the earliest surviving treatise on drama and dance, and describes the hastas and their uses."
+    },
+    {
+      "id": "mudras-q16",
+      "difficulty": "medium",
+      "q": "The Sanskrit word anjali originally meant what?",
+      "options": ["A bended knee", "A closed fist", "A bowed head", "Two cupped hands"],
+      "answer": 3,
+      "explanation": "Anjali is the hollow made by two palms joined together, as in pushpanjali, the offering of flowers by the handful."
+    },
+    {
+      "id": "mudras-q17",
+      "difficulty": "medium",
+      "q": "Which mudra, made by folding the index and middle fingers, is used to close the nostrils in alternate-nostril breathing?",
+      "options": ["Prana mudra", "Surya mudra", "Vishnu mudra", "Shiva mudra"],
+      "answer": 2,
+      "explanation": "In Vishnu mudra the thumb and ring finger close the nostrils in turn, as in nadi shodhana pranayama."
+    },
+    {
+      "id": "mudras-q18",
+      "difficulty": "medium",
+      "q": "What does Namaste literally mean?",
+      "options": ["God bless you", "I bow to you", "Peace be with you", "Welcome home"],
+      "answer": 1,
+      "explanation": "Namaste joins namah, bowing, and te, to you, and is usually said with the anjali mudra."
+    },
+    {
+      "id": "mudras-q19",
+      "difficulty": "medium",
+      "q": "Bhumisparsha mudra recalls the moment of the Buddha's enlightenment at which place?",
+      "options": ["Bodh Gaya", "Kushinagar", "Lumbini", "Sarnath"],
+      "answer": 0,
+      "explanation": "At Bodh Gaya, under the Bodhi tree, the Buddha touched the ground to call the earth as witness."
+    },
+    {
+      "id": "mudras-q20",
+      "difficulty": "medium",
+      "q": "In Indian classical dance, the mayura hasta depicts which bird?",
+      "options": ["A peacock", "A parrot", "A crane", "A swan"],
+      "answer": 0,
+      "explanation": "In mayura the thumb meets the ring finger and the other fingers spread like a peacock's plume."
+    },
+    {
+      "id": "mudras-q21",
+      "difficulty": "medium",
+      "q": "Which hasta in classical dance is a closed fist?",
+      "options": ["Hamsasya", "Chandrakala", "Trishula", "Mushti"],
+      "answer": 3,
+      "explanation": "Mushti, meaning fist, stands for holding firmly or for wrestling."
+    },
+    {
+      "id": "mudras-q22",
+      "difficulty": "medium",
+      "q": "Which mudra, with the index and little fingers raised, is held to ward off evil?",
+      "options": ["Varada", "Abhaya", "Anjali", "Karana"],
+      "answer": 3,
+      "explanation": "The karana mudra, shown in Buddhist and Hindu images, is made with the index and little fingers raised, and is meant to dispel obstacles."
+    },
+    {
+      "id": "mudras-q23",
+      "difficulty": "hard",
+      "q": "Which sage is credited with the Abhinaya Darpana, a treatise that describes the hand gestures of dance?",
+      "options": ["Nandikeshvara", "Vyasa", "Narada", "Bharata"],
+      "answer": 0,
+      "explanation": "Nandikeshvara, a name of Shiva's attendant Nandi, is credited with the Abhinaya Darpana, a manual of gesture and expression."
+    },
+    {
+      "id": "mudras-q24",
+      "difficulty": "hard",
+      "q": "In the Nataraja image, the left hand sweeping across the body towards the raised foot is in which pose?",
+      "options": ["Mushti", "Gajahasta", "Katakamukha", "Pataka"],
+      "answer": 1,
+      "explanation": "Gajahasta, the elephant-trunk pose, points to the raised foot, which is taken as the devotee's refuge."
+    },
+    {
+      "id": "mudras-q25",
+      "difficulty": "hard",
+      "q": "Which hasta, fingers fully spread and curved like an open flower, depicts a fully blossomed lotus?",
+      "options": ["Sarpashirsha", "Mukula", "Kapitha", "Alapadma"],
+      "answer": 3,
+      "explanation": "Alapadma shows the lotus in full bloom, while mukula shows the bud."
+    },
+    {
+      "id": "mudras-q26",
+      "difficulty": "hard",
+      "q": "In which mudra are the thumb and index finger formed in a ring, with the hand raised, to show teaching and discussion?",
+      "options": ["Vitarka", "Abhaya", "Varada", "Karana"],
+      "answer": 0,
+      "explanation": "Vitarka mudra, common in Buddhist and Hindu images, expresses the exposition of teaching."
+    },
+    {
+      "id": "mudras-q27",
+      "difficulty": "hard",
+      "q": "During naivedya, the food is offered to the five vital breaths: prana, apana, vyana, udana and which?",
+      "options": ["Krikara", "Naga", "Samana", "Kurma"],
+      "answer": 2,
+      "explanation": "In many traditions each of the five is offered with \"svaha\" and a gesture of the hand towards the mouth, as if feeding the deity."
+    },
+    {
+      "id": "mudras-q28",
+      "difficulty": "hard",
+      "q": "In the Nataraja image, which hand shows the abhaya mudra?",
+      "options": ["The lower right", "The upper left", "The upper right", "The lower left"],
+      "answer": 0,
+      "explanation": "The upper right holds the damaru, the upper left the fire, the lower left points to the raised foot, and the lower right gives protection."
+    },
+    {
+      "id": "mudras-q29",
+      "difficulty": "hard",
+      "q": "In pooja, which mudra, the fingers interlocked like a cow's udder, is shown over water or naivedya to make it nectar?",
+      "options": ["Garuda mudra", "Dhenu mudra", "Yoni mudra", "Matsya mudra"],
+      "answer": 1,
+      "explanation": "Dhenu means cow; shown with the syllable vam, this gesture is held to turn the water or food into amrita for the deity."
+    },
+    {
+      "id": "mudras-q30",
+      "difficulty": "hard",
+      "q": "Which Sanskrit political drama, by Vishakhadatta, has a signet ring, a mudra, in its title?",
+      "options": ["Mrichchhakatika", "Abhijnanashakuntalam", "Ratnavali", "Mudrarakshasa"],
+      "answer": 3,
+      "explanation": "Mudrarakshasa, \"Rakshasa's seal\", turns on a signet ring, and follows Chanakya's schemes to win over the minister Rakshasa."
+    }
+  ]
+}

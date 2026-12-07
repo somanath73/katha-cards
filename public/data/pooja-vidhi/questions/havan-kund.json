@@ -1,0 +1,245 @@
+{
+  "cardId": "havan-kund",
+  "questions": [
+    {
+      "id": "havan-kund-q01",
+      "difficulty": "easy",
+      "q": "Which word is called out each time an offering is poured into the fire of a havan kund?",
+      "options": ["Svaha", "Namah", "Tathastu", "Shanti"],
+      "answer": 0,
+      "explanation": "Svaha closes each mantra as the oblation enters the fire; by tradition Svaha is also personified as a goddess linked with Agni."
+    },
+    {
+      "id": "havan-kund-q02",
+      "difficulty": "easy",
+      "q": "Which deity is present as the fire in the havan kund, carrying the offerings to the gods?",
+      "options": ["Vayu", "Agni", "Indra", "Varuna"],
+      "answer": 1,
+      "explanation": "Agni, the fire god, is the messenger between people and gods, which is why oblations are made into the fire rather than placed before an image."
+    },
+    {
+      "id": "havan-kund-q03",
+      "difficulty": "easy",
+      "q": "What are the sticks of sacred wood fed into the havan kund fire called?",
+      "options": ["Darbha", "Kumkum", "Akshata", "Samidha"],
+      "answer": 3,
+      "explanation": "Samidha are short dried sticks of trees such as mango, palasha or peepal, laid on the fire and offered with mantras."
+    },
+    {
+      "id": "havan-kund-q04",
+      "difficulty": "easy",
+      "q": "The herbal mixture poured into the havan fire along with ghee is commonly called what?",
+      "options": ["Panchagavya", "Havan samagri", "Panchamrita", "Navadhanya"],
+      "answer": 1,
+      "explanation": "Havan samagri is a blend of dried herbs, roots, aromatic woods and grains, offered into the fire by the handful."
+    },
+    {
+      "id": "havan-kund-q05",
+      "difficulty": "easy",
+      "q": "Which metal is commonly used to make portable havan kunds for home rituals?",
+      "options": ["Aluminium", "Zinc", "Tin", "Copper"],
+      "answer": 3,
+      "explanation": "Small stepped havan kunds of copper are widely sold for household homas, while larger permanent ones are built of brick."
+    },
+    {
+      "id": "havan-kund-q06",
+      "difficulty": "easy",
+      "q": "Which liquid is the principal oblation poured into the havan kund fire?",
+      "options": ["Mustard oil", "Ghee", "Coconut water", "Rose water"],
+      "answer": 1,
+      "explanation": "Ghee, preferably from cow's milk, is ladled into the fire with each mantra and keeps the flames bright and steady."
+    },
+    {
+      "id": "havan-kund-q07",
+      "difficulty": "easy",
+      "q": "In a North Indian Hindu wedding, what are the rounds the couple make around the sacred fire called?",
+      "options": ["Pheras", "Jaimala", "Vidaai", "Haldi"],
+      "answer": 0,
+      "explanation": "In the pheras the bride and groom circle the fire, which stands as the divine witness to their vows."
+    },
+    {
+      "id": "havan-kund-q08",
+      "difficulty": "easy",
+      "q": "The havan, a ritual of offerings into fire, is also widely known by which other name?",
+      "options": ["Abhisheka", "Homa", "Japa", "Aarti"],
+      "answer": 1,
+      "explanation": "Havan, homa and yajna all describe worship through offerings into a consecrated fire; homam is the usual South Indian form of the word."
+    },
+    {
+      "id": "havan-kund-q09",
+      "difficulty": "easy",
+      "q": "Which tree's dried wood is very commonly sold as samidha for home havans in North India?",
+      "options": ["Eucalyptus", "Mango", "Teak", "Pine"],
+      "answer": 1,
+      "explanation": "Mango wood is the everyday samidha of North Indian havans, and mango leaves also decorate the kalasha and doorways at such rites."
+    },
+    {
+      "id": "havan-kund-q10",
+      "difficulty": "easy",
+      "q": "Which item is commonly used today to kindle the fire quickly in a home havan kund?",
+      "options": ["Sandal paste", "Camphor", "Turmeric", "Kumkum"],
+      "answer": 1,
+      "explanation": "A tablet of camphor catches fire at once and burns cleanly, so it is the usual way to light a household havan."
+    },
+    {
+      "id": "havan-kund-q11",
+      "difficulty": "medium",
+      "q": "The very first hymn of which Veda, beginning 'Agnim ile purohitam', is addressed to Agni?",
+      "options": ["Yajurveda", "Samaveda", "Atharvaveda", "Rigveda"],
+      "answer": 3,
+      "explanation": "The Rigveda opens by praising Agni as the household priest of the sacrifice, showing how central the fire was to Vedic worship."
+    },
+    {
+      "id": "havan-kund-q12",
+      "difficulty": "medium",
+      "q": "Which animal is the traditional mount (vahana) of Agni, the god of the sacred fire?",
+      "options": ["Swan", "Peacock", "Ram", "Bull"],
+      "answer": 2,
+      "explanation": "Agni is usually shown riding a ram, often with flames rising from his head and a ladle or torch in his hands."
+    },
+    {
+      "id": "havan-kund-q13",
+      "difficulty": "medium",
+      "q": "What is the small wooden ladle used to pour ghee into the homa fire called?",
+      "options": ["Kalasha", "Lota", "Ghanta", "Sruva"],
+      "answer": 3,
+      "explanation": "The sruva, a small long-handled wooden ladle, measures and pours ghee into the fire; the larger sruk is used for bigger oblations."
+    },
+    {
+      "id": "havan-kund-q14",
+      "difficulty": "medium",
+      "q": "The final 'full' offering at the close of a homa, often a coconut with ghee, is called what?",
+      "options": ["Sankalpa", "Visarjana", "Purnahuti", "Achamana"],
+      "answer": 2,
+      "explanation": "Purnahuti means the complete oblation; it seals the homa and is commonly a coconut wrapped in red cloth with ghee and other items."
+    },
+    {
+      "id": "havan-kund-q15",
+      "difficulty": "medium",
+      "q": "Which reform movement founded by Dayananda Saraswati made the daily havan central to its worship?",
+      "options": ["Arya Samaj", "Ramakrishna Mission", "Brahmo Samaj", "Prarthana Samaj"],
+      "answer": 0,
+      "explanation": "The Arya Samaj, founded in 1875, centres its worship on the Vedic havan with Vedic mantras rather than image worship."
+    },
+    {
+      "id": "havan-kund-q16",
+      "difficulty": "medium",
+      "q": "The daily Vedic fire offering made at sunrise and at sunset is called what?",
+      "options": ["Rajasuya", "Ashvamedha", "Agnihotra", "Vajapeya"],
+      "answer": 2,
+      "explanation": "Agnihotra is the simple twice-daily fire rite of the Vedic householder, unlike the grand royal sacrifices such as Ashvamedha."
+    },
+    {
+      "id": "havan-kund-q17",
+      "difficulty": "medium",
+      "q": "In Vedic ritual, the sacred fire was kindled by rubbing together wooden pieces called what?",
+      "options": ["Sruk", "Kusha", "Samidha", "Arani"],
+      "answer": 3,
+      "explanation": "The arani is a fire drill: an upper stick is twirled in a lower block until friction produces the flame for the rite."
+    },
+    {
+      "id": "havan-kund-q18",
+      "difficulty": "medium",
+      "q": "The surname Agnihotri originally described someone who did what?",
+      "options": ["Kept the daily fire offering", "Cast horoscopes", "Built temple altars", "Recited the Samaveda"],
+      "answer": 0,
+      "explanation": "An agnihotri was a householder who maintained the sacred fires and performed the agnihotra every morning and evening."
+    },
+    {
+      "id": "havan-kund-q19",
+      "difficulty": "medium",
+      "q": "What is a single offering poured or placed into the havan kund fire called?",
+      "options": ["Abhisheka", "Archana", "Ahuti", "Arati"],
+      "answer": 2,
+      "explanation": "Each oblation is an ahuti; the closing offering of the rite is the purnahuti, the complete or full ahuti."
+    },
+    {
+      "id": "havan-kund-q20",
+      "difficulty": "medium",
+      "q": "Which Sanskrit term names the prepared altar or platform on which the sacred fire is laid?",
+      "options": ["Garbhagriha", "Gopuram", "Vedi", "Shikhara"],
+      "answer": 2,
+      "explanation": "The vedi is the ritual altar; garbhagriha, gopuram and shikhara are parts of a temple, not of the fire rite."
+    },
+    {
+      "id": "havan-kund-q21",
+      "difficulty": "medium",
+      "q": "What remains in the havan kund after a homa that is by custom taken home as a blessing?",
+      "options": ["Sacred ash", "Kumkum", "Turmeric", "Sandal paste"],
+      "answer": 0,
+      "explanation": "The ash of the homa fire is treated as prasada; many devotees apply a little to the forehead."
+    },
+    {
+      "id": "havan-kund-q22",
+      "difficulty": "medium",
+      "q": "A homa performed to honour and propitiate the nine planets is called what?",
+      "options": ["Navagraha homa", "Chandi homa", "Ganapati homa", "Sudarshana homa"],
+      "answer": 0,
+      "explanation": "In the navagraha homa each of the nine grahas receives its own mantras, and often its own grain and samidha wood."
+    },
+    {
+      "id": "havan-kund-q23",
+      "difficulty": "hard",
+      "q": "In the navagraha homa, sticks of which tree are by tradition offered for Shani (Saturn)?",
+      "options": ["Mango", "Neem", "Banyan", "Shami"],
+      "answer": 3,
+      "explanation": "Each graha has its own samidha; shami, the same tree honoured on Dussehra, is assigned to Shani."
+    },
+    {
+      "id": "havan-kund-q24",
+      "difficulty": "hard",
+      "q": "The geometry for building Vedic fire altars is laid down in which ancient texts?",
+      "options": ["Shiva Sutras", "Brahma Sutras", "Yoga Sutras", "Shulba Sutras"],
+      "answer": 3,
+      "explanation": "The Shulba Sutras give rules with cords and pegs for constructing altars of exact shapes and areas, an early source of Indian geometry."
+    },
+    {
+      "id": "havan-kund-q25",
+      "difficulty": "hard",
+      "q": "In Shrauta ritual, the Ahavaniya fire, into which the main oblations are offered, burns on an altar of what shape?",
+      "options": ["Semicircular", "Square", "Circular", "Triangular"],
+      "answer": 1,
+      "explanation": "Of the three Shrauta fires, the Ahavaniya is square, the householder's Garhapatya is round and the Dakshinagni is a half-moon."
+    },
+    {
+      "id": "havan-kund-q26",
+      "difficulty": "hard",
+      "q": "The great brick altar of the Vedic Agnicayana rite is classically built in the shape of which bird?",
+      "options": ["Peacock", "Swan", "Falcon", "Crane"],
+      "answer": 2,
+      "explanation": "The Agnicayana altar is laid out as a falcon with spread wings, built in layers from hundreds of specially shaped bricks."
+    },
+    {
+      "id": "havan-kund-q27",
+      "difficulty": "hard",
+      "q": "Which epithet of Agni means 'the carrier of the oblations'?",
+      "options": ["Pavaka", "Havyavahana", "Vaishvanara", "Jatavedas"],
+      "answer": 1,
+      "explanation": "Havyavahana describes Agni bearing the offerings to the gods; Pavaka means the purifier and Vaishvanara the fire common to all people."
+    },
+    {
+      "id": "havan-kund-q28",
+      "difficulty": "hard",
+      "q": "In Vedic sacrifice, the priest who recites the Rigvedic hymns at the fire is called what?",
+      "options": ["Adhvaryu", "Brahma", "Hota", "Udgata"],
+      "answer": 2,
+      "explanation": "The hota invokes the gods with Rigvedic verses, the adhvaryu performs the actions and the udgata sings the Samaveda chants."
+    },
+    {
+      "id": "havan-kund-q29",
+      "difficulty": "hard",
+      "q": "Which ancient texts set out the household fire rites, such as the wedding homa, performed by a grihastha?",
+      "options": ["Grihya Sutras", "Arthashastra", "Natya Shastra", "Yoga Sutras"],
+      "answer": 0,
+      "explanation": "The Grihya Sutras describe domestic rites around the household fire, including the wedding and other samskaras."
+    },
+    {
+      "id": "havan-kund-q30",
+      "difficulty": "hard",
+      "q": "Palasha, whose wood is a classic samidha for the sacred fire, is better known by which English name?",
+      "options": ["Flame of the forest", "Pride of India", "Golden shower", "Indian coral tree"],
+      "answer": 0,
+      "explanation": "Palasha (Butea monosperma) blazes with orange flowers in spring, and its wood and leaves have long been used in Vedic rites."
+    }
+  ]
+}

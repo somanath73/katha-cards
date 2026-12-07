@@ -1,0 +1,245 @@
+{
+  "cardId": "murti",
+  "questions": [
+    {
+      "id": "murti-q01",
+      "difficulty": "easy",
+      "q": "What is a murti in Hindu worship?",
+      "options": ["A ritual bell", "A holy chant", "A consecrated image of a deity", "A sacred thread"],
+      "answer": 2,
+      "explanation": "A murti is the form, usually a sculpted image, through which a deity is worshipped in temple and home."
+    },
+    {
+      "id": "murti-q02",
+      "difficulty": "easy",
+      "q": "What is the act of seeing a deity's image in a temple, regarded as a blessing, called?",
+      "options": ["Parikrama", "Darshan", "Aarti", "Prasad"],
+      "answer": 1,
+      "explanation": "Darshan means sight, and devotees go to a temple to see and be seen by the deity."
+    },
+    {
+      "id": "murti-q03",
+      "difficulty": "easy",
+      "q": "Panchaloha, the alloy used for many metal murtis, is made of how many metals?",
+      "options": ["Nine", "Three", "Seven", "Five"],
+      "answer": 3,
+      "explanation": "Panchaloha means five metals, and it is cast into images of deities by the lost-wax method."
+    },
+    {
+      "id": "murti-q04",
+      "difficulty": "easy",
+      "q": "What is the innermost sanctum of a temple, where the main murti stands, called?",
+      "options": ["Prakara", "Garbhagriha", "Gopuram", "Mandapa"],
+      "answer": 1,
+      "explanation": "The garbhagriha, literally the womb chamber, is the small dark sanctum of the principal deity."
+    },
+    {
+      "id": "murti-q05",
+      "difficulty": "easy",
+      "q": "What is the rite of installing life into a new murti called?",
+      "options": ["Pran pratishtha", "Pradakshina", "Visarjana", "Sankalpa"],
+      "answer": 0,
+      "explanation": "Pran pratishtha invokes the deity's presence in the image with mantras, after which it is worshipped as the deity."
+    },
+    {
+      "id": "murti-q06",
+      "difficulty": "easy",
+      "q": "What is the immersion of a clay murti in water after a festival called?",
+      "options": ["Archana", "Visarjan", "Abhisheka", "Avahana"],
+      "answer": 1,
+      "explanation": "Visarjan, the farewell, is done with Ganesha at the end of Ganesh Chaturthi and with Durga at Durga Puja."
+    },
+    {
+      "id": "murti-q07",
+      "difficulty": "easy",
+      "q": "From which material are Ganesh Chaturthi murtis traditionally made?",
+      "options": ["Granite", "Marble", "Bronze", "Clay"],
+      "answer": 3,
+      "explanation": "Traditional Ganesha murtis are made of clay, which dissolves in water at the immersion."
+    },
+    {
+      "id": "murti-q08",
+      "difficulty": "easy",
+      "q": "The Jagannath murtis at Puri are carved from which wood?",
+      "options": ["Sandalwood", "Neem", "Teak", "Rosewood"],
+      "answer": 1,
+      "explanation": "The images of Jagannath, Balabhadra and Subhadra are made of neem wood and are renewed periodically."
+    },
+    {
+      "id": "murti-q09",
+      "difficulty": "easy",
+      "q": "In what class of texts are the rules for making murtis laid down?",
+      "options": ["The Shilpa Shastras", "The Dharma Shastras", "The Natya Shastra", "The Artha Shastra"],
+      "answer": 0,
+      "explanation": "The Shilpa Shastras set out the proportions, poses and marks by which an image is made."
+    },
+    {
+      "id": "murti-q10",
+      "difficulty": "easy",
+      "q": "Which dancing form of Shiva is the most famous of all murtis in bronze?",
+      "options": ["Nataraja", "Bhairava", "Dakshinamurti", "Ardhanarishvara"],
+      "answer": 0,
+      "explanation": "Nataraja, Shiva as lord of dance, is the best-known bronze of the Chola tradition."
+    },
+    {
+      "id": "murti-q11",
+      "difficulty": "medium",
+      "q": "In a Tamil temple, what is the main deity of the sanctum called?",
+      "options": ["Vahana", "Utsavar", "Moolavar", "Dikpala"],
+      "answer": 2,
+      "explanation": "Moolavar is the principal, fixed image; the processional image that goes out in festivals is the Utsavar."
+    },
+    {
+      "id": "murti-q12",
+      "difficulty": "medium",
+      "q": "What is the small processional murti, carried out in festivals, called?",
+      "options": ["Gopura murti", "Dhruva bera", "Utsava murti", "Garbha murti"],
+      "answer": 2,
+      "explanation": "The utsava murti, usually of bronze, is taken out in procession while the main stone image stays in the sanctum."
+    },
+    {
+      "id": "murti-q13",
+      "difficulty": "medium",
+      "q": "Which Tamil Nadu town is famed for its hereditary makers of bronze murtis?",
+      "options": ["Rameswaram", "Swamimalai", "Madurai", "Kanchipuram"],
+      "answer": 1,
+      "explanation": "Swamimalai near Kumbakonam is known for lost-wax bronze images made by hereditary sculptors."
+    },
+    {
+      "id": "murti-q14",
+      "difficulty": "medium",
+      "q": "Which dynasty's bronzes are celebrated as masterpieces of South Indian metal sculpture?",
+      "options": ["The Pandyas", "The Pallavas", "The Cholas", "The Cheras"],
+      "answer": 2,
+      "explanation": "The Chola era of the 9th to 13th centuries produced bronzes that are now treasured as masterpieces."
+    },
+    {
+      "id": "murti-q15",
+      "difficulty": "medium",
+      "q": "What is the ceremony of opening the eyes of a new murti called?",
+      "options": ["Vastra", "Kumbhabhishekam", "Pushpanjali", "Netronmilana"],
+      "answer": 3,
+      "explanation": "Netronmilana, the unveiling of the eyes, is among the last acts in the making of an image and is done with ritual care."
+    },
+    {
+      "id": "murti-q16",
+      "difficulty": "medium",
+      "q": "Which Kolkata quarter is famed for the potters who make clay images of Durga?",
+      "options": ["Kumartuli", "Shyambazar", "Dum Dum", "Chowringhee"],
+      "answer": 0,
+      "explanation": "Kumartuli, in north Kolkata, has potters' workshops that make Durga idols for Durga Puja."
+    },
+    {
+      "id": "murti-q17",
+      "difficulty": "medium",
+      "q": "What is the ritual of renewing the Jagannath images at Puri called?",
+      "options": ["Rath Yatra", "Snana Yatra", "Anavasara", "Nabakalevara"],
+      "answer": 3,
+      "explanation": "Nabakalevara, the new body, replaces the wooden images at intervals determined by the calendar."
+    },
+    {
+      "id": "murti-q18",
+      "difficulty": "medium",
+      "q": "Which Sanskrit word for 'form' is also used for the image of a deity?",
+      "options": ["Yagna", "Vahana", "Vigraha", "Prasada"],
+      "answer": 2,
+      "explanation": "Vigraha means form or embodiment, and is used for the deity's image in temples."
+    },
+    {
+      "id": "murti-q19",
+      "difficulty": "medium",
+      "q": "What is the great consecration ceremony of a South Indian temple, done by pouring water from a pot over its tower, called?",
+      "options": ["Brahmotsavam", "Teppotsavam", "Rathotsavam", "Kumbhabhishekam"],
+      "answer": 3,
+      "explanation": "Kumbhabhishekam consecrates or renews a temple by pouring sanctified water over its finial and images."
+    },
+    {
+      "id": "murti-q20",
+      "difficulty": "medium",
+      "q": "Which Indian city is well known for marble murtis in white stone?",
+      "options": ["Kolkata", "Jaipur", "Madurai", "Guwahati"],
+      "answer": 1,
+      "explanation": "Jaipur's sculptors work Makrana and other marble into murtis, including those exported across India."
+    },
+    {
+      "id": "murti-q21",
+      "difficulty": "medium",
+      "q": "Panchaloha is made up chiefly of which metal?",
+      "options": ["Copper", "Tin", "Lead", "Iron"],
+      "answer": 0,
+      "explanation": "The alloy is mostly copper, with other metals added in proportions that vary by tradition."
+    },
+    {
+      "id": "murti-q22",
+      "difficulty": "medium",
+      "q": "Which class of texts, including Shaiva and Vaishnava works, lays out temple worship and consecration of images?",
+      "options": ["The Agamas", "The Brahmanas", "The Upanishads", "The Aranyakas"],
+      "answer": 0,
+      "explanation": "The Agamas prescribe how temples are built, images are made and consecrated, and daily worship is offered."
+    },
+    {
+      "id": "murti-q23",
+      "difficulty": "hard",
+      "q": "In Agamic terms, what is the main fixed image of a temple called?",
+      "options": ["Dhruva bera", "Bali bera", "Snapana bera", "Utsava bera"],
+      "answer": 0,
+      "explanation": "Dhruva bera is the immovable principal image, with the others for bathing, processions and offerings."
+    },
+    {
+      "id": "murti-q24",
+      "difficulty": "hard",
+      "q": "In the Shilpa Shastras, what name is given to the units by which the proportions of an image are measured?",
+      "options": ["Tala", "Mudra", "Raga", "Pada"],
+      "answer": 0,
+      "explanation": "Tala is a unit of proportion, usually the height of the face, and images are classed as ten-tala, nine-tala and so on."
+    },
+    {
+      "id": "murti-q25",
+      "difficulty": "hard",
+      "q": "The Manasara is a classic Sanskrit treatise on what?",
+      "options": ["Grammar", "Astronomy", "Medicine", "Architecture and image-making"],
+      "answer": 3,
+      "explanation": "The Manasara is one of the great vastu and shilpa texts, with chapters on temples, towns and images."
+    },
+    {
+      "id": "murti-q26",
+      "difficulty": "hard",
+      "q": "In Sri Vaishnava thought, what is the form of Vishnu present in a temple image called?",
+      "options": ["Antaryami", "Archavatara", "Vyuha", "Vibhava"],
+      "answer": 1,
+      "explanation": "Archavatara, the image-form, is held to be the most accessible of the Lord's five forms, as the deity is present in the murti."
+    },
+    {
+      "id": "murti-q27",
+      "difficulty": "hard",
+      "q": "Which Purana contains a famous section on painting and image-making, called the Chitrasutra?",
+      "options": ["The Matsya Purana", "The Padma Purana", "The Garuda Purana", "The Vishnudharmottara Purana"],
+      "answer": 3,
+      "explanation": "The Vishnudharmottara Purana has a Chitrasutra, a famed early text on painting and the making of images."
+    },
+    {
+      "id": "murti-q28",
+      "difficulty": "hard",
+      "q": "Mayamata, a treatise on architecture and image-making, is attributed to which legendary builder of the asuras?",
+      "options": ["Bhrigu", "Maya", "Narada", "Garga"],
+      "answer": 1,
+      "explanation": "Maya, the asura architect who built the Pandavas' assembly hall, is the traditional author of the Mayamata."
+    },
+    {
+      "id": "murti-q29",
+      "difficulty": "hard",
+      "q": "What is the hereditary master sculptor of South Indian temple images called?",
+      "options": ["Acharya", "Archaka", "Sthapati", "Pujari"],
+      "answer": 2,
+      "explanation": "Sthapatis belong to families that have handed down the craft of making temple images and buildings."
+    },
+    {
+      "id": "murti-q30",
+      "difficulty": "hard",
+      "q": "Which divine architect is regarded as the patron of Hindu sculptors and craftsmen?",
+      "options": ["Brihaspati", "Kubera", "Vishwakarma", "Varuna"],
+      "answer": 2,
+      "explanation": "Vishwakarma, the divine craftsman, is worshipped by artisans on Vishwakarma Puja."
+    }
+  ]
+}

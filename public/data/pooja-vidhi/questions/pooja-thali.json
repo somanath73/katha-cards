@@ -1,0 +1,245 @@
+{
+  "cardId": "pooja-thali",
+  "questions": [
+    {
+      "id": "pooja-thali-q01",
+      "difficulty": "easy",
+      "q": "What does the word thali mean?",
+      "options": ["A lamp", "A plate or tray", "A garland", "A cup"],
+      "answer": 1,
+      "explanation": "A thali is a flat metal plate or tray, and the pooja thali holds the items needed for worship."
+    },
+    {
+      "id": "pooja-thali-q02",
+      "difficulty": "easy",
+      "q": "Which small lit item, of clay or brass, sits on the pooja thali?",
+      "options": ["A torch", "A candle", "An oil lamp", "A lantern"],
+      "answer": 2,
+      "explanation": "The diya, with its cotton wick in oil or ghee, is lit during worship and waved in aarti."
+    },
+    {
+      "id": "pooja-thali-q03",
+      "difficulty": "easy",
+      "q": "Which red powder is kept in a small bowl on the thali for marking the forehead?",
+      "options": ["Kumkum", "Mehendi", "Kajal", "Gulal"],
+      "answer": 0,
+      "explanation": "Kumkum is applied as tilaka to the deity and to the worshippers."
+    },
+    {
+      "id": "pooja-thali-q04",
+      "difficulty": "easy",
+      "q": "Which golden-orange flower is widely used for garlands and offerings in pooja across India?",
+      "options": ["Rose", "Marigold", "Orchid", "Lily"],
+      "answer": 1,
+      "explanation": "Marigold, called genda or zendu, is the flower most seen in garlands and heaps of petals at temples."
+    },
+    {
+      "id": "pooja-thali-q05",
+      "difficulty": "easy",
+      "q": "What are incense sticks called in Hindi?",
+      "options": ["Shankh", "Dhaga", "Agarbatti", "Mashal"],
+      "answer": 2,
+      "explanation": "Agarbatti, or dhoop sticks, release a fragrant smoke before the deity during worship."
+    },
+    {
+      "id": "pooja-thali-q06",
+      "difficulty": "easy",
+      "q": "Which instrument on the pooja tray is rung during the aarti?",
+      "options": ["The drum", "The conch", "The bell", "The flute"],
+      "answer": 2,
+      "explanation": "The small brass handbell is rung while the lamp is waved, as it is also in temple worship."
+    },
+    {
+      "id": "pooja-thali-q07",
+      "difficulty": "easy",
+      "q": "Which fruit is offered whole, with its husk, in many poojas?",
+      "options": ["Pomegranate", "Coconut", "Mango", "Banana"],
+      "answer": 1,
+      "explanation": "The coconut is offered whole, and breaking it is by tradition seen as the offering of the ego."
+    },
+    {
+      "id": "pooja-thali-q08",
+      "difficulty": "easy",
+      "q": "Betel leaves are offered along with which nut?",
+      "options": ["Walnut", "Cashew", "Almond", "Areca nut"],
+      "answer": 3,
+      "explanation": "The betel leaf and areca nut, called supari, are offered together as tambula in many poojas."
+    },
+    {
+      "id": "pooja-thali-q09",
+      "difficulty": "easy",
+      "q": "Which metal, thought pure, is commonly used for the water vessel in pooja?",
+      "options": ["Aluminium", "Iron", "Lead", "Copper"],
+      "answer": 3,
+      "explanation": "Copper, called tamra, is the usual metal for the small water vessels used in worship."
+    },
+    {
+      "id": "pooja-thali-q10",
+      "difficulty": "easy",
+      "q": "Which grain, kept unbroken in a bowl, is offered with flowers and kumkum in pooja?",
+      "options": ["Barley", "Millet", "Rice", "Wheat"],
+      "answer": 2,
+      "explanation": "Whole rice grains, called akshata, are offered to the deity."
+    },
+    {
+      "id": "pooja-thali-q11",
+      "difficulty": "medium",
+      "q": "What is the small spoon used with the panchapatra cup to pour holy water called?",
+      "options": ["Kalasha", "Uddharani", "Darvi", "Sruva"],
+      "answer": 1,
+      "explanation": "The uddharani is the little spoon paired with the panchapatra, the cup, in the pooja set."
+    },
+    {
+      "id": "pooja-thali-q12",
+      "difficulty": "medium",
+      "q": "What is the rite of sipping water from the palm to purify oneself before worship called?",
+      "options": ["Sankalpa", "Achamana", "Avahana", "Tarpana"],
+      "answer": 1,
+      "explanation": "Achamana, taken with the panchapatra and uddharani, is among the first acts of nearly every pooja."
+    },
+    {
+      "id": "pooja-thali-q13",
+      "difficulty": "medium",
+      "q": "What is the formal statement of intention, with the name of the worshipper and the purpose, made at the start of pooja?",
+      "options": ["Sankalpa", "Visarjana", "Achamana", "Pradakshina"],
+      "answer": 0,
+      "explanation": "In the sankalpa, the worshipper declares who is performing the rite and why, usually holding water and rice in the hand."
+    },
+    {
+      "id": "pooja-thali-q14",
+      "difficulty": "medium",
+      "q": "What is the invitation to the deity to be present in the image or kalasha called?",
+      "options": ["Avahana", "Pradakshina", "Visarjana", "Abhisheka"],
+      "answer": 0,
+      "explanation": "Avahana is the invocation, and the rite is closed with visarjana, the respectful sending away."
+    },
+    {
+      "id": "pooja-thali-q15",
+      "difficulty": "medium",
+      "q": "In the upachara sequence, which offering is the water for washing the deity's feet?",
+      "options": ["Madhuparka", "Gandha", "Padya", "Arghya"],
+      "answer": 2,
+      "explanation": "Padya is water for the feet, arghya for the hands and achamaniya for sipping."
+    },
+    {
+      "id": "pooja-thali-q16",
+      "difficulty": "medium",
+      "q": "Which of these is NOT one of the five ingredients of panchamrita?",
+      "options": ["Salt", "Curd", "Milk", "Honey"],
+      "answer": 0,
+      "explanation": "Panchamrita is made of milk, curd, ghee, honey and sugar, offered to the deity and then shared as prasada."
+    },
+    {
+      "id": "pooja-thali-q17",
+      "difficulty": "medium",
+      "q": "What is a pot of water topped with mango leaves and a coconut called?",
+      "options": ["Arghya patra", "Panchapatra", "Deepasthambha", "Purna kumbha"],
+      "answer": 3,
+      "explanation": "The purna kumbha, or kalasha, is a pot of auspicious fullness and is placed at the start of many poojas and festivals."
+    },
+    {
+      "id": "pooja-thali-q18",
+      "difficulty": "medium",
+      "q": "Which sacred thread, usually red and yellow, is tied on the wrist during pooja?",
+      "options": ["Mauli", "Janeu", "Taveez", "Mangalsutra"],
+      "answer": 0,
+      "explanation": "The mauli, also called kalava or raksha sutra, is a protective thread tied on the wrist, by custom the right for men and the left for women."
+    },
+    {
+      "id": "pooja-thali-q19",
+      "difficulty": "medium",
+      "q": "In pooja, what does the word samagri mean?",
+      "options": ["Materials and items", "Hymns", "The priest", "Steps"],
+      "answer": 0,
+      "explanation": "Pooja samagri means the collection of items needed for worship, from flowers and rice to the lamp and incense."
+    },
+    {
+      "id": "pooja-thali-q20",
+      "difficulty": "medium",
+      "q": "What is the offering of cooked food to the deity called?",
+      "options": ["Pushpanjali", "Naivedya", "Abhisheka", "Nirmalya"],
+      "answer": 1,
+      "explanation": "Naivedya is offered before the aarti and is then shared as prasada among the family."
+    },
+    {
+      "id": "pooja-thali-q21",
+      "difficulty": "medium",
+      "q": "What does the word prasada mean, as in the food shared after pooja?",
+      "options": ["Duty", "Silence", "Wealth", "Grace"],
+      "answer": 3,
+      "explanation": "Prasada means grace or favour, and the offering returned by the deity is received as a mark of it."
+    },
+    {
+      "id": "pooja-thali-q22",
+      "difficulty": "medium",
+      "q": "In the upachara sequence, what is the offering of sandal paste or perfume called?",
+      "options": ["Dipa", "Gandha", "Dhupa", "Pushpa"],
+      "answer": 1,
+      "explanation": "Gandha means fragrance, usually sandal paste applied to the deity."
+    },
+    {
+      "id": "pooja-thali-q23",
+      "difficulty": "hard",
+      "q": "In Bengali pooja, the small copper bowl and spoon for holy water are called kosha and what?",
+      "options": ["Kushi", "Patra", "Darvi", "Vati"],
+      "answer": 0,
+      "explanation": "The kosha and kushi, the Bengali form of the panchapatra and uddharani, are used for sprinkling and sipping holy water."
+    },
+    {
+      "id": "pooja-thali-q24",
+      "difficulty": "hard",
+      "q": "What is the ring of kusha grass worn on the finger during rites called?",
+      "options": ["Yajnopavita", "Kankana", "Mudrika", "Pavitri"],
+      "answer": 3,
+      "explanation": "The pavitri, a ring of sacred kusha grass, is worn on the ring finger during rites to keep the person ritually pure."
+    },
+    {
+      "id": "pooja-thali-q25",
+      "difficulty": "hard",
+      "q": "Which mixture of honey, curd and ghee is offered to deities and honoured guests?",
+      "options": ["Panchagavya", "Charanamrita", "Panchamrita", "Madhuparka"],
+      "answer": 3,
+      "explanation": "Madhuparka is a traditional welcome drink offered to guests of honour and in the upachara worship of deities."
+    },
+    {
+      "id": "pooja-thali-q26",
+      "difficulty": "hard",
+      "q": "Which mixture of five products of the cow is used in purification rites?",
+      "options": ["Madhuparka", "Charanamrita", "Panchagavya", "Panchamrita"],
+      "answer": 2,
+      "explanation": "Panchagavya is made of cow milk, curd, ghee, urine and dung and is used in purification rites in many traditions."
+    },
+    {
+      "id": "pooja-thali-q27",
+      "difficulty": "hard",
+      "q": "Which Vedic hymn is traditionally chanted with the sixteen upacharas of the Shodashopachara pooja?",
+      "options": ["Nasadiya Sukta", "Shanti Mantra", "Purusha Sukta", "Gayatri Mantra"],
+      "answer": 2,
+      "explanation": "The sixteen verses of the Purusha Sukta are chanted with the sixteen offerings in a full pooja."
+    },
+    {
+      "id": "pooja-thali-q28",
+      "difficulty": "hard",
+      "q": "What are the used flowers and offerings removed from the deity after worship called?",
+      "options": ["Naivedya", "Nirmalya", "Akshata", "Prasada"],
+      "answer": 1,
+      "explanation": "Nirmalya is what remains on the deity after worship, and it is removed and respectfully disposed of."
+    },
+    {
+      "id": "pooja-thali-q29",
+      "difficulty": "hard",
+      "q": "In Kerala, the procession in which girls carry plates with lamps and flowers in temple festivals is called what?",
+      "options": ["Thalappoli", "Kathakali", "Theyyam", "Pulikali"],
+      "answer": 0,
+      "explanation": "In Thalappoli, girls carry decorated plates with lamps, flowers and rice in procession at Bhagavati temple festivals."
+    },
+    {
+      "id": "pooja-thali-q30",
+      "difficulty": "hard",
+      "q": "Which sacred grass is used for rings, seats and offerings in Vedic rites?",
+      "options": ["Lemon grass", "Elephant grass", "Durva", "Kusha"],
+      "answer": 3,
+      "explanation": "Kusha, also called darbha, is a sacred grass used in rites throughout India."
+    }
+  ]
+}

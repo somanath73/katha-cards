@@ -1,0 +1,245 @@
+{
+  "cardId": "pancha-mahayajna",
+  "questions": [
+    {
+      "id": "pancha-mahayajna-q01",
+      "difficulty": "easy",
+      "q": "The Pancha Mahayajna are daily duties of which kind of person?",
+      "options": ["A householder", "A hermit", "A king", "A student"],
+      "answer": 0,
+      "explanation": "Tradition lays the five great sacrifices on the grihastha, the householder, to be performed daily."
+    },
+    {
+      "id": "pancha-mahayajna-q02",
+      "difficulty": "easy",
+      "q": "Which of the five great sacrifices honours the gods through offerings, usually in the sacred fire?",
+      "options": ["Brahma yajna", "Deva yajna", "Bhuta yajna", "Pitri yajna"],
+      "answer": 1,
+      "explanation": "Deva yajna is worship of the gods, in tradition through homa."
+    },
+    {
+      "id": "pancha-mahayajna-q03",
+      "difficulty": "easy",
+      "q": "Which of the five great sacrifices honours the ancestors?",
+      "options": ["Manushya yajna", "Deva yajna", "Bhuta yajna", "Pitri yajna"],
+      "answer": 3,
+      "explanation": "Pitri yajna is the daily remembrance of the ancestors, traditionally with an offering of water."
+    },
+    {
+      "id": "pancha-mahayajna-q04",
+      "difficulty": "easy",
+      "q": "Which of the five great sacrifices is the study and recitation of the Vedas, honouring the sages?",
+      "options": ["Bhuta yajna", "Deva yajna", "Pitri yajna", "Brahma yajna"],
+      "answer": 3,
+      "explanation": "Brahma yajna is daily study and recitation of scripture, an offering to the sages."
+    },
+    {
+      "id": "pancha-mahayajna-q05",
+      "difficulty": "easy",
+      "q": "Which of the five great sacrifices is feeding animals, birds and other creatures?",
+      "options": ["Bhuta yajna", "Deva yajna", "Pitri yajna", "Brahma yajna"],
+      "answer": 0,
+      "explanation": "Bhuta yajna shares food with living beings, from cows and dogs to crows and ants."
+    },
+    {
+      "id": "pancha-mahayajna-q06",
+      "difficulty": "easy",
+      "q": "Which of the five great sacrifices honours humans, especially guests?",
+      "options": ["Brahma yajna", "Pitri yajna", "Manushya yajna", "Deva yajna"],
+      "answer": 2,
+      "explanation": "Manushya yajna, also called Nri yajna, is hospitality to guests and the needy."
+    },
+    {
+      "id": "pancha-mahayajna-q07",
+      "difficulty": "easy",
+      "q": "The word yajna, as in Pancha Mahayajna, is usually rendered as what?",
+      "options": ["Sacrifice", "Fasting", "Festival", "Pilgrimage"],
+      "answer": 0,
+      "explanation": "Yajna means offering or sacrifice, and a mahayajna is a great sacrifice."
+    },
+    {
+      "id": "pancha-mahayajna-q08",
+      "difficulty": "easy",
+      "q": "Water mixed with sesame, offered to ancestors in Pitri yajna, is called what?",
+      "options": ["Archana", "Tarpana", "Abhisheka", "Pradakshina"],
+      "answer": 1,
+      "explanation": "Tarpana, satisfying the ancestors with water and sesame, is part of Pitri yajna."
+    },
+    {
+      "id": "pancha-mahayajna-q09",
+      "difficulty": "easy",
+      "q": "The fortnight devoted to honouring ancestors is called what?",
+      "options": ["Navaratri", "Pitru Paksha", "Chaturmas", "Kartika Masa"],
+      "answer": 1,
+      "explanation": "Pitru Paksha is the fortnight in which families especially remember and make offerings to their ancestors."
+    },
+    {
+      "id": "pancha-mahayajna-q10",
+      "difficulty": "easy",
+      "q": "Which town in Bihar is best known as the place for ancestral shraddha rites?",
+      "options": ["Gaya", "Patna", "Nalanda", "Rajgir"],
+      "answer": 0,
+      "explanation": "Gaya draws pilgrims who offer pindas for their ancestors, especially in Pitru Paksha."
+    },
+    {
+      "id": "pancha-mahayajna-q11",
+      "difficulty": "medium",
+      "q": "Which Dharma text lists the five great sacrifices in its third chapter?",
+      "options": ["Kama Sutra", "Manusmriti", "Natya Shastra", "Arthashastra"],
+      "answer": 1,
+      "explanation": "Manusmriti, in its section on the householder, names the five great sacrifices and their offerings."
+    },
+    {
+      "id": "pancha-mahayajna-q12",
+      "difficulty": "medium",
+      "q": "Which Brahmana of the Shukla Yajurveda is an early source describing the five great sacrifices?",
+      "options": ["Gopatha Brahmana", "Aitareya Brahmana", "Shatapatha Brahmana", "Panchavimsha Brahmana"],
+      "answer": 2,
+      "explanation": "The Shatapatha Brahmana describes five mahayajnas, which later texts such as Manu's code develop further."
+    },
+    {
+      "id": "pancha-mahayajna-q13",
+      "difficulty": "medium",
+      "q": "According to the Taittiriya tradition, a person is born with debts to the gods, the ancestors and whom?",
+      "options": ["The sages", "The kings", "The elders", "The animals"],
+      "answer": 0,
+      "explanation": "The three debts, to gods, ancestors and sages, are repaid by sacrifice, offerings to ancestors and study."
+    },
+    {
+      "id": "pancha-mahayajna-q14",
+      "difficulty": "medium",
+      "q": "Which word, used in place of svaha, is called out when offering to the ancestors?",
+      "options": ["Shanti", "Svadha", "Vashat", "Namah"],
+      "answer": 1,
+      "explanation": "Svaha goes with offerings to the gods, svadha with offerings to the ancestors."
+    },
+    {
+      "id": "pancha-mahayajna-q15",
+      "difficulty": "medium",
+      "q": "Which bird is by custom fed during ancestral rites as the messenger of the ancestors?",
+      "options": ["Parrot", "Crow", "Peacock", "Dove"],
+      "answer": 1,
+      "explanation": "Feeding crows is part of Pitru Paksha custom, where they are held to carry the offering to the ancestors."
+    },
+    {
+      "id": "pancha-mahayajna-q16",
+      "difficulty": "medium",
+      "q": "What is the portion of food set aside for creatures in Bhuta yajna called?",
+      "options": ["Prasada", "Dakshina", "Bali", "Pinda"],
+      "answer": 2,
+      "explanation": "Bali is the food offering scattered or set out for creatures, which gives the rite its alternative name, Bhuta bali."
+    },
+    {
+      "id": "pancha-mahayajna-q17",
+      "difficulty": "medium",
+      "q": "What is the daily household homa offered to all the gods, as part of Deva yajna, called?",
+      "options": ["Agnistoma", "Upasana", "Vaishvadeva", "Agnihotra"],
+      "answer": 2,
+      "explanation": "Vaishvadeva is the daily household offering of food into the fire, performed on behalf of all the gods."
+    },
+    {
+      "id": "pancha-mahayajna-q18",
+      "difficulty": "medium",
+      "q": "What word means self-study of scripture, central to Brahma yajna?",
+      "options": ["Svadhyaya", "Svastha", "Swaraj", "Satsang"],
+      "answer": 0,
+      "explanation": "Svadhyaya is daily recitation and study of the Veda, and is the heart of Brahma yajna."
+    },
+    {
+      "id": "pancha-mahayajna-q19",
+      "difficulty": "medium",
+      "q": "What are the rice-and-sesame balls offered to ancestors at a shraddha called?",
+      "options": ["Pindas", "Modakas", "Prasadas", "Laddus"],
+      "answer": 0,
+      "explanation": "Pinda offerings, rice balls with sesame, are the central offering in shraddha rites."
+    },
+    {
+      "id": "pancha-mahayajna-q20",
+      "difficulty": "medium",
+      "q": "Which river flows past Gaya, where pinda offerings are made?",
+      "options": ["Kosi", "Gandak", "Son", "Phalgu"],
+      "answer": 3,
+      "explanation": "The Phalgu, a mostly seasonal river, is the sacred river of Gaya's shraddha rites."
+    },
+    {
+      "id": "pancha-mahayajna-q21",
+      "difficulty": "medium",
+      "q": "In which direction does a person by custom face during tarpana for the ancestors?",
+      "options": ["South", "North", "West", "East"],
+      "answer": 0,
+      "explanation": "South is the direction of the ancestors and of Yama, and so ancestral offerings are made facing south."
+    },
+    {
+      "id": "pancha-mahayajna-q22",
+      "difficulty": "medium",
+      "q": "The Vishnupad Temple in Gaya enshrines a footprint of which deity?",
+      "options": ["Shiva", "Vishnu", "Rama", "Krishna"],
+      "answer": 1,
+      "explanation": "The Vishnupad Temple holds a footprint of Vishnu, and pilgrims offer pindas near it."
+    },
+    {
+      "id": "pancha-mahayajna-q23",
+      "difficulty": "hard",
+      "q": "In Manu's verse listing the five yajnas, which is equated with adhyapana, or teaching and reciting?",
+      "options": ["Manushya yajna", "Deva yajna", "Pitri yajna", "Brahma yajna"],
+      "answer": 3,
+      "explanation": "Manu says Brahma yajna is adhyapana, Pitri yajna is tarpana, Deva yajna is homa, Bhuta yajna is bali and Nri yajna honours guests."
+    },
+    {
+      "id": "pancha-mahayajna-q24",
+      "difficulty": "hard",
+      "q": "Manu says the five yajnas atone for small harms from the hearth, grinding stone, broom, mortar and which fifth item?",
+      "options": ["Churn", "Spinning wheel", "Plough", "Water pot"],
+      "answer": 3,
+      "explanation": "These household implements are called the pancha suna, five places where small creatures may be hurt unknowingly."
+    },
+    {
+      "id": "pancha-mahayajna-q25",
+      "difficulty": "hard",
+      "q": "In rites for ancestors, how is the sacred thread by custom worn?",
+      "options": ["Around the neck", "Over the right shoulder", "Around the waist", "Over the left shoulder"],
+      "answer": 1,
+      "explanation": "For ancestral rites the thread hangs over the right shoulder, called apasavya."
+    },
+    {
+      "id": "pancha-mahayajna-q26",
+      "difficulty": "hard",
+      "q": "What is the last day of Pitru Paksha, when all ancestors are remembered, called?",
+      "options": ["Mahalaya Dashami", "Sarva Ekadashi", "Mahalaya Amavasya", "Pitru Purnima"],
+      "answer": 2,
+      "explanation": "Mahalaya Amavasya, or Sarva Pitri Amavasya, closes Pitru Paksha with rites for all ancestors."
+    },
+    {
+      "id": "pancha-mahayajna-q27",
+      "difficulty": "hard",
+      "q": "Which sage is traditionally credited with the Shatapatha Brahmana?",
+      "options": ["Katyayana", "Apastamba", "Vasishtha", "Yajnavalkya"],
+      "answer": 3,
+      "explanation": "Yajnavalkya is traditionally named as the teacher of the Shukla Yajurveda and the Shatapatha."
+    },
+    {
+      "id": "pancha-mahayajna-q28",
+      "difficulty": "hard",
+      "q": "By legend, who performed Dasharatha's pinda offering at Gaya?",
+      "options": ["Bharata", "Rama", "Sita", "Lakshmana"],
+      "answer": 2,
+      "explanation": "The legend says Sita offered the pinda in Gaya while Rama and Lakshmana were away."
+    },
+    {
+      "id": "pancha-mahayajna-q29",
+      "difficulty": "hard",
+      "q": "Daily obligatory duties such as the Pancha Mahayajna are classed as what kind of karma?",
+      "options": ["Nishiddha karma", "Kamya karma", "Nitya karma", "Naimittika karma"],
+      "answer": 2,
+      "explanation": "Nitya karma means regular duties, unlike kamya karma, done for a wish, or naimittika, done on special occasions."
+    },
+    {
+      "id": "pancha-mahayajna-q30",
+      "difficulty": "hard",
+      "q": "The word atithi, for the guest honoured in Nri yajna, literally means one who comes without what?",
+      "options": ["Shoes", "Servants", "Gifts", "A fixed day"],
+      "answer": 3,
+      "explanation": "A-tithi is one with no set tithi or day, the unannounced visitor whom the householder is to receive as a god."
+    }
+  ]
+}

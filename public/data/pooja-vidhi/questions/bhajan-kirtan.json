@@ -1,0 +1,245 @@
+{
+  "cardId": "bhajan-kirtan",
+  "questions": [
+    {
+      "id": "bhajan-kirtan-q01",
+      "difficulty": "easy",
+      "q": "Which Bengali saint spread congregational kirtan, the singing of Krishna's names?",
+      "options": ["Rabindranath Tagore", "Chaitanya Mahaprabhu", "Ramakrishna Paramahamsa", "Sri Aurobindo"],
+      "answer": 1,
+      "explanation": "Chaitanya Mahaprabhu led sankirtan through the streets of Nabadwip and Puri, with drums, cymbals and dancing."
+    },
+    {
+      "id": "bhajan-kirtan-q02",
+      "difficulty": "easy",
+      "q": "Which keyboard reed instrument often accompanies bhajans?",
+      "options": ["Harmonium", "Sarod", "Sitar", "Santoor"],
+      "answer": 0,
+      "explanation": "The harmonium, pumped by hand, is the usual drone and melody instrument for bhajan and kirtan singers."
+    },
+    {
+      "id": "bhajan-kirtan-q03",
+      "difficulty": "easy",
+      "q": "Which Rajput princess-poet is famed for bhajans addressed to Krishna?",
+      "options": ["Andal", "Akka Mahadevi", "Lalleshwari", "Mirabai"],
+      "answer": 3,
+      "explanation": "Mirabai of Mewar gave up royal life for Krishna, whom she addressed as Girdhar Gopal."
+    },
+    {
+      "id": "bhajan-kirtan-q04",
+      "difficulty": "easy",
+      "q": "The Hare Krishna maha-mantra repeats the names Hare, Krishna and which other?",
+      "options": ["Narayana", "Rama", "Shiva", "Govinda"],
+      "answer": 1,
+      "explanation": "The maha-mantra runs \"Hare Krishna Hare Krishna, Krishna Krishna Hare Hare, Hare Rama Hare Rama, Rama Rama Hare Hare\"."
+    },
+    {
+      "id": "bhajan-kirtan-q05",
+      "difficulty": "easy",
+      "q": "A chalisa, such as the Hanuman Chalisa, is a hymn of how many verses?",
+      "options": ["Twenty", "A hundred", "Forty", "Fifty"],
+      "answer": 2,
+      "explanation": "Chalis means forty in Hindi, and the Hanuman Chalisa has forty verses."
+    },
+    {
+      "id": "bhajan-kirtan-q06",
+      "difficulty": "easy",
+      "q": "Who composed the Hanuman Chalisa?",
+      "options": ["Mirabai", "Kabir", "Tulsidas", "Surdas"],
+      "answer": 2,
+      "explanation": "The Hanuman Chalisa is ascribed to Tulsidas, author of the Ramcharitmanas, and is sung at gatherings of devotional singing."
+    },
+    {
+      "id": "bhajan-kirtan-q07",
+      "difficulty": "easy",
+      "q": "In Sikh tradition, what is the devotional singing of hymns called?",
+      "options": ["Qawwali", "Ghazal", "Kirtan", "Thumri"],
+      "answer": 2,
+      "explanation": "Kirtan of Gurbani is sung in gurdwaras, including Harmandir Sahib at Amritsar."
+    },
+    {
+      "id": "bhajan-kirtan-q08",
+      "difficulty": "easy",
+      "q": "Which Gujarati poet-saint wrote Vaishnav Jan To, a favourite bhajan of Mahatma Gandhi?",
+      "options": ["Narsinh Mehta", "Premanand Bhatt", "Dayaram", "Akho"],
+      "answer": 0,
+      "explanation": "Narsinh Mehta, a 15th-century Gujarati bhakta, wrote the bhajan on the qualities of a true Vaishnava."
+    },
+    {
+      "id": "bhajan-kirtan-q09",
+      "difficulty": "easy",
+      "q": "Which weaver-poet of Varanasi is famed for bhajans and couplets?",
+      "options": ["Surdas", "Kabir", "Tulsidas", "Jayadeva"],
+      "answer": 1,
+      "explanation": "Kabir's dohas and padas are sung in bhajan traditions across North India."
+    },
+    {
+      "id": "bhajan-kirtan-q10",
+      "difficulty": "easy",
+      "q": "Which poet, traditionally blind, wrote songs on the child Krishna in the Sur Sagar?",
+      "options": ["Kabir", "Vidyapati", "Surdas", "Raskhan"],
+      "answer": 2,
+      "explanation": "Surdas, a poet of Braj, is traditionally said to have been blind from birth."
+    },
+    {
+      "id": "bhajan-kirtan-q11",
+      "difficulty": "medium",
+      "q": "The word bhajan comes from the Sanskrit root bhaj, which means what?",
+      "options": ["To weave", "To flow", "To burn", "To revere or adore"],
+      "answer": 3,
+      "explanation": "Bhaj, to share in and adore, is also the root of bhakti, so bhajan is song born of devotion."
+    },
+    {
+      "id": "bhajan-kirtan-q12",
+      "difficulty": "medium",
+      "q": "The word kirtan comes from a Sanskrit root that means to do what?",
+      "options": ["Fast", "Praise or proclaim", "Sacrifice", "Meditate"],
+      "answer": 1,
+      "explanation": "Kirtana is the telling of praise, in the Bhagavata one of the nine forms of devotion."
+    },
+    {
+      "id": "bhajan-kirtan-q13",
+      "difficulty": "medium",
+      "q": "The abhangs of the Maharashtrian saint Tukaram praise which deity of Pandharpur?",
+      "options": ["Vitthal", "Venkateswara", "Khandoba", "Jagannath"],
+      "answer": 0,
+      "explanation": "Tukaram, of Dehu, composed abhangs in Marathi for Vitthal, also called Vithoba, at Pandharpur."
+    },
+    {
+      "id": "bhajan-kirtan-q14",
+      "difficulty": "medium",
+      "q": "Which Karnataka composer is called the father of Carnatic music?",
+      "options": ["Syama Sastri", "Tyagaraja", "Purandara Dasa", "Muthuswami Dikshitar"],
+      "answer": 2,
+      "explanation": "Purandara Dasa, a Haridasa of the 16th century, composed songs signed \"Purandara Vittala\" and set out the lessons of Carnatic music."
+    },
+    {
+      "id": "bhajan-kirtan-q15",
+      "difficulty": "medium",
+      "q": "Which Telugu poet-saint composed devotional songs for Venkateswara at Tirumala?",
+      "options": ["Bhadrachala Ramadasu", "Tyagaraja", "Annamacharya", "Kshetrayya"],
+      "answer": 2,
+      "explanation": "Annamacharya of the 15th century is credited with thousands of sankirtanas to Venkateswara."
+    },
+    {
+      "id": "bhajan-kirtan-q16",
+      "difficulty": "medium",
+      "q": "In which Bengal town was Chaitanya Mahaprabhu born?",
+      "options": ["Murshidabad", "Navadvipa", "Bishnupur", "Shantipur"],
+      "answer": 1,
+      "explanation": "Chaitanya was born at Navadvipa, also called Nabadwip, in the Nadia district, in 1486."
+    },
+    {
+      "id": "bhajan-kirtan-q17",
+      "difficulty": "medium",
+      "q": "Chaitanya spent his last years at which pilgrim city, home of Jagannath?",
+      "options": ["Dwarka", "Varanasi", "Mathura", "Puri"],
+      "answer": 3,
+      "explanation": "Chaitanya settled at Puri for about eighteen years, absorbed in kirtan before the image of Jagannath."
+    },
+    {
+      "id": "bhajan-kirtan-q18",
+      "difficulty": "medium",
+      "q": "Which drum is central to Bengali kirtan?",
+      "options": ["Khol", "Dhol", "Tabla", "Pakhawaj"],
+      "answer": 0,
+      "explanation": "The clay khol, a two-headed drum like the mridanga, accompanies the kirtan of Bengal and Manipur."
+    },
+    {
+      "id": "bhajan-kirtan-q19",
+      "difficulty": "medium",
+      "q": "Which small brass cymbals are often used to keep time in bhajans?",
+      "options": ["Ghungroo", "Shankha", "Damaru", "Manjira"],
+      "answer": 3,
+      "explanation": "The manjira is a pair of small brass cymbals struck together."
+    },
+    {
+      "id": "bhajan-kirtan-q20",
+      "difficulty": "medium",
+      "q": "Which 12th-century poet's Gita Govinda is sung in the form of ashtapadis in Jagannath's temple at Puri?",
+      "options": ["Jayadeva", "Vidyapati", "Surdas", "Chandidas"],
+      "answer": 0,
+      "explanation": "Jayadeva's Gita Govinda, a poem on Radha and Krishna, is sung as the ashtapadis at Puri."
+    },
+    {
+      "id": "bhajan-kirtan-q21",
+      "difficulty": "medium",
+      "q": "How many words does the Hare Krishna maha-mantra have, counting repeats?",
+      "options": ["Sixteen", "Eight", "Thirty-two", "Twelve"],
+      "answer": 0,
+      "explanation": "It is made up of sixteen words, Hare eight times, Krishna four times and Rama four times, and has thirty-two syllables."
+    },
+    {
+      "id": "bhajan-kirtan-q22",
+      "difficulty": "medium",
+      "q": "What pattern of singing marks kirtan?",
+      "options": ["Silent chanting", "A fixed orchestra", "Solo improvisation", "Call and response"],
+      "answer": 3,
+      "explanation": "A leader sings a line and the gathering sings it back, often with rising tempo, which is what separates kirtan from solo bhajan."
+    },
+    {
+      "id": "bhajan-kirtan-q23",
+      "difficulty": "hard",
+      "q": "Which preacher and writer from Punjab composed the aarti \"Om Jai Jagdish Hare\" around 1870?",
+      "options": ["Munshi Premchand", "Shraddha Ram Phillauri", "Bhartendu Harishchandra", "Maithili Sharan Gupt"],
+      "answer": 1,
+      "explanation": "Shraddha Ram Phillauri, from Phillaur in Punjab, composed the aarti, which became one of the best loved aartis of North India."
+    },
+    {
+      "id": "bhajan-kirtan-q24",
+      "difficulty": "hard",
+      "q": "In Prahlada's list of the nine forms of devotion, kirtana follows which form, hearing?",
+      "options": ["Dasya", "Shravana", "Smarana", "Archana"],
+      "answer": 1,
+      "explanation": "The Bhagavata lists shravana, kirtana, smarana, padasevana, archana, vandana, dasya, sakhya and atmanivedana."
+    },
+    {
+      "id": "bhajan-kirtan-q25",
+      "difficulty": "hard",
+      "q": "The followers of Chaitanya who settled at Vrindavan are known as the six what?",
+      "options": ["Nayanars", "Acharyas", "Goswamis", "Alvars"],
+      "answer": 2,
+      "explanation": "Rupa, Sanatana and the other Six Goswamis of Vrindavan wrote the theology of Gaudiya Vaishnavism."
+    },
+    {
+      "id": "bhajan-kirtan-q26",
+      "difficulty": "hard",
+      "q": "Which biography of Chaitanya by Krishnadasa Kaviraja is the main Bengali account of his life?",
+      "options": ["Chaitanya Charitamrita", "Gita Govinda", "Chaitanya Bhagavata", "Bhaktamal"],
+      "answer": 0,
+      "explanation": "Krishnadasa Kaviraja wrote the Chaitanya Charitamrita in the 16th century, mixing biography and Gaudiya teaching."
+    },
+    {
+      "id": "bhajan-kirtan-q27",
+      "difficulty": "hard",
+      "q": "From which town near Pune does the palkhi of Saint Dnyaneshwar set out for Pandharpur?",
+      "options": ["Paithan", "Alandi", "Satara", "Dehu"],
+      "answer": 1,
+      "explanation": "Dnyaneshwar's palkhi leaves Alandi, as Tukaram's leaves Dehu, and the Warkaris walk to Pandharpur for Ashadhi Ekadashi."
+    },
+    {
+      "id": "bhajan-kirtan-q28",
+      "difficulty": "hard",
+      "q": "How many verses does Andal's Tiruppavai have?",
+      "options": ["Forty", "Twelve", "One hundred eight", "Thirty"],
+      "answer": 3,
+      "explanation": "The Tiruppavai has thirty verses, one for each day of Margazhi, and is sung in Vaishnava temples through the month."
+    },
+    {
+      "id": "bhajan-kirtan-q29",
+      "difficulty": "hard",
+      "q": "Which Assamese saint composed the borgeets, devotional songs sung in naamghars?",
+      "options": ["Srimanta Sankardev", "Bhupen Hazarika", "Lakshminath Bezbaroa", "Jyotiprasad Agarwala"],
+      "answer": 0,
+      "explanation": "Sankardev, the 15th-century saint of Assam, composed the borgeets and set up the naamghar, the hall for group chanting."
+    },
+    {
+      "id": "bhajan-kirtan-q30",
+      "difficulty": "hard",
+      "q": "Sankirtana, the ritual singing and drumming of which state, was inscribed by UNESCO as intangible heritage in 2013?",
+      "options": ["Assam", "Odisha", "West Bengal", "Manipur"],
+      "answer": 3,
+      "explanation": "Manipur's Sankirtana, with drummers and singers performing for temple festivals and life events, was inscribed in 2013."
+    }
+  ]
+}

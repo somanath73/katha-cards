@@ -1,0 +1,245 @@
+{
+  "cardId": "bhog",
+  "questions": [
+    {
+      "id": "bhog-q01",
+      "difficulty": "easy",
+      "q": "How many dishes make up the Chhappan Bhog offered to Krishna?",
+      "options": ["Fifty-six", "Thirty-six", "One hundred and eight", "Twenty-one"],
+      "answer": 0,
+      "explanation": "Chhappan is Hindi for fifty-six, and the Chhappan Bhog is a grand spread of fifty-six dishes set before Krishna."
+    },
+    {
+      "id": "bhog-q02",
+      "difficulty": "easy",
+      "q": "The cooked offering called Mahaprasad is famously prepared in which temple?",
+      "options": ["Kashi Vishwanath, Varanasi", "Meenakshi Temple, Madurai", "Somnath Temple, Gujarat", "Jagannath Temple, Puri"],
+      "answer": 3,
+      "explanation": "The Jagannath temple at Puri cooks one of the largest temple meals in India, offered to the deities and then shared as Mahaprasad."
+    },
+    {
+      "id": "bhog-q03",
+      "difficulty": "easy",
+      "q": "By legend, the Chhappan Bhog recalls the days Krishna went without food while lifting which hill?",
+      "options": ["Mandara", "Govardhan", "Kailash", "Chitrakoot"],
+      "answer": 1,
+      "explanation": "Krishna held up Govardhan for seven days to shelter Braj from Indra's storm, and the grateful villagers then fed him a great feast."
+    },
+    {
+      "id": "bhog-q04",
+      "difficulty": "easy",
+      "q": "Annakut, a mountain of food offered to Krishna, is celebrated on which day?",
+      "options": ["The day after Diwali", "Makar Sankranti", "The day of Holi", "Janmashtami night"],
+      "answer": 0,
+      "explanation": "Annakut, the mountain of food, is offered on the day of Govardhan Puja, which falls the day after Diwali."
+    },
+    {
+      "id": "bhog-q05",
+      "difficulty": "easy",
+      "q": "Which simple bhog of butter and sugar crystals is a favourite offering to Krishna on Janmashtami?",
+      "options": ["Makhan mishri", "Gur chana", "Kheer puri", "Halwa puri"],
+      "answer": 0,
+      "explanation": "Makhan mishri recalls the butter-loving child Krishna and is a classic offering on Janmashtami."
+    },
+    {
+      "id": "bhog-q06",
+      "difficulty": "easy",
+      "q": "At Durga Puja in Bengal, which rice-and-lentil dish is the best-known bhog served to devotees?",
+      "options": ["Pulao", "Khichuri", "Biryani", "Luchi"],
+      "answer": 1,
+      "explanation": "Bhoger khichuri, rice and lentils cooked with ghee and spices, is offered to the Goddess and served to crowds at pandals."
+    },
+    {
+      "id": "bhog-q07",
+      "difficulty": "easy",
+      "q": "Which sweet fried wheat-and-jaggery cake is the chief offering of the Chhath festival?",
+      "options": ["Gujiya", "Anarsa", "Thekua", "Malpua"],
+      "answer": 2,
+      "explanation": "Thekua, made of wheat flour, jaggery and ghee, is offered to the setting and rising Sun at Chhath and shared as prasad."
+    },
+    {
+      "id": "bhog-q08",
+      "difficulty": "easy",
+      "q": "On Sharad Purnima, which sweet is traditionally left out under the moonlight before being offered and eaten?",
+      "options": ["Kheer", "Jalebi", "Halwa", "Laddu"],
+      "answer": 0,
+      "explanation": "Rice kheer is set under the full moon of Sharad Purnima, when the moonlight is believed to bless it."
+    },
+    {
+      "id": "bhog-q09",
+      "difficulty": "easy",
+      "q": "Which leaf is traditionally placed on food offered to Vishnu or Krishna?",
+      "options": ["Mango", "Tulsi", "Betel", "Neem"],
+      "answer": 1,
+      "explanation": "In Vaishnava custom, bhog is not complete without a tulsi leaf, as tulsi is dear to Vishnu."
+    },
+    {
+      "id": "bhog-q10",
+      "difficulty": "easy",
+      "q": "Which pair of ingredients is traditionally left out of bhog cooked in Vaishnava temples?",
+      "options": ["Rice and dal", "Salt and turmeric", "Onion and garlic", "Milk and ghee"],
+      "answer": 2,
+      "explanation": "Vaishnava temple kitchens cook sattvic food, and onion and garlic are traditionally kept out of bhog."
+    },
+    {
+      "id": "bhog-q11",
+      "difficulty": "medium",
+      "q": "By the legend of the Chhappan Bhog, how many meals did Krishna usually eat each day?",
+      "options": ["Six", "Eight", "Three", "Five"],
+      "answer": 1,
+      "explanation": "Seven days at Govardhan without his eight daily meals made fifty-six, so the villagers fed him fifty-six dishes, by legend."
+    },
+    {
+      "id": "bhog-q12",
+      "difficulty": "medium",
+      "q": "In what kind of pots is the Mahaprasad of the Jagannath temple cooked?",
+      "options": ["Earthen pots", "Brass pots", "Iron woks", "Copper pots"],
+      "answer": 0,
+      "explanation": "Mahaprasad is cooked in fresh earthen pots over wood fires, and the pots are not used again."
+    },
+    {
+      "id": "bhog-q13",
+      "difficulty": "medium",
+      "q": "What is the great kitchen of the Jagannath temple at Puri called?",
+      "options": ["Rasoda", "Bhandara", "Madapalli", "Rosaghara"],
+      "answer": 3,
+      "explanation": "The Rosaghara is the Jagannath temple kitchen, where hundreds of cooks prepare the daily offerings."
+    },
+    {
+      "id": "bhog-q14",
+      "difficulty": "medium",
+      "q": "In which market inside the Jagannath temple complex is Mahaprasad sold to pilgrims?",
+      "options": ["Swarga Dwar", "Meena Bazar", "Bada Bazar", "Ananda Bazar"],
+      "answer": 3,
+      "explanation": "After it has been offered, Mahaprasad is sold at Ananda Bazar, the joyful market within the temple walls."
+    },
+    {
+      "id": "bhog-q15",
+      "difficulty": "medium",
+      "q": "In the Pushtimarg tradition, what is the grand midday meal offered to Shrinathji called?",
+      "options": ["Shringar", "Rajbhog", "Shayan", "Mangala"],
+      "answer": 1,
+      "explanation": "Rajbhog, the royal meal, is the main offering in the daily cycle of darshans, served around noon."
+    },
+    {
+      "id": "bhog-q16",
+      "difficulty": "medium",
+      "q": "In which Rajasthan town does the Shrinathji temple, famous for its lavish bhog, stand?",
+      "options": ["Pushkar", "Kankroli", "Mount Abu", "Nathdwara"],
+      "answer": 3,
+      "explanation": "Nathdwara, near Udaipur, is the chief seat of Shrinathji, worshipped as the child Krishna holding up Govardhan."
+    },
+    {
+      "id": "bhog-q17",
+      "difficulty": "medium",
+      "q": "What does the Sanskrit word bhoga, from which bhog comes, mean?",
+      "options": ["Kitchen", "Enjoyment", "Hunger", "Sacrifice"],
+      "answer": 1,
+      "explanation": "Bhoga means enjoyment or that which is enjoyed; bhog is food offered for the deity's enjoyment."
+    },
+    {
+      "id": "bhog-q18",
+      "difficulty": "medium",
+      "q": "In South India, which jaggery-and-pepper drink is offered as naivedya on Rama Navami?",
+      "options": ["Rasam", "Kanji", "Panakam", "Neer mor"],
+      "answer": 2,
+      "explanation": "Panakam, cooled jaggery water spiced with dry ginger, pepper and cardamom, is offered with neer mor and kosambari on Rama Navami."
+    },
+    {
+      "id": "bhog-q19",
+      "difficulty": "medium",
+      "q": "Panjiri offered to Krishna on Janmashtami is made chiefly from which roasted spice powder?",
+      "options": ["Coriander", "Fennel", "Fenugreek", "Cumin"],
+      "answer": 0,
+      "explanation": "Dhaniya panjiri, ground roasted coriander with sugar, ghee and dry fruits, is a typical Janmashtami bhog in North India."
+    },
+    {
+      "id": "bhog-q20",
+      "difficulty": "medium",
+      "q": "By custom in many temples, what is done at the sanctum while bhog is offered to the deity?",
+      "options": ["Lamps are put out", "The idol is veiled in gold", "The doors are closed", "Bells are muted"],
+      "answer": 2,
+      "explanation": "The doors or curtain of the sanctum are commonly closed while the deity is offered the meal, then opened for darshan."
+    },
+    {
+      "id": "bhog-q21",
+      "difficulty": "medium",
+      "q": "In a Bengali Durga Puja bhog, what is the mixed-vegetable dish served with khichuri called?",
+      "options": ["Labra", "Chorchori", "Shukto", "Ghonto"],
+      "answer": 0,
+      "explanation": "Labra, a mild medley of vegetables, is the classic partner of bhoger khichuri at pujas."
+    },
+    {
+      "id": "bhog-q22",
+      "difficulty": "medium",
+      "q": "At Thai Pongal in Tamil Nadu, the sweet pongal boiled over is offered as bhog to which deity?",
+      "options": ["Murugan", "Indra", "Surya", "Ganesha"],
+      "answer": 2,
+      "explanation": "The new rice is boiled with jaggery and milk until it spills over, and offered to Surya, the Sun, in thanks for the harvest."
+    },
+    {
+      "id": "bhog-q23",
+      "difficulty": "hard",
+      "q": "At Puri, Jagannath's offering becomes Mahaprasad only after it is also offered to which goddess within the temple?",
+      "options": ["Tara", "Bimala", "Mangala", "Kamakhya"],
+      "answer": 1,
+      "explanation": "By tradition, the food offered to Jagannath is next offered to the goddess Bimala, after which it is honoured as Mahaprasad."
+    },
+    {
+      "id": "bhog-q24",
+      "difficulty": "hard",
+      "q": "What are the hereditary cooks of the Jagannath temple kitchen called?",
+      "options": ["Suaras", "Pujapandas", "Pandas", "Daitas"],
+      "answer": 0,
+      "explanation": "The suaras cook the offerings in the Rosaghara; the daitas serve the deities during the Rath Yatra season."
+    },
+    {
+      "id": "bhog-q25",
+      "difficulty": "hard",
+      "q": "When the earthen pots are stacked over one fire in the Jagannath temple kitchen, which pot is said to cook first?",
+      "options": ["All at once", "The lowest", "The middle one", "The topmost"],
+      "answer": 3,
+      "explanation": "Pots are stacked several high over a single fire, and by a famous temple marvel the top pot is said to cook first."
+    },
+    {
+      "id": "bhog-q26",
+      "difficulty": "hard",
+      "q": "According to Puri tradition, Mahaprasad may be eaten even on Ekadashi because the Ekadashi is said to be treated how at the temple?",
+      "options": ["Worshipped first", "Moved to Dvadashi", "Hung upside down", "Kept outside the gate"],
+      "answer": 2,
+      "explanation": "By local legend, Ekadashi was punished and hung upside down at the temple, so the fast does not bar eating Mahaprasad there."
+    },
+    {
+      "id": "bhog-q27",
+      "difficulty": "hard",
+      "q": "On Niladri Bije, the end of the Rath Yatra, Jagannath offers which sweet to Lakshmi to win his way back into the temple?",
+      "options": ["Khaja", "Chhena poda", "Arisa pitha", "Rasagola"],
+      "answer": 3,
+      "explanation": "By tradition, Lakshmi bars the door until Jagannath offers her rasagola, a custom now celebrated as Rasagola Dibasa in Odisha."
+    },
+    {
+      "id": "bhog-q28",
+      "difficulty": "hard",
+      "q": "On the return journey of the Rath Yatra, at which temple is Jagannath offered poda pitha?",
+      "options": ["Alarnath Temple", "Lokanath Temple", "Sakshigopal Temple", "Mausi Maa Temple"],
+      "answer": 3,
+      "explanation": "On the return journey, the chariots halt at the Mausi Maa temple, where poda pitha, a baked rice cake, is offered to Jagannath."
+    },
+    {
+      "id": "bhog-q29",
+      "difficulty": "hard",
+      "q": "Which saint founded Pushtimarg, the tradition known for its elaborate daily bhog to the child Krishna?",
+      "options": ["Chaitanya", "Ramananda", "Vallabhacharya", "Nimbarka"],
+      "answer": 2,
+      "explanation": "Vallabhacharya founded Pushtimarg in the early sixteenth century, centred on loving service, seva, to the child Krishna."
+    },
+    {
+      "id": "bhog-q30",
+      "difficulty": "hard",
+      "q": "In Pushtimarg temples, which word names the morning darshan when the child Krishna is woken and offered his first bhog?",
+      "options": ["Rajbhog", "Mangala", "Shayan", "Utthapan"],
+      "answer": 1,
+      "explanation": "Mangala is the first darshan at dawn, Rajbhog the midday meal, Utthapan the afternoon waking and Shayan the night's rest."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "pooja-room",
+  "questions": [
+    {
+      "id": "pooja-room-q01",
+      "difficulty": "easy",
+      "q": "In which corner of the house does Vastu tradition place the pooja room?",
+      "options": ["South-east", "North-west", "South-west", "North-east"],
+      "answer": 3,
+      "explanation": "The north-east corner is regarded as the most suitable spot for the household shrine in Vastu tradition."
+    },
+    {
+      "id": "pooja-room-q02",
+      "difficulty": "easy",
+      "q": "What is the north-east corner called in Vastu?",
+      "options": ["Vayavya", "Ishanya", "Agneya", "Nairritya"],
+      "answer": 1,
+      "explanation": "Ishanya is the north-east, named for Ishana, a form of Shiva who guards that direction."
+    },
+    {
+      "id": "pooja-room-q03",
+      "difficulty": "easy",
+      "q": "Besides north, which direction is the worshipper traditionally advised to face in the pooja room?",
+      "options": ["South-west", "South", "East", "South-east"],
+      "answer": 2,
+      "explanation": "Vastu tradition suggests facing east or north in worship, the direction of the rising sun and of the Himalaya."
+    },
+    {
+      "id": "pooja-room-q04",
+      "difficulty": "easy",
+      "q": "What is commonly lit in the home shrine at dawn and dusk?",
+      "options": ["A wood bonfire", "An oil or ghee lamp", "A sacrificial fire pit", "A flaming torch"],
+      "answer": 1,
+      "explanation": "The household lamp, deepa or diya, is lit before the deities in the morning and evening, in many homes."
+    },
+    {
+      "id": "pooja-room-q05",
+      "difficulty": "easy",
+      "q": "What is customarily left outside before entering the pooja room?",
+      "options": ["Water", "Flowers", "Footwear", "Spectacles"],
+      "answer": 2,
+      "explanation": "Footwear is not worn into the shrine, which is kept clean as a sign of respect."
+    },
+    {
+      "id": "pooja-room-q06",
+      "difficulty": "easy",
+      "q": "Which elephant-headed deity's image is found in the shrines of a great many homes?",
+      "options": ["Nandi", "Garuda", "Hanuman", "Ganesha"],
+      "answer": 3,
+      "explanation": "Ganesha, the remover of obstacles, is worshipped first in most households and rites."
+    },
+    {
+      "id": "pooja-room-q07",
+      "difficulty": "easy",
+      "q": "What is the family shrine room commonly called in Hindi-speaking homes?",
+      "options": ["Rasoi ghar", "Pooja ghar", "Shayan kaksh", "Baithak"],
+      "answer": 1,
+      "explanation": "Pooja ghar, literally the house of worship, is the Hindi name for the home shrine, also called the mandir."
+    },
+    {
+      "id": "pooja-room-q08",
+      "difficulty": "easy",
+      "q": "What is the home shrine called in Bengali households?",
+      "options": ["Natmandir", "Pujo mandap", "Bhoga ghar", "Thakur ghar"],
+      "answer": 3,
+      "explanation": "Thakur ghar is the house of the deity, the Bengali word for the room or corner where the family's gods are kept."
+    },
+    {
+      "id": "pooja-room-q09",
+      "difficulty": "easy",
+      "q": "What is the deity a person or family chooses to worship with special devotion called?",
+      "options": ["Dikpala", "Grama devata", "Ishta devata", "Kula devata"],
+      "answer": 2,
+      "explanation": "Ishta devata means the chosen deity, while the kula devata is the deity of the family line."
+    },
+    {
+      "id": "pooja-room-q10",
+      "difficulty": "easy",
+      "q": "Which rite, waving a camphor or ghee lamp before the deity, closes a home worship?",
+      "options": ["Sankalpa", "Arati", "Abhisheka", "Pradakshina"],
+      "answer": 1,
+      "explanation": "Arati closes a pooja, with the lamp circled before the image while a bell is rung and a song is sung."
+    },
+    {
+      "id": "pooja-room-q11",
+      "difficulty": "medium",
+      "q": "Which deity, a form of Shiva, is the dikpala or direction guardian of the north-east?",
+      "options": ["Ishana", "Indra", "Kubera", "Varuna"],
+      "answer": 0,
+      "explanation": "Ishana is the guardian of the north-east, which is why the corner is called Ishanya."
+    },
+    {
+      "id": "pooja-room-q12",
+      "difficulty": "medium",
+      "q": "Which dikpala guards the east, the direction of sunrise?",
+      "options": ["Indra", "Kubera", "Vayu", "Yama"],
+      "answer": 0,
+      "explanation": "Indra, king of the gods, is the guardian of the east among the eight dikpalas."
+    },
+    {
+      "id": "pooja-room-q13",
+      "difficulty": "medium",
+      "q": "Which dikpala, god of wealth, guards the north?",
+      "options": ["Kubera", "Yama", "Agni", "Varuna"],
+      "answer": 0,
+      "explanation": "Kubera, lord of wealth, guards the north, a direction that Vastu tradition also favours for worship."
+    },
+    {
+      "id": "pooja-room-q14",
+      "difficulty": "medium",
+      "q": "Which classical Sanskrit text on architecture and Vastu is attributed to the asura architect Maya?",
+      "options": ["Mayamata", "Arthashastra", "Natyashastra", "Yoga Sutras"],
+      "answer": 0,
+      "explanation": "The Mayamata, a text of the southern tradition, covers house, town and temple building, with rules for placing rooms."
+    },
+    {
+      "id": "pooja-room-q15",
+      "difficulty": "medium",
+      "q": "What does the word vastu mean?",
+      "options": ["Dwelling or site", "Directions", "Offering", "Lamp"],
+      "answer": 0,
+      "explanation": "Vastu comes from a root meaning to dwell, and Vastu Shastra is the traditional science of building and siting dwellings."
+    },
+    {
+      "id": "pooja-room-q16",
+      "difficulty": "medium",
+      "q": "What is the pooja room commonly called in Tamil Nadu homes?",
+      "options": ["Thinnai", "Saami Arai", "Samayal Arai", "Padukkai Arai"],
+      "answer": 1,
+      "explanation": "Saami Arai means the room of the deity, while Samayal Arai is the kitchen."
+    },
+    {
+      "id": "pooja-room-q17",
+      "difficulty": "medium",
+      "q": "Which standing brass lamp is lit at dawn and dusk before the shrine in Kerala homes?",
+      "options": ["Kamakshi Vilakku", "Thookku Vilakku", "Nilavilakku", "Akhanda Jyoti"],
+      "answer": 2,
+      "explanation": "The Nilavilakku, a standing lamp with several wicks, is lit in the pooja room or at the threshold of Kerala homes at dusk."
+    },
+    {
+      "id": "pooja-room-q18",
+      "difficulty": "medium",
+      "q": "The sacred stone Shaligrama, worshipped in Vaishnava homes, is found in which river?",
+      "options": ["Godavari", "Sarayu", "Ganga", "Gandaki"],
+      "answer": 3,
+      "explanation": "Shaligrama stones, fossil ammonites, come from the Kali Gandaki river in Nepal and are worshipped as forms of Vishnu."
+    },
+    {
+      "id": "pooja-room-q19",
+      "difficulty": "medium",
+      "q": "What is the deity of a family's ancestral line called?",
+      "options": ["Ishta devata", "Sthala devata", "Kula devata", "Grama devata"],
+      "answer": 2,
+      "explanation": "The kula devata is the deity worshipped by a family over generations, often with a temple visit for key rites."
+    },
+    {
+      "id": "pooja-room-q20",
+      "difficulty": "medium",
+      "q": "Which food offered to the deity in the shrine becomes prasadam afterwards?",
+      "options": ["Chandana", "Akshata", "Tambula", "Naivedya"],
+      "answer": 3,
+      "explanation": "Naivedya is the food presented to the deity, and what is returned to devotees is prasadam."
+    },
+    {
+      "id": "pooja-room-q21",
+      "difficulty": "medium",
+      "q": "Which pot of water, with mango leaves and a coconut, is set up in the shrine for many rites?",
+      "options": ["Kamandalu", "Kalasha", "Panchapatra", "Handi"],
+      "answer": 1,
+      "explanation": "The kalasha represents the deity and the waters of creation and is set up at the start of many poojas."
+    },
+    {
+      "id": "pooja-room-q22",
+      "difficulty": "medium",
+      "q": "In Tamil homes, what is the rice-flour design drawn each morning at the threshold and before the shrine called?",
+      "options": ["Alpana", "Aripan", "Mandana", "Kolam"],
+      "answer": 3,
+      "explanation": "The kolam is the Tamil form of the threshold design; Alpana is the Bengali, Mandana the Rajasthani and Aripan the Mithila form."
+    },
+    {
+      "id": "pooja-room-q23",
+      "difficulty": "hard",
+      "q": "In Vastu, which cosmic being is imagined lying beneath the plan of a building?",
+      "options": ["Virata", "Vastu Purusha", "Hiranyagarbha", "Kala Purusha"],
+      "answer": 1,
+      "explanation": "The Vastu Purusha mandala shows the being lying face-down, with the deities placed over parts of his body."
+    },
+    {
+      "id": "pooja-room-q24",
+      "difficulty": "hard",
+      "q": "What is the central zone of the Vastu plan, traditionally kept open, called?",
+      "options": ["Brahmasthana", "Agneya", "Ishanya", "Vayavya"],
+      "answer": 0,
+      "explanation": "Brahmasthana is the centre of the plan, associated with Brahma, and it is traditionally left open."
+    },
+    {
+      "id": "pooja-room-q25",
+      "difficulty": "hard",
+      "q": "Which Paramara king of Dhar is the traditional author of the Vastu text Samarangana Sutradhara?",
+      "options": ["Bhoja", "Munja", "Jayasimha", "Siyaka"],
+      "answer": 0,
+      "explanation": "King Bhoja is the traditional author of this 11th-century work on architecture."
+    },
+    {
+      "id": "pooja-room-q26",
+      "difficulty": "hard",
+      "q": "Which sixth-century astronomer's Brihat Samhita includes a chapter on house building and Vastu?",
+      "options": ["Varahamihira", "Brahmagupta", "Bhaskara", "Aryabhata"],
+      "answer": 0,
+      "explanation": "Varahamihira's Brihat Samhita covers omens, planets and architecture, including rules for building houses and temples."
+    },
+    {
+      "id": "pooja-room-q27",
+      "difficulty": "hard",
+      "q": "Who is the divine architect honoured by craftsmen and builders in Hindu tradition?",
+      "options": ["Narada", "Dhanvantari", "Vishwakarma", "Brihaspati"],
+      "answer": 2,
+      "explanation": "Vishwakarma is the divine craftsman, and his worship is a festival of workers and builders."
+    },
+    {
+      "id": "pooja-room-q28",
+      "difficulty": "hard",
+      "q": "Which dikpala guards the south-east in the Vastu scheme?",
+      "options": ["Soma", "Agni", "Nirriti", "Vayu"],
+      "answer": 1,
+      "explanation": "Agni, the fire god, guards the south-east, which is why the kitchen is traditionally placed there."
+    },
+    {
+      "id": "pooja-room-q29",
+      "difficulty": "hard",
+      "q": "Which dikpala guards the west?",
+      "options": ["Vayu", "Nirriti", "Varuna", "Indra"],
+      "answer": 2,
+      "explanation": "Varuna, lord of the waters, guards the west among the eight dikpalas."
+    },
+    {
+      "id": "pooja-room-q30",
+      "difficulty": "hard",
+      "q": "Which teacher is traditionally credited with arranging the worship of five deities, the Panchayatana, in the home?",
+      "options": ["Ramanuja", "Vallabhacharya", "Madhvacharya", "Adi Shankara"],
+      "answer": 3,
+      "explanation": "By tradition Adi Shankara arranged the Panchayatana pooja to Ganesha, Surya, Vishnu, Shiva and Devi, much followed by Smarta families."
+    }
+  ]
+}

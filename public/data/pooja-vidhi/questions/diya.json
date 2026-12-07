@@ -1,0 +1,245 @@
+{
+  "cardId": "diya",
+  "questions": [
+    {
+      "id": "diya-q01",
+      "difficulty": "easy",
+      "q": "The name Deepavali, or Diwali, literally means what?",
+      "options": ["A row of lamps", "A night of Shiva", "A feast of harvest", "A festival of colours"],
+      "answer": 0,
+      "explanation": "Deepavali joins dipa, lamp, with avali, row, and refers to the lines of diyas lit on the festival."
+    },
+    {
+      "id": "diya-q02",
+      "difficulty": "easy",
+      "q": "By tradition, Diwali celebrates the return to Ayodhya of which king after his exile?",
+      "options": ["Krishna", "Bharata", "Rama", "Yudhishthira"],
+      "answer": 2,
+      "explanation": "According to the Ramayana tradition, Ayodhya lit rows of lamps to welcome Rama, Sita and Lakshmana home after fourteen years."
+    },
+    {
+      "id": "diya-q03",
+      "difficulty": "easy",
+      "q": "Traditional diyas are most commonly made of baked what?",
+      "options": ["Wax", "Glass", "Stone", "Clay"],
+      "answer": 3,
+      "explanation": "The classic diya is a small clay lamp shaped on a potter's wheel and fired in a kiln, though brass and silver lamps are also used."
+    },
+    {
+      "id": "diya-q04",
+      "difficulty": "easy",
+      "q": "What is the wick of a traditional diya made of?",
+      "options": ["Cotton", "Jute", "Wool", "Silk"],
+      "answer": 0,
+      "explanation": "A twisted cotton wick sits in the oil or ghee and burns with a steady small flame."
+    },
+    {
+      "id": "diya-q05",
+      "difficulty": "easy",
+      "q": "Which of these is traditionally used as fuel in a pooja lamp?",
+      "options": ["Curd", "Honey", "Milk", "Ghee"],
+      "answer": 3,
+      "explanation": "Ghee, or sesame oil, is the classic lamp fuel in Hindu worship, and a ghee lamp is often lit before the deity."
+    },
+    {
+      "id": "diya-q06",
+      "difficulty": "easy",
+      "q": "On the main night of Diwali, which goddess is worshipped with rows of lamps?",
+      "options": ["Parvati", "Lakshmi", "Saraswati", "Durga"],
+      "answer": 1,
+      "explanation": "Lakshmi Pooja, the goddess of wealth, is the central rite of Diwali night in much of India."
+    },
+    {
+      "id": "diya-q07",
+      "difficulty": "easy",
+      "q": "A lit lamp is commonly taken to stand for knowledge overcoming what?",
+      "options": ["Poverty", "Ignorance", "Hunger", "Disease"],
+      "answer": 1,
+      "explanation": "The flame stands for the removal of the darkness of ignorance, which is why lamps are lit before study, worship and new beginnings."
+    },
+    {
+      "id": "diya-q08",
+      "difficulty": "easy",
+      "q": "What is the rite of waving a lit lamp before a deity called?",
+      "options": ["Tarpana", "Abhisheka", "Pradakshina", "Aarti"],
+      "answer": 3,
+      "explanation": "Aarti is the waving of a lit lamp, often a ghee lamp or camphor, before the deity while hymns are sung."
+    },
+    {
+      "id": "diya-q09",
+      "difficulty": "easy",
+      "q": "Which craftspeople traditionally shape the clay diyas sold before Diwali?",
+      "options": ["Potters", "Goldsmiths", "Weavers", "Blacksmiths"],
+      "answer": 0,
+      "explanation": "Potters, known as kumhars in North India, make millions of small clay lamps for the festival each year."
+    },
+    {
+      "id": "diya-q10",
+      "difficulty": "easy",
+      "q": "At which two times of the day do many Hindu households light the lamp in the pooja room?",
+      "options": ["Noon and midnight", "Midnight and dawn", "Noon and dusk", "Dawn and dusk"],
+      "answer": 3,
+      "explanation": "By custom many families light the lamp at sunrise and again at sunset."
+    },
+    {
+      "id": "diya-q11",
+      "difficulty": "medium",
+      "q": "Karthigai Deepam is marked in Tamil Nadu by a huge flame lit on top of which sacred hill at Tiruvannamalai?",
+      "options": ["Swamimalai", "Arunachala", "Palani", "Thirupparankundram"],
+      "answer": 1,
+      "explanation": "On Karthigai Deepam night the Maha Deepam is lit on Arunachala hill above the temple of Arunachaleswarar."
+    },
+    {
+      "id": "diya-q12",
+      "difficulty": "medium",
+      "q": "Thousands of lamps light the ghats on Dev Diwali, held on Kartik Purnima, in which city?",
+      "options": ["Varanasi", "Ujjain", "Nashik", "Mathura"],
+      "answer": 0,
+      "explanation": "Dev Diwali in Varanasi is the festival of the gods, when the ghats along the Ganga glow with lamps, a fortnight after Diwali."
+    },
+    {
+      "id": "diya-q13",
+      "difficulty": "medium",
+      "q": "For Jains, Diwali marks the nirvana of which Tirthankara?",
+      "options": ["Parshvanatha", "Mahavira", "Rishabhanatha", "Neminatha"],
+      "answer": 1,
+      "explanation": "Jains remember the liberation of Mahavira at Pavapuri and light lamps to mark the loss of his physical light."
+    },
+    {
+      "id": "diya-q14",
+      "difficulty": "medium",
+      "q": "Which day opens the five-day Diwali festival in most calendars?",
+      "options": ["Dhanteras", "Bhai Dooj", "Govardhan Puja", "Naraka Chaturdashi"],
+      "answer": 0,
+      "explanation": "Dhanteras, the thirteenth day of the dark fortnight, is followed by Naraka Chaturdashi, Lakshmi Pooja, Govardhan Puja and Bhai Dooj."
+    },
+    {
+      "id": "diya-q15",
+      "difficulty": "medium",
+      "q": "In Bengal and Odisha, which goddess is worshipped on the night of the Diwali new moon?",
+      "options": ["Lakshmi", "Annapurna", "Saraswati", "Kali"],
+      "answer": 3,
+      "explanation": "Kali Puja is observed on the Diwali amavasya night in Bengal, Odisha and Assam, with lamps and the night-long rite."
+    },
+    {
+      "id": "diya-q16",
+      "difficulty": "medium",
+      "q": "Naraka Chaturdashi recalls the killing of which demon by Krishna?",
+      "options": ["Hiranyakashipu", "Narakasura", "Ravana", "Kamsa"],
+      "answer": 1,
+      "explanation": "Krishna, with Satyabhama, is said to have slain Narakasura, and the day is also called Chhoti Diwali."
+    },
+    {
+      "id": "diya-q17",
+      "difficulty": "medium",
+      "q": "The prayer Tamaso ma jyotirgamaya, lead me from darkness to light, comes from which Upanishad?",
+      "options": ["Mundaka", "Brihadaranyaka", "Chandogya", "Katha"],
+      "answer": 1,
+      "explanation": "The line from the Brihadaranyaka Upanishad is often recited when a lamp is lit."
+    },
+    {
+      "id": "diya-q18",
+      "difficulty": "medium",
+      "q": "The popular evening verse beginning Shubham karoti kalyanam salutes what?",
+      "options": ["The conch", "The rising sun", "The lamp's flame", "The holy river"],
+      "answer": 2,
+      "explanation": "The verse bows to the light of the lamp, asking it to bring auspiciousness, health and wealth and to remove enmity."
+    },
+    {
+      "id": "diya-q19",
+      "difficulty": "medium",
+      "q": "What is the cotton wick of a diya called in Hindi?",
+      "options": ["Kajal", "Jyoti", "Baati", "Tel"],
+      "answer": 2,
+      "explanation": "The baati, a twisted roll of cotton, is placed in the oil of the diya and lit, giving the flame, or jyoti."
+    },
+    {
+      "id": "diya-q20",
+      "difficulty": "medium",
+      "q": "In Tamil and Malayalam, the word for a lamp is what?",
+      "options": ["Kandil", "Jyot", "Vilakku", "Mashal"],
+      "answer": 2,
+      "explanation": "Vilakku is the Tamil and Malayalam word for lamp, and brass vilakkus are central to household and temple worship in the south."
+    },
+    {
+      "id": "diya-q21",
+      "difficulty": "medium",
+      "q": "The standing brass lamp with several wicks, a feature of Kerala homes and temples, is called what?",
+      "options": ["Akhand jyot", "Kamakshi vilakku", "Nilavilakku", "Chiragh"],
+      "answer": 2,
+      "explanation": "The Nilavilakku, lit at dawn and dusk, is the traditional tall lamp of Kerala, and is also lit at inaugurations."
+    },
+    {
+      "id": "diya-q22",
+      "difficulty": "medium",
+      "q": "What is a lamp kept burning without a break through the nine nights of Navaratri called in many North Indian homes?",
+      "options": ["Nilavilakku", "Yama deepam", "Akhand jyot", "Karthigai deepam"],
+      "answer": 2,
+      "explanation": "Akhand jyot means unbroken flame, lit at the start of Navaratri and kept alight for the nine days."
+    },
+    {
+      "id": "diya-q23",
+      "difficulty": "hard",
+      "q": "Sikhs mark Bandi Chhor Divas around Diwali, recalling the release from Gwalior fort of which Guru?",
+      "options": ["Guru Nanak", "Guru Hargobind", "Guru Gobind Singh", "Guru Tegh Bahadur"],
+      "answer": 1,
+      "explanation": "Guru Hargobind is said to have secured the release of fifty-two imprisoned princes along with him, and he was welcomed at Amritsar with lamps."
+    },
+    {
+      "id": "diya-q24",
+      "difficulty": "hard",
+      "q": "Which Sanskrit word means the wick of a lamp?",
+      "options": ["Sneha", "Jyoti", "Taila", "Varti"],
+      "answer": 3,
+      "explanation": "Varti, also vartika, is the wick, while taila and sneha are oil and jyoti is the flame."
+    },
+    {
+      "id": "diya-q25",
+      "difficulty": "hard",
+      "q": "A tall pillar for lamps in a South Indian temple courtyard is called what?",
+      "options": ["Dhvajastambha", "Gopuram", "Deepastambha", "Mandapa"],
+      "answer": 2,
+      "explanation": "The Deepastambha is a stone or metal lamp pillar with rows of niches for oil lamps, lit on festival evenings."
+    },
+    {
+      "id": "diya-q26",
+      "difficulty": "hard",
+      "q": "Karthigai Deepam, when rows of lamps are lit in Tamil homes, falls on which day of the lunar month?",
+      "options": ["The eighth day", "The new moon day", "The eleventh day", "The full moon day"],
+      "answer": 3,
+      "explanation": "It falls on the full moon of the Tamil month of Karthigai, when the moon is near the Krittika star, and is marked by a great beacon at Tiruvannamalai."
+    },
+    {
+      "id": "diya-q27",
+      "difficulty": "hard",
+      "q": "What is the diya lit on Dhanteras night outside the house and offered to Yama, lord of death, called?",
+      "options": ["Yama deepam", "Jyoti deepa", "Nanda deepa", "Akash deepa"],
+      "answer": 0,
+      "explanation": "Yama deepam, or Yamadeepdan, is lit at dusk on Dhanteras, by custom, to pay respect to Yama and invoke protection for the household."
+    },
+    {
+      "id": "diya-q28",
+      "difficulty": "hard",
+      "q": "Which Gujarati celebration marks the new year the day after Diwali night?",
+      "options": ["Bestu Varas", "Vishu", "Ugadi", "Gudi Padwa"],
+      "answer": 0,
+      "explanation": "Bestu Varas begins the Vikram Samvat year in Gujarat and in some other regions on the day after Diwali."
+    },
+    {
+      "id": "diya-q29",
+      "difficulty": "hard",
+      "q": "Lakshmi Pooja on Diwali falls on which lunar day?",
+      "options": ["Chaturthi", "Amavasya", "Ekadashi", "Purnima"],
+      "answer": 1,
+      "explanation": "The pooja is held on the new moon night, when rows of diyas are most vivid against the dark sky."
+    },
+    {
+      "id": "diya-q30",
+      "difficulty": "hard",
+      "q": "The Arunachaleswarar temple at Tiruvannamalai is the Pancha Bhoota Sthala for which element?",
+      "options": ["Fire", "Air", "Earth", "Water"],
+      "answer": 0,
+      "explanation": "Arunachaleswarar is the Agni lingam among the five elemental Shiva temples, which is why the Karthigai lamp is lit there."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "upavasa",
+  "questions": [
+    {
+      "id": "upavasa-q01",
+      "difficulty": "easy",
+      "q": "What does the Sanskrit word upavasa literally mean?",
+      "options": ["Going far", "Staying silent", "Giving up", "Staying near"],
+      "answer": 3,
+      "explanation": "Upavasa is upa, near, plus vasa, staying, so the fast is a way of dwelling near the deity or the divine."
+    },
+    {
+      "id": "upavasa-q02",
+      "difficulty": "easy",
+      "q": "What does a nirjala fast mean?",
+      "options": ["Going without food and water", "Eating only fruit", "Eating one meal a day", "Eating only milk"],
+      "answer": 0,
+      "explanation": "Nirjala means waterless, the strictest form of fast, in which not even water is taken."
+    },
+    {
+      "id": "upavasa-q03",
+      "difficulty": "easy",
+      "q": "What does phalahar mean in the context of fasting?",
+      "options": ["A fast on water alone", "A diet of fruit and milk", "A day of silence", "A single meal at night"],
+      "answer": 1,
+      "explanation": "Phalahar means fruit food, and the fasting diet includes fruit, milk and other permitted foods."
+    },
+    {
+      "id": "upavasa-q04",
+      "difficulty": "easy",
+      "q": "Which deity is Ekadashi, the eleventh tithi, traditionally dedicated to?",
+      "options": ["Hanuman", "Shiva", "Ganesha", "Vishnu"],
+      "answer": 3,
+      "explanation": "Many devotees fast on Ekadashi in honour of Vishnu, twice each lunar month."
+    },
+    {
+      "id": "upavasa-q05",
+      "difficulty": "easy",
+      "q": "Maha Shivaratri is observed with a fast and night vigil for which deity?",
+      "options": ["Surya", "Vishnu", "Durga", "Shiva"],
+      "answer": 3,
+      "explanation": "On Maha Shivaratri, devotees fast and stay awake through the night worshipping Shiva."
+    },
+    {
+      "id": "upavasa-q06",
+      "difficulty": "easy",
+      "q": "On Karva Chauth, married women traditionally break their fast after seeing what?",
+      "options": ["The moon", "The temple flag", "The first star of dawn", "The sunrise"],
+      "answer": 0,
+      "explanation": "The Karva Chauth fast, kept for the husband's long life in parts of North India, ends when the moon rises."
+    },
+    {
+      "id": "upavasa-q07",
+      "difficulty": "easy",
+      "q": "Sabudana, common in fasting dishes like khichdi, is made from which starch?",
+      "options": ["Sago or tapioca", "Maize", "Wheat", "Rice"],
+      "answer": 0,
+      "explanation": "Sabudana pearls are made from tapioca or sago starch and are widely eaten during fasts."
+    },
+    {
+      "id": "upavasa-q08",
+      "difficulty": "easy",
+      "q": "Which festival of nine nights is observed with fasts by many Hindus?",
+      "options": ["Raksha Bandhan", "Lohri", "Holi", "Navaratri"],
+      "answer": 3,
+      "explanation": "Many devotees fast, wholly or partly, on some or all of the nine nights of Navaratri."
+    },
+    {
+      "id": "upavasa-q09",
+      "difficulty": "easy",
+      "q": "The Janmashtami fast is broken after the midnight birth of which deity?",
+      "options": ["Vamana", "Narasimha", "Rama", "Krishna"],
+      "answer": 3,
+      "explanation": "Devotees fast through Janmashtami and break the fast after the midnight celebration of Krishna's birth."
+    },
+    {
+      "id": "upavasa-q10",
+      "difficulty": "easy",
+      "q": "What is a fast or religious vow called in Tamil?",
+      "options": ["Kolam", "Viratham", "Abhishekam", "Urchavam"],
+      "answer": 1,
+      "explanation": "Viratham, from the Sanskrit vrata, is the Tamil word for a vow or fast."
+    },
+    {
+      "id": "upavasa-q11",
+      "difficulty": "medium",
+      "q": "Which salt is used in many households during fasts?",
+      "options": ["Sea salt", "Table salt", "Rock salt", "Bamboo salt"],
+      "answer": 2,
+      "explanation": "Sendha namak, rock salt, is the salt used in many homes for fasting food, in place of ordinary salt."
+    },
+    {
+      "id": "upavasa-q12",
+      "difficulty": "medium",
+      "q": "What is the breaking of a fast at the proper time called?",
+      "options": ["Parana", "Pratishtha", "Prarthana", "Pradakshina"],
+      "answer": 0,
+      "explanation": "Parana is the meal that ends a fast, taken at a time given in the almanac."
+    },
+    {
+      "id": "upavasa-q13",
+      "difficulty": "medium",
+      "q": "According to legend, which Pandava observed the waterless Ekadashi, giving it the name Bhimseni?",
+      "options": ["Nakula", "Arjuna", "Bhima", "Yudhishthira"],
+      "answer": 2,
+      "explanation": "By legend, Bhima, who could not fast on every Ekadashi, kept the single waterless Ekadashi, which is called Bhimseni Ekadashi."
+    },
+    {
+      "id": "upavasa-q14",
+      "difficulty": "medium",
+      "q": "What is the pre-dawn meal eaten before the Karva Chauth fast called?",
+      "options": ["Bhog", "Sargi", "Prasad", "Parana"],
+      "answer": 1,
+      "explanation": "Sargi is the pre-dawn meal that a Karva Chauth observer eats, traditionally sent by her mother-in-law in Punjab."
+    },
+    {
+      "id": "upavasa-q15",
+      "difficulty": "medium",
+      "q": "Kuttu atta, used for fasting rotis and puris, is flour of which grain-like seed?",
+      "options": ["Buckwheat", "Millet", "Wheat", "Barley"],
+      "answer": 0,
+      "explanation": "Kuttu is buckwheat, which is not a true grain, so it is permitted by custom in many fasts."
+    },
+    {
+      "id": "upavasa-q16",
+      "difficulty": "medium",
+      "q": "What do many households avoid eating on Ekadashi?",
+      "options": ["Milk", "Fruit", "Rice and other grains", "Water"],
+      "answer": 2,
+      "explanation": "By custom, grains such as rice are avoided on Ekadashi, which is why the day's diet is fruit, milk and root vegetables."
+    },
+    {
+      "id": "upavasa-q17",
+      "difficulty": "medium",
+      "q": "What is an ekabhukta fast?",
+      "options": ["Eating only one meal a day", "Taking only water", "Eating only fruit", "Eating only at night"],
+      "answer": 0,
+      "explanation": "Ekabhukta means one meal, a lighter vow than a full fast."
+    },
+    {
+      "id": "upavasa-q18",
+      "difficulty": "medium",
+      "q": "When is the single meal eaten in a nakta vrata?",
+      "options": ["At noon", "At dawn", "At dusk the next day", "At night"],
+      "answer": 3,
+      "explanation": "Nakta means night, so in a nakta vrata the only meal is taken after nightfall."
+    },
+    {
+      "id": "upavasa-q19",
+      "difficulty": "medium",
+      "q": "The Chandrayana vrata is tied to which heavenly body?",
+      "options": ["Jupiter", "The Moon", "The Sun", "Saturn"],
+      "answer": 1,
+      "explanation": "In the Chandrayana vow the food is reduced or increased with the waxing and waning of the Moon."
+    },
+    {
+      "id": "upavasa-q20",
+      "difficulty": "medium",
+      "q": "Santoshi Mata fasts are traditionally kept on which weekday?",
+      "options": ["Friday", "Monday", "Wednesday", "Sunday"],
+      "answer": 0,
+      "explanation": "The Santoshi Mata vrata is kept on Fridays by her devotees, who avoid sour food."
+    },
+    {
+      "id": "upavasa-q21",
+      "difficulty": "medium",
+      "q": "What is a night-long vigil, kept during Maha Shivaratri, called?",
+      "options": ["Parikrama", "Prabhat", "Jagaran", "Pravachan"],
+      "answer": 2,
+      "explanation": "Jagaran means staying awake, and on Maha Shivaratri devotees keep awake singing and worshipping Shiva."
+    },
+    {
+      "id": "upavasa-q22",
+      "difficulty": "medium",
+      "q": "The word vrata, closely linked with upavasa, means what?",
+      "options": ["Feast", "Vow", "Offering", "Pilgrimage"],
+      "answer": 1,
+      "explanation": "A vrata is a vow, and upavasa is often the way of keeping it."
+    },
+    {
+      "id": "upavasa-q23",
+      "difficulty": "hard",
+      "q": "At Srirangam, which Ekadashi in Margazhi is marked by opening the Paramapada Vasal gate?",
+      "options": ["Vaikuntha Ekadashi", "Putrada Ekadashi", "Prabodhini Ekadashi", "Nirjala Ekadashi"],
+      "answer": 0,
+      "explanation": "At Srirangam, Vaikuntha Ekadashi is marked by crowds passing through the special gate, said to be the door to Vaikuntha."
+    },
+    {
+      "id": "upavasa-q24",
+      "difficulty": "hard",
+      "q": "Which scripture says yoga is not for one who eats too much or fasts too much?",
+      "options": ["The Manusmriti", "The Ramayana", "The Bhagavad Gita", "The Rigveda"],
+      "answer": 2,
+      "explanation": "In the sixth chapter the Gita advises moderation in food, sleep and effort, rather than extreme fasting."
+    },
+    {
+      "id": "upavasa-q25",
+      "difficulty": "hard",
+      "q": "Mondays of which month are kept as Shiva fasts in much of North India?",
+      "options": ["Chaitra", "Shravana", "Margashirsha", "Magha"],
+      "answer": 1,
+      "explanation": "The Shravan Somvar fasts are kept by devotees of Shiva on Mondays in Shravana, the rainy month."
+    },
+    {
+      "id": "upavasa-q26",
+      "difficulty": "hard",
+      "q": "What do many Karva Chauth observers look through when they see the moon?",
+      "options": ["A garland", "A sieve", "A lamp", "A veil of silk"],
+      "answer": 1,
+      "explanation": "By custom the woman looks at the moon through a sieve, then at her husband, before the fast is broken."
+    },
+    {
+      "id": "upavasa-q27",
+      "difficulty": "hard",
+      "q": "At which time of day is the Pradosha fast in honour of Shiva observed?",
+      "options": ["At midnight", "At twilight", "At noon", "At dawn"],
+      "answer": 1,
+      "explanation": "Pradosha vrata is kept on Trayodashi, and Shiva is worshipped in the twilight hours."
+    },
+    {
+      "id": "upavasa-q28",
+      "difficulty": "hard",
+      "q": "What is the concluding rite of a vow or vrata called?",
+      "options": ["Avahana", "Sankalpa", "Udyapana", "Pratishtha"],
+      "answer": 2,
+      "explanation": "Udyapana is the rite that completes a vow, often with feeding priests and giving gifts."
+    },
+    {
+      "id": "upavasa-q29",
+      "difficulty": "hard",
+      "q": "Which sage's anger at the king's Ekadashi parana is a story in the Bhagavata Purana?",
+      "options": ["Vishvamitra", "Narada", "Bhrigu", "Durvasa"],
+      "answer": 3,
+      "explanation": "The Bhagavata tells of King Ambarisha, a devotee of Vishnu, and the sage Durvasa, whose anger is calmed by Vishnu's grace."
+    },
+    {
+      "id": "upavasa-q30",
+      "difficulty": "hard",
+      "q": "Hartalika Teej, a fast kept by women, honours which divine couple?",
+      "options": ["Vishnu and Lakshmi", "Rama and Sita", "Shiva and Parvati", "Krishna and Radha"],
+      "answer": 2,
+      "explanation": "Hartalika Teej recalls Parvati's penance to win Shiva, and women keep a fast, often a nirjala one, for her blessing."
+    }
+  ]
+}

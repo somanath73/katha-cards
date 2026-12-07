@@ -1,0 +1,245 @@
+{
+  "cardId": "agni-deva",
+  "questions": [
+    {
+      "id": "agni-deva-q01",
+      "difficulty": "easy",
+      "q": "Agni is the Vedic god of what?",
+      "options": ["Fire", "The sun", "Rain", "Wind"],
+      "answer": 0,
+      "explanation": "Agni is the god of fire in all its forms, from the sacrificial flame and the hearth to the lightning in the sky."
+    },
+    {
+      "id": "agni-deva-q02",
+      "difficulty": "easy",
+      "q": "Which word is spoken as each oblation is poured into the sacred fire?",
+      "options": ["Shanti", "Satyam", "Svasti", "Svaha"],
+      "answer": 3,
+      "explanation": "Svaha, the name of Agni's consort, ends the mantras of fire offerings, as in \"Agnaye svaha\"."
+    },
+    {
+      "id": "agni-deva-q03",
+      "difficulty": "easy",
+      "q": "Agni is called the divine messenger because he carries what from people to the gods?",
+      "options": ["Their kings", "Their offerings", "Sunbeams", "Rain clouds"],
+      "answer": 1,
+      "explanation": "What is poured into the fire is believed to reach the gods through Agni, the mouth of the gods."
+    },
+    {
+      "id": "agni-deva-q04",
+      "difficulty": "easy",
+      "q": "In a Hindu wedding, which god, as the sacred fire, is the witness to the vows?",
+      "options": ["Agni", "Indra", "Varuna", "Vayu"],
+      "answer": 0,
+      "explanation": "The couple take their vows and walk round the sacred fire, and Agni is the sakshi, the witness."
+    },
+    {
+      "id": "agni-deva-q05",
+      "difficulty": "easy",
+      "q": "Which Vedic daily fire offering is made at sunrise and sunset?",
+      "options": ["Rajasuya", "Agnihotra", "Ashvamedha", "Soma yajna"],
+      "answer": 1,
+      "explanation": "The Agnihotra is the simplest daily Vedic offering, made morning and evening with milk or ghee into the fire."
+    },
+    {
+      "id": "agni-deva-q06",
+      "difficulty": "easy",
+      "q": "In the Ramayana, Sita proves her purity by passing through what?",
+      "options": ["Water", "Poison", "A forest", "Fire"],
+      "answer": 3,
+      "explanation": "In the agni pariksha Sita enters the fire and is returned unharmed by Agni, as the Ramayana tells."
+    },
+    {
+      "id": "agni-deva-q07",
+      "difficulty": "easy",
+      "q": "Holika Dahan, a bonfire, is lit on the eve of which festival?",
+      "options": ["Dussehra", "Janmashtami", "Diwali", "Holi"],
+      "answer": 3,
+      "explanation": "The bonfire of Holika Dahan marks the legend of Prahlada and Holika, and the colours follow the next day."
+    },
+    {
+      "id": "agni-deva-q08",
+      "difficulty": "easy",
+      "q": "Which direction does Agni guard among the guardians of the directions?",
+      "options": ["Southeast", "Southwest", "Northwest", "Northeast"],
+      "answer": 0,
+      "explanation": "Agni is the dikpala of the southeast, called the Agneya direction, where the kitchen fire is traditionally placed."
+    },
+    {
+      "id": "agni-deva-q09",
+      "difficulty": "easy",
+      "q": "Which animal is the vehicle of Agni in images?",
+      "options": ["A lion", "A swan", "A ram", "A peacock"],
+      "answer": 2,
+      "explanation": "Agni is shown red, with flames around him, riding a ram."
+    },
+    {
+      "id": "agni-deva-q10",
+      "difficulty": "easy",
+      "q": "Which clarified butter is the chief offering poured into a sacred fire?",
+      "options": ["Oil", "Milk", "Ghee", "Honey"],
+      "answer": 2,
+      "explanation": "Ghee is poured on the flames in a homa, with grain, herbs and sticks of fuel wood."
+    },
+    {
+      "id": "agni-deva-q11",
+      "difficulty": "medium",
+      "q": "Which is the only Vedic god addressed in more Rigveda hymns than Agni?",
+      "options": ["Indra", "Soma", "Surya", "Varuna"],
+      "answer": 0,
+      "explanation": "Indra has the most hymns in the Rigveda and Agni the second most, which shows how central the sacred fire was to Vedic worship."
+    },
+    {
+      "id": "agni-deva-q12",
+      "difficulty": "medium",
+      "q": "How many flickering tongues does Agni have in Vedic imagery?",
+      "options": ["Seven", "Nine", "Three", "Five"],
+      "answer": 0,
+      "explanation": "Agni is said to have seven tongues of flame, each with a name, with which he licks up the oblations."
+    },
+    {
+      "id": "agni-deva-q13",
+      "difficulty": "medium",
+      "q": "The sacred fire of Vedic rites is traditionally kindled by rubbing together pieces of what?",
+      "options": ["Flint stones", "Sacred wood, the arani", "Copper rods", "Bamboo reeds"],
+      "answer": 1,
+      "explanation": "Two pieces of wood, the arani, are rubbed together, and fire thus \"born\" is held to be purest."
+    },
+    {
+      "id": "agni-deva-q14",
+      "difficulty": "medium",
+      "q": "In a homa, what are samidhas?",
+      "options": ["Vessels of ghee", "Bunches of grass", "Offerings of grain", "Sticks of fuel wood"],
+      "answer": 3,
+      "explanation": "Samidhas are the sticks of sacred woods, such as palasha and peepal, that feed the fire."
+    },
+    {
+      "id": "agni-deva-q15",
+      "difficulty": "medium",
+      "q": "Which bow did Arjuna receive from Agni in the Mahabharata?",
+      "options": ["Gandiva", "Kodanda", "Sharanga", "Pinaka"],
+      "answer": 0,
+      "explanation": "Agni, who needed help in consuming a forest, gave Arjuna the Gandiva, with a chariot, in return for his aid."
+    },
+    {
+      "id": "agni-deva-q16",
+      "difficulty": "medium",
+      "q": "Which Purana is traditionally narrated by Agni to the sage Vasishtha?",
+      "options": ["Vayu Purana", "Matsya Purana", "Agni Purana", "Garuda Purana"],
+      "answer": 2,
+      "explanation": "The Agni Purana is one of the eighteen Mahapuranas and covers worship, law, medicine and much else."
+    },
+    {
+      "id": "agni-deva-q17",
+      "difficulty": "medium",
+      "q": "What is the seven-step walk of a Hindu couple around the sacred fire called?",
+      "options": ["Kanyadana", "Panigrahana", "Saptapadi", "Mangalya"],
+      "answer": 2,
+      "explanation": "Saptapadi means seven steps, and each step stands for a vow shared by the couple before Agni."
+    },
+    {
+      "id": "agni-deva-q18",
+      "difficulty": "medium",
+      "q": "In the Lingodbhava legend, Shiva appears as an endless pillar of what?",
+      "options": ["Water", "Ice", "Fire", "Gold"],
+      "answer": 2,
+      "explanation": "Brahma and Vishnu could not find the top or bottom of the blazing column, which by tradition became the Tiruvannamalai fire linga."
+    },
+    {
+      "id": "agni-deva-q19",
+      "difficulty": "medium",
+      "q": "The last samskara, in which the body is given to the fire, is called what?",
+      "options": ["Vivaha", "Upanayana", "Antyeshti", "Namakarana"],
+      "answer": 2,
+      "explanation": "Antyeshti, the final sacrifice, commits the body to Agni, who is believed to carry the departed onward."
+    },
+    {
+      "id": "agni-deva-q20",
+      "difficulty": "medium",
+      "q": "Agni is cognate with which Latin word for fire?",
+      "options": ["Aqua", "Ignis", "Lux", "Sol"],
+      "answer": 1,
+      "explanation": "Sanskrit agni and Latin ignis share one Indo-European root, as does the English word ignite."
+    },
+    {
+      "id": "agni-deva-q21",
+      "difficulty": "medium",
+      "q": "At Tiruvannamalai, the Karthigai Deepam festival lights a huge beacon on which hill?",
+      "options": ["Tirumala", "Palani", "Arunachala", "Srisailam"],
+      "answer": 2,
+      "explanation": "The beacon on the summit of Arunachala is lit on the night of Karthigai Deepam, to honour Shiva as a column of fire."
+    },
+    {
+      "id": "agni-deva-q22",
+      "difficulty": "medium",
+      "q": "Which forest did Agni consume with the help of Krishna and Arjuna in the Mahabharata?",
+      "options": ["Kamyaka", "Khandava", "Dandaka", "Naimisha"],
+      "answer": 1,
+      "explanation": "Agni sought the aid of Krishna and Arjuna to burn the Khandava forest, which Indra kept protecting with rain."
+    },
+    {
+      "id": "agni-deva-q23",
+      "difficulty": "hard",
+      "q": "In the Kena Upanishad, Agni fails to burn what, set before him by the yaksha?",
+      "options": ["A golden pillar", "A dry log", "A lotus stalk", "A blade of grass"],
+      "answer": 3,
+      "explanation": "The yaksha, who was Brahman, tested Agni, Vayu and Indra, and the proud gods could not burn, blow away or lift the straw."
+    },
+    {
+      "id": "agni-deva-q24",
+      "difficulty": "hard",
+      "q": "The three sacred fires of Vedic ritual are Garhapatya, Dakshinagni and which?",
+      "options": ["Ahavaniya", "Pavaka", "Vaishvanara", "Havyavahana"],
+      "answer": 0,
+      "explanation": "The Garhapatya is the householder's fire, the Ahavaniya takes the offerings to the gods and the Dakshinagni is kept for the ancestors."
+    },
+    {
+      "id": "agni-deva-q25",
+      "difficulty": "hard",
+      "q": "Agni is the presiding deity of which nakshatra, the Pleiades?",
+      "options": ["Magha", "Krittika", "Ashwini", "Rohini"],
+      "answer": 1,
+      "explanation": "Krittika, the cluster of stars called the Pleiades in the West, has Agni as its deity in the nakshatra scheme."
+    },
+    {
+      "id": "agni-deva-q26",
+      "difficulty": "hard",
+      "q": "In Gita 15.14, Krishna says he is Vaishvanara, a fire in living beings that does what?",
+      "options": ["Lights their eyes", "Digests their food", "Burns away their sins", "Warms their blood"],
+      "answer": 1,
+      "explanation": "Vaishvanara is the fire within the body that digests the four kinds of food, in the Gita's words."
+    },
+    {
+      "id": "agni-deva-q27",
+      "difficulty": "hard",
+      "q": "Rigveda 1.1 hails Agni as purohita; what does that mean?",
+      "options": ["The singer of hymns", "The guardian of the gate", "The builder of the altar", "The priest placed foremost"],
+      "answer": 3,
+      "explanation": "The Rigveda opens \"Agnim ile purohitam\", praising Agni as the household priest who is set in front of the sacrifice."
+    },
+    {
+      "id": "agni-deva-q28",
+      "difficulty": "hard",
+      "q": "Which word is spoken with oblations to the ancestors, in place of svaha?",
+      "options": ["Namah", "Shanti", "Vashat", "Svadha"],
+      "answer": 3,
+      "explanation": "Svadha is the cry of the offerings for pitrs, as svaha is that for the gods."
+    },
+    {
+      "id": "agni-deva-q29",
+      "difficulty": "hard",
+      "q": "The Agnichayana, performed by Nambudiri priests in Kerala, builds a great brick altar shaped like which bird?",
+      "options": ["A crane", "A falcon", "A peacock", "A swan"],
+      "answer": 1,
+      "explanation": "The altar of the Agnichayana, an ancient Vedic rite, is built in the shape of a falcon from many layers of brick."
+    },
+    {
+      "id": "agni-deva-q30",
+      "difficulty": "hard",
+      "q": "In which Upanishad are the names of Agni's tongues of flame, such as Kali and Karali, listed?",
+      "options": ["Mundaka Upanishad", "Isha Upanishad", "Katha Upanishad", "Mandukya Upanishad"],
+      "answer": 0,
+      "explanation": "The Mundaka Upanishad, at verse 1.2.4, names Kali, Karali, Manojava, Sulohita, Sudhumravarna, Sphulingini and Vishvaruchi."
+    }
+  ]
+}

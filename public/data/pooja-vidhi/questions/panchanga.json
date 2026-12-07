@@ -1,0 +1,245 @@
+{
+  "cardId": "panchanga",
+  "questions": [
+    {
+      "id": "panchanga-q01",
+      "difficulty": "easy",
+      "q": "The word panchanga is formed from pancha and anga; what do these mean?",
+      "options": ["Five and moon", "Seven and day", "Five and limb", "Nine and star"],
+      "answer": 2,
+      "explanation": "Panchanga means five limbs: tithi, vara, nakshatra, yoga and karana, the five elements listed for every day of the almanac."
+    },
+    {
+      "id": "panchanga-q02",
+      "difficulty": "easy",
+      "q": "Which of the five limbs of the panchanga is the weekday?",
+      "options": ["Vara", "Tithi", "Karana", "Yoga"],
+      "answer": 0,
+      "explanation": "Vara is the day of the week, each named after a planet, such as Somavara for Monday and Shanivara for Saturday."
+    },
+    {
+      "id": "panchanga-q03",
+      "difficulty": "easy",
+      "q": "What is the panchanga mainly consulted for?",
+      "options": ["Tides at the coast", "Distances between temples", "Crop prices in the market", "Festival dates and auspicious times"],
+      "answer": 3,
+      "explanation": "Households and priests use the panchanga to fix festival days, the muhurta for rites, and days for fasting."
+    },
+    {
+      "id": "panchanga-q04",
+      "difficulty": "easy",
+      "q": "Which limb of the panchanga is the lunar day?",
+      "options": ["Karana", "Vara", "Nakshatra", "Tithi"],
+      "answer": 3,
+      "explanation": "A tithi is a lunar day, one of thirty in a lunar month, and many festivals and fasts are fixed by tithi."
+    },
+    {
+      "id": "panchanga-q05",
+      "difficulty": "easy",
+      "q": "Which limb of the panchanga names the lunar mansion, such as Ashwini or Rohini, in which the Moon stands?",
+      "options": ["Vara", "Nakshatra", "Yoga", "Tithi"],
+      "answer": 1,
+      "explanation": "The nakshatra is the star group through which the Moon is passing, and it is used for birth stars and for choosing times."
+    },
+    {
+      "id": "panchanga-q06",
+      "difficulty": "easy",
+      "q": "How many nakshatras does the traditional panchanga count in the lunar zodiac?",
+      "options": ["27", "9", "30", "12"],
+      "answer": 0,
+      "explanation": "The sky is divided into 27 nakshatras, each spanning 13 degrees 20 minutes, with Ashwini traditionally first."
+    },
+    {
+      "id": "panchanga-q07",
+      "difficulty": "easy",
+      "q": "By what name is the almanac usually called in Tamil Nadu?",
+      "options": ["Kalnirnay", "Sanchika", "Panchangam", "Jantri"],
+      "answer": 2,
+      "explanation": "In Tamil, Telugu and Malayalam the almanac is the panchangam, printed yearly and often kept in the pooja room."
+    },
+    {
+      "id": "panchanga-q08",
+      "difficulty": "easy",
+      "q": "On which festival is the panchanga traditionally read aloud for the coming year in Telugu and Kannada homes and temples?",
+      "options": ["Makar Sankranti", "Dussehra", "Holi", "Ugadi"],
+      "answer": 3,
+      "explanation": "Panchanga shravanam, listening to the year's almanac, is a custom of Ugadi, the new year of Andhra Pradesh, Telangana and Karnataka."
+    },
+    {
+      "id": "panchanga-q09",
+      "difficulty": "easy",
+      "q": "In the lunisolar panchanga, the months follow the phases of which heavenly body?",
+      "options": ["The Moon", "Jupiter", "Saturn", "Venus"],
+      "answer": 0,
+      "explanation": "The traditional Hindu months follow the Moon's phases, with an extra month added from time to time to keep in step with the Sun."
+    },
+    {
+      "id": "panchanga-q10",
+      "difficulty": "easy",
+      "q": "Which Hindu festival, the new year of Maharashtra, is fixed from the panchanga on the first tithi of Chaitra?",
+      "options": ["Pongal", "Onam", "Gudi Padwa", "Baisakhi"],
+      "answer": 2,
+      "explanation": "Gudi Padwa falls on Chaitra Shukla Pratipada, the same day as Ugadi in the Deccan, and the new year's almanac is read then."
+    },
+    {
+      "id": "panchanga-q11",
+      "difficulty": "medium",
+      "q": "How many tithis make up one full lunar month in the panchanga?",
+      "options": ["27", "12", "15", "30"],
+      "answer": 3,
+      "explanation": "Each lunar month holds thirty tithis, fifteen in the bright fortnight and fifteen in the dark."
+    },
+    {
+      "id": "panchanga-q12",
+      "difficulty": "medium",
+      "q": "What is a karana in the panchanga?",
+      "options": ["A fortnight", "Half of a tithi", "A season", "A third of a nakshatra"],
+      "answer": 1,
+      "explanation": "A karana is half a tithi, so a lunar month holds sixty karanas drawn from eleven names."
+    },
+    {
+      "id": "panchanga-q13",
+      "difficulty": "medium",
+      "q": "How many named yogas does the panchanga list?",
+      "options": ["30", "15", "27", "12"],
+      "answer": 2,
+      "explanation": "The yoga is worked from the combined motion of Sun and Moon, and the traditional list has 27 yogas, beginning with Vishkambha."
+    },
+    {
+      "id": "panchanga-q14",
+      "difficulty": "medium",
+      "q": "Which karana, also called Bhadra, is widely avoided for beginning auspicious work?",
+      "options": ["Kaulava", "Vishti", "Balava", "Bava"],
+      "answer": 1,
+      "explanation": "Vishti karana, called Bhadra, recurs through the month, and by custom new beginnings are not started in it."
+    },
+    {
+      "id": "panchanga-q15",
+      "difficulty": "medium",
+      "q": "Which ancient astronomical text is the traditional basis of many panchanga calculations?",
+      "options": ["Surya Siddhanta", "Natyashastra", "Brahma Sutras", "Arthashastra"],
+      "answer": 0,
+      "explanation": "The Surya Siddhanta, an early Sanskrit astronomical work, underlies many traditional methods of computing the almanac."
+    },
+    {
+      "id": "panchanga-q16",
+      "difficulty": "medium",
+      "q": "In which region is the Vakya method of panchanga calculation especially followed?",
+      "options": ["Assam", "Bengal", "Punjab", "Tamil Nadu"],
+      "answer": 3,
+      "explanation": "Vakya panchangam uses memorised verses of astronomical tables and is followed in parts of Tamil Nadu, alongside the Drik method."
+    },
+    {
+      "id": "panchanga-q17",
+      "difficulty": "medium",
+      "q": "How is a day's vara counted in the traditional panchanga?",
+      "options": ["From sunset to the next sunset", "From sunrise to the next sunrise", "From midnight to midnight", "From noon to the next noon"],
+      "answer": 1,
+      "explanation": "The Hindu day begins at sunrise, so the weekday and the tithi are commonly reckoned from that moment."
+    },
+    {
+      "id": "panchanga-q18",
+      "difficulty": "medium",
+      "q": "Which planet gives its name to Guruvara, the weekday called Thursday in English?",
+      "options": ["Venus", "Mercury", "Saturn", "Jupiter"],
+      "answer": 3,
+      "explanation": "Guru, or Brihaspati, is Jupiter, so Guruvara is Thursday; Shukravara is Friday, named for Venus."
+    },
+    {
+      "id": "panchanga-q19",
+      "difficulty": "medium",
+      "q": "Which weekday is named Ravivara in the panchanga?",
+      "options": ["Tuesday", "Sunday", "Monday", "Wednesday"],
+      "answer": 1,
+      "explanation": "Ravi is the Sun, so Ravivara is Sunday, and Somavara, named for the Moon, is Monday."
+    },
+    {
+      "id": "panchanga-q20",
+      "difficulty": "medium",
+      "q": "Which of these is among the seven movable karanas?",
+      "options": ["Taitila", "Chatushpada", "Shakuni", "Naga"],
+      "answer": 0,
+      "explanation": "Bava, Balava, Kaulava, Taitila, Gara, Vanija and Vishti are the seven repeating karanas; the other four are fixed."
+    },
+    {
+      "id": "panchanga-q21",
+      "difficulty": "medium",
+      "q": "What are the four fixed karanas of the panchanga?",
+      "options": ["Gara, Vanija, Vishti and Bava", "Vishkambha, Priti, Ayushman and Saubhagya", "Bava, Balava, Kaulava and Taitila", "Shakuni, Chatushpada, Naga and Kimstughna"],
+      "answer": 3,
+      "explanation": "Shakuni, Chatushpada, Naga and Kimstughna fall only around the new moon, each occurring once in the month."
+    },
+    {
+      "id": "panchanga-q22",
+      "difficulty": "medium",
+      "q": "Which panchanga element is worked out from the sum of the longitudes of the Sun and the Moon?",
+      "options": ["Yoga", "Vara", "Nakshatra", "Tithi"],
+      "answer": 0,
+      "explanation": "Yoga comes from the summed longitudes of Sun and Moon, the tithi from their difference, and the nakshatra from the Moon alone."
+    },
+    {
+      "id": "panchanga-q23",
+      "difficulty": "hard",
+      "q": "A tithi is complete each time the Moon gains how many degrees on the Sun?",
+      "options": ["6 degrees", "12 degrees", "30 degrees", "15 degrees"],
+      "answer": 1,
+      "explanation": "Thirty tithis of 12 degrees each make the 360 degrees of one lunar cycle, from one new moon to the next."
+    },
+    {
+      "id": "panchanga-q24",
+      "difficulty": "hard",
+      "q": "Which is the first yoga in the traditional list of twenty-seven?",
+      "options": ["Siddhi", "Vaidhriti", "Vishkambha", "Shubha"],
+      "answer": 2,
+      "explanation": "The list opens with Vishkambha and runs through Priti, Ayushman and Saubhagya; Vaidhriti is the last."
+    },
+    {
+      "id": "panchanga-q25",
+      "difficulty": "hard",
+      "q": "Which work by Varahamihira summarised five older Indian astronomical schools?",
+      "options": ["Laghu Jataka", "Brihat Samhita", "Pancha-Siddhantika", "Vedanga Jyotisha"],
+      "answer": 2,
+      "explanation": "Varahamihira's Pancha-Siddhantika, of the sixth century, summarises five astronomical schools including the Surya Siddhanta."
+    },
+    {
+      "id": "panchanga-q26",
+      "difficulty": "hard",
+      "q": "Which is the last of the 27 nakshatras in the traditional list?",
+      "options": ["Revati", "Rohini", "Anuradha", "Pushya"],
+      "answer": 0,
+      "explanation": "The list runs from Ashwini to Revati, so the lunar mansions begin with Ashwini and close with Revati."
+    },
+    {
+      "id": "panchanga-q27",
+      "difficulty": "hard",
+      "q": "Which Hindu calendar era, beginning in 78 CE, is the one used by India's official national calendar?",
+      "options": ["Vikram Samvat", "Gupta era", "Shaka era", "Kali Yuga era"],
+      "answer": 2,
+      "explanation": "The Shaka era begins in 78 CE and the national civil calendar adopted in 1957 counts its years from it."
+    },
+    {
+      "id": "panchanga-q28",
+      "difficulty": "hard",
+      "q": "In a South Indian panchangam, which Sanskrit word names the sidereal zodiac sign, as in Mesha or Vrishabha?",
+      "options": ["Rashi", "Graha", "Bhava", "Dasha"],
+      "answer": 0,
+      "explanation": "The twelve rashis, beginning with Mesha (Aries), are signs through which the Sun and Moon move, and they appear in the almanac's daily listings."
+    },
+    {
+      "id": "panchanga-q29",
+      "difficulty": "hard",
+      "q": "Along with Vaidhriti, which yoga of the panchanga is traditionally avoided for auspicious beginnings?",
+      "options": ["Saubhagya", "Vyatipata", "Siddhi", "Shubha"],
+      "answer": 1,
+      "explanation": "Vyatipata and Vaidhriti are the two yogas most widely treated as inauspicious, while Siddhi, Shubha and Saubhagya are counted favourable."
+    },
+    {
+      "id": "panchanga-q30",
+      "difficulty": "hard",
+      "q": "In which of the five limbs does the name Rohini appear?",
+      "options": ["Yoga", "Nakshatra", "Karana", "Vara"],
+      "answer": 1,
+      "explanation": "Rohini is the fourth nakshatra and, in a well-known legend, the favourite wife of the Moon."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "manasa-pooja",
+  "questions": [
+    {
+      "id": "manasa-pooja-q01",
+      "difficulty": "easy",
+      "q": "The word manasa, in Manasa Pooja, means what?",
+      "options": ["Of the mind", "Of the fire", "Of the temple", "Of the water"],
+      "answer": 0,
+      "explanation": "Manasa comes from manas, the mind, so Manasa Pooja is worship carried out in the mind."
+    },
+    {
+      "id": "manasa-pooja-q02",
+      "difficulty": "easy",
+      "q": "Which philosopher is credited with the Shiva Manasa Pooja hymn?",
+      "options": ["Tulsidas", "Adi Shankaracharya", "Ramanujacharya", "Madhvacharya"],
+      "answer": 1,
+      "explanation": "The five-verse hymn is traditionally ascribed to Adi Shankaracharya and is the best known of the mental poojas."
+    },
+    {
+      "id": "manasa-pooja-q03",
+      "difficulty": "easy",
+      "q": "In Manasa Pooja, how are the offerings made?",
+      "options": ["Through a priest", "With flowers and water", "In the imagination", "Into a sacred fire"],
+      "answer": 2,
+      "explanation": "Every seat, bath, garment and feast is visualised in the mind and offered there, so no physical item is needed."
+    },
+    {
+      "id": "manasa-pooja-q04",
+      "difficulty": "easy",
+      "q": "Adi Shankaracharya, credited with the Shiva Manasa Pooja, was born in which present-day state?",
+      "options": ["Maharashtra", "Karnataka", "Kerala", "Tamil Nadu"],
+      "answer": 2,
+      "explanation": "Shankara is traditionally said to have been born at Kalady in Kerala."
+    },
+    {
+      "id": "manasa-pooja-q05",
+      "difficulty": "easy",
+      "q": "In the first verse of the Shiva Manasa Pooja, the seat offered to Shiva is imagined as made of what?",
+      "options": ["Jewels", "Sandalwood", "Ivory", "Silk"],
+      "answer": 0,
+      "explanation": "\"Ratnaih kalpitam asanam\" speaks of a seat fashioned from jewels, the first of many imagined offerings."
+    },
+    {
+      "id": "manasa-pooja-q06",
+      "difficulty": "easy",
+      "q": "Which leaf, sacred to Shiva, is among the offerings imagined in the Shiva Manasa Pooja?",
+      "options": ["Bilva", "Neem", "Tulsi", "Mango"],
+      "answer": 0,
+      "explanation": "The first verse imagines flowers such as jasmine and champaka and bilva leaves strung for Shiva."
+    },
+    {
+      "id": "manasa-pooja-q07",
+      "difficulty": "easy",
+      "q": "Which sweet milk pudding is among the foods imagined in the second verse of Shiva Manasa Pooja?",
+      "options": ["Laddu", "Jalebi", "Halwa", "Payasam"],
+      "answer": 3,
+      "explanation": "The golden vessel holds ghee, payasam and other foods, imagined offerings of a royal feast."
+    },
+    {
+      "id": "manasa-pooja-q08",
+      "difficulty": "easy",
+      "q": "Which fruit, rambhaphala, is among the foods imagined in the second verse of Shiva Manasa Pooja?",
+      "options": ["Banana", "Mango", "Jackfruit", "Pomegranate"],
+      "answer": 0,
+      "explanation": "Rambha is a Sanskrit word for the plantain, and bananas are among the feast that the devotee imagines laying before Shiva."
+    },
+    {
+      "id": "manasa-pooja-q09",
+      "difficulty": "easy",
+      "q": "Which name of Shiva, meaning lord of creatures, does the Shiva Manasa Pooja use in its first verse?",
+      "options": ["Nataraja", "Neelakantha", "Gangadhara", "Pashupati"],
+      "answer": 3,
+      "explanation": "The first verse asks \"pashupate\" to accept what is imagined in the heart, pashu meaning creature and pati lord."
+    },
+    {
+      "id": "manasa-pooja-q10",
+      "difficulty": "easy",
+      "q": "How many verses does the Shiva Manasa Pooja have?",
+      "options": ["Twelve", "Eight", "Three", "Five"],
+      "answer": 3,
+      "explanation": "The hymn is a stotra of five verses, with the closing one asking forgiveness."
+    },
+    {
+      "id": "manasa-pooja-q11",
+      "difficulty": "medium",
+      "q": "Which royal fly-whisks, waved in a pair, are among the honours imagined in the third verse?",
+      "options": ["Chamaras", "Banners", "Spears", "Torans"],
+      "answer": 0,
+      "explanation": "The third verse offers the honours of a king: an umbrella, a pair of chamaras, a fan and a spotless mirror."
+    },
+    {
+      "id": "manasa-pooja-q12",
+      "difficulty": "medium",
+      "q": "Which stringed instrument is among the music imagined in the third verse?",
+      "options": ["Veena", "Violin", "Sitar", "Sarod"],
+      "answer": 0,
+      "explanation": "The verse lists the veena, bheri, mridanga and kahala, with song and dance, as imagined music for Shiva."
+    },
+    {
+      "id": "manasa-pooja-q13",
+      "difficulty": "medium",
+      "q": "In the fourth verse, the devotee tells Shiva \"you are my atman\" and calls Parvati his what?",
+      "options": ["Mother", "Intellect", "Strength", "Sister"],
+      "answer": 1,
+      "explanation": "\"Atma tvam girija matih\": the soul is Shiva and the mind or intellect is Parvati."
+    },
+    {
+      "id": "manasa-pooja-q14",
+      "difficulty": "medium",
+      "q": "In the fourth verse, what does the devotee call his sleep?",
+      "options": ["Japa", "Homa", "Samadhi", "Penance"],
+      "answer": 2,
+      "explanation": "Sleep is Shiva's samadhi, his walking is pradakshina, and every word is a hymn in praise of him."
+    },
+    {
+      "id": "manasa-pooja-q15",
+      "difficulty": "medium",
+      "q": "In the fourth verse, what does the devotee call his walking about?",
+      "options": ["A pilgrimage to Kashi", "Circumambulation of Shiva", "Fasting for Shiva", "Bathing in the Ganga"],
+      "answer": 1,
+      "explanation": "\"Sancharah padayoh pradakshina vidhih\" makes every step a pradakshina around the Lord."
+    },
+    {
+      "id": "manasa-pooja-q16",
+      "difficulty": "medium",
+      "q": "In the first verse, what does hritkalpita, said of the offerings, mean?",
+      "options": ["Offered by hand", "Imagined in the heart", "Brought from afar", "Made of gold"],
+      "answer": 1,
+      "explanation": "Hrit means heart and kalpita imagined, so the verse asks Shiva to accept what the heart has fashioned."
+    },
+    {
+      "id": "manasa-pooja-q17",
+      "difficulty": "medium",
+      "q": "In the first verse, the sandal paste is imagined as scented with which fragrance?",
+      "options": ["Vetiver", "Musk", "Saffron", "Rose"],
+      "answer": 1,
+      "explanation": "\"Mriga-mada-moda-ankitam chandanam\" speaks of sandal paste fragrant with musk."
+    },
+    {
+      "id": "manasa-pooja-q18",
+      "difficulty": "medium",
+      "q": "Which cooling fragrant substance scents the imagined water in the second verse?",
+      "options": ["Nutmeg", "Camphor", "Clove", "Cardamom"],
+      "answer": 1,
+      "explanation": "\"Karpura-khanda-ujjvalam\" describes water bright and fragrant with pieces of camphor."
+    },
+    {
+      "id": "manasa-pooja-q19",
+      "difficulty": "medium",
+      "q": "Japa done purely in the mind, without any sound, is called what?",
+      "options": ["Vachika japa", "Manasika japa", "Likhita japa", "Upamshu japa"],
+      "answer": 1,
+      "explanation": "Japa is of three kinds, aloud (vachika), whispered (upamshu) and mental (manasika), and the mental kind is held the subtlest."
+    },
+    {
+      "id": "manasa-pooja-q20",
+      "difficulty": "medium",
+      "q": "Inner worship of the deity within, often done before outer worship, is called what?",
+      "options": ["Rajasuya", "Bahyayaga", "Antaryaga", "Agnichayana"],
+      "answer": 2,
+      "explanation": "Antaryaga is inner sacrifice, worship within the body and mind, in contrast with outer bahya worship using objects."
+    },
+    {
+      "id": "manasa-pooja-q21",
+      "difficulty": "medium",
+      "q": "In its closing verse, what does the Shiva Manasa Pooja ask of Shiva?",
+      "options": ["To grant a vision", "To grant wealth", "To forgive faults", "To grant victory"],
+      "answer": 2,
+      "explanation": "The last verse asks pardon for every wrong, done knowingly or not, and hails Shiva as a sea of compassion."
+    },
+    {
+      "id": "manasa-pooja-q22",
+      "difficulty": "medium",
+      "q": "The word Girija, a name of Parvati in the hymn, means what?",
+      "options": ["Fire-born", "Moon-born", "Ocean-born", "Mountain-born"],
+      "answer": 3,
+      "explanation": "Giri is mountain, and Parvati is daughter of the Himalaya king, Himavat."
+    },
+    {
+      "id": "manasa-pooja-q23",
+      "difficulty": "hard",
+      "q": "Which Nayanar saint, by tradition, built a temple for Shiva entirely in his mind?",
+      "options": ["Poosalar", "Siruthonda", "Karaikkal Ammaiyar", "Kannappa"],
+      "answer": 0,
+      "explanation": "Poosalar Nayanar raised and consecrated a temple in his heart, and Shiva, it is said, preferred it to the stone temple a king built."
+    },
+    {
+      "id": "manasa-pooja-q24",
+      "difficulty": "hard",
+      "q": "Which 12th-century Kannada poet-saint wrote that the rich build temples for Shiva, but his poor self has only his own body?",
+      "options": ["Akka Mahadevi", "Purandara Dasa", "Allama Prabhu", "Basavanna"],
+      "answer": 3,
+      "explanation": "Basavanna's vachana makes his legs the pillars, his body the shrine and his head the golden pinnacle."
+    },
+    {
+      "id": "manasa-pooja-q25",
+      "difficulty": "hard",
+      "q": "Which Tamil mystic's Tirumantiram calls the heart the great temple and the body its shrine?",
+      "options": ["Sundarar", "Tirumular", "Manikkavacakar", "Appar"],
+      "answer": 1,
+      "explanation": "Tirumular's verse \"ullam perunkoil\" treats the body as a temple, with the mouth as its gateway."
+    },
+    {
+      "id": "manasa-pooja-q26",
+      "difficulty": "hard",
+      "q": "Among the nine forms of devotion Prahlada names in the Bhagavata Purana, which means remembering the Lord in the mind?",
+      "options": ["Archana", "Padasevana", "Smarana", "Vandana"],
+      "answer": 2,
+      "explanation": "Smarana, remembrance, is the mind's worship, set beside shravana, kirtana, archana and the rest of the nine."
+    },
+    {
+      "id": "manasa-pooja-q27",
+      "difficulty": "hard",
+      "q": "In which chapter of the Bhagavad Gita does Krishna say he accepts a leaf, a flower, a fruit or water offered with devotion?",
+      "options": ["Chapter 18", "Chapter 12", "Chapter 2", "Chapter 9"],
+      "answer": 3,
+      "explanation": "Verse 9.26 says he accepts what a devoted heart offers, an idea that underlies mental worship."
+    },
+    {
+      "id": "manasa-pooja-q28",
+      "difficulty": "hard",
+      "q": "In the fourth verse, the devotee calls his own body Shiva's what?",
+      "options": ["Weapon", "Garland", "Dwelling", "Chariot"],
+      "answer": 2,
+      "explanation": "\"Shariram griham\": the body is the Lord's house, so that the whole of daily life becomes a continuous worship."
+    },
+    {
+      "id": "manasa-pooja-q29",
+      "difficulty": "hard",
+      "q": "What does \"dayanidhe\", with which the first verse addresses Shiva, mean?",
+      "options": ["Treasury of compassion", "Lord of the dance", "Wearer of the moon", "Slayer of demons"],
+      "answer": 0,
+      "explanation": "Daya is compassion and nidhi a treasure, so Shiva is hailed as a storehouse of mercy."
+    },
+    {
+      "id": "manasa-pooja-q30",
+      "difficulty": "hard",
+      "q": "In the fourth verse, the devotee's life-breaths, the pranas, are Shiva's what?",
+      "options": ["Garlands", "Mounts", "Weapons", "Companions"],
+      "answer": 3,
+      "explanation": "\"Sahacharah pranah\" calls the life-breaths the Lord's companions, his body a house for him."
+    }
+  ]
+}
