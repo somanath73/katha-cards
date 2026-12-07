@@ -1,0 +1,245 @@
+{
+  "cardId": "ragi-mudde",
+  "questions": [
+    {
+      "id": "ragi-mudde-q01",
+      "difficulty": "easy",
+      "q": "Ragi mudde is a staple food of which state?",
+      "options": ["Maharashtra", "Gujarat", "Kerala", "Karnataka"],
+      "answer": 3,
+      "explanation": "Ragi mudde is the everyday food of rural southern Karnataka, eaten for lunch and dinner."
+    },
+    {
+      "id": "ragi-mudde-q02",
+      "difficulty": "easy",
+      "q": "Ragi is the Kannada name for which grain?",
+      "options": ["Sorghum", "Pearl millet", "Finger millet", "Foxtail millet"],
+      "answer": 2,
+      "explanation": "Ragi is finger millet, a hardy grain grown across the dry regions of Karnataka."
+    },
+    {
+      "id": "ragi-mudde-q03",
+      "difficulty": "easy",
+      "q": "What is the shape of a mudde?",
+      "options": ["A long rod", "A ball", "A flat disc", "A triangle"],
+      "answer": 1,
+      "explanation": "Mudde is Kannada for a ball or lump, and the dish is cooked ragi flour shaped into soft balls."
+    },
+    {
+      "id": "ragi-mudde-q04",
+      "difficulty": "easy",
+      "q": "Ragi mudde is dipped in a thin curry called what?",
+      "options": ["Saaru", "Payasam", "Raita", "Chutney"],
+      "answer": 0,
+      "explanation": "Saaru is a thin, spiced lentil or vegetable broth, much like the rasam of Tamil Nadu."
+    },
+    {
+      "id": "ragi-mudde-q05",
+      "difficulty": "easy",
+      "q": "How is ragi mudde traditionally eaten?",
+      "options": ["Eaten as a dry snack", "Rolled in sugar and chewed", "Pinched off, dipped in curry and swallowed", "Fried until crisp"],
+      "answer": 2,
+      "explanation": "Mudde is traditionally swallowed in small bites, not chewed, after being dipped in the saaru."
+    },
+    {
+      "id": "ragi-mudde-q06",
+      "difficulty": "easy",
+      "q": "How is the dough for ragi mudde cooked?",
+      "options": ["Flour is baked in a clay oven", "Flour is fermented and steamed", "Flour is fried in oil", "Flour is stirred into boiling water"],
+      "answer": 3,
+      "explanation": "Ragi flour is stirred into boiling water until it forms a smooth, firm dough that is shaped into balls."
+    },
+    {
+      "id": "ragi-mudde-q07",
+      "difficulty": "easy",
+      "q": "What is the taste of ragi mudde itself?",
+      "options": ["Sharp and sour", "Mild and earthy", "Hot and fiery", "Sweet and sticky"],
+      "answer": 1,
+      "explanation": "The mudde is mild, so the flavour comes from the saaru that goes with it."
+    },
+    {
+      "id": "ragi-mudde-q08",
+      "difficulty": "easy",
+      "q": "What colour is ragi mudde?",
+      "options": ["Snow white", "Bright yellow", "Pale green", "Dark brown"],
+      "answer": 3,
+      "explanation": "Ragi flour is reddish brown, so mudde is dark and earthy-looking."
+    },
+    {
+      "id": "ragi-mudde-q09",
+      "difficulty": "easy",
+      "q": "What is traditionally used to stir the stiff ragi dough in the pot?",
+      "options": ["A clay roller", "A strong wooden ladle", "A rolling pin", "A steel whisk"],
+      "answer": 1,
+      "explanation": "The dough gets heavy as it thickens, so a stout wooden stick or ladle is used to stir it."
+    },
+    {
+      "id": "ragi-mudde-q10",
+      "difficulty": "easy",
+      "q": "Which part of Karnataka is ragi mudde the staple of?",
+      "options": ["The Konkan coast", "The Kashmir valley", "Rural southern Karnataka", "The Thar desert"],
+      "answer": 2,
+      "explanation": "Ragi is grown widely in southern Karnataka, where mudde and saaru are the everyday meal."
+    },
+    {
+      "id": "ragi-mudde-q11",
+      "difficulty": "medium",
+      "q": "What is the Telugu name for ragi balls eaten in Rayalaseema?",
+      "options": ["Mudde", "Kali", "Sangati", "Kanji"],
+      "answer": 2,
+      "explanation": "Ragi sangati is the Telugu counterpart of ragi mudde, eaten with spicy curries."
+    },
+    {
+      "id": "ragi-mudde-q12",
+      "difficulty": "medium",
+      "q": "What is the Tamil Nadu dish of ragi cooked to a firm ball called?",
+      "options": ["Ragi adai", "Ragi kali", "Ragi puttu", "Ragi kanji"],
+      "answer": 1,
+      "explanation": "Ragi kali is a similar ball of millet, eaten with a spicy gravy."
+    },
+    {
+      "id": "ragi-mudde-q13",
+      "difficulty": "medium",
+      "q": "What is ragi called in Marathi?",
+      "options": ["Mandia", "Kezhvaragu", "Nachni", "Mandua"],
+      "answer": 2,
+      "explanation": "Nachni is the Marathi name for finger millet, used for bhakri and porridge in Maharashtra."
+    },
+    {
+      "id": "ragi-mudde-q14",
+      "difficulty": "medium",
+      "q": "What is finger millet called in the hills of Uttarakhand?",
+      "options": ["Mandua", "Nachni", "Sajje", "Kezhvaragu"],
+      "answer": 0,
+      "explanation": "Mandua is finger millet in the Himalayan foothills, where it is made into rotis."
+    },
+    {
+      "id": "ragi-mudde-q15",
+      "difficulty": "medium",
+      "q": "Which ragi flatbread is made with onion, chilli and coriander?",
+      "options": ["Ragi puri", "Ragi rotti", "Ragi dosa", "Ragi idli"],
+      "answer": 1,
+      "explanation": "Ragi rotti is a flatbread of ragi dough patted out by hand with chopped onion and herbs."
+    },
+    {
+      "id": "ragi-mudde-q16",
+      "difficulty": "medium",
+      "q": "Ragi mudde is famously paired with which meat curry?",
+      "options": ["Naati koli saaru", "Butter chicken", "Mutton biryani", "Fish moilee"],
+      "answer": 0,
+      "explanation": "Naati koli saaru is spicy country chicken curry, a favourite with ragi mudde."
+    },
+    {
+      "id": "ragi-mudde-q17",
+      "difficulty": "medium",
+      "q": "In Kannada, what does soppu mean, as in soppu saaru?",
+      "options": ["Leafy greens", "Dried fish", "Tamarind", "Coconut"],
+      "answer": 0,
+      "explanation": "Soppu is greens, and soppu saaru is a saaru made with leafy vegetables."
+    },
+    {
+      "id": "ragi-mudde-q18",
+      "difficulty": "medium",
+      "q": "Hurali saaru, eaten with mudde, is made from which pulse?",
+      "options": ["Horse gram", "Pigeon pea", "Black gram", "Green gram"],
+      "answer": 0,
+      "explanation": "Hurali is horse gram, a hardy pulse that makes a thick, dark saaru."
+    },
+    {
+      "id": "ragi-mudde-q19",
+      "difficulty": "medium",
+      "q": "Which millet flatbread is the staple of northern Karnataka?",
+      "options": ["Jolada rotti", "Ragi rotti", "Pathiri", "Akki rotti"],
+      "answer": 0,
+      "explanation": "Jolada rotti is sorghum flatbread, the counterpart of southern Karnataka's mudde."
+    },
+    {
+      "id": "ragi-mudde-q20",
+      "difficulty": "medium",
+      "q": "What is ragi ambali?",
+      "options": ["A crisp snack", "A porridge of ragi", "A sweet dessert", "A pickle"],
+      "answer": 1,
+      "explanation": "Ragi ambali is a thin, savoury ragi porridge or drink, often taken in summer."
+    },
+    {
+      "id": "ragi-mudde-q21",
+      "difficulty": "medium",
+      "q": "What is pearl millet called in Kannada?",
+      "options": ["Ragi", "Navane", "Jola", "Sajje"],
+      "answer": 3,
+      "explanation": "Sajje is pearl millet, the bajra of north India."
+    },
+    {
+      "id": "ragi-mudde-q22",
+      "difficulty": "medium",
+      "q": "Which South Indian thin soup resembles saaru?",
+      "options": ["Avial", "Sambar", "Rasam", "Kootu"],
+      "answer": 2,
+      "explanation": "Rasam, a thin spiced broth, is the Tamil cousin of saaru."
+    },
+    {
+      "id": "ragi-mudde-q23",
+      "difficulty": "hard",
+      "q": "On which continent is finger millet believed to have originated?",
+      "options": ["Australia", "South America", "Europe", "Africa"],
+      "answer": 3,
+      "explanation": "Finger millet is thought to have been domesticated in the highlands of Africa, and reached India long ago."
+    },
+    {
+      "id": "ragi-mudde-q24",
+      "difficulty": "hard",
+      "q": "What is the botanical genus of finger millet?",
+      "options": ["Setaria", "Sorghum", "Eleusine", "Pennisetum"],
+      "answer": 2,
+      "explanation": "Finger millet is Eleusine coracana."
+    },
+    {
+      "id": "ragi-mudde-q25",
+      "difficulty": "hard",
+      "q": "What is the Kannada word for millets as a group, used in the state's millet campaigns?",
+      "options": ["Dhanyamala", "Kamadhenu", "Annadhana", "Siridhanya"],
+      "answer": 3,
+      "explanation": "Siridhanya means millet grains, promoted in Karnataka as traditional crops."
+    },
+    {
+      "id": "ragi-mudde-q26",
+      "difficulty": "hard",
+      "q": "What is foxtail millet called in Kannada?",
+      "options": ["Jola", "Ragi", "Saame", "Navane"],
+      "answer": 3,
+      "explanation": "Navane is foxtail millet, a small golden grain cooked like rice."
+    },
+    {
+      "id": "ragi-mudde-q27",
+      "difficulty": "hard",
+      "q": "What is little millet called in Kannada?",
+      "options": ["Saame", "Jola", "Navane", "Sajje"],
+      "answer": 0,
+      "explanation": "Saame is little millet, a tiny grain cooked in rice-like dishes."
+    },
+    {
+      "id": "ragi-mudde-q28",
+      "difficulty": "hard",
+      "q": "What is finger millet called in Tamil?",
+      "options": ["Cholam", "Kezhvaragu", "Kambu", "Thinai"],
+      "answer": 1,
+      "explanation": "Kezhvaragu is finger millet in Tamil, while kambu is pearl millet and cholam is sorghum."
+    },
+    {
+      "id": "ragi-mudde-q29",
+      "difficulty": "hard",
+      "q": "What is finger millet called in Malayalam?",
+      "options": ["Koovaragu", "Cholam", "Chama", "Thina"],
+      "answer": 0,
+      "explanation": "Koovaragu is finger millet in Malayalam."
+    },
+    {
+      "id": "ragi-mudde-q30",
+      "difficulty": "hard",
+      "q": "Bassaru, a favourite with ragi mudde, is made from what?",
+      "options": ["Curd and buttermilk", "Stock drained from cooked dal and greens", "Tamarind and jaggery", "Fermented rice water"],
+      "answer": 1,
+      "explanation": "Bassaru is made from the liquid drained off cooked lentils and greens, while the solids become a palya."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "filter-coffee",
+  "questions": [
+    {
+      "id": "filter-coffee-q01",
+      "difficulty": "easy",
+      "q": "In which kind of vessel is South Indian filter coffee brewed?",
+      "options": ["A glass press", "A copper kettle", "A clay pot", "A metal drip filter"],
+      "answer": 3,
+      "explanation": "Hot water is poured over ground coffee in the upper chamber of a metal filter and drips slowly into the lower one as a strong decoction."
+    },
+    {
+      "id": "filter-coffee-q02",
+      "difficulty": "easy",
+      "q": "In what is filter coffee traditionally served?",
+      "options": ["A clay cup", "A paper cup", "A steel tumbler in a davara", "A glass mug"],
+      "answer": 2,
+      "explanation": "The coffee comes in a steel tumbler set in a davara, a wide bowl-like saucer."
+    },
+    {
+      "id": "filter-coffee-q03",
+      "difficulty": "easy",
+      "q": "What is mixed with the decoction to make filter coffee?",
+      "options": ["Cream and honey", "Hot milk and sugar", "Cold water and salt", "Soda and ice"],
+      "answer": 1,
+      "explanation": "A little strong decoction is mixed with hot milk and sugar to make the cup."
+    },
+    {
+      "id": "filter-coffee-q04",
+      "difficulty": "easy",
+      "q": "What is the strong liquid that drips through the filter called?",
+      "options": ["Infusion", "Decoction", "Concentrate", "Essence"],
+      "answer": 1,
+      "explanation": "The thick brew from the filter is called the decoction, and it is diluted with hot milk."
+    },
+    {
+      "id": "filter-coffee-q05",
+      "difficulty": "easy",
+      "q": "Which root is often blended with coffee powder in a South Indian filter coffee mix?",
+      "options": ["Turmeric", "Ginger", "Chicory", "Beetroot"],
+      "answer": 2,
+      "explanation": "Chicory, roasted and ground, is commonly blended with coffee for body and a slightly bitter edge."
+    },
+    {
+      "id": "filter-coffee-q06",
+      "difficulty": "easy",
+      "q": "Why is the coffee poured back and forth between the tumbler and the davara?",
+      "options": ["To sweeten it", "To cool and froth it", "To strain it", "To colour it"],
+      "answer": 1,
+      "explanation": "Pouring from a height cools the coffee and gives it a foamy top."
+    },
+    {
+      "id": "filter-coffee-q07",
+      "difficulty": "easy",
+      "q": "Which Indian state grows the largest share of the country's coffee?",
+      "options": ["Assam", "Tamil Nadu", "Kerala", "Karnataka"],
+      "answer": 3,
+      "explanation": "Karnataka, especially Kodagu and Chikmagalur, grows most of India's coffee."
+    },
+    {
+      "id": "filter-coffee-q08",
+      "difficulty": "easy",
+      "q": "Filter coffee is a hallmark of which region of India?",
+      "options": ["Kashmir", "Northeast India", "Rajasthan", "South India"],
+      "answer": 3,
+      "explanation": "Filter coffee is the everyday coffee of Tamil Nadu, Karnataka, Kerala, Andhra Pradesh and Telangana."
+    },
+    {
+      "id": "filter-coffee-q09",
+      "difficulty": "easy",
+      "q": "What is coffee called in Tamil?",
+      "options": ["Kanji", "Kaapi", "Kashayam", "Chaya"],
+      "answer": 1,
+      "explanation": "Kaapi is the Tamil word for coffee, and a tumbler of it starts many a day."
+    },
+    {
+      "id": "filter-coffee-q10",
+      "difficulty": "easy",
+      "q": "Which part of the filter collects the decoction?",
+      "options": ["The pressing disc", "The lower vessel", "The saucer", "The lid"],
+      "answer": 1,
+      "explanation": "The filter has an upper chamber with holes for the coffee powder and a lower vessel that catches the decoction."
+    },
+    {
+      "id": "filter-coffee-q11",
+      "difficulty": "medium",
+      "q": "According to legend, which Sufi saint brought the first coffee seeds to India?",
+      "options": ["Moinuddin Chishti", "Nizamuddin Auliya", "Baba Budan", "Kabir"],
+      "answer": 2,
+      "explanation": "Baba Budan is said to have brought coffee seeds from Yemen to the hills of Chikmagalur."
+    },
+    {
+      "id": "filter-coffee-q12",
+      "difficulty": "medium",
+      "q": "In a South Indian coffee filter, what is placed on the coffee powder before the hot water is poured?",
+      "options": ["A perforated pressing disc", "A cloth bag", "A layer of sugar", "A paper filter"],
+      "answer": 0,
+      "explanation": "The disc, with a small stem, presses the powder down and spreads the water so it drips evenly."
+    },
+    {
+      "id": "filter-coffee-q13",
+      "difficulty": "medium",
+      "q": "Which Karnataka district, also called Coorg, is a famous coffee-growing region?",
+      "options": ["Kodagu", "Dharwad", "Belagavi", "Bidar"],
+      "answer": 0,
+      "explanation": "Kodagu, in the Western Ghats, is one of India's most important coffee districts."
+    },
+    {
+      "id": "filter-coffee-q14",
+      "difficulty": "medium",
+      "q": "How does the decoction form in a South Indian coffee filter?",
+      "options": ["Hot water drips slowly through", "Steam is forced through", "Powder steeps in cold water", "Powder is boiled in water"],
+      "answer": 0,
+      "explanation": "Boiling water poured into the upper cup seeps through the packed powder by gravity into the lower vessel."
+    },
+    {
+      "id": "filter-coffee-q15",
+      "difficulty": "medium",
+      "q": "Which Tamil Nadu town is famous for degree coffee?",
+      "options": ["Kumbakonam", "Erode", "Madurai", "Salem"],
+      "answer": 0,
+      "explanation": "Kumbakonam degree coffee is a Tamil Nadu favourite, known for its rich milk."
+    },
+    {
+      "id": "filter-coffee-q16",
+      "difficulty": "medium",
+      "q": "Which two coffee species are mainly grown in India?",
+      "options": ["Liberica and Excelsa", "Arabica and Liberica", "Arabica and Robusta", "Robusta and Excelsa"],
+      "answer": 2,
+      "explanation": "India grows mostly Arabica and Robusta."
+    },
+    {
+      "id": "filter-coffee-q17",
+      "difficulty": "medium",
+      "q": "What colour are the blossoms of the coffee plant?",
+      "options": ["Purple", "Red", "Yellow", "White"],
+      "answer": 3,
+      "explanation": "Coffee estates in bloom are covered with fragrant white flowers."
+    },
+    {
+      "id": "filter-coffee-q18",
+      "difficulty": "medium",
+      "q": "What colour is a ripe coffee cherry?",
+      "options": ["Red", "Green", "White", "Blue"],
+      "answer": 0,
+      "explanation": "Coffee fruits turn deep red when ripe, and each holds two seeds, the beans."
+    },
+    {
+      "id": "filter-coffee-q19",
+      "difficulty": "medium",
+      "q": "How are coffee beans prepared before they become filter coffee powder?",
+      "options": ["Boiled, then dried", "Fermented, then pressed", "Salted, then crushed", "Roasted, then ground"],
+      "answer": 3,
+      "explanation": "The beans are roasted, often blended with chicory, and ground to a fine powder for the filter."
+    },
+    {
+      "id": "filter-coffee-q20",
+      "difficulty": "medium",
+      "q": "What does chicory add to a South Indian filter coffee?",
+      "options": ["A thicker, slightly bitter body", "A salty flavour", "A sour, fruity taste", "A sweet vanilla aroma"],
+      "answer": 0,
+      "explanation": "Roasted chicory root gives the decoction more body and a bittersweet edge that stands up to plenty of milk."
+    },
+    {
+      "id": "filter-coffee-q21",
+      "difficulty": "medium",
+      "q": "Araku Valley, known for its coffee, lies in which state?",
+      "options": ["Kerala", "Karnataka", "Andhra Pradesh", "Odisha"],
+      "answer": 2,
+      "explanation": "Araku Valley, in the Eastern Ghats of Andhra Pradesh, is a well-known coffee-growing area."
+    },
+    {
+      "id": "filter-coffee-q22",
+      "difficulty": "medium",
+      "q": "Which part of the coffee cherry is roasted to make coffee?",
+      "options": ["The skin", "The flower", "The seed", "The pulp"],
+      "answer": 2,
+      "explanation": "The coffee bean is the seed of the cherry, freed from its skin and pulp, dried and then roasted."
+    },
+    {
+      "id": "filter-coffee-q23",
+      "difficulty": "hard",
+      "q": "From which Yemeni port, by legend, did Baba Budan smuggle his seeds?",
+      "options": ["Muscat", "Mocha", "Aden", "Jeddah"],
+      "answer": 1,
+      "explanation": "The legend says he carried seeds from Mocha to India."
+    },
+    {
+      "id": "filter-coffee-q24",
+      "difficulty": "hard",
+      "q": "In South Indian coffee houses, what is a by-two coffee?",
+      "options": ["A coffee with two sugars", "One coffee shared by two", "A double-strength decoction", "Half milk and half water"],
+      "answer": 1,
+      "explanation": "A by-two is a single filter coffee split between two tumblers, a habit of South Indian cafes."
+    },
+    {
+      "id": "filter-coffee-q25",
+      "difficulty": "hard",
+      "q": "Which Indian coffee is exposed to monsoon winds on the Malabar coast?",
+      "options": ["Monsooned Malabar", "Mysore Nuggets", "Coorg Peaberry", "Araku Gold"],
+      "answer": 0,
+      "explanation": "Monsooned Malabar is coffee exposed to the damp monsoon winds on the Malabar coast, giving it a mellow flavour."
+    },
+    {
+      "id": "filter-coffee-q26",
+      "difficulty": "hard",
+      "q": "A peaberry is a coffee cherry holding how many seeds?",
+      "options": ["One", "Two", "Four", "Three"],
+      "answer": 0,
+      "explanation": "A peaberry holds a single round bean, where a normal cherry holds two flat ones."
+    },
+    {
+      "id": "filter-coffee-q27",
+      "difficulty": "hard",
+      "q": "Coffee estates in the Western Ghats are often shade-grown alongside which spice vine?",
+      "options": ["Saffron", "Turmeric", "Fenugreek", "Black pepper"],
+      "answer": 3,
+      "explanation": "Pepper vines climb the shade trees in many coffee estates."
+    },
+    {
+      "id": "filter-coffee-q28",
+      "difficulty": "hard",
+      "q": "Degree coffee is popularly said to be made with what?",
+      "options": ["Cold water", "Powdered milk", "Chicory only", "Pure, undiluted milk"],
+      "answer": 3,
+      "explanation": "The popular explanation is that the degree referred to the purity of the milk."
+    },
+    {
+      "id": "filter-coffee-q29",
+      "difficulty": "hard",
+      "q": "In which region is Coffea arabica native?",
+      "options": ["The Malabar coast", "The Ethiopian highlands", "The Andes", "Java"],
+      "answer": 1,
+      "explanation": "Arabica coffee is native to the highlands of Ethiopia."
+    },
+    {
+      "id": "filter-coffee-q30",
+      "difficulty": "hard",
+      "q": "In Tamil, what is sukku, the main flavour of the herbal drink sukku malli kaapi?",
+      "options": ["Cardamom", "Dried chilli", "Dry ginger", "Black pepper"],
+      "answer": 2,
+      "explanation": "Sukku is dry ginger; the drink also contains coriander seeds, pepper and jaggery, and is made without coffee."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "shorshe-ilish",
+  "questions": [
+    {
+      "id": "shorshe-ilish-q01",
+      "difficulty": "easy",
+      "q": "Which fish is the star of the Bengali dish shorshe ilish?",
+      "options": ["Sardine", "Mackerel", "Hilsa", "Pomfret"],
+      "answer": 2,
+      "explanation": "Ilish is the Bengali name for hilsa, the most prized fish of Bengal."
+    },
+    {
+      "id": "shorshe-ilish-q02",
+      "difficulty": "easy",
+      "q": "What does shorshe mean in shorshe ilish?",
+      "options": ["Sesame", "Mustard", "Turmeric", "Poppy"],
+      "answer": 1,
+      "explanation": "Shorshe is Bengali for mustard, ground into the paste in which the fish is cooked."
+    },
+    {
+      "id": "shorshe-ilish-q03",
+      "difficulty": "easy",
+      "q": "Shorshe ilish is a famous dish of which state?",
+      "options": ["West Bengal", "Tamil Nadu", "Goa", "Kerala"],
+      "answer": 0,
+      "explanation": "Shorshe ilish is a classic of Bengali cuisine, eaten especially in the monsoon."
+    },
+    {
+      "id": "shorshe-ilish-q04",
+      "difficulty": "easy",
+      "q": "With what is shorshe ilish traditionally eaten?",
+      "options": ["Plain steamed rice", "Idli", "Naan", "Hot parathas"],
+      "answer": 0,
+      "explanation": "The sharp mustard gravy suits plain steamed rice, the staple of every Bengali meal."
+    },
+    {
+      "id": "shorshe-ilish-q05",
+      "difficulty": "easy",
+      "q": "Which pungent oil is traditionally used to cook shorshe ilish?",
+      "options": ["Mustard oil", "Coconut oil", "Sesame oil", "Groundnut oil"],
+      "answer": 0,
+      "explanation": "Raw mustard oil adds a sharp, nose-tingling pungency, central to the dish."
+    },
+    {
+      "id": "shorshe-ilish-q06",
+      "difficulty": "easy",
+      "q": "Along with mustard, which fresh ingredient is ground into the paste for heat?",
+      "options": ["Star anise", "Cloves", "Cinnamon", "Green chillies"],
+      "answer": 3,
+      "explanation": "Green chillies are ground with mustard seeds to make the pungent paste for the gravy."
+    },
+    {
+      "id": "shorshe-ilish-q07",
+      "difficulty": "easy",
+      "q": "What is the well-known challenge of eating hilsa?",
+      "options": ["Its very hard shell", "Its strong smell of garlic", "Its extremely bitter skin", "Its many fine bones"],
+      "answer": 3,
+      "explanation": "Hilsa is full of fine, forked bones, and Bengalis learn to pick them out early."
+    },
+    {
+      "id": "shorshe-ilish-q08",
+      "difficulty": "easy",
+      "q": "In which season is hilsa especially prized in Bengal?",
+      "options": ["The monsoon", "Summer", "Winter", "Spring"],
+      "answer": 0,
+      "explanation": "Hilsa swims up the rivers from the sea in the rains, so it is most prized in the monsoon."
+    },
+    {
+      "id": "shorshe-ilish-q09",
+      "difficulty": "easy",
+      "q": "Hilsa is the national fish of which neighbour of West Bengal?",
+      "options": ["Bhutan", "Bangladesh", "Sri Lanka", "Nepal"],
+      "answer": 1,
+      "explanation": "Bangladesh has named ilish its national fish, and it is deeply loved on both sides of the border."
+    },
+    {
+      "id": "shorshe-ilish-q10",
+      "difficulty": "easy",
+      "q": "In bhapa ilish, how is the hilsa cooked?",
+      "options": ["Grilled over coals", "Deep-fried", "Smoked", "Steamed"],
+      "answer": 3,
+      "explanation": "Bhapa means steamed, and the fish is steamed in a sealed container with the mustard paste."
+    },
+    {
+      "id": "shorshe-ilish-q11",
+      "difficulty": "medium",
+      "q": "On which stone slab and pestle is mustard paste traditionally ground in Bengal?",
+      "options": ["Sil-nora", "Hand mill", "Mortar and pestle of wood", "Metal grater"],
+      "answer": 0,
+      "explanation": "The sil-nora, a flat stone slab with a stone roller, is used to grind mustard, spices and chillies."
+    },
+    {
+      "id": "shorshe-ilish-q12",
+      "difficulty": "medium",
+      "q": "Ilish paturi is hilsa and mustard paste steamed wrapped in what?",
+      "options": ["Betel leaf", "Aluminium foil", "Banana leaf", "Sal leaf"],
+      "answer": 2,
+      "explanation": "Paturi means a leaf parcel, here a banana leaf, which lends a fresh aroma to the fish."
+    },
+    {
+      "id": "shorshe-ilish-q13",
+      "difficulty": "medium",
+      "q": "To which group of fish does the hilsa belong?",
+      "options": ["Tuna", "Catfish", "Shad, in the herring family", "Carp"],
+      "answer": 2,
+      "explanation": "Hilsa is a shad, a relative of the herring, and lives in the sea but breeds in rivers."
+    },
+    {
+      "id": "shorshe-ilish-q14",
+      "difficulty": "medium",
+      "q": "In the name ilish bhaja, what does bhaja mean?",
+      "options": ["Pickled", "Roasted", "Boiled", "Fried"],
+      "answer": 3,
+      "explanation": "Ilish bhaja is hilsa pieces rubbed with turmeric and salt and fried, a favourite with rice and dal."
+    },
+    {
+      "id": "shorshe-ilish-q15",
+      "difficulty": "medium",
+      "q": "Kalo jeere, tempered in many Bengali fish curries, is which spice?",
+      "options": ["Fennel seeds", "Mustard seeds", "Cumin seeds", "Nigella seeds"],
+      "answer": 3,
+      "explanation": "Kalo jeere is nigella, also called kalonji, one of the five spices of the Bengali panch phoron mix."
+    },
+    {
+      "id": "shorshe-ilish-q16",
+      "difficulty": "medium",
+      "q": "In doi ilish, in what is the hilsa cooked?",
+      "options": ["A curd-based gravy", "A coconut-milk gravy", "A tamarind gravy", "A tomato gravy"],
+      "answer": 0,
+      "explanation": "Doi ilish is hilsa cooked in whisked curd with spices, a gentler cousin of shorshe ilish."
+    },
+    {
+      "id": "shorshe-ilish-q17",
+      "difficulty": "medium",
+      "q": "The Bengali saying Maache-bhaate Bangali links Bengalis with fish and what?",
+      "options": ["Mustard", "Tea", "Sweets", "Rice"],
+      "answer": 3,
+      "explanation": "It means the Bengali is made of fish and rice, the two basics of the Bengali meal."
+    },
+    {
+      "id": "shorshe-ilish-q18",
+      "difficulty": "medium",
+      "q": "What is jhol in a Bengali fish dish such as macher jhol?",
+      "options": ["A sweet dessert", "A thin, light gravy", "A thick paste", "A dry stir-fry"],
+      "answer": 1,
+      "explanation": "Macher jhol is a light, runny curry of fish and vegetables, eaten with rice every day."
+    },
+    {
+      "id": "shorshe-ilish-q19",
+      "difficulty": "medium",
+      "q": "Chingri malaikari, a rich Bengali dish, is made with prawns in the gravy of what?",
+      "options": ["Curd", "Mustard paste", "Coconut milk", "Tomato puree"],
+      "answer": 2,
+      "explanation": "Chingri is Bengali for prawn, and malaikari means a creamy, coconut-milk curry."
+    },
+    {
+      "id": "shorshe-ilish-q20",
+      "difficulty": "medium",
+      "q": "Rui, a common fish in Bengali kitchens, is the Bengali name for which fish?",
+      "options": ["Barramundi", "Rohu", "Pomfret", "Hilsa"],
+      "answer": 1,
+      "explanation": "Rui is rohu, a freshwater carp that is the staple fish of Bengal."
+    },
+    {
+      "id": "shorshe-ilish-q21",
+      "difficulty": "medium",
+      "q": "Which Punjabi dish is made from cooked mustard greens?",
+      "options": ["Dal makhani", "Rajma", "Palak paneer", "Sarson da saag"],
+      "answer": 3,
+      "explanation": "Sarson da saag is cooked mustard greens, usually eaten with makki di roti."
+    },
+    {
+      "id": "shorshe-ilish-q22",
+      "difficulty": "medium",
+      "q": "Which quality of its flesh makes hilsa so prized by lovers of Bengali food?",
+      "options": ["Dry, bland taste", "Rich, oily flavour", "Very sweet taste", "Firm, chalky texture"],
+      "answer": 1,
+      "explanation": "Hilsa is oily and strongly flavoured, which is why it is relished fried, steamed or in mustard gravy."
+    },
+    {
+      "id": "shorshe-ilish-q23",
+      "difficulty": "hard",
+      "q": "Kasundi, a pungent Bengali condiment, is made from what?",
+      "options": ["Sesame", "Tamarind", "Mustard", "Raw mango"],
+      "answer": 2,
+      "explanation": "Kasundi is a strong, tangy sauce made from fermented mustard seeds, eaten with fish fry, cutlets and snacks."
+    },
+    {
+      "id": "shorshe-ilish-q24",
+      "difficulty": "hard",
+      "q": "Bhetki, the favourite fish for Bengali fish fry, is which fish in English?",
+      "options": ["Hilsa", "Pomfret", "Barramundi", "Mackerel"],
+      "answer": 2,
+      "explanation": "Bhetki is barramundi, or Asian seabass, with firm white flesh."
+    },
+    {
+      "id": "shorshe-ilish-q25",
+      "difficulty": "hard",
+      "q": "On a rainy Bengali day, which dish is the iconic partner of fried hilsa?",
+      "options": ["Pulao", "Khichuri", "Biryani", "Fried rice"],
+      "answer": 1,
+      "explanation": "Khichuri of rice and lentils with ilish bhaja is the classic combination for a monsoon day."
+    },
+    {
+      "id": "shorshe-ilish-q26",
+      "difficulty": "hard",
+      "q": "In Bangladesh, which dish is traditionally eaten with fried hilsa on Pohela Boishakh?",
+      "options": ["Panta bhat", "Biryani", "Fried rice", "Khichuri"],
+      "answer": 0,
+      "explanation": "Panta bhat is leftover rice soaked in water overnight, eaten with fried hilsa, onion and chilli at the new year."
+    },
+    {
+      "id": "shorshe-ilish-q27",
+      "difficulty": "hard",
+      "q": "In Odisha, hilsa is known by which name?",
+      "options": ["Bombil", "Ilishi", "Rohu", "Palla"],
+      "answer": 1,
+      "explanation": "In Odia, the hilsa is called ilishi, and it is cooked with mustard paste there too."
+    },
+    {
+      "id": "shorshe-ilish-q28",
+      "difficulty": "hard",
+      "q": "In Bengali, what does shada shorshe refer to?",
+      "options": ["Mustard greens", "White or yellow mustard", "Black mustard", "Mustard oil"],
+      "answer": 1,
+      "explanation": "Shada means white, so shada shorshe is white or yellow mustard, as opposed to kalo, the black mustard."
+    },
+    {
+      "id": "shorshe-ilish-q29",
+      "difficulty": "hard",
+      "q": "Pabda, cooked in Bengal in mustard paste, is what kind of fish?",
+      "options": ["A catfish", "A carp", "A mackerel", "A herring"],
+      "answer": 0,
+      "explanation": "Pabda is a small, slender freshwater catfish, prized for its delicate flesh."
+    },
+    {
+      "id": "shorshe-ilish-q30",
+      "difficulty": "hard",
+      "q": "In popular Bengali lore about Ghotis and Bangals, which fish do Bangals favour?",
+      "options": ["Bhetki", "Prawn", "Hilsa", "Rohu"],
+      "answer": 2,
+      "explanation": "By popular lore, Bangals from East Bengal prefer ilish, while Ghotis from the west prefer prawns."
+    }
+  ]
+}

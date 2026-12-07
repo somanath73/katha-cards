@@ -1,0 +1,245 @@
+{
+  "cardId": "vada-pav",
+  "questions": [
+    {
+      "id": "vada-pav-q01",
+      "difficulty": "easy",
+      "q": "Vada pav is the iconic street snack of which Indian city?",
+      "options": ["Nagpur", "Ahmedabad", "Mumbai", "Pune"],
+      "answer": 2,
+      "explanation": "Vada pav is Mumbai's best-known street food, sold from stalls and carts across the city and beyond."
+    },
+    {
+      "id": "vada-pav-q02",
+      "difficulty": "easy",
+      "q": "What is the main ingredient inside the vada of a vada pav?",
+      "options": ["Paneer", "Onion", "Cauliflower", "Potato"],
+      "answer": 3,
+      "explanation": "The vada is a spiced mash of potato, shaped into a ball, coated in batter and fried."
+    },
+    {
+      "id": "vada-pav-q03",
+      "difficulty": "easy",
+      "q": "What does pav mean, as in vada pav?",
+      "options": ["A bread roll", "A flatbread", "A chutney", "A fried snack"],
+      "answer": 0,
+      "explanation": "Pav is the soft bread roll in which the hot potato vada is tucked."
+    },
+    {
+      "id": "vada-pav-q04",
+      "difficulty": "easy",
+      "q": "Which flour makes the batter that coats the potato vada?",
+      "options": ["Wheat flour", "Maize flour", "Rice flour", "Gram flour"],
+      "answer": 3,
+      "explanation": "Besan, the gram flour, gives the vada its golden, crunchy coating."
+    },
+    {
+      "id": "vada-pav-q05",
+      "difficulty": "easy",
+      "q": "Which dry chutney, spread inside the pav, gives vada pav its kick?",
+      "options": ["Mango chutney", "Mint chutney", "Garlic chutney", "Tamarind chutney"],
+      "answer": 2,
+      "explanation": "A dry, red chutney of garlic, chilli and dried coconut is rubbed into the bun."
+    },
+    {
+      "id": "vada-pav-q06",
+      "difficulty": "easy",
+      "q": "Vada pav is the signature snack of which state?",
+      "options": ["Gujarat", "Goa", "Karnataka", "Maharashtra"],
+      "answer": 3,
+      "explanation": "Vada pav belongs to Maharashtra, and Mumbai is its capital."
+    },
+    {
+      "id": "vada-pav-q07",
+      "difficulty": "easy",
+      "q": "Which vendor is widely credited with creating the vada pav?",
+      "options": ["Prakash Joshi", "Ashok Vaidya", "Sudhir Gokhale", "Ramesh Naik"],
+      "answer": 1,
+      "explanation": "Ashok Vaidya is widely credited as the Mumbai vendor who first put a potato vada into a pav."
+    },
+    {
+      "id": "vada-pav-q08",
+      "difficulty": "easy",
+      "q": "How is the potato vada cooked?",
+      "options": ["Roasted on a griddle", "Deep-fried", "Steamed", "Baked"],
+      "answer": 1,
+      "explanation": "The batter-coated potato balls are deep-fried until golden."
+    },
+    {
+      "id": "vada-pav-q09",
+      "difficulty": "easy",
+      "q": "Outside which Mumbai railway station is vada pav said to have first been sold?",
+      "options": ["Dadar", "Thane", "Churchgate", "Bandra"],
+      "answer": 0,
+      "explanation": "Dadar, one of Mumbai's busiest stations, is where the snack is widely said to have started."
+    },
+    {
+      "id": "vada-pav-q10",
+      "difficulty": "easy",
+      "q": "Is vada pav a vegetarian snack?",
+      "options": ["Yes", "No, it contains chicken", "No, it contains egg", "No, it contains fish"],
+      "answer": 0,
+      "explanation": "The vada is potato, and the pav, chutneys and fried chillies contain no meat, so the snack is vegetarian."
+    },
+    {
+      "id": "vada-pav-q11",
+      "difficulty": "medium",
+      "q": "Pav is traditionally credited to which European influence on Indian cooking?",
+      "options": ["Danish", "Portuguese", "French", "Dutch"],
+      "answer": 1,
+      "explanation": "The name pav is thought to come from the Portuguese pao, meaning bread, as the roll arrived with them in western India."
+    },
+    {
+      "id": "vada-pav-q12",
+      "difficulty": "medium",
+      "q": "Which dried ingredient, along with garlic and red chilli, goes into the dry chutney of vada pav?",
+      "options": ["Dried coconut", "Dried tamarind", "Dried mango", "Dried ginger"],
+      "answer": 0,
+      "explanation": "Dry coconut, ground with garlic and red chilli, gives the chutney its flavour and texture."
+    },
+    {
+      "id": "vada-pav-q13",
+      "difficulty": "medium",
+      "q": "Which leaves are tempered with mustard seeds in the potato mixture of the vada?",
+      "options": ["Bay leaves", "Mint leaves", "Fenugreek leaves", "Curry leaves"],
+      "answer": 3,
+      "explanation": "Mustard seeds and curry leaves are sizzled in oil and stirred into the mashed potato."
+    },
+    {
+      "id": "vada-pav-q14",
+      "difficulty": "medium",
+      "q": "Which spice colours the potato filling of the vada yellow?",
+      "options": ["Red chilli", "Cumin", "Turmeric", "Saffron"],
+      "answer": 2,
+      "explanation": "Turmeric gives the filling its colour."
+    },
+    {
+      "id": "vada-pav-q15",
+      "difficulty": "medium",
+      "q": "Which pungent root is typically ground with garlic and green chilli into the vada's potato filling?",
+      "options": ["Galangal", "Horseradish", "Radish", "Ginger"],
+      "answer": 3,
+      "explanation": "Ginger, garlic and green chilli form the basic seasoning of the potato mixture."
+    },
+    {
+      "id": "vada-pav-q16",
+      "difficulty": "medium",
+      "q": "What is a vada in Indian cooking?",
+      "options": ["A sweet dumpling", "A fried savoury fritter", "A steamed cake", "A flatbread"],
+      "answer": 1,
+      "explanation": "Vadas are fried savoury snacks, made from potato, lentils or other ingredients."
+    },
+    {
+      "id": "vada-pav-q17",
+      "difficulty": "medium",
+      "q": "In Maharashtra, the potato vada of vada pav is commonly called what?",
+      "options": ["Medu vada", "Batata vada", "Dal vada", "Sabudana vada"],
+      "answer": 1,
+      "explanation": "Batata is the Marathi word for potato, so the fried potato ball is simply batata vada."
+    },
+    {
+      "id": "vada-pav-q18",
+      "difficulty": "medium",
+      "q": "What does lasun mean in Marathi, as in lasun chutney?",
+      "options": ["Chilli", "Onion", "Garlic", "Ginger"],
+      "answer": 2,
+      "explanation": "Lasun is garlic, the main flavour of the dry chutney in vada pav."
+    },
+    {
+      "id": "vada-pav-q19",
+      "difficulty": "medium",
+      "q": "Which Gujarati snack of a spiced potato filling in a bun with pomegranate and peanuts is a cousin of vada pav?",
+      "options": ["Dabeli", "Khichu", "Handvo", "Pav bhaji"],
+      "answer": 0,
+      "explanation": "Dabeli comes from Kutch in Gujarat and, like vada pav, tucks a spiced potato mixture into a pav."
+    },
+    {
+      "id": "vada-pav-q20",
+      "difficulty": "medium",
+      "q": "Which Maharashtrian vada is made from soaked tapioca pearls and peanuts?",
+      "options": ["Medu vada", "Batata vada", "Dahi vada", "Sabudana vada"],
+      "answer": 3,
+      "explanation": "Sabudana vada is a crisp fritter often eaten on fasting days in Maharashtra."
+    },
+    {
+      "id": "vada-pav-q21",
+      "difficulty": "medium",
+      "q": "Which Mumbai chaat of puffed rice, sev and chutneys is as famous as vada pav?",
+      "options": ["Bhelpuri", "Raj kachori", "Aloo tikki", "Papdi chaat"],
+      "answer": 0,
+      "explanation": "Bhelpuri is made from puffed rice with sev, onion and chutneys and is a staple of Mumbai's Chowpatty."
+    },
+    {
+      "id": "vada-pav-q22",
+      "difficulty": "medium",
+      "q": "Which sorghum flatbread, often eaten with pithla, is a staple of rural Maharashtra?",
+      "options": ["Jowar bhakri", "Ragi roti", "Makki roti", "Bajra thepla"],
+      "answer": 0,
+      "explanation": "Jowar bhakri, made from sorghum, is a traditional Maharashtrian flatbread, served with thecha or pithla."
+    },
+    {
+      "id": "vada-pav-q23",
+      "difficulty": "hard",
+      "q": "By what nickname is vada pav widely known?",
+      "options": ["The Mumbai taco", "The Konkan roll", "The Deccan sandwich", "The Bombay burger"],
+      "answer": 3,
+      "explanation": "A spiced potato patty in a bun, vada pav is often called the Bombay burger, the city's own fast food."
+    },
+    {
+      "id": "vada-pav-q24",
+      "difficulty": "hard",
+      "q": "What are the soft, square pav rolls baked together in a batch in Mumbai bakeries called?",
+      "options": ["Poi", "Bun maska", "Ladi pav", "Kulcha"],
+      "answer": 2,
+      "explanation": "Ladi pav are baked in a tray, joined at the sides, and pulled apart at the counter."
+    },
+    {
+      "id": "vada-pav-q25",
+      "difficulty": "hard",
+      "q": "Which north Indian snack is a stuffed bread slice dipped in gram-flour batter and fried?",
+      "options": ["Bread pakora", "Aloo tikki", "Papdi chaat", "Samosa"],
+      "answer": 0,
+      "explanation": "Bread pakora, a Delhi and Punjab favourite, is a batter-fried slice often stuffed with spiced potato."
+    },
+    {
+      "id": "vada-pav-q26",
+      "difficulty": "hard",
+      "q": "What is gram flour traditionally called in Marathi, as in pithla?",
+      "options": ["Sattu", "Atta", "Pith", "Maida"],
+      "answer": 2,
+      "explanation": "Pith is the Marathi word for gram flour, which is the origin of pithla."
+    },
+    {
+      "id": "vada-pav-q27",
+      "difficulty": "hard",
+      "q": "Which Mumbai street snack features potato patties served with a white pea curry?",
+      "options": ["Pav bhaji", "Ragda pattice", "Bhel puri", "Dabeli"],
+      "answer": 1,
+      "explanation": "Ragda pattice consists of crisp potato patties, white pea curry and chutneys, and is a classic of Mumbai's chaat stalls."
+    },
+    {
+      "id": "vada-pav-q28",
+      "difficulty": "hard",
+      "q": "Which Maharashtrian snack is made from gram flour and coriander, steamed, cut and then fried?",
+      "options": ["Sabudana vada", "Batata vada", "Kothimbir vadi", "Alu vadi"],
+      "answer": 2,
+      "explanation": "Kothimbir vadi is a steamed coriander and gram-flour loaf, sliced and fried."
+    },
+    {
+      "id": "vada-pav-q29",
+      "difficulty": "hard",
+      "q": "What are mustard seeds called in Marathi?",
+      "options": ["Jire", "Mohri", "Methi dana", "Ova"],
+      "answer": 1,
+      "explanation": "Mohri, the mustard seed, is the first spice to be popped in hot oil in many Maharashtrian dishes."
+    },
+    {
+      "id": "vada-pav-q30",
+      "difficulty": "hard",
+      "q": "Which South Indian vada is a ring-shaped fritter made from urad dal batter?",
+      "options": ["Paruppu vada", "Medu vada", "Aloo bonda", "Masala vada"],
+      "answer": 1,
+      "explanation": "Medu vada is a crisp, doughnut-shaped fritter of urad dal, served with sambar and chutney."
+    }
+  ]
+}

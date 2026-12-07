@@ -1,0 +1,245 @@
+{
+  "cardId": "sel-roti",
+  "questions": [
+    {
+      "id": "sel-roti-q01",
+      "difficulty": "easy",
+      "q": "Sel roti is a ring-shaped bread made from a batter of which flour?",
+      "options": ["Rice flour", "Gram flour", "Wheat flour", "Maize flour"],
+      "answer": 0,
+      "explanation": "Sel roti is made of rice-flour batter, poured in a ring into hot oil."
+    },
+    {
+      "id": "sel-roti-q02",
+      "difficulty": "easy",
+      "q": "Sel roti is made for Dashain and which other festival?",
+      "options": ["Lohri", "Tihar", "Onam", "Pongal"],
+      "answer": 1,
+      "explanation": "Nepali-speaking families make sel roti in large batches for Dashain and Tihar, to share with relatives."
+    },
+    {
+      "id": "sel-roti-q03",
+      "difficulty": "easy",
+      "q": "How is sel roti cooked?",
+      "options": ["Baked", "Steamed", "Roasted on a griddle", "Deep-fried"],
+      "answer": 3,
+      "explanation": "The batter is poured in a circle into hot oil, and fried until golden and crisp."
+    },
+    {
+      "id": "sel-roti-q04",
+      "difficulty": "easy",
+      "q": "Sel roti is a festive bread of which community?",
+      "options": ["Nepali-speaking families", "Malayali families", "Gujarati families", "Odia families"],
+      "answer": 0,
+      "explanation": "It is made by Nepali-speaking families in Sikkim, Darjeeling and Nepal."
+    },
+    {
+      "id": "sel-roti-q05",
+      "difficulty": "easy",
+      "q": "Sel roti is also made in which hill town of West Bengal?",
+      "options": ["Shimla", "Darjeeling", "Munnar", "Ooty"],
+      "answer": 1,
+      "explanation": "Darjeeling and Kalimpong, with large Nepali-speaking communities, make sel roti for festivals."
+    },
+    {
+      "id": "sel-roti-q06",
+      "difficulty": "easy",
+      "q": "Which sweetener goes into the batter of sel roti?",
+      "options": ["Sugar", "Honey", "Molasses", "Maple syrup"],
+      "answer": 0,
+      "explanation": "Sugar is mixed into the rice batter, which gives sel roti its gentle sweetness and golden colour."
+    },
+    {
+      "id": "sel-roti-q07",
+      "difficulty": "easy",
+      "q": "Its ring shape makes sel roti look like which fried treat?",
+      "options": ["A croissant", "A pancake", "A doughnut", "A pretzel"],
+      "answer": 2,
+      "explanation": "Sel roti is a ring of fried batter, much like a thin, crisp doughnut."
+    },
+    {
+      "id": "sel-roti-q08",
+      "difficulty": "easy",
+      "q": "What is the texture of sel roti?",
+      "options": ["Crisp outside, soft within", "Chewy and tough", "Dry and crumbly", "Flaky and layered"],
+      "answer": 0,
+      "explanation": "The ring has a crisp, golden outside and a soft, airy inside."
+    },
+    {
+      "id": "sel-roti-q09",
+      "difficulty": "easy",
+      "q": "How does sel roti taste?",
+      "options": ["Sour", "Bitter", "Mildly sweet", "Very spicy"],
+      "answer": 2,
+      "explanation": "The batter is lightly sweetened, which is why sel roti is eaten as a snack as well as with savoury curries."
+    },
+    {
+      "id": "sel-roti-q10",
+      "difficulty": "easy",
+      "q": "Sel roti is a much-loved festive bread of which country, besides India's Himalayan hills?",
+      "options": ["Sri Lanka", "Myanmar", "Nepal", "Bangladesh"],
+      "answer": 2,
+      "explanation": "Sel roti is a festive bread of Nepal, made for Dashain and Tihar, and also of Nepali-speaking families elsewhere."
+    },
+    {
+      "id": "sel-roti-q11",
+      "difficulty": "medium",
+      "q": "Sel roti is commonly eaten with a curry of which vegetable?",
+      "options": ["Potato", "Okra", "Drumstick", "Bitter gourd"],
+      "answer": 0,
+      "explanation": "A spiced potato curry is a popular partner for the soft, mildly sweet ring."
+    },
+    {
+      "id": "sel-roti-q12",
+      "difficulty": "medium",
+      "q": "For traditional sel roti, how is the rice prepared for the batter?",
+      "options": ["Fermented for a week", "Boiled, then mashed", "Soaked, then ground", "Roasted, then powdered"],
+      "answer": 2,
+      "explanation": "Rice is soaked for some hours and ground into a thick batter, though many cooks now use rice flour."
+    },
+    {
+      "id": "sel-roti-q13",
+      "difficulty": "medium",
+      "q": "Which fat is commonly added to sel roti batter for richness?",
+      "options": ["Coconut oil", "Lard", "Ghee", "Olive oil"],
+      "answer": 2,
+      "explanation": "Ghee or butter is mixed into the batter, giving sel roti its rich taste and soft crumb."
+    },
+    {
+      "id": "sel-roti-q14",
+      "difficulty": "medium",
+      "q": "Which fruit is sometimes mashed into sel roti batter?",
+      "options": ["Pineapple", "Mango", "Papaya", "Banana"],
+      "answer": 3,
+      "explanation": "Some families add ripe banana to the batter for extra sweetness and softness."
+    },
+    {
+      "id": "sel-roti-q15",
+      "difficulty": "medium",
+      "q": "How is the ring of sel roti formed?",
+      "options": ["Dough is rolled and joined", "It is cut from a sheet", "It is pressed in a mould", "Batter is poured in a circle into hot oil"],
+      "answer": 3,
+      "explanation": "The cook pours thin batter by hand or from a cone in a ring into the oil, a skill that takes practice."
+    },
+    {
+      "id": "sel-roti-q16",
+      "difficulty": "medium",
+      "q": "With which hot drink is sel roti very often eaten?",
+      "options": ["Coffee", "Hot chocolate", "Tea", "Kahwa"],
+      "answer": 2,
+      "explanation": "A cup of milky tea with sel roti is a common festive breakfast or snack."
+    },
+    {
+      "id": "sel-roti-q17",
+      "difficulty": "medium",
+      "q": "Why is sel roti handy at festival time?",
+      "options": ["It is eaten frozen", "It needs no cooking", "It is made from leftovers", "It keeps for several days"],
+      "answer": 3,
+      "explanation": "Sel roti stays good for days, so it is made in batches and shared with visiting relatives."
+    },
+    {
+      "id": "sel-roti-q18",
+      "difficulty": "medium",
+      "q": "Besides West Bengal's hills, in which Indian state is sel roti a festive staple?",
+      "options": ["Punjab", "Goa", "Kerala", "Sikkim"],
+      "answer": 3,
+      "explanation": "Sel roti is made by Nepali-speaking families in Sikkim, Darjeeling and other Himalayan areas."
+    },
+    {
+      "id": "sel-roti-q19",
+      "difficulty": "medium",
+      "q": "Which ring-shaped crisp snack of Karnataka is made with rice flour?",
+      "options": ["Nippattu", "Kodubale", "Shankarpali", "Congress kadalekai"],
+      "answer": 1,
+      "explanation": "Kodubale, which means ring in Kannada, is a crisp, spicy snack in the shape of a ring."
+    },
+    {
+      "id": "sel-roti-q20",
+      "difficulty": "medium",
+      "q": "Plain sel roti, made without egg, is what kind of food?",
+      "options": ["Contains meat stock", "Non-vegetarian", "Pescatarian", "Vegetarian"],
+      "answer": 3,
+      "explanation": "Sel roti is made from rice, sugar, ghee and milk or water, so it is a vegetarian food."
+    },
+    {
+      "id": "sel-roti-q21",
+      "difficulty": "medium",
+      "q": "In sel roti, what does the word roti mean?",
+      "options": ["Ring", "Bread", "Rice", "Sweet"],
+      "answer": 1,
+      "explanation": "Roti is the common word for bread, and sel roti is a sweet ring of fried rice bread."
+    },
+    {
+      "id": "sel-roti-q22",
+      "difficulty": "medium",
+      "q": "Which everyday meal of lentils and rice is a staple of Nepali-speaking homes?",
+      "options": ["Biryani", "Dal bhat", "Pulao", "Pongal"],
+      "answer": 1,
+      "explanation": "Dal bhat, lentil soup with rice and sides, is the daily meal, while sel roti is kept for festivals."
+    },
+    {
+      "id": "sel-roti-q23",
+      "difficulty": "hard",
+      "q": "What is gundruk, a food of Nepali-speaking families in the hills?",
+      "options": ["Rice beer", "Dried fish", "Fermented leafy greens", "Fermented soybean"],
+      "answer": 2,
+      "explanation": "Gundruk is made by fermenting and drying the leaves of mustard, radish or cauliflower."
+    },
+    {
+      "id": "sel-roti-q24",
+      "difficulty": "hard",
+      "q": "Chhurpi, eaten in the Darjeeling hills and Sikkim, is what?",
+      "options": ["A noodle soup", "A dried cheese", "A pickle", "A rice bread"],
+      "answer": 1,
+      "explanation": "Chhurpi is cheese made from yak or cow milk; the hard kind is chewed for a long time as a snack."
+    },
+    {
+      "id": "sel-roti-q25",
+      "difficulty": "hard",
+      "q": "Which Tibetan noodle soup is also popular in Darjeeling, where sel roti is made?",
+      "options": ["Pho", "Ramen", "Laksa", "Thukpa"],
+      "answer": 3,
+      "explanation": "Darjeeling's kitchens mix Nepali and Tibetan dishes, so Thukpa is as common as sel roti."
+    },
+    {
+      "id": "sel-roti-q26",
+      "difficulty": "hard",
+      "q": "Which fermented soybean is eaten in Sikkim and the Darjeeling hills?",
+      "options": ["Kinema", "Tempeh", "Miso", "Natto"],
+      "answer": 0,
+      "explanation": "Kinema, boiled soybean left to ferment in a warm place, is cooked as a curry in the eastern Himalaya."
+    },
+    {
+      "id": "sel-roti-q27",
+      "difficulty": "hard",
+      "q": "Which spice is sometimes added to sel roti batter for fragrance?",
+      "options": ["Cardamom", "Cumin", "Turmeric", "Fenugreek"],
+      "answer": 0,
+      "explanation": "A little ground cardamom is a common addition to the sweet batter in many homes."
+    },
+    {
+      "id": "sel-roti-q28",
+      "difficulty": "hard",
+      "q": "Tongba, a warm Himalayan drink, is made from which fermented grain?",
+      "options": ["Oats", "Millet", "Wheat", "Maize"],
+      "answer": 1,
+      "explanation": "Fermented finger millet is packed into a vessel, hot water is poured over it, and it is sipped through a bamboo straw."
+    },
+    {
+      "id": "sel-roti-q29",
+      "difficulty": "hard",
+      "q": "In what kind of pan is sel roti usually deep-fried?",
+      "options": ["A deep, round karahi", "A shallow baking tray", "A clay tandoor", "A flat tawa"],
+      "answer": 0,
+      "explanation": "A deep karahi holds enough hot oil for the ring of batter to float and puff as it fries."
+    },
+    {
+      "id": "sel-roti-q30",
+      "difficulty": "hard",
+      "q": "Which very hot round chilli of Sikkim is a favourite in hill pickles?",
+      "options": ["Kanthari", "Dalle khursani", "Byadgi", "Bhut jolokia"],
+      "answer": 1,
+      "explanation": "Dalle khursani is small, round and fiery, and is pickled or ground into chutneys in Sikkim and Darjeeling."
+    }
+  ]
+}

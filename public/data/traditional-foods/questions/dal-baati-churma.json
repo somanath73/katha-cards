@@ -1,0 +1,245 @@
+{
+  "cardId": "dal-baati-churma",
+  "questions": [
+    {
+      "id": "dal-baati-churma-q01",
+      "difficulty": "easy",
+      "q": "Dal baati churma is the signature meal of which state?",
+      "options": ["Punjab", "Kerala", "Rajasthan", "Assam"],
+      "answer": 2,
+      "explanation": "Dal baati churma is the best-known festive meal of Rajasthan, served at weddings, feasts and celebrations."
+    },
+    {
+      "id": "dal-baati-churma-q02",
+      "difficulty": "easy",
+      "q": "What is the baati in dal baati churma?",
+      "options": ["A thin fried bread", "A steamed rice cake", "A sweet milk fudge", "A hard baked wheat ball"],
+      "answer": 3,
+      "explanation": "Baati is a dense ball of wheat-flour dough, baked until the outside is hard and crisp."
+    },
+    {
+      "id": "dal-baati-churma-q03",
+      "difficulty": "easy",
+      "q": "What is baati traditionally broken open and dunked in?",
+      "options": ["Ghee", "Mustard oil", "Coconut oil", "Sesame oil"],
+      "answer": 0,
+      "explanation": "Baati is cracked open and soaked in generous amounts of ghee before it is eaten with the dal."
+    },
+    {
+      "id": "dal-baati-churma-q04",
+      "difficulty": "easy",
+      "q": "Churma, the sweet part of the meal, is made by crushing what?",
+      "options": ["Papad", "Rice", "Baati", "Roti"],
+      "answer": 2,
+      "explanation": "Churma is crushed baati mixed with ghee and sugar or jaggery, making a rich sweet crumble."
+    },
+    {
+      "id": "dal-baati-churma-q05",
+      "difficulty": "easy",
+      "q": "How is baati traditionally cooked?",
+      "options": ["Baked over hot embers", "Steamed in a pot", "Boiled in milk", "Deep-fried in oil"],
+      "answer": 0,
+      "explanation": "Baati was traditionally baked in a fire's embers, and is now often baked in an oven or tandoor."
+    },
+    {
+      "id": "dal-baati-churma-q06",
+      "difficulty": "easy",
+      "q": "Panchmel dal, served with baati, is made from how many kinds of lentils?",
+      "options": ["Nine", "Three", "Seven", "Five"],
+      "answer": 3,
+      "explanation": "Panch means five and mel means mixture, so panchmel dal blends five lentils into a thick, spiced dal."
+    },
+    {
+      "id": "dal-baati-churma-q07",
+      "difficulty": "easy",
+      "q": "What does churma get sweetened with, apart from sugar?",
+      "options": ["Honey", "Jaggery", "Date syrup", "Condensed milk"],
+      "answer": 1,
+      "explanation": "Churma is sweetened with sugar or with jaggery, called gur, and often scented with cardamom."
+    },
+    {
+      "id": "dal-baati-churma-q08",
+      "difficulty": "easy",
+      "q": "What shape is a baati?",
+      "options": ["A thin disc", "A flat triangle", "A hard round ball", "A long tube"],
+      "answer": 2,
+      "explanation": "Baati is shaped by hand into a round ball of dough, which bakes up crisp outside and soft inside."
+    },
+    {
+      "id": "dal-baati-churma-q09",
+      "difficulty": "easy",
+      "q": "The dal in dal baati churma means what?",
+      "options": ["Sweet crumble", "Lentils", "Clarified butter", "Wheat ball"],
+      "answer": 1,
+      "explanation": "Dal means lentils, baati is the baked wheat ball, and churma is the sweet crumble."
+    },
+    {
+      "id": "dal-baati-churma-q10",
+      "difficulty": "easy",
+      "q": "Dal baati churma is made mostly from which grain's flour?",
+      "options": ["Wheat", "Ragi", "Rice", "Sago"],
+      "answer": 0,
+      "explanation": "The baati dough is made of wheat flour, usually coarse, and churma is made by crushing the baked baati."
+    },
+    {
+      "id": "dal-baati-churma-q11",
+      "difficulty": "medium",
+      "q": "Dal bafla is a speciality of which region of Madhya Pradesh?",
+      "options": ["Baghelkhand", "Malwa", "Nimar", "Bundelkhand"],
+      "answer": 1,
+      "explanation": "Bafla is the Malwa cousin of baati, associated with Indore, Ujjain and the surrounding plateau."
+    },
+    {
+      "id": "dal-baati-churma-q12",
+      "difficulty": "medium",
+      "q": "Unlike baati, bafla is first what?",
+      "options": ["Pickled", "Smoked", "Fried", "Boiled"],
+      "answer": 3,
+      "explanation": "Bafla is boiled in water before baking, which makes it softer and less hard than baati."
+    },
+    {
+      "id": "dal-baati-churma-q13",
+      "difficulty": "medium",
+      "q": "Which Bihari dish of sattu-stuffed baked wheat balls is a close cousin of baati?",
+      "options": ["Puran poli", "Poori", "Bafla", "Litti"],
+      "answer": 3,
+      "explanation": "Litti is stuffed with spiced sattu and served with chokha, in the same family as baati."
+    },
+    {
+      "id": "dal-baati-churma-q14",
+      "difficulty": "medium",
+      "q": "Which fiery chutney is the classic accompaniment to dal baati?",
+      "options": ["Tamarind chutney", "Garlic chutney", "Coconut chutney", "Mint chutney"],
+      "answer": 1,
+      "explanation": "A red chilli and garlic chutney, lehsun ki chutney, adds heat to the rich dal and baati."
+    },
+    {
+      "id": "dal-baati-churma-q15",
+      "difficulty": "medium",
+      "q": "The name churma is linked with a Hindi word meaning to do what?",
+      "options": ["Churn", "Crush", "Sweeten", "Bake"],
+      "answer": 1,
+      "explanation": "Churma comes from chur, to crush or powder, as the baked baati is crumbled to make it."
+    },
+    {
+      "id": "dal-baati-churma-q16",
+      "difficulty": "medium",
+      "q": "Which fragrant spice is typically added to churma?",
+      "options": ["Mustard", "Cumin", "Asafoetida", "Cardamom"],
+      "answer": 3,
+      "explanation": "Crushed cardamom and chopped nuts are common in churma."
+    },
+    {
+      "id": "dal-baati-churma-q17",
+      "difficulty": "medium",
+      "q": "Churma is sometimes shaped into balls called what?",
+      "options": ["Rava ladoo", "Boondi ladoo", "Besan ladoo", "Churma ladoo"],
+      "answer": 3,
+      "explanation": "Churma ladoo is churma shaped into balls with ghee and sugar, and is made for festivals."
+    },
+    {
+      "id": "dal-baati-churma-q18",
+      "difficulty": "medium",
+      "q": "Rajasthani kadhi, often served with baati, is thickened with which flour?",
+      "options": ["Semolina", "Cornflour", "Gram flour", "Rice flour"],
+      "answer": 2,
+      "explanation": "Rajasthani kadhi is a tangy yoghurt curry thickened with gram flour, or besan."
+    },
+    {
+      "id": "dal-baati-churma-q19",
+      "difficulty": "medium",
+      "q": "Which Rajasthani curry of gram-flour dumplings in a yoghurt gravy often shares the thali?",
+      "options": ["Gatte ki sabzi", "Laal maas", "Ker sangri", "Bajre ki khichdi"],
+      "answer": 0,
+      "explanation": "Gatte are gram-flour dumplings, first boiled and then simmered in a spiced yoghurt gravy."
+    },
+    {
+      "id": "dal-baati-churma-q20",
+      "difficulty": "medium",
+      "q": "Which millet is the traditional grain for Rajasthan's rotis?",
+      "options": ["Foxtail millet", "Bajra", "Ragi", "Barnyard millet"],
+      "answer": 1,
+      "explanation": "Bajre ki roti, made of pearl millet, is a staple of rural Rajasthan, eaten with ghee and jaggery."
+    },
+    {
+      "id": "dal-baati-churma-q21",
+      "difficulty": "medium",
+      "q": "Which Jodhpur snack is a large green chilli, stuffed and fried in gram-flour batter?",
+      "options": ["Mirchi vada", "Moong dal pakora", "Pyaaz kachori", "Mawa kachori"],
+      "answer": 0,
+      "explanation": "Jodhpur's mirchi vada is a fat green chilli stuffed with potato or masala and fried in a besan coat."
+    },
+    {
+      "id": "dal-baati-churma-q22",
+      "difficulty": "medium",
+      "q": "Panchmel dal is also sold under which name meaning five jewels?",
+      "options": ["Dal fry", "Dal tadka", "Panchratna dal", "Dal makhani"],
+      "answer": 2,
+      "explanation": "Panchratna, meaning five jewels, is another name for the five-lentil dal served with baati."
+    },
+    {
+      "id": "dal-baati-churma-q23",
+      "difficulty": "hard",
+      "q": "Ghee rubbed into baati dough to make it short and crumbly is called what?",
+      "options": ["Moyan", "Dum", "Chaunk", "Tadka"],
+      "answer": 0,
+      "explanation": "Moyan, fat worked into the flour, makes the baked baati crumble when broken, so it soaks up ghee."
+    },
+    {
+      "id": "dal-baati-churma-q24",
+      "difficulty": "hard",
+      "q": "In litti chokha, what is the chokha?",
+      "options": ["A fried batter", "A sweet dumpling", "Spiced mashed vegetables", "A tamarind chutney"],
+      "answer": 2,
+      "explanation": "Chokha is a mash of roasted vegetables such as brinjal, tomato and potato, seasoned with mustard oil."
+    },
+    {
+      "id": "dal-baati-churma-q25",
+      "difficulty": "hard",
+      "q": "Litti is stuffed with sattu, the flour of which roasted pulse?",
+      "options": ["Gram", "Urad", "Moong", "Masoor"],
+      "answer": 0,
+      "explanation": "Sattu is usually roasted gram, ground and mixed with spices and mustard oil as a litti stuffing."
+    },
+    {
+      "id": "dal-baati-churma-q26",
+      "difficulty": "hard",
+      "q": "Traditional bilona ghee is made by churning what?",
+      "options": ["Curd", "Buttermilk", "Paneer", "Fresh milk"],
+      "answer": 0,
+      "explanation": "In the bilona method, set curd is churned into butter, which is then simmered into ghee."
+    },
+    {
+      "id": "dal-baati-churma-q27",
+      "difficulty": "hard",
+      "q": "Which drought-hardy bean of the Thar is a staple of Rajasthani dals?",
+      "options": ["Soya bean", "Moth bean", "Lima bean", "Kidney bean"],
+      "answer": 1,
+      "explanation": "Moth, a hardy pulse of arid Rajasthan, is made into dals, snacks and bhujia."
+    },
+    {
+      "id": "dal-baati-churma-q28",
+      "difficulty": "hard",
+      "q": "Which Gujarati one-pot dish has wheat-flour pieces simmered in toor dal?",
+      "options": ["Handvo", "Khichdi", "Dal dhokli", "Undhiyu"],
+      "answer": 2,
+      "explanation": "Dal dhokli is a sweet-and-sour Gujarati dal with spiced wheat dough pieces cooked in it."
+    },
+    {
+      "id": "dal-baati-churma-q29",
+      "difficulty": "hard",
+      "q": "Which Indore market turns into a night street-food lane after the jewellers close?",
+      "options": ["Chandni Chowk", "Sarafa Bazaar", "Johari Bazaar", "Mohammed Ali Road"],
+      "answer": 1,
+      "explanation": "Sarafa Bazaar, a jewellers' market by day, becomes a night food lane famed for sweets and snacks."
+    },
+    {
+      "id": "dal-baati-churma-q30",
+      "difficulty": "hard",
+      "q": "Which Rajasthani pilgrim town is famed for malpua served with rabri?",
+      "options": ["Mount Abu", "Ranthambore", "Nathdwara", "Pushkar"],
+      "answer": 3,
+      "explanation": "Pushkar's malpua, a syrup-soaked pancake served with thickened sweet milk, is a well-known local treat."
+    }
+  ]
+}

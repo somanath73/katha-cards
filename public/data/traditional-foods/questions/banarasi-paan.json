@@ -1,0 +1,245 @@
+{
+  "cardId": "banarasi-paan",
+  "questions": [
+    {
+      "id": "banarasi-paan-q01",
+      "difficulty": "easy",
+      "q": "Banarasi paan is built around which kind of leaf?",
+      "options": ["Curry leaf", "Banana leaf", "Betel leaf", "Mint leaf"],
+      "answer": 2,
+      "explanation": "The paan is a fresh betel leaf folded around its fillings and eaten whole."
+    },
+    {
+      "id": "banarasi-paan-q02",
+      "difficulty": "easy",
+      "q": "What is Banarasi paan mainly eaten as?",
+      "options": ["A mouth freshener after meals", "A cooling summer drink", "A breakfast pancake", "A starter before meals"],
+      "answer": 0,
+      "explanation": "Paan is traditionally chewed at the end of a meal, to freshen the mouth and round off the feast."
+    },
+    {
+      "id": "banarasi-paan-q03",
+      "difficulty": "easy",
+      "q": "Banarasi paan takes its name from the old name of which city?",
+      "options": ["Ayodhya", "Varanasi", "Lucknow", "Prayagraj"],
+      "answer": 1,
+      "explanation": "Banaras is the older name of Varanasi, the holy city on the Ganga in Uttar Pradesh."
+    },
+    {
+      "id": "banarasi-paan-q04",
+      "difficulty": "easy",
+      "q": "Which sweet preserve of rose petals fills a sweet Banarasi paan?",
+      "options": ["Gulkand", "Rooh Afza", "Murabba", "Chyawanprash"],
+      "answer": 0,
+      "explanation": "Gulkand is made by layering rose petals with sugar, and gives meetha paan its sweet floral heart."
+    },
+    {
+      "id": "banarasi-paan-q05",
+      "difficulty": "easy",
+      "q": "What is the Hindi name for the areca nut found in paan?",
+      "options": ["Supari", "Saunf", "Elaichi", "Laung"],
+      "answer": 0,
+      "explanation": "Supari is the areca nut, sliced or chopped small and wrapped inside the paan."
+    },
+    {
+      "id": "banarasi-paan-q06",
+      "difficulty": "easy",
+      "q": "What is the Hindi name for the slaked lime smeared on a betel leaf?",
+      "options": ["Gulkand", "Chuna", "Kattha", "Mishri"],
+      "answer": 1,
+      "explanation": "Chuna is slaked lime, a white paste that is brushed lightly on the leaf before the other fillings go in."
+    },
+    {
+      "id": "banarasi-paan-q07",
+      "difficulty": "easy",
+      "q": "A ready-folded paan, often held shut with a clove, is called what?",
+      "options": ["Mukhwas", "Thamboolam", "Gilori", "Paandan"],
+      "answer": 2,
+      "explanation": "The gilori is the neat triangular or cone-shaped parcel of paan, ready to be popped into the mouth."
+    },
+    {
+      "id": "banarasi-paan-q08",
+      "difficulty": "easy",
+      "q": "What colour does chewing paan typically turn the mouth?",
+      "options": ["Blue", "Red", "Yellow", "Black"],
+      "answer": 1,
+      "explanation": "Kattha and lime react on the leaf to give the familiar red stain of chewed paan."
+    },
+    {
+      "id": "banarasi-paan-q09",
+      "difficulty": "easy",
+      "q": "What is a decorated box used to store paan and its ingredients called?",
+      "options": ["Chilam", "Karahi", "Surahi", "Paandan"],
+      "answer": 3,
+      "explanation": "A paandan, often of brass or silver, holds the leaves, lime, kattha, supari and spices for serving guests."
+    },
+    {
+      "id": "banarasi-paan-q10",
+      "difficulty": "easy",
+      "q": "Which spice is often pushed through a folded paan to hold it shut?",
+      "options": ["Cardamom pod", "Cinnamon stick", "Clove", "Star anise"],
+      "answer": 2,
+      "explanation": "A single clove pinned through the folds keeps the paan closed and adds its own aroma."
+    },
+    {
+      "id": "banarasi-paan-q11",
+      "difficulty": "medium",
+      "q": "Which delicate betel leaf variety, named for a region of Bihar, is prized for Banarasi paan?",
+      "options": ["Bangla", "Sanchi", "Kapoori", "Magahi"],
+      "answer": 3,
+      "explanation": "Magahi leaves, from the Magadh region, are soft and mild and are widely favoured for Banarasi paan."
+    },
+    {
+      "id": "banarasi-paan-q12",
+      "difficulty": "medium",
+      "q": "Gulkand is made by preserving the petals of which flower with sugar?",
+      "options": ["Marigold", "Rose", "Jasmine", "Lotus"],
+      "answer": 1,
+      "explanation": "Gulkand is a jam of rose petals and sugar, traditionally sun-cooked, and is a staple filling in sweet paan."
+    },
+    {
+      "id": "banarasi-paan-q13",
+      "difficulty": "medium",
+      "q": "Kattha, the brown paste in paan, is extracted from the heartwood of which tree?",
+      "options": ["Khair", "Neem", "Banyan", "Sal"],
+      "answer": 0,
+      "explanation": "Kattha, or catechu, comes from the heartwood of the khair tree, Acacia catechu."
+    },
+    {
+      "id": "banarasi-paan-q14",
+      "difficulty": "medium",
+      "q": "The areca nut used in paan is the seed of which tree?",
+      "options": ["Palmyra palm", "Areca palm", "Mango tree", "Date palm"],
+      "answer": 1,
+      "explanation": "Areca nuts grow in clusters on the slender areca palm, widely grown in Karnataka, Kerala and the north-east."
+    },
+    {
+      "id": "banarasi-paan-q15",
+      "difficulty": "medium",
+      "q": "The betel plant belongs to the same family as which spice?",
+      "options": ["Cardamom", "Cinnamon", "Turmeric", "Black pepper"],
+      "answer": 3,
+      "explanation": "Betel, Piper betle, is a climbing vine of the pepper family, as is black pepper, Piper nigrum."
+    },
+    {
+      "id": "banarasi-paan-q16",
+      "difficulty": "medium",
+      "q": "Which two pastes spread on the leaf together give paan its red colour?",
+      "options": ["Supari and elaichi", "Kesar and varq", "Kattha and chuna", "Gulkand and saunf"],
+      "answer": 2,
+      "explanation": "Catechu and slaked lime react together to produce the red tint of paan."
+    },
+    {
+      "id": "banarasi-paan-q17",
+      "difficulty": "medium",
+      "q": "A plain paan without sweet fillings is usually called what?",
+      "options": ["Saada paan", "Chocolate paan", "Fire paan", "Meetha paan"],
+      "answer": 0,
+      "explanation": "Saada paan holds just the leaf, lime, kattha and supari, while meetha paan adds gulkand and sweet fillings."
+    },
+    {
+      "id": "banarasi-paan-q18",
+      "difficulty": "medium",
+      "q": "The Hindi word paan is traced to the Sanskrit word for what?",
+      "options": ["A flower", "A leaf", "A fruit", "A nut"],
+      "answer": 1,
+      "explanation": "Paan comes from the Sanskrit parna, meaning leaf, while the Sanskrit word for betel is tambula."
+    },
+    {
+      "id": "banarasi-paan-q19",
+      "difficulty": "medium",
+      "q": "What is the Sanskrit name for the traditional offering of betel leaf and areca nut?",
+      "options": ["Achamana", "Tambula", "Arghya", "Naivedya"],
+      "answer": 1,
+      "explanation": "Tambula, offered to guests and deities, is a customary courtesy at weddings and poojas."
+    },
+    {
+      "id": "banarasi-paan-q20",
+      "difficulty": "medium",
+      "q": "Which dried filling, shredded fine, features in many sweet paan fillings?",
+      "options": ["Puffed rice", "Sesame seeds", "Roasted peanuts", "Dried coconut"],
+      "answer": 3,
+      "explanation": "Shredded dried coconut, called khopra, adds sweetness and texture alongside gulkand and fennel."
+    },
+    {
+      "id": "banarasi-paan-q21",
+      "difficulty": "medium",
+      "q": "What is the edible silver foil used to dress sweets and some paan called?",
+      "options": ["Varq", "Gota", "Tilla", "Zari"],
+      "answer": 0,
+      "explanation": "Varq, an edible silver foil, is beaten wafer-thin and used to decorate sweets and fancy paan."
+    },
+    {
+      "id": "banarasi-paan-q22",
+      "difficulty": "medium",
+      "q": "What is the general name for after-meal mixes of fennel and sugar, cousins of paan?",
+      "options": ["Chutney", "Achaar", "Mukhwas", "Chaat"],
+      "answer": 2,
+      "explanation": "Mukhwas, meaning mouth freshener, includes mixes of fennel, sesame, sugar and other seeds."
+    },
+    {
+      "id": "banarasi-paan-q23",
+      "difficulty": "hard",
+      "q": "What is the scientific name of the betel leaf plant?",
+      "options": ["Areca catechu", "Ficus religiosa", "Piper nigrum", "Piper betle"],
+      "answer": 3,
+      "explanation": "Piper betle is the betel vine; Piper nigrum is black pepper and Areca catechu is the areca palm."
+    },
+    {
+      "id": "banarasi-paan-q24",
+      "difficulty": "hard",
+      "q": "Slaked lime for paan is made by adding water to which burnt rock?",
+      "options": ["Basalt", "Granite", "Sandstone", "Limestone"],
+      "answer": 3,
+      "explanation": "Burning limestone gives quicklime, and adding water slakes it into the white paste used in paan."
+    },
+    {
+      "id": "banarasi-paan-q25",
+      "difficulty": "hard",
+      "q": "By custom, offering paan to a guest is a sign of what?",
+      "options": ["Mourning", "Apology", "Hospitality", "Farewell forever"],
+      "answer": 2,
+      "explanation": "Across India, offering paan or tambula to a guest has long been a gesture of welcome and respect."
+    },
+    {
+      "id": "banarasi-paan-q26",
+      "difficulty": "hard",
+      "q": "What is the South Indian gift of betel leaves, areca nut and more, given to guests at poojas and weddings?",
+      "options": ["Thamboolam", "Dakshina", "Sankalpam", "Prasadam"],
+      "answer": 0,
+      "explanation": "Thamboolam is given with turmeric, kumkum and fruit, especially to married women guests."
+    },
+    {
+      "id": "banarasi-paan-q27",
+      "difficulty": "hard",
+      "q": "Which frothy saffron milk dessert, made in winter, is a speciality of Varanasi?",
+      "options": ["Kalakand", "Malaiyo", "Rabri", "Basundi"],
+      "answer": 1,
+      "explanation": "Malaiyo is a light foam of milk, set with saffron and sugar, sold on winter mornings in Varanasi."
+    },
+    {
+      "id": "banarasi-paan-q28",
+      "difficulty": "hard",
+      "q": "Which mango variety is associated by origin with Varanasi?",
+      "options": ["Langra", "Dasheri", "Chausa", "Totapuri"],
+      "answer": 0,
+      "explanation": "The Langra mango, a late-season mango, is traditionally linked with Varanasi, where its name is said to come from a lame farmer."
+    },
+    {
+      "id": "banarasi-paan-q29",
+      "difficulty": "hard",
+      "q": "Which Lucknow winter dessert is a cousin of Varanasi's malaiyo?",
+      "options": ["Shahi tukda", "Phirni", "Sheermal", "Nimish"],
+      "answer": 3,
+      "explanation": "Nimish is a Lucknow dessert of whipped milk foam, topped with nuts and saffron."
+    },
+    {
+      "id": "banarasi-paan-q30",
+      "difficulty": "hard",
+      "q": "Dasheri mangoes are named for a village in which part of Uttar Pradesh?",
+      "options": ["Near Agra", "Near Meerut", "Near Lucknow", "Near Varanasi"],
+      "answer": 2,
+      "explanation": "Dasheri takes its name from Dashahri village near Malihabad, close to Lucknow, a famous mango belt."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "thukpa",
+  "questions": [
+    {
+      "id": "thukpa-q01",
+      "difficulty": "easy",
+      "q": "What kind of dish is Thukpa?",
+      "options": ["Lentil stew", "Noodle soup", "Stuffed bread", "Fried rice"],
+      "answer": 1,
+      "explanation": "Thukpa is a hot noodle soup with vegetables or meat, loved across the eastern Himalaya."
+    },
+    {
+      "id": "thukpa-q02",
+      "difficulty": "easy",
+      "q": "Thukpa is traditionally said to have come from which land?",
+      "options": ["Vietnam", "Japan", "Tibet", "Korea"],
+      "answer": 2,
+      "explanation": "Thukpa is of Tibetan origin, and travelled with Tibetans and Himalayan traders into the hills of India and Nepal."
+    },
+    {
+      "id": "thukpa-q03",
+      "difficulty": "easy",
+      "q": "Thukpa is a staple of the Monpa people of which Arunachal town known for its monastery?",
+      "options": ["Itanagar", "Pasighat", "Ziro", "Tawang"],
+      "answer": 3,
+      "explanation": "The Monpa of Tawang, who follow Tibetan Buddhism, eat thukpa as a warming everyday meal."
+    },
+    {
+      "id": "thukpa-q04",
+      "difficulty": "easy",
+      "q": "In what kind of region is Thukpa a favourite?",
+      "options": ["Tropical rainforests", "Cold Himalayan areas", "Coastal deltas", "Desert dunes"],
+      "answer": 1,
+      "explanation": "The hot, hearty soup warms people in the cold mountain valleys of the Himalaya."
+    },
+    {
+      "id": "thukpa-q05",
+      "difficulty": "easy",
+      "q": "Thukpa is also a favourite in which cold-desert Union Territory of the Himalaya?",
+      "options": ["Ladakh", "Chandigarh", "Puducherry", "Lakshadweep"],
+      "answer": 0,
+      "explanation": "Ladakh, close to Tibet in culture and climate, has its own versions of thukpa and other noodle dishes."
+    },
+    {
+      "id": "thukpa-q06",
+      "difficulty": "easy",
+      "q": "Which steamed dumplings often go with Thukpa on a Himalayan menu?",
+      "options": ["Idli", "Momo", "Pitha", "Dhokla"],
+      "answer": 1,
+      "explanation": "Momo and thukpa are the two most famous Tibetan dishes served in the hill towns of India."
+    },
+    {
+      "id": "thukpa-q07",
+      "difficulty": "easy",
+      "q": "Which salted drink made with butter is a staple of the Tibetan Himalaya?",
+      "options": ["Noon chai", "Masala chai", "Kahwa", "Butter tea"],
+      "answer": 3,
+      "explanation": "Butter tea, churned with salt, is drunk in Tibetan communities, and is often served with thukpa and other food."
+    },
+    {
+      "id": "thukpa-q08",
+      "difficulty": "easy",
+      "q": "Thukpa's noodles are usually made from which flour?",
+      "options": ["Corn flour", "Gram flour", "Wheat flour", "Rice flour"],
+      "answer": 2,
+      "explanation": "Thukpa is usually made with wheat noodles, often rolled and cut by hand at home."
+    },
+    {
+      "id": "thukpa-q09",
+      "difficulty": "easy",
+      "q": "In which season is a bowl of Thukpa most welcome in the hills?",
+      "options": ["Spring", "The monsoon", "Summer", "Winter"],
+      "answer": 3,
+      "explanation": "The hot, filling soup is a favourite in the cold months of the Himalaya."
+    },
+    {
+      "id": "thukpa-q10",
+      "difficulty": "easy",
+      "q": "In what manner is Thukpa usually served?",
+      "options": ["Deep-fried", "Chilled", "Piping hot", "Baked dry"],
+      "answer": 2,
+      "explanation": "It is served as a hot soup, which is why the dish is so cherished in cold weather."
+    },
+    {
+      "id": "thukpa-q11",
+      "difficulty": "medium",
+      "q": "Thukpa is a one-bowl meal of noodles and broth with what added?",
+      "options": ["Vegetables or meat", "Sweet custard", "Cream and sugar", "Fried bread only"],
+      "answer": 0,
+      "explanation": "Thukpa is made in vegetarian versions and with chicken, mutton or other meats, all in one hearty bowl."
+    },
+    {
+      "id": "thukpa-q12",
+      "difficulty": "medium",
+      "q": "Which chopped green is a common garnish on a bowl of Thukpa?",
+      "options": ["Spring onion", "Rosemary", "Dill", "Fresh basil"],
+      "answer": 0,
+      "explanation": "Thukpa is often finished with spring onion, and sometimes fresh coriander, just before serving."
+    },
+    {
+      "id": "thukpa-q13",
+      "difficulty": "medium",
+      "q": "Which Tibetan soup is made with hand-pulled flat pieces of noodle?",
+      "options": ["Balep", "Shaphale", "Tingmo", "Thenthuk"],
+      "answer": 3,
+      "explanation": "Thenthuk is a Tibetan noodle soup made by pulling dough into flat pieces, and dropping them into a hot broth."
+    },
+    {
+      "id": "thukpa-q14",
+      "difficulty": "medium",
+      "q": "Tsampa, a staple of the Tibetan Himalaya, is flour of which roasted grain?",
+      "options": ["Maize", "Millet", "Barley", "Rice"],
+      "answer": 2,
+      "explanation": "Tsampa, roasted barley flour, is often mixed with butter tea and eaten in Tibetan and Himalayan communities."
+    },
+    {
+      "id": "thukpa-q15",
+      "difficulty": "medium",
+      "q": "The butter in traditional Tibetan butter tea is made from the milk of which animal?",
+      "options": ["Yak", "Sheep", "Camel", "Buffalo"],
+      "answer": 0,
+      "explanation": "Yak butter is traditionally used for butter tea in the high Himalaya, though other butter is used today."
+    },
+    {
+      "id": "thukpa-q16",
+      "difficulty": "medium",
+      "q": "Which fried biscuits are made by Tibetan families for Losar, the new year?",
+      "options": ["Khapse", "Shakarpara", "Kodubale", "Nankhatai"],
+      "answer": 0,
+      "explanation": "Khapse, crisp fried pastries in twisted and knotted shapes, are made in large batches for Losar."
+    },
+    {
+      "id": "thukpa-q17",
+      "difficulty": "medium",
+      "q": "What is the hard dried cheese of the Himalaya, made from yak or cow's milk, called?",
+      "options": ["Chhurpi", "Chhena", "Paneer", "Khoa"],
+      "answer": 0,
+      "explanation": "Chhurpi is chewed as a snack and also cooked in soups and stews of the Himalaya."
+    },
+    {
+      "id": "thukpa-q18",
+      "difficulty": "medium",
+      "q": "In McLeod Ganj in Himachal Pradesh, Thukpa is a staple of which community's kitchens?",
+      "options": ["The Parsi", "The Malayali", "The Tibetan", "The Gujarati"],
+      "answer": 2,
+      "explanation": "McLeod Ganj, near Dharamshala, is home to a large Tibetan community whose cafes serve Thukpa and momos."
+    },
+    {
+      "id": "thukpa-q19",
+      "difficulty": "medium",
+      "q": "Which pair of aromatics is commonly cooked into the broth of a Thukpa?",
+      "options": ["Saffron and cardamom", "Ginger and garlic", "Nutmeg and mace", "Cinnamon and clove"],
+      "answer": 1,
+      "explanation": "Ginger and garlic, often with onion and tomato, form the simple, warming base of a Thukpa broth."
+    },
+    {
+      "id": "thukpa-q20",
+      "difficulty": "medium",
+      "q": "Which Ladakhi stew of small, thumb-pressed pieces of dough is a cousin of Thukpa?",
+      "options": ["Laphing", "Skyu", "Khapse", "Tingmo"],
+      "answer": 1,
+      "explanation": "Skyu is a hearty Ladakhi one-pot dish of little dough pieces cooked with vegetables, close kin to Thukpa."
+    },
+    {
+      "id": "thukpa-q21",
+      "difficulty": "medium",
+      "q": "Which Tibetan street food is a cold, spicy dish of starch noodles?",
+      "options": ["Thenthuk", "Tingmo", "Khapse", "Laphing"],
+      "answer": 3,
+      "explanation": "Laphing is a slippery starch-noodle dish served cold with chilli, garlic and vinegar, popular in Tibetan neighbourhoods."
+    },
+    {
+      "id": "thukpa-q22",
+      "difficulty": "medium",
+      "q": "Tingmo, often eaten with Himalayan stews, is what kind of food?",
+      "options": ["A steamed bread", "A rice cake", "A noodle soup", "A fried biscuit"],
+      "answer": 0,
+      "explanation": "Tingmo is a soft, spiralled steamed bun, eaten with meat or vegetable curries."
+    },
+    {
+      "id": "thukpa-q23",
+      "difficulty": "hard",
+      "q": "Which seasoning, made from soybeans, often flavours Thukpa broth in Indian versions?",
+      "options": ["Fish sauce", "Worcestershire sauce", "Tamarind paste", "Soy sauce"],
+      "answer": 3,
+      "explanation": "A dash of soy sauce, with ginger and garlic, is a common seasoning in the Thukpa of Sikkim and Darjeeling."
+    },
+    {
+      "id": "thukpa-q24",
+      "difficulty": "hard",
+      "q": "Sha phaley, a Tibetan snack, is what?",
+      "options": ["Bread stuffed with meat and fried", "A sweet rice pudding", "A cold noodle salad", "A barley drink"],
+      "answer": 0,
+      "explanation": "Sha means meat in Tibetan, and sha phaley is spiced meat sealed in dough and fried until crisp."
+    },
+    {
+      "id": "thukpa-q25",
+      "difficulty": "hard",
+      "q": "Which vegetable is a very common ingredient in a vegetable Thukpa?",
+      "options": ["Drumstick", "Cabbage", "Bitter gourd", "Okra"],
+      "answer": 1,
+      "explanation": "Cabbage, carrot and onion are the usual vegetables in the clear broth of a vegetable Thukpa."
+    },
+    {
+      "id": "thukpa-q26",
+      "difficulty": "hard",
+      "q": "Butter tea is traditionally mixed in which tall wooden vessel?",
+      "options": ["A kettle", "A sieve", "A mortar", "A churn"],
+      "answer": 3,
+      "explanation": "Tea, butter and salt are churned together in a tall wooden cylinder until smooth."
+    },
+    {
+      "id": "thukpa-q27",
+      "difficulty": "hard",
+      "q": "Chhang, a traditional drink of the Himalaya, is what?",
+      "options": ["A herbal tea", "A fruit juice", "A grain beer", "A milk drink"],
+      "answer": 2,
+      "explanation": "Chhang is a mild beer brewed from barley, millet or rice, made in Ladakh, Sikkim and Tibetan homes."
+    },
+    {
+      "id": "thukpa-q28",
+      "difficulty": "hard",
+      "q": "How is the broth for a meat Thukpa usually made?",
+      "options": ["By melting butter in milk", "By boiling down fruit juice", "By simmering bones and meat", "By steeping tea leaves"],
+      "answer": 2,
+      "explanation": "The broth is a light stock from simmered bones and meat, with ginger, garlic and onion."
+    },
+    {
+      "id": "thukpa-q29",
+      "difficulty": "hard",
+      "q": "Which condiment is commonly added to Thukpa at the table for extra heat?",
+      "options": ["Mustard", "Chilli sauce", "Honey", "Mayonnaise"],
+      "answer": 1,
+      "explanation": "A spoon of red chilli sauce or paste is the usual way to spice up a bowl of Thukpa."
+    },
+    {
+      "id": "thukpa-q30",
+      "difficulty": "hard",
+      "q": "Thukpa is also a favourite in which hill town of West Bengal, known for its tea?",
+      "options": ["Durgapur", "Darjeeling", "Siliguri", "Bardhaman"],
+      "answer": 1,
+      "explanation": "Darjeeling's cafes and homes serve Thukpa and momos, reflecting the Tibetan and Nepali cooking of the hills."
+    }
+  ]
+}

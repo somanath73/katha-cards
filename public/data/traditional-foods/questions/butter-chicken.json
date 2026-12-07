@@ -1,0 +1,245 @@
+{
+  "cardId": "butter-chicken",
+  "questions": [
+    {
+      "id": "butter-chicken-q01",
+      "difficulty": "easy",
+      "q": "In which Indian city was butter chicken created?",
+      "options": ["Kolkata", "Delhi", "Chennai", "Mumbai"],
+      "answer": 1,
+      "explanation": "Butter chicken is a Delhi creation of the years after Partition, now served in restaurants across the world."
+    },
+    {
+      "id": "butter-chicken-q02",
+      "difficulty": "easy",
+      "q": "Which Delhi restaurant is traditionally credited with creating butter chicken?",
+      "options": ["Moti Mahal", "Kwality", "Bukhara", "Karim's"],
+      "answer": 0,
+      "explanation": "Moti Mahal is traditionally credited with creating butter chicken, which is also called murgh makhani."
+    },
+    {
+      "id": "butter-chicken-q03",
+      "difficulty": "easy",
+      "q": "In which clay oven is the chicken for butter chicken first cooked?",
+      "options": ["Kadhai", "Handi", "Tandoor", "Tawa"],
+      "answer": 2,
+      "explanation": "The chicken is first marinated and roasted in a tandoor, then simmered in the buttery tomato gravy."
+    },
+    {
+      "id": "butter-chicken-q04",
+      "difficulty": "easy",
+      "q": "What is butter chicken called in Hindi?",
+      "options": ["Murgh musallam", "Murgh makhani", "Murgh kali mirch", "Murgh dopiaza"],
+      "answer": 1,
+      "explanation": "Murgh makhani is the original Hindi name, meaning chicken in a butter sauce."
+    },
+    {
+      "id": "butter-chicken-q05",
+      "difficulty": "easy",
+      "q": "What does makhani mean in murgh makhani?",
+      "options": ["Sour", "Buttery", "Spicy", "Smoky"],
+      "answer": 1,
+      "explanation": "Makhan is butter, so makhani means buttery, which describes the rich, silky gravy."
+    },
+    {
+      "id": "butter-chicken-q06",
+      "difficulty": "easy",
+      "q": "Which fruit-vegetable gives the butter chicken gravy its red-orange colour?",
+      "options": ["Carrot", "Beetroot", "Tomato", "Capsicum"],
+      "answer": 2,
+      "explanation": "The gravy is built on slow-cooked tomato puree, finished with butter and cream."
+    },
+    {
+      "id": "butter-chicken-q07",
+      "difficulty": "easy",
+      "q": "Which dairy ingredient gives butter chicken its silky finish, besides butter?",
+      "options": ["Buttermilk", "Khoya", "Cream", "Paneer"],
+      "answer": 2,
+      "explanation": "A swirl of cream added at the end gives the gravy its silky richness and mellows the spices."
+    },
+    {
+      "id": "butter-chicken-q08",
+      "difficulty": "easy",
+      "q": "Which tandoor-baked bread is most often eaten with butter chicken?",
+      "options": ["Puran poli", "Naan", "Dosa", "Bhakri"],
+      "answer": 1,
+      "explanation": "Naan, other tandoor breads or jeera rice are the usual partners for scooping up butter chicken gravy."
+    },
+    {
+      "id": "butter-chicken-q09",
+      "difficulty": "easy",
+      "q": "Which event of 1947 is linked with the creation of butter chicken in Delhi?",
+      "options": ["A famine", "Independence Day parade", "A royal wedding", "Partition"],
+      "answer": 3,
+      "explanation": "Restaurateurs who came to Delhi as refugees after Partition are said to have created the dish there."
+    },
+    {
+      "id": "butter-chicken-q10",
+      "difficulty": "easy",
+      "q": "The chicken for butter chicken is first marinated in which dairy product?",
+      "options": ["Ghee", "Yoghurt", "Coconut milk", "Cream"],
+      "answer": 1,
+      "explanation": "A yoghurt and spice marinade tenderises the chicken and gives tandoori chicken its flavour."
+    },
+    {
+      "id": "butter-chicken-q11",
+      "difficulty": "medium",
+      "q": "Which man is traditionally credited with creating butter chicken at Moti Mahal?",
+      "options": ["Kundan Lal Gujral", "Kundan Lal Saigal", "Haji Murad Ali", "Sanjeev Kapoor"],
+      "answer": 0,
+      "explanation": "Kundan Lal Gujral, a Moti Mahal founder, is traditionally credited with tandoori chicken and butter chicken."
+    },
+    {
+      "id": "butter-chicken-q12",
+      "difficulty": "medium",
+      "q": "According to a popular account, what was butter chicken first a way of using?",
+      "options": ["Unsold fish", "Surplus rice", "Spoiled milk", "Leftover tandoori chicken"],
+      "answer": 3,
+      "explanation": "In the popular account, dry leftover tandoori chicken was revived by simmering it in a tomato and butter gravy."
+    },
+    {
+      "id": "butter-chicken-q13",
+      "difficulty": "medium",
+      "q": "Which dried leaves are crumbled into the gravy for a fenugreek aroma?",
+      "options": ["Kasuri methi", "Kokum leaves", "Curry leaves", "Bay leaves"],
+      "answer": 0,
+      "explanation": "Kasuri methi is dried fenugreek leaves, crushed over butter chicken for a slightly bitter, smoky aroma."
+    },
+    {
+      "id": "butter-chicken-q14",
+      "difficulty": "medium",
+      "q": "In which city was Moti Mahal first opened before moving to Delhi?",
+      "options": ["Karachi", "Peshawar", "Lahore", "Rawalpindi"],
+      "answer": 1,
+      "explanation": "Moti Mahal was started in Peshawar, and its founders re-opened it in Delhi after Partition."
+    },
+    {
+      "id": "butter-chicken-q15",
+      "difficulty": "medium",
+      "q": "Which mild red chilli gives butter chicken its colour without too much heat?",
+      "options": ["Ghost chilli", "Bird's eye chilli", "Kashmiri chilli", "Guntur chilli"],
+      "answer": 2,
+      "explanation": "Kashmiri red chilli is valued for its deep red colour and mild heat in tandoori chicken and butter chicken."
+    },
+    {
+      "id": "butter-chicken-q16",
+      "difficulty": "medium",
+      "q": "Which creamy black lentil dish is also traditionally credited to Moti Mahal?",
+      "options": ["Sambar", "Rajma", "Dal tadka", "Dal makhani"],
+      "answer": 3,
+      "explanation": "Dal makhani, made from whole black lentils with butter and cream, is also credited to Moti Mahal's kitchen."
+    },
+    {
+      "id": "butter-chicken-q17",
+      "difficulty": "medium",
+      "q": "In kadhai chicken, which vessel gives the north Indian curry its name?",
+      "options": ["Tawa", "Kadhai", "Handi", "Tandoor"],
+      "answer": 1,
+      "explanation": "Kadhai chicken is cooked quickly in a wok-like kadhai with tomatoes, capsicum and ground coriander."
+    },
+    {
+      "id": "butter-chicken-q18",
+      "difficulty": "medium",
+      "q": "Tandoori chicken is roasted on long metal rods. What are such skewers called?",
+      "options": ["Seekh", "Chimta", "Tawa", "Belan"],
+      "answer": 0,
+      "explanation": "Seekh means skewer, and gives the seekh kebab its name."
+    },
+    {
+      "id": "butter-chicken-q19",
+      "difficulty": "medium",
+      "q": "Which paper-thin 'handkerchief' bread goes with butter chicken and kebabs?",
+      "options": ["Rumali roti", "Poori", "Bhatura", "Missi roti"],
+      "answer": 0,
+      "explanation": "Rumali roti is a large, thin bread tossed and cooked on an inverted tawa, then folded like a handkerchief."
+    },
+    {
+      "id": "butter-chicken-q20",
+      "difficulty": "medium",
+      "q": "Which Kashmiri red-gravy mutton curry is a famous cousin among north Indian meat dishes?",
+      "options": ["Nihari", "Korma", "Laal maas", "Rogan josh"],
+      "answer": 3,
+      "explanation": "Rogan josh is a Kashmiri lamb curry, getting its red colour from Kashmiri chillies."
+    },
+    {
+      "id": "butter-chicken-q21",
+      "difficulty": "medium",
+      "q": "In which part of Delhi is the original Moti Mahal restaurant?",
+      "options": ["Karol Bagh", "Chandni Chowk", "Connaught Place", "Daryaganj"],
+      "answer": 3,
+      "explanation": "Moti Mahal stands in Daryaganj in Old Delhi, a short way from the Red Fort."
+    },
+    {
+      "id": "butter-chicken-q22",
+      "difficulty": "medium",
+      "q": "Which other chicken dish did Moti Mahal popularise along with butter chicken?",
+      "options": ["Chicken xacuti", "Chicken 65", "Chicken stew", "Tandoori chicken"],
+      "answer": 3,
+      "explanation": "Tandoori chicken, roasted in a clay oven, was popularised in Delhi through Moti Mahal."
+    },
+    {
+      "id": "butter-chicken-q23",
+      "difficulty": "hard",
+      "q": "In chicken tikka, what does the word tikka mean?",
+      "options": ["A skewer", "A spice", "A piece", "A sauce"],
+      "answer": 2,
+      "explanation": "Tikka means a bit or piece, and refers to the boneless chunks of chicken."
+    },
+    {
+      "id": "butter-chicken-q24",
+      "difficulty": "hard",
+      "q": "Which Mughlai dish features a whole chicken, stuffed and cooked in a rich gravy?",
+      "options": ["Murgh musallam", "Murgh kali mirch", "Murgh makhani", "Murgh dopiaza"],
+      "answer": 0,
+      "explanation": "Musallam means whole, so murgh musallam is a whole stuffed chicken cooked in a rich gravy."
+    },
+    {
+      "id": "butter-chicken-q25",
+      "difficulty": "hard",
+      "q": "Tangdi kebab is made from which part of the chicken?",
+      "options": ["The breast", "The liver", "The drumstick", "The wing"],
+      "answer": 2,
+      "explanation": "Tangdi means leg, and tangdi kebab is made from marinated drumsticks."
+    },
+    {
+      "id": "butter-chicken-q26",
+      "difficulty": "hard",
+      "q": "What does reshmi mean in reshmi kebab?",
+      "options": ["Silken", "Royal", "Smoked", "Crisp"],
+      "answer": 0,
+      "explanation": "Reshmi kebab is named for the silky texture of its creamy chicken marinade."
+    },
+    {
+      "id": "butter-chicken-q27",
+      "difficulty": "hard",
+      "q": "Malai tikka gets its soft, mild taste from a marinade of which ingredient?",
+      "options": ["Tamarind", "Chilli paste", "Cream", "Mustard oil"],
+      "answer": 2,
+      "explanation": "Malai tikka is chicken marinated in cream, cheese and mild spices, and is not fiery."
+    },
+    {
+      "id": "butter-chicken-q28",
+      "difficulty": "hard",
+      "q": "Which vegetarian dish of marinated cheese cubes cooked in the tandoor is a counterpart of chicken tikka?",
+      "options": ["Paneer tikka", "Seekh kebab", "Hara bhara kebab", "Dahi kebab"],
+      "answer": 0,
+      "explanation": "Paneer tikka uses cubes of paneer in the same tandoor-roasting method as chicken tikka."
+    },
+    {
+      "id": "butter-chicken-q29",
+      "difficulty": "hard",
+      "q": "The word naan comes from a Persian word meaning what?",
+      "options": ["Flour", "Bread", "Oven", "Fire"],
+      "answer": 1,
+      "explanation": "Nan is simply bread in Persian, and the leavened tandoor bread came to India through Persianate courts."
+    },
+    {
+      "id": "butter-chicken-q30",
+      "difficulty": "hard",
+      "q": "Tandoori chicken is traditionally served with a green chutney based on which herb?",
+      "options": ["Curry leaf", "Basil", "Dill", "Mint"],
+      "answer": 3,
+      "explanation": "Pudina chutney, tangy and cooling, is a standard partner of tandoori chicken and kebabs."
+    }
+  ]
+}

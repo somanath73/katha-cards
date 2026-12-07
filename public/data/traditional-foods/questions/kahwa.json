@@ -1,0 +1,245 @@
+{
+  "cardId": "kahwa",
+  "questions": [
+    {
+      "id": "kahwa-q01",
+      "difficulty": "easy",
+      "q": "Kahwa is the traditional tea of which part of India?",
+      "options": ["Kutch", "Kashmir", "Assam", "Darjeeling"],
+      "answer": 1,
+      "explanation": "Kahwa is the fragrant green tea of the Kashmir Valley, enjoyed through the cold months and on special occasions."
+    },
+    {
+      "id": "kahwa-q02",
+      "difficulty": "easy",
+      "q": "Which costly spice gives kahwa its golden hue and aroma?",
+      "options": ["Saffron", "Nutmeg", "Star anise", "Turmeric"],
+      "answer": 0,
+      "explanation": "Strands of Kashmiri saffron are steeped in the tea, tinting it a pale gold."
+    },
+    {
+      "id": "kahwa-q03",
+      "difficulty": "easy",
+      "q": "What kind of tea leaf is the base of traditional kahwa?",
+      "options": ["Black tea", "White tea", "Tulsi leaf", "Green tea"],
+      "answer": 3,
+      "explanation": "Kahwa is made by brewing green tea leaves with spices, not the strong black tea used in masala chai."
+    },
+    {
+      "id": "kahwa-q04",
+      "difficulty": "easy",
+      "q": "Which nut is traditionally slivered into a cup of kahwa?",
+      "options": ["Almond", "Cashew", "Peanut", "Pistachio"],
+      "answer": 0,
+      "explanation": "Slivers of almond float in the cup and soften as the tea is sipped."
+    },
+    {
+      "id": "kahwa-q05",
+      "difficulty": "easy",
+      "q": "In which vessel is kahwa traditionally brewed and kept hot?",
+      "options": ["A tawa", "A samovar", "A handi", "A kadhai"],
+      "answer": 1,
+      "explanation": "The samovar, with its central chamber for hot coals, keeps the tea hot for pouring."
+    },
+    {
+      "id": "kahwa-q06",
+      "difficulty": "easy",
+      "q": "Which spice, the bark of a tree, is brewed into kahwa along with cardamom?",
+      "options": ["Mace", "Clove", "Cinnamon", "Black pepper"],
+      "answer": 2,
+      "explanation": "Cinnamon and green cardamom are the usual spices, with sugar or honey to sweeten."
+    },
+    {
+      "id": "kahwa-q07",
+      "difficulty": "easy",
+      "q": "What colour is a cup of kahwa?",
+      "options": ["Pale golden", "Milky white", "Deep brown", "Pink"],
+      "answer": 0,
+      "explanation": "With no milk and little tea strength, kahwa is a clear pale golden liquid, unlike pink noon chai."
+    },
+    {
+      "id": "kahwa-q08",
+      "difficulty": "easy",
+      "q": "Which of these sweeteners is traditionally used in kahwa?",
+      "options": ["Stevia", "Condensed milk", "Maple syrup", "Honey"],
+      "answer": 3,
+      "explanation": "Kahwa is usually sweetened with sugar or honey, never with milk."
+    },
+    {
+      "id": "kahwa-q09",
+      "difficulty": "easy",
+      "q": "Kahwa traditionally closes which famous Kashmiri feast?",
+      "options": ["Wazwan", "Sadhya", "Bhoj", "Dham"],
+      "answer": 0,
+      "explanation": "After the heavy courses of a wazwan, a cup of kahwa is served to finish the meal."
+    },
+    {
+      "id": "kahwa-q10",
+      "difficulty": "easy",
+      "q": "Is kahwa traditionally made with milk?",
+      "options": ["Yes, condensed milk", "Yes, full cream milk", "No, it is milk-free", "Yes, buttermilk"],
+      "answer": 2,
+      "explanation": "Kahwa is a milk-free infusion, in contrast with noon chai, which is made with milk."
+    },
+    {
+      "id": "kahwa-q11",
+      "difficulty": "medium",
+      "q": "Saffron is the dried stigma of which flower?",
+      "options": ["Lotus", "Marigold", "Crocus", "Jasmine"],
+      "answer": 2,
+      "explanation": "Saffron threads are the dried red stigmas of Crocus sativus, picked by hand."
+    },
+    {
+      "id": "kahwa-q12",
+      "difficulty": "medium",
+      "q": "Which Kashmiri town is the centre of saffron cultivation?",
+      "options": ["Sopore", "Anantnag", "Baramulla", "Pampore"],
+      "answer": 3,
+      "explanation": "Pampore, near Srinagar, is the heartland of Kashmir's saffron fields."
+    },
+    {
+      "id": "kahwa-q13",
+      "difficulty": "medium",
+      "q": "The word samovar comes from Russian and is often said to mean what?",
+      "options": ["Self-boiler", "Silver kettle", "Tea pot", "Hot water"],
+      "answer": 0,
+      "explanation": "Samovar is commonly explained as a Russian word meaning self-boiler, for the way it heats its own water."
+    },
+    {
+      "id": "kahwa-q14",
+      "difficulty": "medium",
+      "q": "What is placed in the central chamber of a Kashmiri samovar to keep the tea hot?",
+      "options": ["Ice", "Dried dung", "A candle", "Glowing charcoal"],
+      "answer": 3,
+      "explanation": "A tube through the middle of the samovar is filled with hot charcoal that heats the tea around it."
+    },
+    {
+      "id": "kahwa-q15",
+      "difficulty": "medium",
+      "q": "Which metal is a Kashmiri samovar traditionally made of?",
+      "options": ["Aluminium", "Iron", "Steel", "Copper"],
+      "answer": 3,
+      "explanation": "Kashmiri samovars are traditionally of engraved copper, often with intricate patterns."
+    },
+    {
+      "id": "kahwa-q16",
+      "difficulty": "medium",
+      "q": "Which Kashmiri drink is a pink tea made with milk and salt?",
+      "options": ["Sulaimani", "Kahwa", "Butter tea", "Noon chai"],
+      "answer": 3,
+      "explanation": "Noon chai, also called sheer chai, is a pink salted tea, unlike the golden, milk-free kahwa."
+    },
+    {
+      "id": "kahwa-q17",
+      "difficulty": "medium",
+      "q": "In noon chai, which kitchen ingredient is commonly added to bring out the pink colour?",
+      "options": ["Rose syrup", "Saffron", "Baking soda", "Beetroot"],
+      "answer": 2,
+      "explanation": "Tea leaves are boiled for long with a pinch of baking soda, which turns the brew pink."
+    },
+    {
+      "id": "kahwa-q18",
+      "difficulty": "medium",
+      "q": "Saffron is often described as which of these among spices?",
+      "options": ["The most abundant", "Among the costliest by weight", "The hottest", "The most sour"],
+      "answer": 1,
+      "explanation": "It takes a huge number of hand-picked stigmas to make a small weight of saffron, so it is very costly."
+    },
+    {
+      "id": "kahwa-q19",
+      "difficulty": "medium",
+      "q": "Which part of the cinnamon tree is the spice?",
+      "options": ["The seed", "The root", "The bark", "The flower"],
+      "answer": 2,
+      "explanation": "Cinnamon is the dried inner bark of the tree, rolled into quills."
+    },
+    {
+      "id": "kahwa-q20",
+      "difficulty": "medium",
+      "q": "Which southern state is India's chief producer of cardamom?",
+      "options": ["Gujarat", "Punjab", "Kerala", "Odisha"],
+      "answer": 2,
+      "explanation": "Kerala, especially the Idukki hills, is India's main source of green cardamom, widely used in kahwa."
+    },
+    {
+      "id": "kahwa-q21",
+      "difficulty": "medium",
+      "q": "Which spice used in kahwa is widely called the queen of spices?",
+      "options": ["Black pepper", "Cardamom", "Clove", "Saffron"],
+      "answer": 1,
+      "explanation": "Cardamom is called the queen of spices, while black pepper is the king."
+    },
+    {
+      "id": "kahwa-q22",
+      "difficulty": "medium",
+      "q": "Kahwa is believed to have come to Kashmir along which ancient trade route?",
+      "options": ["The Grand Trunk Road", "The Spice Route", "The Silk Road", "The Salt Route"],
+      "answer": 2,
+      "explanation": "Tradition says green tea and the samovar reached Kashmir via the Silk Road trade with Central Asia."
+    },
+    {
+      "id": "kahwa-q23",
+      "difficulty": "hard",
+      "q": "The Arabic word qahwa, from which kahwa is often said to derive, means what?",
+      "options": ["Spiced water", "Coffee", "Honey", "Tea"],
+      "answer": 1,
+      "explanation": "Qahwa, a word in Arabic, is the root of 'coffee' and is also linked with the name of kahwa."
+    },
+    {
+      "id": "kahwa-q24",
+      "difficulty": "hard",
+      "q": "How many red stigmas does each saffron crocus flower have?",
+      "options": ["Three", "One", "Six", "Twelve"],
+      "answer": 0,
+      "explanation": "Each Crocus sativus flower has three crimson stigmas, which are the saffron threads."
+    },
+    {
+      "id": "kahwa-q25",
+      "difficulty": "hard",
+      "q": "Which compound gives saffron its golden colour?",
+      "options": ["Crocin", "Chlorophyll", "Capsaicin", "Curcumin"],
+      "answer": 0,
+      "explanation": "Crocin gives saffron's yellow-gold colour, while turmeric's colour comes from curcumin."
+    },
+    {
+      "id": "kahwa-q26",
+      "difficulty": "hard",
+      "q": "In which season do the saffron crocuses of Kashmir bloom?",
+      "options": ["Autumn", "Summer", "Monsoon", "Spring"],
+      "answer": 0,
+      "explanation": "The crocus flowers appear in October and November, and pickers harvest them at dawn."
+    },
+    {
+      "id": "kahwa-q27",
+      "difficulty": "hard",
+      "q": "Kashmir's saffron grows on flat-topped plateaus called what?",
+      "options": ["Maidans", "Ghats", "Bugyals", "Karewas"],
+      "answer": 3,
+      "explanation": "Pampore's saffron fields lie on karewas, ancient lake deposits of the Kashmir Valley."
+    },
+    {
+      "id": "kahwa-q28",
+      "difficulty": "hard",
+      "q": "What does the word noon in noon chai mean in Kashmiri?",
+      "options": ["Milk", "Salt", "Pink", "Tea"],
+      "answer": 1,
+      "explanation": "Noon means salt, and noon chai is the salted tea of Kashmir."
+    },
+    {
+      "id": "kahwa-q29",
+      "difficulty": "hard",
+      "q": "Dried petals of which flower are added to some versions of kahwa?",
+      "options": ["Hibiscus", "Rose", "Lotus", "Marigold"],
+      "answer": 1,
+      "explanation": "Many households add a few dried rose petals to kahwa for fragrance, alongside saffron and cardamom."
+    },
+    {
+      "id": "kahwa-q30",
+      "difficulty": "hard",
+      "q": "The Kashmiri breads eaten with tea come from the local baker, known as what?",
+      "options": ["Boti", "Kandur", "Halwai", "Waza"],
+      "answer": 1,
+      "explanation": "The kandur bakes breads such as girda and lavasa, taken with the morning tea in Kashmir."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "litti-chokha",
+  "questions": [
+    {
+      "id": "litti-chokha-q01",
+      "difficulty": "easy",
+      "q": "Litti Chokha is the signature dish of which Indian state?",
+      "options": ["Odisha", "Assam", "Bihar", "West Bengal"],
+      "answer": 2,
+      "explanation": "Litti chokha is Bihar's best-loved dish, eaten across the state from village to city."
+    },
+    {
+      "id": "litti-chokha-q02",
+      "difficulty": "easy",
+      "q": "Litti is a ball made from a dough of which grain?",
+      "options": ["Rice", "Wheat", "Millet", "Maize"],
+      "answer": 1,
+      "explanation": "Litti is a ball of whole-wheat dough, stuffed and roasted until its crust is hard and brown."
+    },
+    {
+      "id": "litti-chokha-q03",
+      "difficulty": "easy",
+      "q": "Litti is stuffed with spiced flour of which roasted pulse?",
+      "options": ["Black gram", "Red lentil", "Green gram", "Gram"],
+      "answer": 3,
+      "explanation": "The filling is sattu, the flour of roasted gram, spiced with garlic, ginger and pickle masala."
+    },
+    {
+      "id": "litti-chokha-q04",
+      "difficulty": "easy",
+      "q": "Chokha is a mash of which smoky roasted vegetable?",
+      "options": ["Cauliflower", "Pumpkin", "Brinjal", "Okra"],
+      "answer": 2,
+      "explanation": "Brinjal is roasted whole over a flame, then peeled and mashed with tomato, potato and mustard oil."
+    },
+    {
+      "id": "litti-chokha-q05",
+      "difficulty": "easy",
+      "q": "How is litti traditionally cooked?",
+      "options": ["Boiled in dal", "Steamed in a cloth", "Roasted over coals", "Deep-fried in oil"],
+      "answer": 2,
+      "explanation": "Litti is roasted over glowing coals, which give it its smoky flavour and hard crust."
+    },
+    {
+      "id": "litti-chokha-q06",
+      "difficulty": "easy",
+      "q": "In which fat are hot littis dunked before they are served?",
+      "options": ["Mustard oil", "Ghee", "Coconut oil", "Butter oil"],
+      "answer": 1,
+      "explanation": "Hot littis are cracked open and dipped in ghee, which makes them rich and soft inside."
+    },
+    {
+      "id": "litti-chokha-q07",
+      "difficulty": "easy",
+      "q": "What is chokha?",
+      "options": ["A sweet milk pudding", "A mash of roasted vegetables", "A fried dumpling curry", "A tangy lentil soup"],
+      "answer": 1,
+      "explanation": "Chokha is a rustic mash of roasted vegetables, seasoned with raw onion, garlic, chillies and mustard oil."
+    },
+    {
+      "id": "litti-chokha-q08",
+      "difficulty": "easy",
+      "q": "Which pungent oil gives chokha its sharp flavour?",
+      "options": ["Groundnut oil", "Sesame oil", "Coconut oil", "Mustard oil"],
+      "answer": 3,
+      "explanation": "Raw mustard oil is drizzled into chokha, giving it its pungent bite."
+    },
+    {
+      "id": "litti-chokha-q09",
+      "difficulty": "easy",
+      "q": "Litti Chokha is which kind of meal?",
+      "options": ["Fish-based", "Chicken-based", "Vegetarian", "Egg-based"],
+      "answer": 2,
+      "explanation": "Wheat, sattu, vegetables and ghee make litti chokha a vegetarian meal."
+    },
+    {
+      "id": "litti-chokha-q10",
+      "difficulty": "easy",
+      "q": "Which lentil dish is commonly served with Litti Chokha?",
+      "options": ["Avial", "Rasam", "Sambar", "Dal"],
+      "answer": 3,
+      "explanation": "A bowl of dal is a usual partner of litti chokha, along with ghee and a little salad."
+    },
+    {
+      "id": "litti-chokha-q11",
+      "difficulty": "medium",
+      "q": "Which neighbouring state shares Bihar's love of litti chokha?",
+      "options": ["Jharkhand", "Kerala", "Gujarat", "Punjab"],
+      "answer": 0,
+      "explanation": "Litti chokha is also a staple of Jharkhand and of the Bhojpuri-speaking parts of eastern Uttar Pradesh."
+    },
+    {
+      "id": "litti-chokha-q12",
+      "difficulty": "medium",
+      "q": "Which Rajasthani dish of baked wheat balls eaten with dal is a cousin of litti?",
+      "options": ["Dal baati", "Laal maas", "Gatte ki sabzi", "Ker sangri"],
+      "answer": 0,
+      "explanation": "Dal baati is the Rajasthani cousin, with unstuffed wheat balls baked and eaten with dal and ghee."
+    },
+    {
+      "id": "litti-chokha-q13",
+      "difficulty": "medium",
+      "q": "Which Madhya Pradesh dish of wheat balls, boiled and then baked, is a cousin of litti?",
+      "options": ["Thekua", "Fara", "Dal bafla", "Bore baasi"],
+      "answer": 2,
+      "explanation": "Dal bafla is a Malwa cousin, with balls that are boiled first and then baked."
+    },
+    {
+      "id": "litti-chokha-q14",
+      "difficulty": "medium",
+      "q": "Over which fuel is litti roasted in village kitchens?",
+      "options": ["Coconut shells", "Embers of dung cakes", "Sandalwood", "Dry bamboo"],
+      "answer": 1,
+      "explanation": "Cow-dung cake embers give the litti a slow, even smoky heat."
+    },
+    {
+      "id": "litti-chokha-q15",
+      "difficulty": "medium",
+      "q": "Which sour juice is squeezed into litti's sattu filling?",
+      "options": ["Orange", "Lemon", "Pomegranate", "Tamarind"],
+      "answer": 1,
+      "explanation": "Lemon juice brightens the sattu filling, along with garlic, ginger, green chillies and mustard oil."
+    },
+    {
+      "id": "litti-chokha-q16",
+      "difficulty": "medium",
+      "q": "Besides roasted brinjal, which two vegetables go into a classic chokha?",
+      "options": ["Spinach and radish", "Pumpkin and beans", "Tomato and potato", "Carrot and peas"],
+      "answer": 2,
+      "explanation": "Roasted tomato and boiled or roasted potato are mashed with the brinjal."
+    },
+    {
+      "id": "litti-chokha-q17",
+      "difficulty": "medium",
+      "q": "Bengal's roasted brinjal mash with mustard oil and chillies is known as what?",
+      "options": ["Shukto", "Begun pora", "Bhaja", "Posto"],
+      "answer": 1,
+      "explanation": "Begun pora is Bengal's smoky roasted brinjal, a cousin of the chokha of Bihar."
+    },
+    {
+      "id": "litti-chokha-q18",
+      "difficulty": "medium",
+      "q": "Punjab's roasted brinjal dish, cooked with onion and tomato, is called what?",
+      "options": ["Rajma", "Dal tadka", "Sarson ka saag", "Baingan bharta"],
+      "answer": 3,
+      "explanation": "Baingan ka bharta is brinjal roasted over a flame, then cooked with onion, tomato and spices."
+    },
+    {
+      "id": "litti-chokha-q19",
+      "difficulty": "medium",
+      "q": "Which raw seasonings go into chokha?",
+      "options": ["Fried cashews and raisins", "Chopped onion and garlic", "Boiled egg and cream", "Grated coconut and curry leaves"],
+      "answer": 1,
+      "explanation": "Raw chopped onion, garlic, green chillies and coriander give chokha its fresh, sharp flavour."
+    },
+    {
+      "id": "litti-chokha-q20",
+      "difficulty": "medium",
+      "q": "Which crisp wheat-and-jaggery sweet is Bihar's offering for Chhath?",
+      "options": ["Thekua", "Imarti", "Gujiya", "Silao khaja"],
+      "answer": 0,
+      "explanation": "Thekua is a hard, crisp biscuit of wheat flour, jaggery and ghee, offered to the Sun at Chhath."
+    },
+    {
+      "id": "litti-chokha-q21",
+      "difficulty": "medium",
+      "q": "In Bihar, flattened rice eaten with curd on Makar Sankranti is called what?",
+      "options": ["Dahi-chura", "Pitha", "Khichdi", "Tilkut"],
+      "answer": 0,
+      "explanation": "Dahi-chura, flattened rice with curd and jaggery or sugar, is a Sankranti feast of Bihar."
+    },
+    {
+      "id": "litti-chokha-q22",
+      "difficulty": "medium",
+      "q": "Makhana, a famed crop of Bihar's Mithila region, is the seed of which kind of plant?",
+      "options": ["A water lily", "A bamboo", "A palm", "A cactus"],
+      "answer": 0,
+      "explanation": "Makhana, or fox nut, is the popped seed of a water lily grown in the ponds of Mithila."
+    },
+    {
+      "id": "litti-chokha-q23",
+      "difficulty": "hard",
+      "q": "In city kitchens, litti is often baked in what in place of coal embers?",
+      "options": ["A steamer", "A rice cooker", "A pressure cooker", "An oven"],
+      "answer": 3,
+      "explanation": "Without a coal fire, many cooks bake litti in an oven or a special litti grill, though embers give the classic smoky taste."
+    },
+    {
+      "id": "litti-chokha-q24",
+      "difficulty": "hard",
+      "q": "Tilkut, Gaya's famous sweet, is made mainly of which seed?",
+      "options": ["Sesame", "Flax", "Mustard", "Poppy"],
+      "answer": 0,
+      "explanation": "Tilkut is sesame pounded with sugar or jaggery, and is especially made around Makar Sankranti."
+    },
+    {
+      "id": "litti-chokha-q25",
+      "difficulty": "hard",
+      "q": "Bihar's Champaran meat, also called ahuna, is traditionally cooked in what?",
+      "options": ["A sealed earthen pot", "A pressure cooker", "A pit of leaves", "A tandoor"],
+      "answer": 0,
+      "explanation": "The meat is slow-cooked in a sealed clay pot, with its lid sealed with dough so the aromas stay in."
+    },
+    {
+      "id": "litti-chokha-q26",
+      "difficulty": "hard",
+      "q": "From which part of the world did the potato and tomato in chokha originally come?",
+      "options": ["Africa", "Central Asia", "China", "The Americas"],
+      "answer": 3,
+      "explanation": "Both the potato and the tomato are native to the Americas and reached India with European traders in later centuries."
+    },
+    {
+      "id": "litti-chokha-q27",
+      "difficulty": "hard",
+      "q": "Roasted gram, the source of sattu, is also known by which English name?",
+      "options": ["Horse gram", "Bengal gram", "Cow gram", "Moth bean"],
+      "answer": 1,
+      "explanation": "Bengal gram, or chana, is the kind of chickpea that is roasted and ground into sattu."
+    },
+    {
+      "id": "litti-chokha-q28",
+      "difficulty": "hard",
+      "q": "Besides gram, which roasted grain is also ground into sattu in Bihar?",
+      "options": ["Rice", "Sago", "Buckwheat", "Barley"],
+      "answer": 3,
+      "explanation": "Barley sattu, jau ka sattu, is also used, especially in drinks."
+    },
+    {
+      "id": "litti-chokha-q29",
+      "difficulty": "hard",
+      "q": "Which town near Nalanda in Bihar holds a GI tag for its layered sweet khaja?",
+      "options": ["Arrah", "Buxar", "Silao", "Gaya"],
+      "answer": 2,
+      "explanation": "Silao khaja is a crisp, many-layered sweet dipped in sugar syrup, and it carries a GI tag."
+    },
+    {
+      "id": "litti-chokha-q30",
+      "difficulty": "hard",
+      "q": "What is the crust of a well-roasted litti like?",
+      "options": ["Crisp and charred in spots", "Flaky like pastry", "Glossy with syrup", "Soft and wet"],
+      "answer": 0,
+      "explanation": "Roasting over embers leaves the litti hard and crisp outside, with dark spots, before it is cracked open into ghee."
+    }
+  ]
+}

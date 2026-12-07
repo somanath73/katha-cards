@@ -1,0 +1,245 @@
+{
+  "cardId": "vindaloo",
+  "questions": [
+    {
+      "id": "vindaloo-q01",
+      "difficulty": "easy",
+      "q": "Vindaloo is a famous curry of which Indian state?",
+      "options": ["Tamil Nadu", "Goa", "Maharashtra", "Kerala"],
+      "answer": 1,
+      "explanation": "Vindaloo is Goa's best-known meat curry, now found on menus around the world."
+    },
+    {
+      "id": "vindaloo-q02",
+      "difficulty": "easy",
+      "q": "Which European country's cooking inspired vindaloo?",
+      "options": ["The Netherlands", "France", "Britain", "Portugal"],
+      "answer": 3,
+      "explanation": "Vindaloo comes from the Portuguese dish carne de vinha d'alhos, brought to Goa by the Portuguese."
+    },
+    {
+      "id": "vindaloo-q03",
+      "difficulty": "easy",
+      "q": "Which meat is used in the classic Goan vindaloo?",
+      "options": ["Pork", "Goat", "Fish", "Paneer"],
+      "answer": 0,
+      "explanation": "Pork is the traditional meat, popular with Goa's Catholic community, though chicken and prawn versions are also made."
+    },
+    {
+      "id": "vindaloo-q04",
+      "difficulty": "easy",
+      "q": "Which sour liquid gives vindaloo its tang?",
+      "options": ["Lemon juice", "Vinegar", "Curd", "Coconut water"],
+      "answer": 1,
+      "explanation": "The meat is marinated in vinegar, which gives the curry its sharp, tangy flavour."
+    },
+    {
+      "id": "vindaloo-q05",
+      "difficulty": "easy",
+      "q": "Which pungent bulb, used generously in the marinade, is a leading flavour of vindaloo?",
+      "options": ["Shallot", "Garlic", "Ginger", "Onion"],
+      "answer": 1,
+      "explanation": "Garlic is ground into the marinade with vinegar and chillies, and it is part of the dish's Portuguese name."
+    },
+    {
+      "id": "vindaloo-q06",
+      "difficulty": "easy",
+      "q": "How would you describe the taste of vindaloo?",
+      "options": ["Sweet and nutty", "Tangy and fiery", "Mild and creamy", "Bitter and smoky"],
+      "answer": 1,
+      "explanation": "Chillies bring fire, and vinegar a sharp tang."
+    },
+    {
+      "id": "vindaloo-q07",
+      "difficulty": "easy",
+      "q": "Is classic vindaloo vegetarian?",
+      "options": ["Only during Lent", "Only in Hindu homes", "No", "Yes"],
+      "answer": 2,
+      "explanation": "Classic vindaloo is made with meat, usually pork."
+    },
+    {
+      "id": "vindaloo-q08",
+      "difficulty": "easy",
+      "q": "What colour is a typical vindaloo?",
+      "options": ["Creamy white", "Pale yellow", "Bright green", "Deep red"],
+      "answer": 3,
+      "explanation": "Red chillies give vindaloo its deep red colour."
+    },
+    {
+      "id": "vindaloo-q09",
+      "difficulty": "easy",
+      "q": "With what is vindaloo usually eaten?",
+      "options": ["Curd rice", "Papad alone", "Sweet porridge", "Rice or bread"],
+      "answer": 3,
+      "explanation": "Vindaloo is served with plain rice or with Goan breads such as pao."
+    },
+    {
+      "id": "vindaloo-q10",
+      "difficulty": "easy",
+      "q": "What kind of dish is vindaloo?",
+      "options": ["A curry", "A pickle", "A snack", "A dessert"],
+      "answer": 0,
+      "explanation": "Vindaloo is a spicy curry with a thick, red gravy."
+    },
+    {
+      "id": "vindaloo-q11",
+      "difficulty": "medium",
+      "q": "What does the Portuguese dish carne de vinha d'alhos mean?",
+      "options": ["Pork with vinegar and rice", "Meat with chilli and onion", "Spiced meat in coconut", "Meat in wine and garlic"],
+      "answer": 3,
+      "explanation": "The name means meat in a marinade of wine, or wine vinegar, and garlic."
+    },
+    {
+      "id": "vindaloo-q12",
+      "difficulty": "medium",
+      "q": "In Goa, what took the place of wine in the vinha d'alhos marinade?",
+      "options": ["Rum", "Tamarind juice", "Palm vinegar", "Coconut milk"],
+      "answer": 2,
+      "explanation": "Goan cooks used local palm vinegar, along with chillies and spices."
+    },
+    {
+      "id": "vindaloo-q13",
+      "difficulty": "medium",
+      "q": "In vindaloo, the aloo is often wrongly taken to mean which vegetable?",
+      "options": ["Onion", "Radish", "Potato", "Garlic"],
+      "answer": 2,
+      "explanation": "The name is Portuguese, from vinho and alhos, so aloo is not potato, though some restaurants add potatoes."
+    },
+    {
+      "id": "vindaloo-q14",
+      "difficulty": "medium",
+      "q": "The traditional vinegar of Goa is made from the fermented sap of which palm?",
+      "options": ["Coconut palm", "Palmyra palm", "Date palm", "Betel palm"],
+      "answer": 0,
+      "explanation": "Goan toddy vinegar comes from the fermented sap of the coconut palm."
+    },
+    {
+      "id": "vindaloo-q15",
+      "difficulty": "medium",
+      "q": "Which steamed rice cakes, leavened with toddy, are often eaten with vindaloo?",
+      "options": ["Sannas", "Puttu", "Idli", "Appam"],
+      "answer": 0,
+      "explanation": "Sannas are light, spongy Goan rice cakes, often eaten with Goan meat curries."
+    },
+    {
+      "id": "vindaloo-q16",
+      "difficulty": "medium",
+      "q": "In Britain, vindaloo is best known as what kind of curry?",
+      "options": ["A creamy one", "A sweet one", "A very hot one", "A vegetarian one"],
+      "answer": 2,
+      "explanation": "British Indian restaurants made vindaloo a byword for a very hot curry."
+    },
+    {
+      "id": "vindaloo-q17",
+      "difficulty": "medium",
+      "q": "Which seafood is a popular alternative to pork in vindaloo?",
+      "options": ["Oyster", "Crab", "Prawn", "Squid"],
+      "answer": 2,
+      "explanation": "Prawn vindaloo is a well-liked version, and chicken is also common."
+    },
+    {
+      "id": "vindaloo-q18",
+      "difficulty": "medium",
+      "q": "Which Malabar spice drew the Portuguese to India's coast?",
+      "options": ["Asafoetida", "Black pepper", "Star anise", "Saffron"],
+      "answer": 1,
+      "explanation": "Pepper from the Malabar coast was among the spices that drew the Portuguese to India."
+    },
+    {
+      "id": "vindaloo-q19",
+      "difficulty": "medium",
+      "q": "Which Goan pork dish, with liver, is cooked with vinegar and spices?",
+      "options": ["Cafreal", "Xacuti", "Sorpotel", "Balchao"],
+      "answer": 2,
+      "explanation": "Sorpotel is made of diced pork and offal, matured for a day or two, and made at Christmas."
+    },
+    {
+      "id": "vindaloo-q20",
+      "difficulty": "medium",
+      "q": "Which Goan chicken dish has a green marinade of coriander, chilli and garlic?",
+      "options": ["Xacuti", "Cafreal", "Vindaloo", "Sorpotel"],
+      "answer": 1,
+      "explanation": "Cafreal is a Goan dish whose green marinade of coriander, chillies and garlic is of Portuguese-African origin."
+    },
+    {
+      "id": "vindaloo-q21",
+      "difficulty": "medium",
+      "q": "Which Goan curry is made with roasted coconut, poppy seeds and whole spices?",
+      "options": ["Ambot tik", "Recheado", "Cafreal", "Xacuti"],
+      "answer": 3,
+      "explanation": "Xacuti is a rich curry whose masala is made of toasted coconut, poppy seeds and whole spices."
+    },
+    {
+      "id": "vindaloo-q22",
+      "difficulty": "medium",
+      "q": "Which tangy, oily Goan prawn pickle is a Portuguese-influenced speciality?",
+      "options": ["Achar", "Balchao", "Chutney", "Thecha"],
+      "answer": 1,
+      "explanation": "Balchao is a spicy, vinegar-based prawn pickle, often made at home in Goa."
+    },
+    {
+      "id": "vindaloo-q23",
+      "difficulty": "hard",
+      "q": "Which Goan pork sausage, cured with vinegar and chillies, shares vindaloo's flavours?",
+      "options": ["Bratwurst", "Goan chouriço", "Salami", "Pepperoni"],
+      "answer": 1,
+      "explanation": "Goan chouriço is pork spiced with chillies and vinegar, stuffed into casings and dried, a cousin of vindaloo in flavour."
+    },
+    {
+      "id": "vindaloo-q24",
+      "difficulty": "hard",
+      "q": "Carne de vinha d'alhos is also a traditional dish of which Portuguese island?",
+      "options": ["Madeira", "Crete", "Malta", "Sicily"],
+      "answer": 0,
+      "explanation": "Carne de vinha d'alhos is a Madeiran dish of pork marinated in wine and garlic."
+    },
+    {
+      "id": "vindaloo-q25",
+      "difficulty": "hard",
+      "q": "Which dark, sticky Goan Christmas sweet is made of coconut milk, jaggery and rice flour?",
+      "options": ["Dodol", "Neureos", "Bolinhas", "Bebinca"],
+      "answer": 0,
+      "explanation": "Dodol is a dark, chewy Goan sweet, made at Christmas."
+    },
+    {
+      "id": "vindaloo-q26",
+      "difficulty": "hard",
+      "q": "What is the Goan Christmas assortment of sweets called?",
+      "options": ["Mithai", "Thali", "Prasad", "Kuswar"],
+      "answer": 3,
+      "explanation": "Kuswar is the platter of Christmas sweets that Goan Catholic families prepare and share."
+    },
+    {
+      "id": "vindaloo-q27",
+      "difficulty": "hard",
+      "q": "Which Goan street dish is an omelette served in a spicy curry gravy?",
+      "options": ["Anda curry", "Egg bhurji", "Masala omelette", "Ros omelette"],
+      "answer": 3,
+      "explanation": "In ros omelette, ros is the spicy gravy, served with pao."
+    },
+    {
+      "id": "vindaloo-q28",
+      "difficulty": "hard",
+      "q": "Which fried crescent-shaped Goan prawn pastry shows Portuguese influence?",
+      "options": ["Rissois", "Empanada", "Karanji", "Samosa"],
+      "answer": 0,
+      "explanation": "Rissois are half-moon shaped fried pastries stuffed with a creamy prawn filling, a Portuguese legacy."
+    },
+    {
+      "id": "vindaloo-q29",
+      "difficulty": "hard",
+      "q": "Which Goan stuffed pastry, filled with coconut and jaggery, is fried at Christmas?",
+      "options": ["Dodol", "Bebinca", "Neureos", "Perad"],
+      "answer": 2,
+      "explanation": "Neureos are fried pastries stuffed with coconut and jaggery, made for Christmas."
+    },
+    {
+      "id": "vindaloo-q30",
+      "difficulty": "hard",
+      "q": "Mankurad is a famed Goan variety of which fruit?",
+      "options": ["Mango", "Jackfruit", "Banana", "Pineapple"],
+      "answer": 0,
+      "explanation": "Mankurad, also called Malcorada, is Goa's celebrated mango variety."
+    }
+  ]
+}

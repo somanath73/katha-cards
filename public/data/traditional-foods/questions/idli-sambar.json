@@ -1,0 +1,245 @@
+{
+  "cardId": "idli-sambar",
+  "questions": [
+    {
+      "id": "idli-sambar-q01",
+      "difficulty": "easy",
+      "q": "Idli and sambar is the iconic breakfast of which state's cuisine, though eaten across the south?",
+      "options": ["Tamil Nadu", "Gujarat", "Punjab", "Assam"],
+      "answer": 0,
+      "explanation": "Idli with sambar and chutney is a staple of Tamil breakfasts and is eaten throughout South India."
+    },
+    {
+      "id": "idli-sambar-q02",
+      "difficulty": "easy",
+      "q": "How are idlis cooked?",
+      "options": ["Roasted on a tawa", "Fried in oil", "Baked in an oven", "Steamed"],
+      "answer": 3,
+      "explanation": "Idli batter is poured into moulds and steamed until the cakes are soft and fluffy."
+    },
+    {
+      "id": "idli-sambar-q03",
+      "difficulty": "easy",
+      "q": "Which two ingredients are fermented to make idli batter?",
+      "options": ["Maize and chana dal", "Wheat and moong dal", "Rice and urad dal", "Ragi and toor dal"],
+      "answer": 2,
+      "explanation": "Idli batter is rice and urad dal, soaked, ground and left to ferment, which makes the idlis light and slightly tangy."
+    },
+    {
+      "id": "idli-sambar-q04",
+      "difficulty": "easy",
+      "q": "Sambar, the stew served with idli, is soured with what?",
+      "options": ["Tamarind", "Lime juice", "Curd", "Raw mango"],
+      "answer": 0,
+      "explanation": "Tamarind gives sambar its tang, and lentils and vegetables give it body."
+    },
+    {
+      "id": "idli-sambar-q05",
+      "difficulty": "easy",
+      "q": "Which dal is the base of most sambar?",
+      "options": ["Urad dal", "Toor dal", "Chana dal", "Masoor dal"],
+      "answer": 1,
+      "explanation": "Toor dal, also called arhar, is cooked soft and mashed to make the body of sambar."
+    },
+    {
+      "id": "idli-sambar-q06",
+      "difficulty": "easy",
+      "q": "Which fresh condiment is served with idli along with sambar?",
+      "options": ["Tamarind jam", "Mango pickle", "Mint raita", "Coconut chutney"],
+      "answer": 3,
+      "explanation": "Coconut chutney, ground with green chillies and roasted gram, is the usual partner of idli."
+    },
+    {
+      "id": "idli-sambar-q07",
+      "difficulty": "easy",
+      "q": "What shape is a traditional idli?",
+      "options": ["Round and flat-topped", "Square", "Long and thin", "Triangular"],
+      "answer": 0,
+      "explanation": "The round hollows of the idli stand give each idli its familiar shape."
+    },
+    {
+      "id": "idli-sambar-q08",
+      "difficulty": "easy",
+      "q": "Which vessel is used for steaming idlis?",
+      "options": ["Tandoor", "Idli steamer with moulds", "Tawa", "Deep fryer"],
+      "answer": 1,
+      "explanation": "Idli batter is steamed in a stand of moulds set in a covered pot or cooker."
+    },
+    {
+      "id": "idli-sambar-q09",
+      "difficulty": "easy",
+      "q": "Is the traditional idli vegetarian?",
+      "options": ["No, it contains fish", "Yes", "No, it contains egg", "No, it contains meat"],
+      "answer": 1,
+      "explanation": "Idli is made from rice and lentils alone, and the traditional sambar is vegetarian, too."
+    },
+    {
+      "id": "idli-sambar-q10",
+      "difficulty": "easy",
+      "q": "What makes traditional idli batter rise and turn light?",
+      "options": ["Baking powder", "Fermentation", "Whipped eggs", "Frying"],
+      "answer": 1,
+      "explanation": "Natural fermentation fills the batter with tiny bubbles, which makes the steamed idli soft."
+    },
+    {
+      "id": "idli-sambar-q11",
+      "difficulty": "medium",
+      "q": "Which Tamil Nadu temple town gives its name to an idli flavoured with ginger, pepper and cashews?",
+      "options": ["Madurai", "Kancheepuram", "Thanjavur", "Kumbakonam"],
+      "answer": 1,
+      "explanation": "Kancheepuram idli is spiced with pepper, cumin, ginger and cashews, and is steamed in cups or baskets."
+    },
+    {
+      "id": "idli-sambar-q12",
+      "difficulty": "medium",
+      "q": "What does mallige mean in mallige idli, a soft Karnataka idli?",
+      "options": ["Lotus", "Jasmine", "Marigold", "Rose"],
+      "answer": 1,
+      "explanation": "Mallige is Kannada for jasmine, and mallige idli is named for its fragrance and softness."
+    },
+    {
+      "id": "idli-sambar-q13",
+      "difficulty": "medium",
+      "q": "Rava idli, a Karnataka favourite, takes its name from which main ingredient?",
+      "options": ["Semolina", "Broken wheat", "Rice flour", "Oats"],
+      "answer": 0,
+      "explanation": "Rava is semolina, and rava idli is made from it with curd and a tempering, so it needs no long fermentation."
+    },
+    {
+      "id": "idli-sambar-q14",
+      "difficulty": "medium",
+      "q": "What is the plate-shaped idli of Karnataka called?",
+      "options": ["Thatte idli", "Button idli", "Kanchipuram idli", "Mini idli"],
+      "answer": 0,
+      "explanation": "Thatte idli, plate idli, is large and flat and steamed on plates."
+    },
+    {
+      "id": "idli-sambar-q15",
+      "difficulty": "medium",
+      "q": "Which spice mix, dubbed gunpowder, is eaten with idli and oil?",
+      "options": ["Panch phoron", "Idli milagai podi", "Chaat masala", "Garam masala"],
+      "answer": 1,
+      "explanation": "Idli podi, a dry mix of roasted lentils and chillies, is mixed with sesame oil or ghee and eaten with idli."
+    },
+    {
+      "id": "idli-sambar-q16",
+      "difficulty": "medium",
+      "q": "Which pungent resin, called perungayam in Tamil, is used to temper sambar?",
+      "options": ["Nutmeg", "Saffron", "Camphor", "Asafoetida"],
+      "answer": 3,
+      "explanation": "Asafoetida, hing, is added along with mustard seeds and curry leaves to temper sambar."
+    },
+    {
+      "id": "idli-sambar-q17",
+      "difficulty": "medium",
+      "q": "Which kind of rice is typically used for idli batter?",
+      "options": ["Basmati", "Red rice", "Black rice", "Parboiled rice"],
+      "answer": 3,
+      "explanation": "Short-grain parboiled rice, often called idli rice, gives idli its soft, even crumb."
+    },
+    {
+      "id": "idli-sambar-q18",
+      "difficulty": "medium",
+      "q": "Murungakkai, a classic vegetable in sambar, is what in English?",
+      "options": ["Drumstick", "Snake gourd", "Okra", "Ridge gourd"],
+      "answer": 0,
+      "explanation": "Drumstick, the long pod of the moringa tree, is a favourite in sambar."
+    },
+    {
+      "id": "idli-sambar-q19",
+      "difficulty": "medium",
+      "q": "Which Gujarati steamed fermented savoury cake is often compared to idli?",
+      "options": ["Fafda", "Khakhra", "Dhokla", "Thepla"],
+      "answer": 2,
+      "explanation": "Dhokla is a steamed, fermented batter snack from Gujarat, much like idli in method."
+    },
+    {
+      "id": "idli-sambar-q20",
+      "difficulty": "medium",
+      "q": "Tiny idlis soaked in hot sambar are popularly called what?",
+      "options": ["Thayir idli", "Idli upma", "Podi idli", "Sambar idli"],
+      "answer": 3,
+      "explanation": "Sambar idli, often with a swirl of ghee, is a favourite way of serving small button idlis."
+    },
+    {
+      "id": "idli-sambar-q21",
+      "difficulty": "medium",
+      "q": "Which small purple onions are a signature vegetable of Tamil sambar?",
+      "options": ["Chives", "Spring onions", "Shallots", "Leeks"],
+      "answer": 2,
+      "explanation": "Shallots, called sambar vengayam in Tamil, are cooked whole in the sambar and give it sweetness."
+    },
+    {
+      "id": "idli-sambar-q22",
+      "difficulty": "medium",
+      "q": "Which thin, peppery tamarind soup is eaten with rice alongside sambar?",
+      "options": ["Kuzhambu", "Kootu", "Rasam", "Poriyal"],
+      "answer": 2,
+      "explanation": "Rasam is thin and sharp, with tamarind, tomato, pepper and cumin."
+    },
+    {
+      "id": "idli-sambar-q23",
+      "difficulty": "hard",
+      "q": "What is the idli rava sold in South Indian shops?",
+      "options": ["Ground urad dal", "Broken millet", "Wheat semolina", "Coarsely ground parboiled rice"],
+      "answer": 3,
+      "explanation": "Idli rava is coarse parboiled rice, mixed with ground urad dal for a quick idli batter; wheat semolina makes rava idli."
+    },
+    {
+      "id": "idli-sambar-q24",
+      "difficulty": "hard",
+      "q": "Which roasted lentil, pottukadalai, is ground into Tamil coconut chutney?",
+      "options": ["Moong dal", "Masoor dal", "Roasted gram", "Black gram"],
+      "answer": 2,
+      "explanation": "Roasted gram, pottukadalai, thickens the chutney and blends with coconut and green chillies."
+    },
+    {
+      "id": "idli-sambar-q25",
+      "difficulty": "hard",
+      "q": "Which oil is traditionally mixed with idli podi?",
+      "options": ["Coconut oil", "Mustard oil", "Groundnut oil", "Gingelly oil"],
+      "answer": 3,
+      "explanation": "Gingelly, or sesame, oil is the traditional partner of idli podi in Tamil Nadu."
+    },
+    {
+      "id": "idli-sambar-q26",
+      "difficulty": "hard",
+      "q": "Arachuvitta sambar, a Tamil style, is made with a freshly ground paste of what?",
+      "options": ["Mint and coriander", "Peanuts and sesame", "Roasted spices and coconut", "Poppy seeds and cashews"],
+      "answer": 2,
+      "explanation": "Arachuvitta means ground, and the paste of roasted spices and coconut gives the sambar its rich flavour."
+    },
+    {
+      "id": "idli-sambar-q27",
+      "difficulty": "hard",
+      "q": "Medu vada, often served with idli and sambar, is made from which dal?",
+      "options": ["Toor dal", "Urad dal", "Chana dal", "Moong dal"],
+      "answer": 1,
+      "explanation": "Medu vada is a ring-shaped fritter of ground urad dal, crisp outside and soft inside."
+    },
+    {
+      "id": "idli-sambar-q28",
+      "difficulty": "hard",
+      "q": "Which small seeds are often soaked and ground with the urad dal for softer idlis?",
+      "options": ["Fenugreek", "Sesame", "Fennel", "Mustard"],
+      "answer": 0,
+      "explanation": "A spoonful of fenugreek, vendhayam, is commonly ground with the dal; it helps the batter ferment and the idlis stay soft."
+    },
+    {
+      "id": "idli-sambar-q29",
+      "difficulty": "hard",
+      "q": "Which grinder with a revolving stone is traditionally used to grind idli batter?",
+      "options": ["Wet grinder", "Pestle", "Mixer jar", "Spice mill"],
+      "answer": 0,
+      "explanation": "The stone wet grinder produces a smooth, airy batter that ferments well."
+    },
+    {
+      "id": "idli-sambar-q30",
+      "difficulty": "hard",
+      "q": "Which coastal Karnataka idli is steamed in cones made of jackfruit leaves?",
+      "options": ["Mallige idli", "Rava idli", "Kotte kadubu", "Thatte idli"],
+      "answer": 2,
+      "explanation": "Kotte kadubu, an idli of the Udupi and Mangaluru region, is steamed in leaf cones that add a gentle fragrance."
+    }
+  ]
+}

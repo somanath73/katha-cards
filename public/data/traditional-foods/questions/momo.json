@@ -1,0 +1,245 @@
+{
+  "cardId": "momo",
+  "questions": [
+    {
+      "id": "momo-q01",
+      "difficulty": "easy",
+      "q": "What is a momo?",
+      "options": ["A fried fritter", "A baked flatbread", "A steamed dumpling", "A rice pancake"],
+      "answer": 2,
+      "explanation": "Momos are dumplings of thin dough with a filling of minced meat or vegetables, cooked by steaming."
+    },
+    {
+      "id": "momo-q02",
+      "difficulty": "easy",
+      "q": "Which fiery chutney is served with momos?",
+      "options": ["Tamarind chutney", "Tomato-chilli chutney", "Coconut chutney", "Mint chutney"],
+      "answer": 1,
+      "explanation": "The red chutney of tomato and chilli gives the soft, mild dumplings their kick."
+    },
+    {
+      "id": "momo-q03",
+      "difficulty": "easy",
+      "q": "Momos are a staple of the cuisines of Tibet and which neighbouring country?",
+      "options": ["Nepal", "Pakistan", "Bangladesh", "Sri Lanka"],
+      "answer": 0,
+      "explanation": "Momos are eaten across the Himalaya, from Tibet to Nepal, and were adopted into the cuisines of Sikkim and other hill towns."
+    },
+    {
+      "id": "momo-q04",
+      "difficulty": "easy",
+      "q": "In what are momos traditionally cooked?",
+      "options": ["A deep fryer", "A flat griddle", "A stacked steamer", "A clay oven"],
+      "answer": 2,
+      "explanation": "Momos are set in tiers in a steamer over boiling water, which cooks them in a few minutes."
+    },
+    {
+      "id": "momo-q05",
+      "difficulty": "easy",
+      "q": "The thin wrapper of momos is usually made from which flour?",
+      "options": ["Refined wheat flour", "Gram flour", "Rice flour", "Ragi flour"],
+      "answer": 0,
+      "explanation": "A simple dough of refined flour and water is rolled thin and wrapped around the filling."
+    },
+    {
+      "id": "momo-q06",
+      "difficulty": "easy",
+      "q": "How is the edge of a momo wrapper usually closed?",
+      "options": ["Left open", "Tied with string", "Pinched into pleats", "Glued with egg"],
+      "answer": 2,
+      "explanation": "The wrapper is gathered and pinched into neat pleats, sealing the filling inside."
+    },
+    {
+      "id": "momo-q07",
+      "difficulty": "easy",
+      "q": "Which of these is a common vegetarian momo filling?",
+      "options": ["Bitter gourd", "Okra", "Drumstick", "Cabbage"],
+      "answer": 3,
+      "explanation": "Vegetable momos are often filled with finely chopped cabbage, along with carrot, onion and spices."
+    },
+    {
+      "id": "momo-q08",
+      "difficulty": "easy",
+      "q": "Chicken momos are what kind of dish?",
+      "options": ["Jain", "Vegan", "Vegetarian", "Non-vegetarian"],
+      "answer": 3,
+      "explanation": "Momos come with meat fillings such as chicken as well as with vegetable fillings."
+    },
+    {
+      "id": "momo-q09",
+      "difficulty": "easy",
+      "q": "Which fresh cheese is a popular vegetarian momo filling in India?",
+      "options": ["Paneer", "Cheddar", "Feta", "Brie"],
+      "answer": 0,
+      "explanation": "Paneer momos, often with onion and herbs, are a common vegetarian choice in Indian momo shops."
+    },
+    {
+      "id": "momo-q10",
+      "difficulty": "easy",
+      "q": "Momos are often served with a bowl of what?",
+      "options": ["Sweet syrup", "Buttermilk", "Clear soup", "Rasam"],
+      "answer": 2,
+      "explanation": "Many stalls give a bowl of hot, clear broth alongside momos, to sip between bites."
+    },
+    {
+      "id": "momo-q11",
+      "difficulty": "medium",
+      "q": "In Nepali, what does khursani mean?",
+      "options": ["Ginger", "Turmeric", "Garlic", "Chilli"],
+      "answer": 3,
+      "explanation": "Khursani is chilli, and Sikkim's round, fiery dalle khursani is one of the hottest chillies in the region."
+    },
+    {
+      "id": "momo-q12",
+      "difficulty": "medium",
+      "q": "Which momo variety is served in a spiced broth?",
+      "options": ["Tandoori momo", "Jhol momo", "Chilli momo", "Fried momo"],
+      "answer": 1,
+      "explanation": "Jhol momo, from Nepal, floats the dumplings in a tangy, spicy sauce or soup."
+    },
+    {
+      "id": "momo-q13",
+      "difficulty": "medium",
+      "q": "In Tibet, momos are traditionally filled with the meat of which animal?",
+      "options": ["Camel", "Yak", "Duck", "Rabbit"],
+      "answer": 1,
+      "explanation": "Yak meat, chopped with onion and seasoning, is a traditional Tibetan momo filling."
+    },
+    {
+      "id": "momo-q14",
+      "difficulty": "medium",
+      "q": "Which pair is commonly chopped into momo fillings for flavour?",
+      "options": ["Ginger and garlic", "Saffron and cardamom", "Fennel and nutmeg", "Cinnamon and clove"],
+      "answer": 0,
+      "explanation": "Ginger, garlic and onion season most momo fillings, both meat and vegetable."
+    },
+    {
+      "id": "momo-q15",
+      "difficulty": "medium",
+      "q": "Which Japanese pleated dumpling, often pan-fried, is a cousin of the momo?",
+      "options": ["Tempura", "Gyoza", "Sushi", "Mochi"],
+      "answer": 1,
+      "explanation": "Gyoza, like momos, are pleated dumplings of thin dough around a meat or vegetable filling."
+    },
+    {
+      "id": "momo-q16",
+      "difficulty": "medium",
+      "q": "Nepali momo achar is commonly made with roasted tomato and which seeds?",
+      "options": ["Watermelon", "Sesame", "Mustard", "Poppy"],
+      "answer": 1,
+      "explanation": "Roasted tomato, chilli and toasted sesame seeds are ground into the nutty dipping sauce served with momos."
+    },
+    {
+      "id": "momo-q17",
+      "difficulty": "medium",
+      "q": "Momos are most often eaten as what in India?",
+      "options": ["A wedding sweet", "A snack or light meal", "A dessert", "A breakfast cereal"],
+      "answer": 1,
+      "explanation": "Momos are sold at street stalls and cafes as a quick snack or light meal."
+    },
+    {
+      "id": "momo-q18",
+      "difficulty": "medium",
+      "q": "What is gundruk, a staple of Sikkim and Nepal?",
+      "options": ["Smoked pork", "Roasted barley", "Fermented leafy greens", "Dried yak cheese"],
+      "answer": 2,
+      "explanation": "Gundruk is made by fermenting and drying leafy greens, and is cooked into soups and pickles."
+    },
+    {
+      "id": "momo-q19",
+      "difficulty": "medium",
+      "q": "Tongba, the warm millet drink of the Himalaya, is traditionally sipped from what?",
+      "options": ["A steel bowl", "A brass glass", "A bamboo mug", "A clay cup"],
+      "answer": 2,
+      "explanation": "Fermented millet is placed in a bamboo vessel, topped with hot water and sipped through a thin bamboo straw."
+    },
+    {
+      "id": "momo-q20",
+      "difficulty": "medium",
+      "q": "Which Tibetan noodle soup often shares the menu with momos in Sikkim?",
+      "options": ["Laksa", "Ramen", "Pho", "Thukpa"],
+      "answer": 3,
+      "explanation": "Thukpa and momos are the classic pair of the hill eateries of Sikkim and Darjeeling."
+    },
+    {
+      "id": "momo-q21",
+      "difficulty": "medium",
+      "q": "Which round, very hot chilli of Sikkim is used in pickles and momo chutneys?",
+      "options": ["Dalle khursani", "Guntur sannam", "Byadgi", "Kashmiri mirch"],
+      "answer": 0,
+      "explanation": "Dalle khursani, a small round chilli, is a fiery favourite of Sikkimese and Nepali kitchens."
+    },
+    {
+      "id": "momo-q22",
+      "difficulty": "medium",
+      "q": "Which fermented radish is a traditional food of Sikkim?",
+      "options": ["Sinki", "Kinema", "Gundruk", "Chhurpi"],
+      "answer": 0,
+      "explanation": "Sinki is radish taproot fermented and sun-dried, used in soups and pickles, while gundruk is fermented leafy greens."
+    },
+    {
+      "id": "momo-q23",
+      "difficulty": "hard",
+      "q": "Which name is given to pan-fried crescent-shaped momos in Nepali cooking?",
+      "options": ["Kothey", "Choila", "Sadeko", "Jhol"],
+      "answer": 0,
+      "explanation": "Kothey momo is steamed first and then lightly pan-fried on one side, so it has a crisp base."
+    },
+    {
+      "id": "momo-q24",
+      "difficulty": "hard",
+      "q": "The word momo is widely said to come from a Chinese word for what?",
+      "options": ["A steamed bun", "A dumpling soup", "A noodle soup", "A rice cake"],
+      "answer": 0,
+      "explanation": "The name is commonly traced to the Chinese momo, a steamed bun, which travelled through Tibet into the Himalaya."
+    },
+    {
+      "id": "momo-q25",
+      "difficulty": "hard",
+      "q": "Phagshapa, a Sikkimese dish, is strips of pork fat cooked with what?",
+      "options": ["Peas and paneer", "Radish and dried chillies", "Coconut and jaggery", "Cashew and cream"],
+      "answer": 1,
+      "explanation": "Phagshapa is a simple stew of pork fat, radish and dried chillies, cooked without much oil."
+    },
+    {
+      "id": "momo-q26",
+      "difficulty": "hard",
+      "q": "Which ring-shaped rice bread is made in Sikkim for Dashain and Tihar?",
+      "options": ["Appam", "Kulcha", "Sel roti", "Bhatura"],
+      "answer": 2,
+      "explanation": "Sel roti, deep-fried from a sweet rice batter, is a festive bread of Nepali-speaking families in Sikkim and Darjeeling."
+    },
+    {
+      "id": "momo-q27",
+      "difficulty": "hard",
+      "q": "What shapes do momos most commonly take?",
+      "options": ["Flat squares", "Hollow tubes", "Long sticks", "Round purses or half-moons"],
+      "answer": 3,
+      "explanation": "Momos are pleated into round purses or crescent half-moons, depending on the cook and the filling."
+    },
+    {
+      "id": "momo-q28",
+      "difficulty": "hard",
+      "q": "Which spice, a major cash crop of Sikkim, is grown in its hills as the large kind?",
+      "options": ["Vanilla", "Cardamom", "Saffron", "Black pepper"],
+      "answer": 1,
+      "explanation": "Sikkim is India's leading grower of large cardamom, known as badi elaichi, which is grown under shade trees."
+    },
+    {
+      "id": "momo-q29",
+      "difficulty": "hard",
+      "q": "Which fermented soybean is a traditional food of Sikkim?",
+      "options": ["Tempeh", "Natto", "Miso", "Kinema"],
+      "answer": 3,
+      "explanation": "Kinema is boiled soybean fermented in a warm place, a sticky, pungent food of Sikkim and the Darjeeling hills."
+    },
+    {
+      "id": "momo-q30",
+      "difficulty": "hard",
+      "q": "Which Korean dumplings are close cousins of momos?",
+      "options": ["Bibimbap", "Kimchi", "Tteok", "Mandu"],
+      "answer": 3,
+      "explanation": "Mandu, steamed, boiled or fried dumplings with meat or vegetable fillings, are Korea's answer to the momo."
+    }
+  ]
+}

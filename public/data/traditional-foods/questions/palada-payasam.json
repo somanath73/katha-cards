@@ -1,0 +1,245 @@
+{
+  "cardId": "palada-payasam",
+  "questions": [
+    {
+      "id": "palada-payasam-q01",
+      "difficulty": "easy",
+      "q": "Palada payasam is a famous sweet of which state?",
+      "options": ["Kerala", "Punjab", "Bihar", "Maharashtra"],
+      "answer": 0,
+      "explanation": "Palada payasam, often called palada pradhaman, is a signature dessert of Kerala and the crown of its feasts."
+    },
+    {
+      "id": "palada-payasam-q02",
+      "difficulty": "easy",
+      "q": "What is ada, the main ingredient of palada payasam?",
+      "options": ["Strands of vermicelli", "Flakes of steamed rice", "Pearls of sago", "Pieces of jaggery"],
+      "answer": 1,
+      "explanation": "Ada is rice dough steamed in thin sheets and dried into flakes, which are cooked in milk for palada."
+    },
+    {
+      "id": "palada-payasam-q03",
+      "difficulty": "easy",
+      "q": "Which liquid is simmered slowly with sugar and ada to make palada payasam?",
+      "options": ["Sugarcane juice", "Water", "Milk", "Coconut milk"],
+      "answer": 2,
+      "explanation": "The name palada comes from pal, milk, and ada; the milk is reduced slowly until thick."
+    },
+    {
+      "id": "palada-payasam-q04",
+      "difficulty": "easy",
+      "q": "What colour does palada payasam turn as the milk cooks down?",
+      "options": ["Pale pink", "Dark brown", "Deep blue", "Bright green"],
+      "answer": 0,
+      "explanation": "Slow, long simmering turns the milk a soft pink, the dish's hallmark."
+    },
+    {
+      "id": "palada-payasam-q05",
+      "difficulty": "easy",
+      "q": "At which meal is palada payasam traditionally the crowning dessert?",
+      "options": ["The Kerala sadya", "A Punjabi dhaba meal", "A Gujarati thali", "A Bengali wedding"],
+      "answer": 0,
+      "explanation": "Palada payasam is among the payasams served at the end of a sadya, especially at Onam."
+    },
+    {
+      "id": "palada-payasam-q06",
+      "difficulty": "easy",
+      "q": "What do people in North India commonly call a milk-and-rice pudding like payasam?",
+      "options": ["Barfi", "Rabri", "Kheer", "Halwa"],
+      "answer": 2,
+      "explanation": "Kheer, rice cooked in milk and sugar, is the northern cousin of southern payasam."
+    },
+    {
+      "id": "palada-payasam-q07",
+      "difficulty": "easy",
+      "q": "Which fragrant spice is commonly added to palada payasam?",
+      "options": ["Cardamom", "Black pepper", "Mustard", "Fenugreek"],
+      "answer": 0,
+      "explanation": "Powdered cardamom gives palada its characteristic fragrance."
+    },
+    {
+      "id": "palada-payasam-q08",
+      "difficulty": "easy",
+      "q": "Which nuts, fried in ghee, are often added to a payasam?",
+      "options": ["Pistachios", "Walnuts", "Cashews", "Peanuts"],
+      "answer": 2,
+      "explanation": "Cashews and raisins fried in ghee are the traditional garnish for Kerala payasam."
+    },
+    {
+      "id": "palada-payasam-q09",
+      "difficulty": "easy",
+      "q": "Which festival feast famously includes palada payasam?",
+      "options": ["Baisakhi", "Onam", "Lohri", "Holi"],
+      "answer": 1,
+      "explanation": "Palada payasam is among the sweets of the Onasadya."
+    },
+    {
+      "id": "palada-payasam-q10",
+      "difficulty": "easy",
+      "q": "What is the texture of a good palada payasam?",
+      "options": ["Crunchy and dry", "Creamy, with soft flakes", "Thin and watery", "Set and sliceable"],
+      "answer": 1,
+      "explanation": "The milk turns thick and creamy, with the soft ada flakes floating in it."
+    },
+    {
+      "id": "palada-payasam-q11",
+      "difficulty": "medium",
+      "q": "Ada, the flakes in palada payasam, is made by steaming rice batter spread on which leaf?",
+      "options": ["Teak leaf", "Betel leaf", "Banana leaf", "Mango leaf"],
+      "answer": 2,
+      "explanation": "Rice paste is spread thin on a banana leaf, steamed and then dried to make ada."
+    },
+    {
+      "id": "palada-payasam-q12",
+      "difficulty": "medium",
+      "q": "The Ambalappuzha temple is famed for its offering of which sweet?",
+      "options": ["Palpayasam", "Laddu", "Peda", "Jalebi"],
+      "answer": 0,
+      "explanation": "Ambalappuzha palpayasam, a milk pudding, is the daily offering at the Sri Krishna temple."
+    },
+    {
+      "id": "palada-payasam-q13",
+      "difficulty": "medium",
+      "q": "Before it goes into the milk for palada payasam, the dried ada is usually what?",
+      "options": ["Ground to a fine powder", "Mashed into a smooth paste", "Soaked in jaggery syrup", "Cooked in hot water and drained"],
+      "answer": 3,
+      "explanation": "The ada is softened in boiling water and drained, often rinsed in cold water so the flakes stay separate in the milk."
+    },
+    {
+      "id": "palada-payasam-q14",
+      "difficulty": "medium",
+      "q": "Which sweetener gives ada pradhaman its dark colour, unlike palada payasam?",
+      "options": ["Sugar", "Jaggery", "Condensed milk", "Honey"],
+      "answer": 1,
+      "explanation": "Ada pradhaman is cooked in jaggery and coconut milk, so it is brown, while palada is made with sugar and milk."
+    },
+    {
+      "id": "palada-payasam-q15",
+      "difficulty": "medium",
+      "q": "In pazham pradhaman, the word pazham refers to which fruit?",
+      "options": ["Mango", "Papaya", "Jackfruit", "Banana"],
+      "answer": 3,
+      "explanation": "Pazham pradhaman is made with ripe banana cooked in jaggery and coconut milk."
+    },
+    {
+      "id": "palada-payasam-q16",
+      "difficulty": "medium",
+      "q": "Which payasam is made with fine vermicelli cooked in milk and sugar?",
+      "options": ["Ada pradhaman", "Parippu payasam", "Gothambu payasam", "Semiya payasam"],
+      "answer": 3,
+      "explanation": "Semiya is vermicelli, and semiya payasam is a popular quick, sweet pudding."
+    },
+    {
+      "id": "palada-payasam-q17",
+      "difficulty": "medium",
+      "q": "Which wide bell-metal vessel is used to cook payasam for a big feast?",
+      "options": ["Tawa", "Handi", "Kadai", "Uruli"],
+      "answer": 3,
+      "explanation": "The uruli is broad and heavy, and is used for slow cooking of large amounts of payasam."
+    },
+    {
+      "id": "palada-payasam-q18",
+      "difficulty": "medium",
+      "q": "What does cooking palada payasam require above all?",
+      "options": ["Deep frying", "Fermentation overnight", "Baking in an oven", "Slow simmering and constant stirring"],
+      "answer": 3,
+      "explanation": "Milk is simmered gently for a long time and stirred often so it thickens without scorching."
+    },
+    {
+      "id": "palada-payasam-q19",
+      "difficulty": "medium",
+      "q": "Which wheat-based Kerala payasam uses jaggery and coconut milk?",
+      "options": ["Parippu payasam", "Semiya payasam", "Gothambu payasam", "Palada payasam"],
+      "answer": 2,
+      "explanation": "Gothambu, broken wheat, is cooked in jaggery and coconut milk."
+    },
+    {
+      "id": "palada-payasam-q20",
+      "difficulty": "medium",
+      "q": "Which Tamil Nadu festival dish of rice, moong dal and jaggery is a sweet cousin of payasam?",
+      "options": ["Sakkarai pongal", "Puliyogare", "Ven pongal", "Kesari bath"],
+      "answer": 0,
+      "explanation": "Sakkarai pongal is rice and moong dal cooked in jaggery and ghee, with cardamom and cashews, a Pongal speciality."
+    },
+    {
+      "id": "palada-payasam-q21",
+      "difficulty": "medium",
+      "q": "Which North Indian rice pudding, made of ground rice, is set in small earthen bowls?",
+      "options": ["Kulfi", "Phirni", "Sheer khurma", "Rabri"],
+      "answer": 1,
+      "explanation": "Phirni is made with ground rice rather than whole grains and is traditionally set in earthen sakora bowls."
+    },
+    {
+      "id": "palada-payasam-q22",
+      "difficulty": "medium",
+      "q": "Chakka pradhaman, a seasonal Kerala payasam, is made with which fruit?",
+      "options": ["Pineapple", "Banana", "Jackfruit", "Mango"],
+      "answer": 2,
+      "explanation": "Chakka is jackfruit in Malayalam; its sweet pulp is cooked with jaggery and coconut milk."
+    },
+    {
+      "id": "palada-payasam-q23",
+      "difficulty": "hard",
+      "q": "Which Bengali rice-and-milk pudding is made with Gobindobhog rice?",
+      "options": ["Payesh", "Sandesh", "Rasgulla", "Mishti doi"],
+      "answer": 0,
+      "explanation": "Payesh, flavoured with date-palm jaggery in winter, is the Bengali cousin of kheer and payasam."
+    },
+    {
+      "id": "palada-payasam-q24",
+      "difficulty": "hard",
+      "q": "In Andhra Pradesh and Telangana, payasam is often called what?",
+      "options": ["Pulihora", "Pongal", "Paramannam", "Pesarattu"],
+      "answer": 2,
+      "explanation": "Paramannam, supreme food, is the Telugu name for a sweet milk pudding."
+    },
+    {
+      "id": "palada-payasam-q25",
+      "difficulty": "hard",
+      "q": "The word payasam comes from the Sanskrit payas, which means what?",
+      "options": ["Rice", "Milk", "Offering", "Sweet"],
+      "answer": 1,
+      "explanation": "Payas means milk in Sanskrit, and payasa is food prepared in milk."
+    },
+    {
+      "id": "palada-payasam-q26",
+      "difficulty": "hard",
+      "q": "Parippu pradhaman is a payasam made from which dal?",
+      "options": ["Chana dal", "Moong dal", "Urad dal", "Toor dal"],
+      "answer": 1,
+      "explanation": "Parippu pradhaman is moong dal cooked in jaggery and coconut milk."
+    },
+    {
+      "id": "palada-payasam-q27",
+      "difficulty": "hard",
+      "q": "Ambalappuzha palpayasam is made from milk, sugar and which grain?",
+      "options": ["Broken wheat", "Rice", "Semolina", "Ragi"],
+      "answer": 1,
+      "explanation": "The temple's palpayasam is a thick, creamy pudding of milk, sugar and rice."
+    },
+    {
+      "id": "palada-payasam-q28",
+      "difficulty": "hard",
+      "q": "Ela ada, a sweet Kerala snack, is a rice parcel filled with which pair of ingredients?",
+      "options": ["Cashew and sugar", "Banana and honey", "Sesame and dates", "Coconut and jaggery"],
+      "answer": 3,
+      "explanation": "Ela ada is a rice-dough parcel with coconut and jaggery filling, steamed in a banana leaf."
+    },
+    {
+      "id": "palada-payasam-q29",
+      "difficulty": "hard",
+      "q": "What is the Malayalam word for jaggery?",
+      "options": ["Pal", "Ney", "Ela", "Sharkara"],
+      "answer": 3,
+      "explanation": "Sharkara means jaggery, as in sharkara upperi and sharkara varatti."
+    },
+    {
+      "id": "palada-payasam-q30",
+      "difficulty": "hard",
+      "q": "Ada pradhaman and palada payasam both use rice ada; what does ada pradhaman use in place of milk?",
+      "options": ["Coconut milk", "Condensed milk", "Buttermilk", "Almond milk"],
+      "answer": 0,
+      "explanation": "Palada is simmered in milk with sugar, while ada pradhaman is cooked in coconut milk with jaggery."
+    }
+  ]
+}

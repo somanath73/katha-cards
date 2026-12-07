@@ -1,0 +1,245 @@
+{
+  "cardId": "wazwan",
+  "questions": [
+    {
+      "id": "wazwan-q01",
+      "difficulty": "easy",
+      "q": "Wazwan is the ceremonial multi-course feast of which Indian region?",
+      "options": ["Bengal", "Kashmir", "Kerala", "Rajasthan"],
+      "answer": 1,
+      "explanation": "Wazwan is the grand banquet of the Kashmir Valley, served at weddings and on other festive occasions."
+    },
+    {
+      "id": "wazwan-q02",
+      "difficulty": "easy",
+      "q": "A full wazwan is said to run to how many dishes?",
+      "options": ["Twenty-one", "Fifty-two", "Twelve", "Thirty-six"],
+      "answer": 3,
+      "explanation": "Tradition says a complete wazwan has thirty-six dishes, though many feasts serve fewer."
+    },
+    {
+      "id": "wazwan-q03",
+      "difficulty": "easy",
+      "q": "What are the master cooks who prepare a wazwan called?",
+      "options": ["Khansamas", "Halwais", "Wazas", "Botis"],
+      "answer": 2,
+      "explanation": "Wazas are hereditary professional cooks of Kashmir, led by a head chef called the vasta waza."
+    },
+    {
+      "id": "wazwan-q04",
+      "difficulty": "easy",
+      "q": "Wazwan is eaten from a large shared platter known by what name?",
+      "options": ["Thali", "Trami", "Banana leaf", "Patravali"],
+      "answer": 1,
+      "explanation": "The trami is a large metal platter around which diners sit and share the dishes."
+    },
+    {
+      "id": "wazwan-q05",
+      "difficulty": "easy",
+      "q": "By custom, how many diners share one trami at a wazwan?",
+      "options": ["Eight", "Four", "Two", "Six"],
+      "answer": 1,
+      "explanation": "Four guests sit together around each trami, eating from the same heaped platter."
+    },
+    {
+      "id": "wazwan-q06",
+      "difficulty": "easy",
+      "q": "Which dish traditionally comes at the end of a wazwan?",
+      "options": ["Rogan josh", "Rista", "Tabak maaz", "Gushtaba"],
+      "answer": 3,
+      "explanation": "Gushtaba, pounded meatballs in a white yoghurt gravy, is the traditional final dish, signalling the meal is done."
+    },
+    {
+      "id": "wazwan-q07",
+      "difficulty": "easy",
+      "q": "Which famous red lamb curry is part of the wazwan?",
+      "options": ["Butter chicken", "Rogan josh", "Laal maas", "Chicken chettinad"],
+      "answer": 1,
+      "explanation": "Rogan josh, red with Kashmiri chilli, is one of the best-known dishes of the wazwan."
+    },
+    {
+      "id": "wazwan-q08",
+      "difficulty": "easy",
+      "q": "Which staple is piled in a mound on the trami at the start of a wazwan?",
+      "options": ["Millet bhakri", "Rice", "Ragi mudde", "Wheat roti"],
+      "answer": 1,
+      "explanation": "A heap of steamed rice is divided into four portions on the trami, with the meat dishes served on top and alongside."
+    },
+    {
+      "id": "wazwan-q09",
+      "difficulty": "easy",
+      "q": "What is the main meat of the wazwan?",
+      "options": ["Fish", "Pork", "Beef", "Mutton"],
+      "answer": 3,
+      "explanation": "Wazwan is built around mutton and lamb, in dishes from kebabs to curries, with chicken playing a smaller part."
+    },
+    {
+      "id": "wazwan-q10",
+      "difficulty": "easy",
+      "q": "Wazwan is most closely associated with which kind of occasion?",
+      "options": ["Funerals", "Weddings", "Harvest festivals", "Fasting days"],
+      "answer": 1,
+      "explanation": "A wazwan is the high point of a Kashmiri wedding, hosted for the guests and the groom's party."
+    },
+    {
+      "id": "wazwan-q11",
+      "difficulty": "medium",
+      "q": "What ritual opens a wazwan, with a jug and basin carried round to each group?",
+      "options": ["Tasting the salt", "Washing the hands", "Sprinkling rose water", "Offering a prayer"],
+      "answer": 1,
+      "explanation": "A basin and jug called tash-t-nari go round so that guests can wash their hands before eating."
+    },
+    {
+      "id": "wazwan-q12",
+      "difficulty": "medium",
+      "q": "Which wazwan dish is lamb meatballs in a fiery red gravy?",
+      "options": ["Gushtaba", "Rista", "Aab gosh", "Yakhni"],
+      "answer": 1,
+      "explanation": "Rista is made of pounded lamb in balls, simmered in a red chilli-coloured gravy."
+    },
+    {
+      "id": "wazwan-q13",
+      "difficulty": "medium",
+      "q": "Which wazwan dish is a rack of lamb ribs that are cooked and then fried?",
+      "options": ["Daniwal korma", "Yakhni", "Tabak maaz", "Marchwangan korma"],
+      "answer": 2,
+      "explanation": "Tabak maaz is a Kashmiri speciality of ribs, first cooked and then fried until crisp."
+    },
+    {
+      "id": "wazwan-q14",
+      "difficulty": "medium",
+      "q": "Which wazwan curry is mild, pale and based on yoghurt?",
+      "options": ["Yakhni", "Rogan josh", "Rista", "Marchwangan korma"],
+      "answer": 0,
+      "explanation": "Yakhni is a lamb curry in a thin yoghurt gravy flavoured with fennel, dry ginger and cardamom."
+    },
+    {
+      "id": "wazwan-q15",
+      "difficulty": "medium",
+      "q": "Which skewered, minced-meat kebab is among the dishes laid on the heaped rice of the trami?",
+      "options": ["Galouti kebab", "Chapli kebab", "Seekh kebab", "Shami kebab"],
+      "answer": 2,
+      "explanation": "Skewered seekh kebabs are placed on the rice with other meat dishes as the trami is set."
+    },
+    {
+      "id": "wazwan-q16",
+      "difficulty": "medium",
+      "q": "Which wazwan dish is lamb cooked in milk and spices?",
+      "options": ["Rogan josh", "Tabak maaz", "Aab gosh", "Rista"],
+      "answer": 2,
+      "explanation": "Aab gosh is lamb simmered in milk and spices until soft and creamy."
+    },
+    {
+      "id": "wazwan-q17",
+      "difficulty": "medium",
+      "q": "Which wazwan curry is a lamb dish in a fiery gravy of red chilli?",
+      "options": ["Daniwal korma", "Aab gosh", "Yakhni", "Marchwangan korma"],
+      "answer": 3,
+      "explanation": "Marchwangan korma is a red, chilli-hot lamb dish, a counterpoint to the milder yakhni and aab gosh."
+    },
+    {
+      "id": "wazwan-q18",
+      "difficulty": "medium",
+      "q": "How do guests traditionally sit at a wazwan?",
+      "options": ["On the floor", "Standing in line", "At long tables", "On low stools"],
+      "answer": 0,
+      "explanation": "Guests sit on the floor in groups of four around each trami and eat with their hands."
+    },
+    {
+      "id": "wazwan-q19",
+      "difficulty": "medium",
+      "q": "Which fuel is traditionally used to cook a wazwan in its large pots?",
+      "options": ["Kerosene", "Coal gas", "Gas", "Firewood"],
+      "answer": 3,
+      "explanation": "Wazwan is traditionally cooked in large pots over wood fires set up outside the host's house."
+    },
+    {
+      "id": "wazwan-q20",
+      "difficulty": "medium",
+      "q": "Which hot Kashmiri drink traditionally ends the meal after a wazwan?",
+      "options": ["Kahwa", "Butter tea", "Masala chai", "Noon chai"],
+      "answer": 0,
+      "explanation": "Kahwa, the saffron and cardamom green tea, is served to close the feast."
+    },
+    {
+      "id": "wazwan-q21",
+      "difficulty": "medium",
+      "q": "What does the vasta waza do at a wazwan?",
+      "options": ["Carves the lamb", "Serves the guests", "Leads the cooks", "Washes the platters"],
+      "answer": 2,
+      "explanation": "The vasta waza is the head chef who plans the menu and directs the other wazas."
+    },
+    {
+      "id": "wazwan-q22",
+      "difficulty": "medium",
+      "q": "Which wazwan dish is lamb offal cooked with dried fenugreek leaves?",
+      "options": ["Methi maaz", "Tabak maaz", "Aab gosh", "Daniwal korma"],
+      "answer": 0,
+      "explanation": "Methi maaz is tripe and other offal cooked with dried methi, one of the dishes laid on the rice of the trami."
+    },
+    {
+      "id": "wazwan-q23",
+      "difficulty": "hard",
+      "q": "According to a popular account, wazwan cooks descend from cooks who came to Kashmir from where?",
+      "options": ["Samarkand", "Baghdad", "Isfahan", "Delhi"],
+      "answer": 0,
+      "explanation": "A popular tradition credits cooks from Samarkand, who came with Timur, as ancestors of the wazas; the account is not firmly documented."
+    },
+    {
+      "id": "wazwan-q24",
+      "difficulty": "hard",
+      "q": "How is the meat for gushtaba traditionally prepared?",
+      "options": ["Cut into cubes", "Minced on a machine", "Pounded to a smooth paste", "Left whole on the bone"],
+      "answer": 2,
+      "explanation": "Gushtaba meat is pounded with a mallet until smooth, shaped into big balls and cooked in a yoghurt gravy."
+    },
+    {
+      "id": "wazwan-q25",
+      "difficulty": "hard",
+      "q": "Which herb flavours the wazwan dish daniwal korma?",
+      "options": ["Coriander", "Dill", "Fenugreek", "Mint"],
+      "answer": 0,
+      "explanation": "Daniwal means coriander in Kashmiri, and the herb gives this yoghurt-based korma its green flavour."
+    },
+    {
+      "id": "wazwan-q26",
+      "difficulty": "hard",
+      "q": "Before it is fried, tabak maaz is traditionally simmered in what?",
+      "options": ["Milk", "Vinegar", "Coconut milk", "Buttermilk"],
+      "answer": 0,
+      "explanation": "The ribs are first cooked slowly in milk with spices, then fried in ghee until crisp."
+    },
+    {
+      "id": "wazwan-q27",
+      "difficulty": "hard",
+      "q": "Which Kashmiri slow-cooked winter dish is mutton pounded with rice and cooked overnight?",
+      "options": ["Gushtaba", "Pathar", "Nadru yakhni", "Harissa"],
+      "answer": 3,
+      "explanation": "Harissa, eaten for winter breakfast in Srinagar, is meat and rice cooked for hours until smooth."
+    },
+    {
+      "id": "wazwan-q28",
+      "difficulty": "hard",
+      "q": "Which Kashmiri dish of whole potatoes cooked in a chilli-yoghurt gravy is a classic?",
+      "options": ["Aloo tikki", "Batata vada", "Dum olav", "Aloo gobi"],
+      "answer": 2,
+      "explanation": "Dum olav, Kashmir's dum aloo, uses small fried potatoes simmered in a gravy of yoghurt, chilli and fennel."
+    },
+    {
+      "id": "wazwan-q29",
+      "difficulty": "hard",
+      "q": "What metal is the trami traditionally made of?",
+      "options": ["Copper", "Silver", "Iron", "Aluminium"],
+      "answer": 0,
+      "explanation": "The trami is traditionally a large tinned copper platter, big enough for four diners."
+    },
+    {
+      "id": "wazwan-q30",
+      "difficulty": "hard",
+      "q": "Which Kashmiri pink tea, often taken with bread, is flavoured with salt?",
+      "options": ["Butter tea", "Kahwa", "Sulaimani", "Noon chai"],
+      "answer": 3,
+      "explanation": "Noon chai, also called sheer chai, is a pink salted milk tea."
+    }
+  ]
+}

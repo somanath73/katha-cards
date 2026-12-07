@@ -1,0 +1,245 @@
+{
+  "cardId": "dhokla",
+  "questions": [
+    {
+      "id": "dhokla-q01",
+      "difficulty": "easy",
+      "q": "Dhokla is a famous steamed snack of which state?",
+      "options": ["Assam", "Haryana", "Gujarat", "Kerala"],
+      "answer": 2,
+      "explanation": "Dhokla is among the best-known foods of Gujarat, eaten for breakfast, as a snack and as part of a thali."
+    },
+    {
+      "id": "dhokla-q02",
+      "difficulty": "easy",
+      "q": "How is dhokla cooked?",
+      "options": ["Grilled", "Baked", "Deep-fried", "Steamed"],
+      "answer": 3,
+      "explanation": "Dhokla batter is poured onto a greased plate and steamed, which keeps it soft and light."
+    },
+    {
+      "id": "dhokla-q03",
+      "difficulty": "easy",
+      "q": "How would you describe the texture of dhokla?",
+      "options": ["A sticky toffee", "A soft, spongy cake", "A crisp wafer", "A flaky pastry"],
+      "answer": 1,
+      "explanation": "The fermented batter rises as it steams, giving dhokla its soft, airy, spongy crumb."
+    },
+    {
+      "id": "dhokla-q04",
+      "difficulty": "easy",
+      "q": "Dhokla's fermented batter combines rice with which split pulse?",
+      "options": ["Toor dal", "Moth dal", "Chana dal", "Masoor dal"],
+      "answer": 2,
+      "explanation": "Rice and chana dal, split chickpeas, are soaked, ground and fermented to make khatta dhokla."
+    },
+    {
+      "id": "dhokla-q05",
+      "difficulty": "easy",
+      "q": "Which seeds are sizzled in oil to temper dhokla?",
+      "options": ["Poppy seeds", "Mustard seeds", "Nigella seeds", "Fennel seeds"],
+      "answer": 1,
+      "explanation": "Mustard seeds, curry leaves and green chillies are sizzled in hot oil and poured over steamed dhokla."
+    },
+    {
+      "id": "dhokla-q06",
+      "difficulty": "easy",
+      "q": "Which yellow, spongy gram-flour cousin of dhokla is also steamed?",
+      "options": ["Khaman", "Handvo", "Thepla", "Khandvi"],
+      "answer": 0,
+      "explanation": "Khaman is made from gram flour and raised quickly, rather than being fermented overnight."
+    },
+    {
+      "id": "dhokla-q07",
+      "difficulty": "easy",
+      "q": "Dhokla belongs to which category of Gujarati savoury snacks?",
+      "options": ["Sabzi", "Farsan", "Mithai", "Achar"],
+      "answer": 1,
+      "explanation": "Farsan is the Gujarati name for savoury snacks, such as dhokla, khaman, fafda and ganthia."
+    },
+    {
+      "id": "dhokla-q08",
+      "difficulty": "easy",
+      "q": "Which fragrant leaves are sizzled with mustard seeds in dhokla's tempering?",
+      "options": ["Curry leaves", "Fenugreek leaves", "Bay leaves", "Betel leaves"],
+      "answer": 0,
+      "explanation": "Curry leaves, with green chillies, give dhokla's tempering its aroma."
+    },
+    {
+      "id": "dhokla-q09",
+      "difficulty": "easy",
+      "q": "Fermenting the batter gives dhokla its airy texture and which flavour?",
+      "options": ["A mild sourness", "A smoky note", "A strong bitterness", "A nutty note"],
+      "answer": 0,
+      "explanation": "Fermentation makes the batter rise and gives khatta dhokla its characteristic gentle tang."
+    },
+    {
+      "id": "dhokla-q10",
+      "difficulty": "easy",
+      "q": "What colour is a typical dhokla?",
+      "options": ["Pale yellow", "Deep green", "Jet black", "Bright red"],
+      "answer": 0,
+      "explanation": "Dhokla is a pale yellow to cream colour, which khaman deepens to a brighter yellow."
+    },
+    {
+      "id": "dhokla-q11",
+      "difficulty": "medium",
+      "q": "Which dhokla is layered with green chutney?",
+      "options": ["Rava dhokla", "Rasawala dhokla", "Khatta dhokla", "Sandwich dhokla"],
+      "answer": 3,
+      "explanation": "Sandwich dhokla has a layer of coriander chutney between two layers of dhokla."
+    },
+    {
+      "id": "dhokla-q12",
+      "difficulty": "medium",
+      "q": "Which dhokla variant is made with semolina?",
+      "options": ["Sandwich dhokla", "Rava dhokla", "Nylon dhokla", "Khatta dhokla"],
+      "answer": 1,
+      "explanation": "Rava dhokla is made from semolina, curd and a raising agent, and is quicker to prepare."
+    },
+    {
+      "id": "dhokla-q13",
+      "difficulty": "medium",
+      "q": "Besan, used for khaman, is ground from which pulse?",
+      "options": ["Green gram", "Pigeon pea", "Chickpea", "Black gram"],
+      "answer": 2,
+      "explanation": "Besan is gram flour, ground from chickpeas."
+    },
+    {
+      "id": "dhokla-q14",
+      "difficulty": "medium",
+      "q": "Which resinous spice is added in a pinch to tempering for dhokla?",
+      "options": ["Saffron", "Tamarind", "Cloves", "Asafoetida"],
+      "answer": 3,
+      "explanation": "Hing, asafoetida, adds a savoury, onion-like aroma to tempering."
+    },
+    {
+      "id": "dhokla-q15",
+      "difficulty": "medium",
+      "q": "Which South Indian steamed cake of fermented rice and urad dal is dhokla's cousin?",
+      "options": ["Dosa", "Idli", "Appam", "Puttu"],
+      "answer": 1,
+      "explanation": "Idli is made from a fermented batter of rice and urad dal, also steamed."
+    },
+    {
+      "id": "dhokla-q16",
+      "difficulty": "medium",
+      "q": "Dhokla is usually garnished with coriander leaves and which grated white ingredient?",
+      "options": ["Radish", "Paneer", "Fresh coconut", "Cheese"],
+      "answer": 2,
+      "explanation": "Grated fresh coconut and coriander leaves are the classic dhokla garnish."
+    },
+    {
+      "id": "dhokla-q17",
+      "difficulty": "medium",
+      "q": "How are dhokla pieces usually cut?",
+      "options": ["Into long ribbons", "Into balls", "Into squares or diamonds", "Into spirals"],
+      "answer": 2,
+      "explanation": "The set cake is cut into squares or diamonds while it is still warm."
+    },
+    {
+      "id": "dhokla-q18",
+      "difficulty": "medium",
+      "q": "The airy rise of fermented dhokla batter comes from gas made by what?",
+      "options": ["Wild bacteria and yeasts", "Boiling oil", "Whisked egg whites", "Steam alone"],
+      "answer": 0,
+      "explanation": "Microbes in the batter produce gas during fermentation, which makes the dhokla rise."
+    },
+    {
+      "id": "dhokla-q19",
+      "difficulty": "medium",
+      "q": "Which Gujarati snack is steamed, fist-shaped dumplings of flour and greens?",
+      "options": ["Khandvi", "Muthia", "Patra", "Handvo"],
+      "answer": 1,
+      "explanation": "Muthia is named for muthi, the fist, which shapes the dumpling before steaming."
+    },
+    {
+      "id": "dhokla-q20",
+      "difficulty": "medium",
+      "q": "Which Gujarati snack is colocasia leaves rolled with spiced gram-flour paste and steamed?",
+      "options": ["Muthia", "Patra", "Handvo", "Khandvi"],
+      "answer": 1,
+      "explanation": "Patra is made by spreading gram-flour paste on colocasia leaves, rolling, steaming and slicing them."
+    },
+    {
+      "id": "dhokla-q21",
+      "difficulty": "medium",
+      "q": "Which Gujarati savoury cake of rice and lentils is baked with a crusty top?",
+      "options": ["Handvo", "Khaman", "Muthia", "Khandvi"],
+      "answer": 0,
+      "explanation": "Handvo is a baked or pan-cooked savoury cake of rice, lentils and vegetables."
+    },
+    {
+      "id": "dhokla-q22",
+      "difficulty": "medium",
+      "q": "Which Gujarati snack is thin gram-flour and buttermilk sheets, rolled and tempered?",
+      "options": ["Sev", "Fafda", "Khandvi", "Ganthia"],
+      "answer": 2,
+      "explanation": "Khandvi is made by cooking gram flour and buttermilk, spreading it thin, rolling it and tempering it with mustard seeds."
+    },
+    {
+      "id": "dhokla-q23",
+      "difficulty": "hard",
+      "q": "After tempering, khaman is often moistened with what?",
+      "options": ["Milk", "Ghee", "Sweetened water", "Coconut milk"],
+      "answer": 2,
+      "explanation": "Sugar-and-lemon water poured over with the tempering keeps khaman soft, moist and lightly sweet."
+    },
+    {
+      "id": "dhokla-q24",
+      "difficulty": "hard",
+      "q": "Chana dal is the split, skinned form of which type of chickpea?",
+      "options": ["Kabuli chana", "Yellow pea", "Green pea", "Kala chana"],
+      "answer": 3,
+      "explanation": "Chana dal comes from kala chana, the small dark desi chickpea, split and with its husk removed."
+    },
+    {
+      "id": "dhokla-q25",
+      "difficulty": "hard",
+      "q": "Fruit salt, used for instant dhokla, contains baking soda and which acid?",
+      "options": ["Citric acid", "Acetic acid", "Oxalic acid", "Lactic acid"],
+      "answer": 0,
+      "explanation": "Citric acid reacts with the bicarbonate in fruit salt to release gas and raise the batter at once."
+    },
+    {
+      "id": "dhokla-q26",
+      "difficulty": "hard",
+      "q": "Which Surat snack is crumbled khaman tempered with oil and topped with sev?",
+      "options": ["Patra", "Dabeli", "Handvo", "Sev khamani"],
+      "answer": 3,
+      "explanation": "Sev khamani is khaman crushed and tempered, then topped with sev, pomegranate and coriander."
+    },
+    {
+      "id": "dhokla-q27",
+      "difficulty": "hard",
+      "q": "Which thick, crisp gram-flour strips are a Gujarati tea-time staple?",
+      "options": ["Murukku", "Bhakarwadi", "Chakli", "Ganthia"],
+      "answer": 3,
+      "explanation": "Ganthia are thick, crisp gram-flour strips, a tea-time staple of Gujarat."
+    },
+    {
+      "id": "dhokla-q28",
+      "difficulty": "hard",
+      "q": "Which thin, crisp, roasted flatbread is a Gujarati travel snack?",
+      "options": ["Roti", "Khakhra", "Puri", "Papad"],
+      "answer": 1,
+      "explanation": "Khakhra is a thin flatbread roasted until crisp, and it keeps well, which makes it ideal for journeys."
+    },
+    {
+      "id": "dhokla-q29",
+      "difficulty": "hard",
+      "q": "Which Gujarati flatbread of pearl millet and fenugreek is a winter travel snack?",
+      "options": ["Dhebra", "Missi roti", "Bhakri", "Khakhra"],
+      "answer": 0,
+      "explanation": "Dhebra is made with bajra flour, fenugreek and yoghurt, and keeps well for journeys."
+    },
+    {
+      "id": "dhokla-q30",
+      "difficulty": "hard",
+      "q": "Which thickened milk dessert of Gujarat and Maharashtra is a lighter cousin of rabri?",
+      "options": ["Phirni", "Kheer", "Rasmalai", "Basundi"],
+      "answer": 3,
+      "explanation": "Basundi is milk boiled down and sweetened with nuts and cardamom, less thick than rabri."
+    }
+  ]
+}

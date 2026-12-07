@@ -1,0 +1,245 @@
+{
+  "cardId": "awadhi-biryani",
+  "questions": [
+    {
+      "id": "awadhi-biryani-q01",
+      "difficulty": "easy",
+      "q": "Awadhi biryani is the pride of which city?",
+      "options": ["Hyderabad", "Kolkata", "Bhopal", "Lucknow"],
+      "answer": 3,
+      "explanation": "Awadhi biryani is the classic biryani of Lucknow, the old capital of the Awadh region."
+    },
+    {
+      "id": "awadhi-biryani-q02",
+      "difficulty": "easy",
+      "q": "Which slow-cooking method, using a sealed pot, finishes Awadhi biryani?",
+      "options": ["Dum pukht", "Tadka", "Deep-frying", "Tandoor"],
+      "answer": 0,
+      "explanation": "The layered pot is sealed and left on a low heat, so the biryani finishes cooking in its own steam."
+    },
+    {
+      "id": "awadhi-biryani-q03",
+      "difficulty": "easy",
+      "q": "Which long, fragrant rice is used for Awadhi biryani?",
+      "options": ["Sona masoori", "Matta", "Basmati", "Ponni"],
+      "answer": 2,
+      "explanation": "Basmati, the long-grained aromatic rice grown at the foot of the Himalayas, suits the delicate Awadhi biryani."
+    },
+    {
+      "id": "awadhi-biryani-q04",
+      "difficulty": "easy",
+      "q": "Which costly spice colours and scents the rice of Awadhi biryani?",
+      "options": ["Cinnamon", "Saffron", "Cumin", "Turmeric"],
+      "answer": 1,
+      "explanation": "Saffron gives the layers of rice a golden colour and a delicate aroma."
+    },
+    {
+      "id": "awadhi-biryani-q05",
+      "difficulty": "easy",
+      "q": "Which crisp golden topping is scattered over the layers of a biryani?",
+      "options": ["Fried curry leaves", "Fried garlic", "Roasted peanuts", "Fried onions"],
+      "answer": 3,
+      "explanation": "Crisp fried onions are used in the layers and over the top, adding sweetness and aroma."
+    },
+    {
+      "id": "awadhi-biryani-q06",
+      "difficulty": "easy",
+      "q": "Compared with other biryanis, Awadhi biryani is known for being what?",
+      "options": ["Sweet and sour", "Fragrant and mild", "Fiery and tangy", "Coconut-rich"],
+      "answer": 1,
+      "explanation": "Awadhi biryani relies on whole spices, saffron and floral waters rather than on heat, giving it a fragrant, mild flavour."
+    },
+    {
+      "id": "awadhi-biryani-q07",
+      "difficulty": "easy",
+      "q": "Which cooling yoghurt side dish is served with biryani?",
+      "options": ["Chutney", "Pickle", "Raita", "Papad"],
+      "answer": 2,
+      "explanation": "Raita, yoghurt with onion, cucumber or mint, tempers the richness of biryani."
+    },
+    {
+      "id": "awadhi-biryani-q08",
+      "difficulty": "easy",
+      "q": "Which fat enriches the layers of Awadhi biryani?",
+      "options": ["Sesame oil", "Mustard oil", "Ghee", "Coconut oil"],
+      "answer": 2,
+      "explanation": "Ghee is used to fry the onions and to drizzle over the layers, which gives the rice its richness and aroma."
+    },
+    {
+      "id": "awadhi-biryani-q09",
+      "difficulty": "easy",
+      "q": "Which southern city is also famous for its biryani?",
+      "options": ["Thrissur", "Madurai", "Hyderabad", "Mysuru"],
+      "answer": 2,
+      "explanation": "Hyderabadi biryani is another world-famous style, with its own method and spicier flavour."
+    },
+    {
+      "id": "awadhi-biryani-q10",
+      "difficulty": "easy",
+      "q": "Which meat is traditional in Lucknow's Awadhi biryani?",
+      "options": ["Pork", "Fish", "Duck", "Mutton"],
+      "answer": 3,
+      "explanation": "Awadhi biryani is classically made with mutton, though chicken versions are now common too."
+    },
+    {
+      "id": "awadhi-biryani-q11",
+      "difficulty": "medium",
+      "q": "In Hyderabadi dum biryani, the method that layers raw marinated meat with rice is called what?",
+      "options": ["Tarri", "Pukki", "Bhuna", "Kacchi"],
+      "answer": 3,
+      "explanation": "In kacchi biryani, raw marinated meat is layered with partly cooked rice and cooked together in a sealed pot."
+    },
+    {
+      "id": "awadhi-biryani-q12",
+      "difficulty": "medium",
+      "q": "What are the crisp fried onions of a biryani called?",
+      "options": ["Chaunk", "Tarka", "Baghar", "Birista"],
+      "answer": 3,
+      "explanation": "Birista is thinly sliced onion fried until golden and crisp, and used in the layers and as a garnish."
+    },
+    {
+      "id": "awadhi-biryani-q13",
+      "difficulty": "medium",
+      "q": "Which vegetable is a distinctive part of Kolkata biryani?",
+      "options": ["Pumpkin", "Potato", "Brinjal", "Cauliflower"],
+      "answer": 1,
+      "explanation": "Kolkata biryani is known for its soft potato, usually served with a boiled egg."
+    },
+    {
+      "id": "awadhi-biryani-q14",
+      "difficulty": "medium",
+      "q": "Which floral essence, distilled from screwpine flowers, scents Awadhi biryani?",
+      "options": ["Kewra", "Orange blossom", "Lavender", "Vetiver"],
+      "answer": 0,
+      "explanation": "A few drops of kewra water over the layers give Awadhi biryani its delicate floral aroma."
+    },
+    {
+      "id": "awadhi-biryani-q15",
+      "difficulty": "medium",
+      "q": "Awadhi biryani is a pakki biryani. What does that mean?",
+      "options": ["It is fried after cooking", "The meat is cooked before layering", "It is made without meat", "The rice is raw when layered"],
+      "answer": 1,
+      "explanation": "In a pakki biryani the meat is cooked first and then layered with part-cooked rice for the dum, unlike the raw-meat kacchi style."
+    },
+    {
+      "id": "awadhi-biryani-q16",
+      "difficulty": "medium",
+      "q": "Which dairy ingredient is typically used to marinate the meat for biryani?",
+      "options": ["Paneer", "Yoghurt", "Ghee", "Cream"],
+      "answer": 1,
+      "explanation": "Yoghurt, with ginger, garlic and spices, tenderises the meat and adds a gentle tang."
+    },
+    {
+      "id": "awadhi-biryani-q17",
+      "difficulty": "medium",
+      "q": "What is zarda, the sweet dish of Awadh and Lucknow?",
+      "options": ["Milk pudding", "Spiced meat stew", "Sweet saffron rice", "Fried dough"],
+      "answer": 2,
+      "explanation": "Zarda is a sweet, yellow rice flavoured with saffron, ghee, dried fruit and nuts."
+    },
+    {
+      "id": "awadhi-biryani-q18",
+      "difficulty": "medium",
+      "q": "What does basmati mean?",
+      "options": ["Soft", "Golden", "Fragrant", "Long"],
+      "answer": 2,
+      "explanation": "Basmati comes from words meaning full of aroma, and describes the fragrance of the rice."
+    },
+    {
+      "id": "awadhi-biryani-q19",
+      "difficulty": "medium",
+      "q": "In which liquid are saffron strands traditionally steeped before being added to biryani?",
+      "options": ["Warm milk", "Cold water", "Rose syrup", "Lime juice"],
+      "answer": 0,
+      "explanation": "Steeping saffron in warm milk draws out its colour and aroma, before the milk is drizzled over the rice."
+    },
+    {
+      "id": "awadhi-biryani-q20",
+      "difficulty": "medium",
+      "q": "Which Uttar Pradesh dish is a simple, humble pulao of rice and potato?",
+      "options": ["Tehri", "Kheer", "Kadhi", "Khichra"],
+      "answer": 0,
+      "explanation": "Tehri is a vegetarian dish of rice and potatoes cooked with spices, a common home meal in Uttar Pradesh."
+    },
+    {
+      "id": "awadhi-biryani-q21",
+      "difficulty": "medium",
+      "q": "With which spiced dish of green chillies is Hyderabadi biryani usually served?",
+      "options": ["Dal tadka", "Aloo gobi", "Mirchi ka salan", "Baingan bharta"],
+      "answer": 2,
+      "explanation": "Mirchi ka salan, large green chillies in a tangy peanut and sesame gravy, is the classic partner of Hyderabadi biryani."
+    },
+    {
+      "id": "awadhi-biryani-q22",
+      "difficulty": "medium",
+      "q": "Mace, a spice used in Awadhi biryani, is the covering of which seed?",
+      "options": ["Cardamom", "Pepper", "Coriander", "Nutmeg"],
+      "answer": 3,
+      "explanation": "Mace, or javitri, is the lacy red covering of the nutmeg, and both are used in Awadhi biryani."
+    },
+    {
+      "id": "awadhi-biryani-q23",
+      "difficulty": "hard",
+      "q": "The word biryani is believed to come from which language?",
+      "options": ["Persian", "Sanskrit", "Tamil", "Portuguese"],
+      "answer": 0,
+      "explanation": "Biryani is believed to come from Persian, either from birinj meaning rice or from biryan meaning fried."
+    },
+    {
+      "id": "awadhi-biryani-q24",
+      "difficulty": "hard",
+      "q": "Ambur biryani of Tamil Nadu is traditionally made with which small-grained rice?",
+      "options": ["Ponni", "Matta", "Basmati", "Seeraga samba"],
+      "answer": 3,
+      "explanation": "Seeraga samba, a short, aromatic rice, is the grain behind the Ambur biryani of north Tamil Nadu."
+    },
+    {
+      "id": "awadhi-biryani-q25",
+      "difficulty": "hard",
+      "q": "Thalassery biryani of Kerala is made with which short-grained rice?",
+      "options": ["Basmati", "Khaima", "Matta", "Ponni"],
+      "answer": 1,
+      "explanation": "Khaima rice, a small aromatic grain, is the rice of Thalassery's Malabar biryani."
+    },
+    {
+      "id": "awadhi-biryani-q26",
+      "difficulty": "hard",
+      "q": "Which dried fruit gives Sindhi biryani its tang?",
+      "options": ["Apricots", "Dried plums", "Raisins", "Figs"],
+      "answer": 1,
+      "explanation": "Sindhi biryani is known for its tangy flavour, using plums, potatoes and plenty of yoghurt."
+    },
+    {
+      "id": "awadhi-biryani-q27",
+      "difficulty": "hard",
+      "q": "Which wide-bellied, narrow-mouthed metal pot is traditionally used for dum cooking?",
+      "options": ["Degchi", "Kadhai", "Tawa", "Tandoor"],
+      "answer": 0,
+      "explanation": "A degchi or handi, with its lid sealed with dough, holds the steam in for dum cooking."
+    },
+    {
+      "id": "awadhi-biryani-q28",
+      "difficulty": "hard",
+      "q": "Bhatkali biryani is a speciality of a coastal town in which state?",
+      "options": ["Kerala", "Karnataka", "Maharashtra", "Goa"],
+      "answer": 1,
+      "explanation": "Bhatkal is a coastal town in Karnataka, home to a biryani flavoured with a green masala and plenty of onions."
+    },
+    {
+      "id": "awadhi-biryani-q29",
+      "difficulty": "hard",
+      "q": "Which Uttarakhand town is renowned for growing basmati rice?",
+      "options": ["Dehradun", "Almora", "Haridwar", "Nainital"],
+      "answer": 0,
+      "explanation": "The Doon Valley around Dehradun is famed for basmati, the long, aromatic grain."
+    },
+    {
+      "id": "awadhi-biryani-q30",
+      "difficulty": "hard",
+      "q": "Which Hyderabadi Ramzan dish is a slow-cooked porridge of wheat, lentils and meat?",
+      "options": ["Haleem", "Pulao", "Keema", "Nihari"],
+      "answer": 0,
+      "explanation": "Haleem is pounded wheat and meat cooked for hours into a thick porridge, eaten especially during Ramzan in Hyderabad."
+    }
+  ]
+}

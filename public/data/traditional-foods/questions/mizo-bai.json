@@ -1,0 +1,245 @@
+{
+  "cardId": "mizo-bai",
+  "questions": [
+    {
+      "id": "mizo-bai-q01",
+      "difficulty": "easy",
+      "q": "Bai is the everyday stew of which north-eastern state?",
+      "options": ["Arunachal Pradesh", "Nagaland", "Mizoram", "Sikkim"],
+      "answer": 2,
+      "explanation": "Bai is Mizoram's mild, boiled stew, eaten with rice at everyday meals."
+    },
+    {
+      "id": "mizo-bai-q02",
+      "difficulty": "easy",
+      "q": "Which ingredient is often added to bai for a rich, savoury note?",
+      "options": ["Cashew paste", "Fermented pork fat", "Coconut milk", "Fresh cream"],
+      "answer": 1,
+      "explanation": "Fermented pork fat, sa-um, adds savour to the mild stew, as does fermented bamboo shoot."
+    },
+    {
+      "id": "mizo-bai-q03",
+      "difficulty": "easy",
+      "q": "How is bai cooked?",
+      "options": ["Boiled", "Baked", "Cooked in a tandoor", "Deep-fried"],
+      "answer": 0,
+      "explanation": "Bai is a boiled stew, so the vegetables are simmered in water rather than fried."
+    },
+    {
+      "id": "mizo-bai-q04",
+      "difficulty": "easy",
+      "q": "How much oil does traditional bai use?",
+      "options": ["Little or none", "A layer of coconut oil", "A generous pour of ghee", "A cup of mustard oil"],
+      "answer": 0,
+      "explanation": "Bai is cooked with little or no oil, which keeps the taste light and the dish plain."
+    },
+    {
+      "id": "mizo-bai-q05",
+      "difficulty": "easy",
+      "q": "What are the main ingredients of bai?",
+      "options": ["Lentils and coconut milk", "Rice flour and jaggery", "Seasonal greens and vegetables", "Paneer and cream"],
+      "answer": 2,
+      "explanation": "Bai is built on whatever greens and vegetables are in season."
+    },
+    {
+      "id": "mizo-bai-q06",
+      "difficulty": "easy",
+      "q": "Which words best describe the flavour of bai?",
+      "options": ["Sour and fiery", "Sweet and creamy", "Mild and simple", "Rich and spicy"],
+      "answer": 2,
+      "explanation": "Bai is gently seasoned, with its savour coming from the vegetables and a fermented ingredient."
+    },
+    {
+      "id": "mizo-bai-q07",
+      "difficulty": "easy",
+      "q": "Bai belongs to the cooking of which people?",
+      "options": ["The Meitei", "The Naga", "The Khasi", "The Mizo"],
+      "answer": 3,
+      "explanation": "The Mizo of Mizoram make bai as one of their most common home-cooked dishes."
+    },
+    {
+      "id": "mizo-bai-q08",
+      "difficulty": "easy",
+      "q": "Which shoot, a favourite of north-eastern cooks, is often added to bai?",
+      "options": ["Lotus stem", "Banana flower", "Bamboo shoot", "Drumstick"],
+      "answer": 2,
+      "explanation": "Bamboo shoot, often used fermented, gives bai a sharp, savoury note."
+    },
+    {
+      "id": "mizo-bai-q09",
+      "difficulty": "easy",
+      "q": "Bai is usually eaten with which staple?",
+      "options": ["Chapati", "Idli", "Dosa", "Rice"],
+      "answer": 3,
+      "explanation": "Rice is the staple of Mizo meals, and bai is eaten with it."
+    },
+    {
+      "id": "mizo-bai-q10",
+      "difficulty": "easy",
+      "q": "Bai is best described as which kind of dish?",
+      "options": ["A fried snack", "A syrupy sweet", "A boiled vegetable stew", "A flatbread"],
+      "answer": 2,
+      "explanation": "Bai is a stew of vegetables boiled together, often with a flavouring such as fermented pork fat."
+    },
+    {
+      "id": "mizo-bai-q11",
+      "difficulty": "medium",
+      "q": "Bai is a stew in which the vegetables simmer in what?",
+      "options": ["Water", "Buttermilk", "Coconut milk", "Milk"],
+      "answer": 0,
+      "explanation": "Bai is a boiled stew with a light broth, flavoured by the vegetables and a fermented ingredient rather than by cream or coconut."
+    },
+    {
+      "id": "mizo-bai-q12",
+      "difficulty": "medium",
+      "q": "Bekang, used in Mizo cooking, is made by fermenting what?",
+      "options": ["Soybeans", "Bamboo shoot", "Mustard seed", "Fish"],
+      "answer": 0,
+      "explanation": "Bekang is the fermented soybean of the Mizo, used as a flavouring in their cooking."
+    },
+    {
+      "id": "mizo-bai-q13",
+      "difficulty": "medium",
+      "q": "Vawksa rep is a Mizo speciality of which preparation?",
+      "options": ["Boiled greens", "Steamed rice cake", "Smoked pork", "Fermented soybean"],
+      "answer": 2,
+      "explanation": "Vawksa rep is smoked pork, and it is often cooked with greens or eaten with bai."
+    },
+    {
+      "id": "mizo-bai-q14",
+      "difficulty": "medium",
+      "q": "Arsa buhchiar, a comforting Mizo dish, is rice porridge cooked with which meat?",
+      "options": ["Fish", "Chicken", "Pork", "Duck"],
+      "answer": 1,
+      "explanation": "Arsa buhchiar is Mizoram's chicken and rice porridge, a favourite for cold or rainy days."
+    },
+    {
+      "id": "mizo-bai-q15",
+      "difficulty": "medium",
+      "q": "Which two methods of cooking are most associated with traditional Mizo food?",
+      "options": ["Frying and baking", "Deep-frying and pickling", "Roasting in a tandoor and steaming", "Boiling and smoking"],
+      "answer": 3,
+      "explanation": "Mizo cooking leans on boiling and smoking, with little oil and simple seasoning."
+    },
+    {
+      "id": "mizo-bai-q16",
+      "difficulty": "medium",
+      "q": "Which Manipuri boiled vegetable stew is a close cousin of bai?",
+      "options": ["Eromba", "Paknam", "Singju", "Chamthong"],
+      "answer": 3,
+      "explanation": "Chamthong is a lightly boiled Manipuri vegetable stew, much like bai in spirit."
+    },
+    {
+      "id": "mizo-bai-q17",
+      "difficulty": "medium",
+      "q": "Chingal, the traditional alkaline seasoning of bai, is made by filtering water through what?",
+      "options": ["Sea salt", "Wood ash", "Rice husk", "Crushed limestone"],
+      "answer": 1,
+      "explanation": "Chingal is a lye made by leaching water through wood ash, and it softens the greens of bai."
+    },
+    {
+      "id": "mizo-bai-q18",
+      "difficulty": "medium",
+      "q": "Which leafy green is a common choice for a pot of bai?",
+      "options": ["Bay leaves", "Spinach", "Betel leaves", "Curry leaves"],
+      "answer": 1,
+      "explanation": "Spinach is a familiar bai green, cooked with other seasonal leaves and vegetables."
+    },
+    {
+      "id": "mizo-bai-q19",
+      "difficulty": "medium",
+      "q": "Which Mizo fermented ingredient, along with sa-um, often flavours bai?",
+      "options": ["Gundruk", "Bekang", "Ngari", "Berma"],
+      "answer": 1,
+      "explanation": "Bekang, the Mizo fermented soybean, is a common flavouring in bai alongside sa-um; ngari, berma and gundruk belong to other cuisines."
+    },
+    {
+      "id": "mizo-bai-q20",
+      "difficulty": "medium",
+      "q": "Which Manipuri dish is a fiery mash of boiled vegetables with fermented fish?",
+      "options": ["Jadoh", "Eromba", "Bai", "Singju"],
+      "answer": 1,
+      "explanation": "Eromba is Manipur's boiled and mashed vegetable dish, flavoured with chillies and ngari."
+    },
+    {
+      "id": "mizo-bai-q21",
+      "difficulty": "medium",
+      "q": "Which modern kitchen ingredient often replaces chingal in bai?",
+      "options": ["Vinegar", "Lemon juice", "Yeast", "Baking soda"],
+      "answer": 3,
+      "explanation": "Baking soda does the work of chingal, the old Mizo ash filtrate, in many kitchens today."
+    },
+    {
+      "id": "mizo-bai-q22",
+      "difficulty": "medium",
+      "q": "In Assam, an alkaline liquid like bai's chingal is filtered from the ash of which plant?",
+      "options": ["Mango", "Banana", "Sugarcane", "Coconut"],
+      "answer": 1,
+      "explanation": "Assamese khar is filtered from the ash of dried banana peel or stem, much as chingal is from wood ash."
+    },
+    {
+      "id": "mizo-bai-q23",
+      "difficulty": "hard",
+      "q": "In Mizo, vawk means which animal?",
+      "options": ["Goat", "Chicken", "Pig", "Fish"],
+      "answer": 2,
+      "explanation": "Vawk is the pig, so vawksa rep is smoked pork."
+    },
+    {
+      "id": "mizo-bai-q24",
+      "difficulty": "hard",
+      "q": "In what kind of container is sa-um, the fermented pork fat of bai, traditionally made?",
+      "options": ["An earthen pot", "A dried bottle gourd", "A wooden box", "A bamboo tube"],
+      "answer": 1,
+      "explanation": "Pieces of fatty pork are packed into a hollow dried bottle gourd and left to ferment into sa-um."
+    },
+    {
+      "id": "mizo-bai-q25",
+      "difficulty": "hard",
+      "q": "Berma, a fermented dried fish, belongs to the cuisine of which state?",
+      "options": ["Tripura", "Mizoram", "Manipur", "Meghalaya"],
+      "answer": 0,
+      "explanation": "Berma is the fermented dried fish central to Tripuri cooking."
+    },
+    {
+      "id": "mizo-bai-q26",
+      "difficulty": "hard",
+      "q": "Gundruk, a fermented leafy-green dish, belongs to which north-eastern state?",
+      "options": ["Sikkim", "Mizoram", "Assam", "Meghalaya"],
+      "answer": 0,
+      "explanation": "Gundruk is sun-dried, fermented leaves used in Sikkimese soups and sides."
+    },
+    {
+      "id": "mizo-bai-q27",
+      "difficulty": "hard",
+      "q": "Which Manipuri fermented soybean is cooked in curries and eaten with rice?",
+      "options": ["Hawaijar", "Tungrymbai", "Axone", "Kinema"],
+      "answer": 0,
+      "explanation": "Hawaijar is Manipur's fermented soybean, much like bekang in Mizoram."
+    },
+    {
+      "id": "mizo-bai-q28",
+      "difficulty": "hard",
+      "q": "Tungrymbai, a fermented soybean dish often cooked with pork, belongs to which people?",
+      "options": ["The Khasi", "The Bodo", "The Mizo", "The Naga"],
+      "answer": 0,
+      "explanation": "Tungrymbai is a Khasi dish of Meghalaya."
+    },
+    {
+      "id": "mizo-bai-q29",
+      "difficulty": "hard",
+      "q": "Which Sikkimese fermented soybean is eaten as a curry with rice?",
+      "options": ["Axone", "Bekang", "Hawaijar", "Kinema"],
+      "answer": 3,
+      "explanation": "Kinema is Sikkim's fermented soybean, found in Nepali and Sikkimese kitchens."
+    },
+    {
+      "id": "mizo-bai-q30",
+      "difficulty": "hard",
+      "q": "Which Meghalaya dish is a Khasi salad of boiled pork with onion and chilli?",
+      "options": ["Doh-neiiong", "Tungtap", "Pumaloi", "Dohkhlieh"],
+      "answer": 3,
+      "explanation": "Dohkhlieh is a pork salad with onion, chilli and lime, while doh-neiiong is pork in black sesame."
+    }
+  ]
+}

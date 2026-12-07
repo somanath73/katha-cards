@@ -1,0 +1,245 @@
+{
+  "cardId": "lassi",
+  "questions": [
+    {
+      "id": "lassi-q01",
+      "difficulty": "easy",
+      "q": "Which state is most closely associated with lassi?",
+      "options": ["Odisha", "Assam", "Punjab", "Kerala"],
+      "answer": 2,
+      "explanation": "Lassi is the best-known drink of Punjab, where it is traditionally served with rich, buttery meals."
+    },
+    {
+      "id": "lassi-q02",
+      "difficulty": "easy",
+      "q": "Which dairy product is the main ingredient of lassi?",
+      "options": ["Paneer", "Yoghurt", "Khoya", "Ghee"],
+      "answer": 1,
+      "explanation": "Lassi is made by churning or whisking yoghurt (dahi) with water, and then sweetening or salting it."
+    },
+    {
+      "id": "lassi-q03",
+      "difficulty": "easy",
+      "q": "Lassi is often topped with a layer of what?",
+      "options": ["Malai", "Cheese", "Custard", "Honey"],
+      "answer": 0,
+      "explanation": "Malai is the thick cream that forms on boiled milk, and a spoonful on top makes a lassi richer."
+    },
+    {
+      "id": "lassi-q04",
+      "difficulty": "easy",
+      "q": "Lassi is traditionally served in what kind of cup, which gives it an earthy aroma?",
+      "options": ["Brass bowl", "Clay cup", "Banana-leaf cone", "Glass bottle"],
+      "answer": 1,
+      "explanation": "A kulhad of unglazed clay keeps the lassi cool and adds a faint earthy scent to each sip."
+    },
+    {
+      "id": "lassi-q05",
+      "difficulty": "easy",
+      "q": "Which fruit gives mango lassi its flavour?",
+      "options": ["Mango", "Guava", "Banana", "Papaya"],
+      "answer": 0,
+      "explanation": "Mango lassi blends ripe mango pulp with sweetened yoghurt and is a summer favourite."
+    },
+    {
+      "id": "lassi-q06",
+      "difficulty": "easy",
+      "q": "Which spice is typically used in salted lassi?",
+      "options": ["Cinnamon", "Clove", "Roasted cumin", "Star anise"],
+      "answer": 2,
+      "explanation": "Namkeen lassi is lightly salted and flavoured with roasted cumin, and sometimes black salt or mint."
+    },
+    {
+      "id": "lassi-q07",
+      "difficulty": "easy",
+      "q": "Which stuffed flatbread is often eaten with lassi in a Punjabi breakfast?",
+      "options": ["Idiyappam", "Dosa", "Paratha", "Appam"],
+      "answer": 2,
+      "explanation": "A stuffed paratha with a blob of white butter and a tall glass of lassi is a classic Punjabi breakfast."
+    },
+    {
+      "id": "lassi-q08",
+      "difficulty": "easy",
+      "q": "Which fragrant spice is often ground into sweet lassi?",
+      "options": ["Clove", "Nutmeg", "Cardamom", "Star anise"],
+      "answer": 2,
+      "explanation": "Elaichi gives sweet lassi its sweet, floral aroma, often with a pinch of saffron or rose water."
+    },
+    {
+      "id": "lassi-q09",
+      "difficulty": "easy",
+      "q": "What is the salted version of lassi called?",
+      "options": ["Namkeen lassi", "Khatti lassi", "Meethi chaas", "Teekha lassi"],
+      "answer": 0,
+      "explanation": "Namkeen means salty, while meethi lassi is the sweet version."
+    },
+    {
+      "id": "lassi-q10",
+      "difficulty": "easy",
+      "q": "What is the thin, spiced buttermilk of north and west India called?",
+      "options": ["Sattu", "Kanji", "Chaas", "Thandai"],
+      "answer": 2,
+      "explanation": "Chaas is thinner than lassi and is usually salted, with cumin, mint or coriander, as a cooling drink."
+    },
+    {
+      "id": "lassi-q11",
+      "difficulty": "medium",
+      "q": "Which wooden whisk is traditionally used to churn curd into lassi?",
+      "options": ["Belan", "Madhani", "Chakla", "Sil batta"],
+      "answer": 1,
+      "explanation": "The madhani is a wooden churning rod, spun between the palms or with a rope, to churn curd."
+    },
+    {
+      "id": "lassi-q12",
+      "difficulty": "medium",
+      "q": "Besides buttermilk, which fat is obtained when curd is churned in the traditional way?",
+      "options": ["White butter", "Khoya", "Paneer", "Condensed milk"],
+      "answer": 0,
+      "explanation": "Churning curd separates white butter, or makkhan, from the thin buttermilk used for chaas or lassi."
+    },
+    {
+      "id": "lassi-q13",
+      "difficulty": "medium",
+      "q": "What is spiced buttermilk called in Karnataka?",
+      "options": ["Neer mor", "Taak", "Ghol", "Majjige"],
+      "answer": 3,
+      "explanation": "Majjige is flavoured with ginger, green chilli, curry leaves and coriander, and is often served at festivals."
+    },
+    {
+      "id": "lassi-q14",
+      "difficulty": "medium",
+      "q": "Which herb is often added to salted lassi or chaas?",
+      "options": ["Basil", "Mint", "Dill", "Rosemary"],
+      "answer": 1,
+      "explanation": "Pudina, or mint, adds a cooling freshness to salted lassi and chaas."
+    },
+    {
+      "id": "lassi-q15",
+      "difficulty": "medium",
+      "q": "Which Maharashtrian dessert of hung curd, saffron and cardamom is a thick cousin of lassi?",
+      "options": ["Rabri", "Basundi", "Kalakand", "Shrikhand"],
+      "answer": 3,
+      "explanation": "Shrikhand is made of strained curd sweetened with sugar and flavoured with saffron, cardamom and sometimes nuts."
+    },
+    {
+      "id": "lassi-q16",
+      "difficulty": "medium",
+      "q": "Which tiny fried gram-flour droplets often float in a bowl of yoghurt raita?",
+      "options": ["Boondi", "Murukku", "Sev", "Papdi"],
+      "answer": 0,
+      "explanation": "Boondi raita combines yoghurt with soft boondi, plus roasted cumin and a pinch of chilli powder."
+    },
+    {
+      "id": "lassi-q17",
+      "difficulty": "medium",
+      "q": "At which festival are earthen pots of curd hung high and broken in Maharashtra's Dahi Handi?",
+      "options": ["Ugadi", "Janmashtami", "Onam", "Makar Sankranti"],
+      "answer": 1,
+      "explanation": "The Dahi Handi tradition on Janmashtami recalls the infant Krishna's love for stolen butter and curd."
+    },
+    {
+      "id": "lassi-q18",
+      "difficulty": "medium",
+      "q": "Which food is the child Krishna fondly said to have stolen from the pots of village homes?",
+      "options": ["Laddoos", "Butter", "Rice", "Jaggery"],
+      "answer": 1,
+      "explanation": "Stories of Krishna as Makhan Chor, the butter thief, are retold every year at Janmashtami."
+    },
+    {
+      "id": "lassi-q19",
+      "difficulty": "medium",
+      "q": "Which Punjabi city is especially known for thick lassi served in tall steel glasses?",
+      "options": ["Jalandhar", "Ludhiana", "Patiala", "Amritsar"],
+      "answer": 3,
+      "explanation": "Amritsar's lassi, thick enough to stand a spoon in and often topped with malai, is one of the city's famous treats."
+    },
+    {
+      "id": "lassi-q20",
+      "difficulty": "medium",
+      "q": "Rose lassi gets its pink colour and fragrance from which syrup?",
+      "options": ["Orange squash", "Rose syrup", "Khus syrup", "Mint syrup"],
+      "answer": 1,
+      "explanation": "Rose lassi is sweet lassi flavoured with rose syrup, and is often garnished with petals or chopped nuts."
+    },
+    {
+      "id": "lassi-q21",
+      "difficulty": "medium",
+      "q": "In kesar lassi, what is the kesar that colours and perfumes it?",
+      "options": ["Cardamom", "Fennel", "Turmeric", "Saffron"],
+      "answer": 3,
+      "explanation": "Kesar lassi is sweet lassi infused with saffron strands, which give it a pale golden colour and delicate aroma."
+    },
+    {
+      "id": "lassi-q22",
+      "difficulty": "medium",
+      "q": "Kulhads, the cups for serving lassi and chai, are made of what?",
+      "options": ["Carved wood", "Hammered copper", "Dried leaves", "Fired clay"],
+      "answer": 3,
+      "explanation": "Kulhads are small, unglazed cups of fired clay, which are thrown away after use."
+    },
+    {
+      "id": "lassi-q23",
+      "difficulty": "hard",
+      "q": "Which salted yoghurt drink of Iran is a cousin of namkeen lassi?",
+      "options": ["Horchata", "Doogh", "Kefir", "Boza"],
+      "answer": 1,
+      "explanation": "Doogh is a chilled, lightly salted yoghurt drink, often flavoured with mint and sometimes fizzy."
+    },
+    {
+      "id": "lassi-q24",
+      "difficulty": "hard",
+      "q": "In Bengal's mishti doi, the sweet curd is traditionally set in what?",
+      "options": ["Earthen pots", "Brass bowls", "Banana leaves", "Steel plates"],
+      "answer": 0,
+      "explanation": "Mishti doi is sweetened and set in earthen pots, which absorb water and give it a thick set."
+    },
+    {
+      "id": "lassi-q25",
+      "difficulty": "hard",
+      "q": "A popular saying praises Haryana as a land where people eat milk and which other dairy food?",
+      "options": ["Paneer", "Cheese", "Cream", "Curd"],
+      "answer": 3,
+      "explanation": "The well-known Haryanvi saying praises the land of milk and curd, reflecting the state's cattle-rearing traditions."
+    },
+    {
+      "id": "lassi-q26",
+      "difficulty": "hard",
+      "q": "Which cooling milk-based drink with almonds, fennel and cardamom is associated with Holi?",
+      "options": ["Jaljeera", "Sharbat", "Thandai", "Kanji"],
+      "answer": 2,
+      "explanation": "Thandai is made from milk, ground almonds, fennel, cardamom and saffron, and is served chilled during Holi."
+    },
+    {
+      "id": "lassi-q27",
+      "difficulty": "hard",
+      "q": "Which seeds, soaked until jelly-like, float in falooda?",
+      "options": ["Basil seeds", "Sesame seeds", "Poppy seeds", "Mustard seeds"],
+      "answer": 0,
+      "explanation": "Sabja, or basil seeds, swell in water and are added with rose syrup, vermicelli and ice cream to falooda."
+    },
+    {
+      "id": "lassi-q28",
+      "difficulty": "hard",
+      "q": "Which pink, soothing drink of the Konkan is made from kokum and coconut milk?",
+      "options": ["Neer mor", "Aam panna", "Sol kadhi", "Panakam"],
+      "answer": 2,
+      "explanation": "Sol kadhi is a spiced drink of kokum and coconut milk, often served after a Konkani meal."
+    },
+    {
+      "id": "lassi-q29",
+      "difficulty": "hard",
+      "q": "Which black salt, with a faintly sulphurous aroma, often seasons salted lassi and chaas?",
+      "options": ["Kala namak", "Sea salt", "Sendha namak", "Table salt"],
+      "answer": 0,
+      "explanation": "Kala namak is a pungent, kiln-fired rock salt that gives chaas and namkeen lassi a distinctive savoury edge."
+    },
+    {
+      "id": "lassi-q30",
+      "difficulty": "hard",
+      "q": "In Punjabi homes, what is the large earthen pot in which curd is churned called?",
+      "options": ["Parat", "Handi", "Surahi", "Chaati"],
+      "answer": 3,
+      "explanation": "The chaati is the big earthen vessel in which curd is churned with a madhani to make lassi and white butter."
+    }
+  ]
+}

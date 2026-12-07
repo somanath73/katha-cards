@@ -1,0 +1,245 @@
+{
+  "cardId": "kolkata-biryani",
+  "questions": [
+    {
+      "id": "kolkata-biryani-q01",
+      "difficulty": "easy",
+      "q": "Kolkata biryani is the signature rice dish of which state?",
+      "options": ["West Bengal", "Gujarat", "Assam", "Kerala"],
+      "answer": 0,
+      "explanation": "Kolkata biryani is the pride of Bengal's Mughlai kitchens, loved for its mild, fragrant style."
+    },
+    {
+      "id": "kolkata-biryani-q02",
+      "difficulty": "easy",
+      "q": "Which starchy vegetable is the signature of Kolkata biryani?",
+      "options": ["Sweet potato", "Potato", "Raw banana", "Yam"],
+      "answer": 1,
+      "explanation": "A whole potato, cooked in the same pot, soaks up the spiced stock and is eaten with the meat."
+    },
+    {
+      "id": "kolkata-biryani-q03",
+      "difficulty": "easy",
+      "q": "Which egg preparation often accompanies Kolkata biryani?",
+      "options": ["A scrambled egg", "A raw egg yolk", "A poached egg", "A boiled egg"],
+      "answer": 3,
+      "explanation": "Kolkata biryani is often served with a boiled egg alongside the potato and meat."
+    },
+    {
+      "id": "kolkata-biryani-q04",
+      "difficulty": "easy",
+      "q": "Kolkata biryani descends from the cuisine of which region?",
+      "options": ["Awadh", "Kashmir", "Hyderabad", "Malabar"],
+      "answer": 0,
+      "explanation": "It is traced to the Awadhi kitchens of Lucknow, brought to Kolkata with Nawab Wajid Ali Shah."
+    },
+    {
+      "id": "kolkata-biryani-q05",
+      "difficulty": "easy",
+      "q": "Which long-grain aromatic rice is used for biryani?",
+      "options": ["Basmati", "Sona masuri", "Ponni", "Matta"],
+      "answer": 0,
+      "explanation": "Slender, fragrant basmati grains stay separate and absorb the spiced stock."
+    },
+    {
+      "id": "kolkata-biryani-q06",
+      "difficulty": "easy",
+      "q": "Compared with Hyderabadi biryani, how is Kolkata biryani usually described?",
+      "options": ["Far hotter", "Sweet and creamy", "Milder and more fragrant", "Sour and tangy"],
+      "answer": 2,
+      "explanation": "Kolkata biryani relies on perfumed spices and light seasoning rather than strong chilli heat."
+    },
+    {
+      "id": "kolkata-biryani-q07",
+      "difficulty": "easy",
+      "q": "Which nawab's exile to Kolkata brought his cooks and their cuisine to Bengal?",
+      "options": ["Wajid Ali Shah", "Tipu Sultan", "Mir Jafar", "Siraj ud-Daulah"],
+      "answer": 0,
+      "explanation": "Wajid Ali Shah, the last Nawab of Awadh, was exiled to Kolkata and took his cooks with him."
+    },
+    {
+      "id": "kolkata-biryani-q08",
+      "difficulty": "easy",
+      "q": "Biryani is traditionally slow-cooked by which sealed-pot method?",
+      "options": ["Tandoor", "Bhuna", "Dum", "Tadka"],
+      "answer": 2,
+      "explanation": "In the dum method the lid is sealed and the biryani cooks gently in its own steam."
+    },
+    {
+      "id": "kolkata-biryani-q09",
+      "difficulty": "easy",
+      "q": "Which cooling curd side is served with biryani?",
+      "options": ["Kadhi", "Lassi", "Chaas", "Raita"],
+      "answer": 3,
+      "explanation": "Raita, whisked curd with onion or cucumber, cools the spice of biryani."
+    },
+    {
+      "id": "kolkata-biryani-q10",
+      "difficulty": "easy",
+      "q": "Which prized spice, the dried stigmas of a crocus, perfumes and tints fine biryani?",
+      "options": ["Annatto", "Turmeric", "Saffron", "Paprika"],
+      "answer": 2,
+      "explanation": "A few strands of saffron steeped in warm milk are sprinkled over the rice for fragrance and golden streaks."
+    },
+    {
+      "id": "kolkata-biryani-q11",
+      "difficulty": "medium",
+      "q": "In which Kolkata neighbourhood did Wajid Ali Shah's household settle, where Kolkata biryani is said to have taken shape?",
+      "options": ["Barrackpore", "Dum Dum", "Metiabruz", "Howrah"],
+      "answer": 2,
+      "explanation": "The Nawab settled at Metiabruz on the Hooghly, where by tradition his household's cooks created the Kolkata style of biryani."
+    },
+    {
+      "id": "kolkata-biryani-q12",
+      "difficulty": "medium",
+      "q": "Kolkata biryani is a pakki biryani. What does pakki mean here?",
+      "options": ["The meat goes in raw", "The rice is fried first", "The meat is cooked before layering", "It is baked in a brick oven"],
+      "answer": 2,
+      "explanation": "In a pakki biryani, the meat is cooked first and then layered with parboiled rice for the final dum."
+    },
+    {
+      "id": "kolkata-biryani-q13",
+      "difficulty": "medium",
+      "q": "With what is the lid of a dum pot traditionally sealed?",
+      "options": ["Wet clay", "Dough", "Cloth soaked in oil", "A heavy stone"],
+      "answer": 1,
+      "explanation": "A strip of kneaded dough is pressed round the rim, so steam cannot escape."
+    },
+    {
+      "id": "kolkata-biryani-q14",
+      "difficulty": "medium",
+      "q": "Which meat goes into the classic Kolkata biryani?",
+      "options": ["Fish", "Mutton", "Prawn", "Duck"],
+      "answer": 1,
+      "explanation": "The classic Kolkata biryani is made with mutton, though chicken versions are now just as common."
+    },
+    {
+      "id": "kolkata-biryani-q15",
+      "difficulty": "medium",
+      "q": "The word biryani is commonly traced to which language?",
+      "options": ["Tamil", "Portuguese", "Sanskrit", "Persian"],
+      "answer": 3,
+      "explanation": "Biryani is generally traced to Persian, from words linked with frying or with rice."
+    },
+    {
+      "id": "kolkata-biryani-q16",
+      "difficulty": "medium",
+      "q": "Galouti kebab, a Lucknow speciality, is known for what quality?",
+      "options": ["It is sour and tangy", "It is very crunchy", "It is served raw", "It melts in the mouth"],
+      "answer": 3,
+      "explanation": "Galouti kebabs are made of finely minced meat and spices so soft they melt in the mouth."
+    },
+    {
+      "id": "kolkata-biryani-q17",
+      "difficulty": "medium",
+      "q": "Sheermal, a Lucknow speciality, is which kind of bread?",
+      "options": ["A saffron-tinted, lightly sweet flatbread", "A fried bread stuffed with dal", "A bread of fermented batter", "A thin bread of rice flour"],
+      "answer": 0,
+      "explanation": "Sheermal is a soft, slightly sweet flatbread, tinted with saffron and baked in an oven, eaten with kebabs."
+    },
+    {
+      "id": "kolkata-biryani-q18",
+      "difficulty": "medium",
+      "q": "Which slow-cooked mutton rib dish is a classic partner of Kolkata biryani?",
+      "options": ["Chaap", "Nihari", "Laal maas", "Rogan josh"],
+      "answer": 0,
+      "explanation": "Mutton chaap, ribs slow-cooked in a rich, mildly spiced gravy, is the classic order alongside Kolkata biryani."
+    },
+    {
+      "id": "kolkata-biryani-q19",
+      "difficulty": "medium",
+      "q": "Mace, a spice in Awadhi cooking, is the covering of which spice?",
+      "options": ["Cardamom", "Nutmeg", "Star anise", "Clove"],
+      "answer": 1,
+      "explanation": "Mace is the lacy red covering of the nutmeg seed, and both flavour many Awadhi dishes."
+    },
+    {
+      "id": "kolkata-biryani-q20",
+      "difficulty": "medium",
+      "q": "Which golden fried onions are scattered over biryani?",
+      "options": ["Paratha", "Birista", "Papad", "Chakli"],
+      "answer": 1,
+      "explanation": "Birista, thinly sliced onions fried crisp and golden, are layered through the rice and sprinkled on top."
+    },
+    {
+      "id": "kolkata-biryani-q21",
+      "difficulty": "medium",
+      "q": "Which green-chilli gravy is traditionally served with Hyderabadi biryani?",
+      "options": ["Aloo gobi", "Baingan bharta", "Sambar", "Mirchi ka salan"],
+      "answer": 3,
+      "explanation": "Mirchi ka salan is a tangy gravy of green chillies, peanuts, sesame and tamarind, eaten with Hyderabadi biryani."
+    },
+    {
+      "id": "kolkata-biryani-q22",
+      "difficulty": "medium",
+      "q": "Which chilled ground-rice pudding, set in clay bowls, often follows biryani in Kolkata's Mughlai eateries?",
+      "options": ["Mishti doi", "Firni", "Rabri", "Payesh"],
+      "answer": 1,
+      "explanation": "Firni, a pudding of ground rice and milk set in small earthen bowls, is the usual sweet after a biryani meal."
+    },
+    {
+      "id": "kolkata-biryani-q23",
+      "difficulty": "hard",
+      "q": "Kewra, used to perfume Awadhi biryani, is distilled from the flowers of which plant?",
+      "options": ["Jasmine", "Marigold", "Rose", "Pandanus"],
+      "answer": 3,
+      "explanation": "Kewra water comes from the male flowers of the pandanus, or screw pine, and gives biryani a sweet floral note."
+    },
+    {
+      "id": "kolkata-biryani-q24",
+      "difficulty": "hard",
+      "q": "Which rice is used for Ambur biryani of Tamil Nadu?",
+      "options": ["Matta", "Ponni", "Basmati", "Seeraga samba"],
+      "answer": 3,
+      "explanation": "Ambur biryani is made with short-grain seeraga samba, unlike the long basmati used in the north."
+    },
+    {
+      "id": "kolkata-biryani-q25",
+      "difficulty": "hard",
+      "q": "Thalassery biryani of Kerala is made with which small-grained rice?",
+      "options": ["Sona masuri", "Matta", "Kaima", "Basmati"],
+      "answer": 2,
+      "explanation": "Thalassery biryani of the Malabar coast uses kaima, a short, fragrant grain."
+    },
+    {
+      "id": "kolkata-biryani-q26",
+      "difficulty": "hard",
+      "q": "By one popular account, why was potato added to Kolkata biryani?",
+      "options": ["To thicken the stock", "To add sweetness", "To stretch scarce meat", "To colour the rice"],
+      "answer": 2,
+      "explanation": "One widely told explanation holds that cooks with limited means used potato to make the meat go further."
+    },
+    {
+      "id": "kolkata-biryani-q27",
+      "difficulty": "hard",
+      "q": "Galouti kebab was, by legend, created for a nawab who could not do what?",
+      "options": ["Chew well", "Digest spice", "Eat meat", "Taste salt"],
+      "answer": 0,
+      "explanation": "By legend, the kebab was made so soft for an elderly nawab with failing teeth."
+    },
+    {
+      "id": "kolkata-biryani-q28",
+      "difficulty": "hard",
+      "q": "Mitha attar, used in Kolkata biryani, is what kind of ingredient?",
+      "options": ["A spiced clarified butter", "A fragrant food essence", "A dried rose powder", "A sweet jaggery syrup"],
+      "answer": 1,
+      "explanation": "A few drops of mitha attar, a concentrated aromatic essence, give Kolkata biryani its distinctive perfume."
+    },
+    {
+      "id": "kolkata-biryani-q29",
+      "difficulty": "hard",
+      "q": "Rezala, a mild Kolkata mutton curry, is known for a gravy of which colour?",
+      "options": ["White", "Green", "Black", "Red"],
+      "answer": 0,
+      "explanation": "Rezala is a mild, pale gravy made with curd and a few whole spices."
+    },
+    {
+      "id": "kolkata-biryani-q30",
+      "difficulty": "hard",
+      "q": "What does the name basmati mean?",
+      "options": ["Queen of rice", "Full of fragrance", "Long and slender", "Golden grain"],
+      "answer": 1,
+      "explanation": "Basmati is commonly taken to mean full of fragrance, from the aroma of the cooked rice."
+    }
+  ]
+}
