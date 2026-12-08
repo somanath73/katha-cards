@@ -1009,7 +1009,9 @@ async function one(id, title) {
     await sharp(buf, { failOn: 'none' })
       .rotate() // turn the photo upright by its EXIF orientation, or a phone shot comes out sideways
       .resize({ width: 600, height: 900, fit: 'cover', position: cropPosition(id) })
-      .webp({ quality: 82 })
+      // Quality 70: every card image is bundled into the iOS and Android apps, so the
+      // weight adds up, and at card size 70 is not visibly different from 82.
+      .webp({ quality: 70, effort: 6 })
       .toFile(out)
     file = file.replace(/^File:/, '')
     // A lead image is credited to the article it came from. A pinned file may not

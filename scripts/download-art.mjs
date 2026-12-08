@@ -28,7 +28,8 @@ async function one({ id, url }) {
       const buf = Buffer.from(await res.arrayBuffer())
       const info = await sharp(buf)
         .resize({ width: WIDTH, withoutEnlargement: true })
-        .webp({ quality: 80 })
+        // Quality 70, as in fetch-wiki-images.mjs: all card art ships inside the native apps.
+        .webp({ quality: 70, effort: 6 })
         .toFile(out)
       return { id, ok: true, kb: Math.round(info.size / 1024) }
     } catch (e) {
