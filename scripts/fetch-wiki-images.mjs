@@ -6,8 +6,9 @@
 //   1. this script     -> public/data/<deck>/art/<cardId>.webp + .art/<deck>.attribution.json
 //                         (a card is fetched once; delete its .webp to fetch it again)
 //   2. node scripts/update-cards-images.mjs <deck>   -> sets "image" on the cards with art
-//   3. copy the attribution entries of the cards that kept their photo to
-//      public/data/<deck>/credits.json (the in-deck "Image credits" panel reads it)
+//   3. node scripts/build-credits.mjs <deck>         -> writes public/data/<deck>/credits.json
+//                         (the in-deck "Image credits" panel reads it) in card order,
+//                         with the attribution entry of every card that kept its photo
 import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -62,7 +63,6 @@ const MAPS = {
   'jagjivan-ram': 'Jagjivan Ram',
   'vk-krishna-menon': 'V. K. Krishna Menon',
   'cd-deshmukh': 'Chintaman Dwarkanath Deshmukh',
-  'kanshi-ram': 'Kanshi Ram',
   'bn-rau': 'Benegal Narsing Rau',
   'sucheta-kripalani': 'Sucheta Kripalani',
   'parliament-house': 'Parliament House (India)',
@@ -71,6 +71,9 @@ const MAPS = {
     'reserve-bank-of-india': 'Reserve Bank of India',
     // note: 'national-emblem' deliberately omitted — the State Emblem of India is
     // legally restricted (Prohibition of Improper Use Act); it stays an illustration.
+    // Left out on purpose, so it keeps its emblem: kanshi-ram. Commons has one photo
+    // of him with a clear source, 276x182 and far too small for a 600x900 card, and a
+    // retouched-looking 2026 upload of unclear origin (checked Dec 2026).
   },
   'indian-cinema': {
     // Real people — deceased classic-era figures (often PD/CC) and living stars
@@ -244,7 +247,6 @@ const MAPS = {
     'madhava-of-sangamagrama': 'Madhava of Sangamagrama',
     'sushruta': 'Sushruta',
     'charaka': 'Charaka',
-    'kanada': 'Kanada (philosopher)',
     'pingala': 'Pingala',
     'panini': 'Pāṇini',
     'jagadish-chandra-bose': 'Jagadish Chandra Bose',
@@ -323,8 +325,11 @@ const MAPS = {
     'agni-missile': 'Agni (missile)',
     'tejas': 'HAL Tejas',
     'wootz-steel': 'Wootz steel',
-    'aryabhatiya': 'Aryabhatiya',
     'bakhshali-manuscript': 'Bakhshali manuscript',
+    // Left out on purpose, so they keep their emblem (checked Dec 2026): kanada, whose
+    // article leads with a 2026 illustration that looks AI-made, and aryabhatiya,
+    // for which Commons has no photo of a manuscript, only a 439x145 snippet of
+    // printed verse.
   },
   temples: {
     // Left out on purpose, so it keeps its emblem: shrinathji-nathdwara. Commons has
@@ -662,33 +667,93 @@ const MAP = MAPS[category] || {}
 // exists. Pinning the file keeps real people/places on real photos instead of art.
 const FILE_OVERRIDES = {
   'indian-politics': {
-    'jawaharlal-nehru': 'File:Jawaharlal Nehru 1949.jpg',
     // Infobox photo is GFDL-1.2 (not in our accepted set); use a GODL-India PMO portrait.
     'deve-gowda': 'File:The former Prime Minister, Shri H.D. Deve Gowda calling on the Prime Minister, Shri Narendra Modi, in New Delhi on June 03, 2015 (cropped).jpg',
-    // Auto-picker grabs the restricted court emblem; pin a CC BY-SA building photo instead.
-    'supreme-court': 'File:Supreme Court of India front view 02.jpg',
+    // Auto-picker grabs the restricted court emblem; pin a CC BY-SA photo of the dome
+    // and front instead (the first one pinned showed the building small, under a grey sky).
+    'supreme-court': 'File:Supreme Court of India 01.jpg',
     // 'sukumar-sen' has no free photograph; the only free file is the 2020 India Post
     // stamp, whose crop lands on the Election Commission logo (not his face), so he
     // stays an illustration.
+    // Photo audit: the photo first used was deleted from Commons as unfree (Rajiv
+    // Gandhi), was a seal (Reserve Bank) or a two-photo montage (Rashtrapati Bhavan),
+    // or was too small to fill a 600x900 card (the rest; Nehru's was 108x148).
+    'jawaharlal-nehru': 'File:Nehru in the Netherlands, 1957.jpg',
+    'rajiv-gandhi': 'File:Rajiv Gandhi (1987).jpg',
+    'narendra-modi': 'File:Official portrait of the Prime Minister Narendra Modi, 2020.jpg',
+    'jayaprakash-narayan': 'File:Jayaprakash Narayan 2001 stamp of India.jpg',
+    'ram-manohar-lohia': 'File:Ram Manohar Lohia 1997 stamp of India.jpg',
+    'cd-deshmukh': 'File:Chintaman Dwarakanath Deshmukh (cropped).jpg',
+    'rashtrapati-bhavan': 'File:Rashtrapati Bhavan-Delhi-India4445.JPG',
+    'reserve-bank-of-india': 'File:Mumbai, reserve bank of india 02.jpg',
   },
   'indian-cinema': {
-    // filled in after a first pass reveals which infobox photos are non-free / wrong subject
+    // Photo audit: the photo first used was deleted from Commons as a copyright
+    // violation (Mohanlal), cut the subject off (the faces of Naushad and Naseeruddin
+    // Shah, the right end of the Ramoji Film City sign), or was too small to fill a
+    // 600x900 card (the rest; M. G. Ramachandran's was 214x262).
+    'mohanlal': 'File:Malayalam actor mohanlal.JPG',
+    'naushad': 'File:Naushad 2013 stamp of India.jpg',
+    // His face sits where every named crop of the wide photo first used cuts it.
+    'naseeruddin-shah': "File:Naseeruddin Shah Audio release of 'Maximum' 06.jpg",
+    'ramoji-film-city': 'File:Ramoji Film City - A view from the entrance 3169.JPG',
+    'm-g-ramachandran': 'File:MG Ramachandran 2017 stamp of India 2.jpg',
+    'k-l-saigal': 'File:Saigal 1938.jpg',
+    // The whole photo; the file first used was a crop of it.
+    'satyajit-ray': 'File:Satyajit Ray in New York.jpg',
+    'dr-rajkumar': 'File:Dr. Rajkumar (5).jpg',
+    'smita-patil': 'File:Smita Patil 2013 stamp of India.jpg',
+    'ritwik-ghatak': 'File:Ritwik Ghatak (Young age photo).png',
+    // The article's own lead image, pinned because the default crop cut the face
+    // and the card needed a named crop (CROP_OVERRIDES below).
+    'shyam-benegal': 'File:Shyam Benegal.jpg',
   },
   monuments: {
     // Pinned free Commons files where the auto-picked infobox image was non-free
     // (GFDL/FAL) or missing. Each verified CC/PD via the Commons API.
-    'humayuns-tomb': "File:Humayun's Tomb, buildings in Delhi 05.jpg",
-    'agra-fort': 'File:20191204 Moat and walls of Agra Fort 0925 6582.jpg',
-    'itimad-ud-daulah': 'File:Itimad-ud-Daulah Agra 01.jpg',
     'dilwara-temples': 'File:Dilwara temple at mount abu.jpg',
-    'gateway-of-india': 'File:Gateway of India , Mumbai, India.jpg',
     'mysore-palace': 'File:Mysore Palace, Mysuru, Karnataka, India.jpg',
     'bara-imambara': 'File:View of Bara Imambara, Lucknow.jpg',
     'ellora-caves': 'File:Ellora Cave 16 Kailasa Temple.jpg',
-    'stone-chariot-hampi': 'File:Stone Chariot, Hampi 4.jpg',
     'jahaz-mahal': 'File:Jahaz Mahal, Mandu at evening.jpg',
     'rock-fort-trichy': 'File:ROCKFORT TEMPLE, Trichy.jpg',
     'howrah-bridge': 'File:Howrah Bridge 02.jpg',
+    // Photo audit: the photo first used showed something other than the card's
+    // monument (schoolchildren in front of Humayun's Tomb, only the moat wall of Agra
+    // Fort, the gateway instead of Itimad-ud-Daulah's tomb, two men posing at the
+    // Gateway of India, elephant carvings instead of the Stone Chariot, the Chaturbhuj
+    // Temple for Orchha Fort, a shivalinga for Warangal Fort, a boundary wall for
+    // Jallianwala Bagh), showed it small and far off (Hoysaleswara, Bekal Fort), or
+    // was itself too small to fill a 600x900 card (Hazarduari Palace, Kashi Vishwanath).
+    'humayuns-tomb': 'File:Humayun’s Tomb mirrored in still waters, with three pigeons completing the frame — one sipping gently, the others standing guard.jpg',
+    'agra-fort': 'File:Agra - Agra Fort 02.jpg',
+    'itimad-ud-daulah': 'File:Itmad ud Daulah 4.jpg',
+    'gateway-of-india': 'File:Gateway of India Mumbai 01.jpg',
+    'stone-chariot-hampi': 'File:The Stone Chariot, Hampi, 2025.jpg',
+    'orchha-fort': 'File:Jahangir Mahal of Orchha in monsoon.jpg',
+    'warangal-fort': 'File:Kakatiya Kala Thoranam 28.jpg',
+    'jallianwala-bagh': 'File:Jallianwala Bagh Memorial in Amritsar.jpg',
+    'hoysaleswara-temple': 'File:Hoysaleswara Temple, Halebidu bhvrvb2k23 (1068).jpg',
+    'bekal-fort': 'File:Extension of Bekal Fort into the Arabian Sea.jpg',
+    'hazarduari-palace': 'File:Hazarduari Palace, Murshidabad IMG 20191102 122201.jpg',
+    'kashi-vishwanath': 'File:Kashi Vishwanath Temple Main Area-3.jpg',
+    // The article's own lead image, pinned because the card needed a named crop
+    // (CROP_OVERRIDES below) or came out sideways before EXIF rotation was applied
+    // (the last two). Pinned, a refetch gives the photo that was looked at, not
+    // whatever the article leads with by then.
+    'jhansi-fort': 'File:Jhansi Fort.jpg',
+    'somnath-temple': 'File:Somanath mandir (cropped).jpg',
+    'bhojeshwar-temple': 'File:Shiva Temple, Bhojpur 01.jpg',
+    'mattancherry-palace': 'File:Mattancherry Palace DSC 0899.JPG',
+    'bom-jesus-basilica': 'File:Front Elevation of Basilica of Bom Jesus.jpg',
+    'victoria-memorial': 'File:Victoria Memorial situated in Kolkata.jpg',
+    'dakshineswar-temple': 'File:Dakhineshwar Temple beside the Hoogly, West Bengal.JPG',
+    'jagannath-temple-puri': 'File:Shri Jagannath temple.jpg',
+    'golghar-patna': 'File:Golghar ४.jpg',
+    'rang-ghar': 'File:Ranghar - Assam.jpg',
+    'brihadeeswarar-temple': 'File:Brihadisvara Temple during Maha Shivaratri-WUS03611 (edit).jpg',
+    'ramanathaswamy-temple': 'File:Ramanathaswamy temple7.JPG',
+    'padmanabhaswamy-temple': 'File:Sree Padmanabhaswamy temple 01.jpg',
   },
   science: {
     // Pinned free Commons files where the infobox image was non-free or missing
@@ -699,12 +764,49 @@ const FILE_OVERRIDES = {
     'indian-statistical-institute': 'File:Indian Statistical Institute, Kolkata.jpg',
     'barc': 'File:BARC nuclear reactor.JPG',
     'subrahmanyan-chandrasekhar': 'File:Subrahmanyan Chandrasekhar harvard.jpg',
-    'har-gobind-khorana': 'File:Har Gobind Khorana.jpg',
-    'cr-rao': 'File:Calyampudi Radhakrishna Rao close-up (cropped).JPG',
     'obaid-siddiqi': 'File:The President, Dr. A.P.J. Abdul Kalam presenting Padma Vibhushan to Prof. Obaid Siddiqi, an eminent scientist, at investiture ceremony, in New Delhi on March 29, 2006.jpg',
     'jaipur-foot': 'File:Dr Koneru Satya Prasad with child amputees provided with jaipur foot.jpg',
-    'wootz-steel': 'File:South Indian Wootz Steel Sword.jpg',
     'green-revolution': 'File:Agriculture in India tractor farming Punjab preparing field for a wheat crop without burning previous crop stalk.jpg',
+    // Photo audit: the photo first used was a logo (ISRO, CSIR, the Physical Research
+    // Laboratory), a drawing or diagram rather than a photo (Chandrayaan-1, the Raman
+    // effect), or not the subject (a signboard beside Charaka's statue, a tree for
+    // the Raman Research Institute).
+    'isro': 'File:LVM3 M4, Chandrayaan-3 - Launch vehicle at the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota 01.webp',
+    // The main building of one of its laboratories, the National Chemical Laboratory.
+    'csir': 'File:Main building of National Chemical Laboratory.jpg',
+    'physical-research-laboratory': 'File:P R L.JPG',
+    'raman-research-institute': 'File:Raman Research Institute, C.V. Raman Avenue, Sadashivanagar, Bengaluru, India (2020).jpg',
+    'chandrayaan-1': 'File:Chandrayaan-1-02.jpg',
+    // Raman-scattered light of a green laser in an optical fibre.
+    'raman-effect': 'File:Effet Raman.jpg',
+    // The lead image was a drawing of a phone keypad. This is the 876 CE inscription
+    // in the Chaturbhuj Temple at Gwalior, known for writing the number 270 with a
+    // zero as a decimal place-value digit. The west crop leaves out a "270" label
+    // the uploader drew on the photo.
+    'decimal-place-value': 'File:0121521 Chaturbhuj Temple, Gwalior Fort, Madhya Pradesh 37 (where is zero in this Hindu inscription).jpg',
+    'charaka': 'File:Charak statue.jpg',
+    // It cut the subject off: the nose of the Tejas, half of the Aryabhata satellite,
+    // the Vikram lander under a caption, a short stretch of a wootz sword.
+    'tejas': 'File:HAL Tejas (LA-5020) of SQ18 Flying Bullets during Air Force Day 2021.jpg',
+    // A 1976 Soviet stamp that shows the whole satellite, which the USSR launched.
+    'aryabhata-satellite': 'File:Почтовая марка СССР "Сотрудничество в космосе СССР и Индии".jpg',
+    'chandrayaan-3': 'File:Chandrayaan3-landed.jpg',
+    'wootz-steel': 'File:Wootz Steel Detail.jpg',
+    // It was too small to fill a 600x900 card (between 220x322 and 600x564).
+    // Bhaskara II: leaves of a manuscript of his Lilavati, as no portrait of him exists.
+    'bhaskara-ii': 'File:Lilavati of Bhaskaracharya II, Sanskrit language, Newar script.jpg',
+    'yellapragada-subbarow': 'File:Yellapragada Subbarow 1995 stamp of India.jpg',
+    'satyendra-nath-bose': 'File:Satyendra-nath-bose.jpg',
+    'vikram-sarabhai': 'File:Dr. Vikram Sarabhai.jpg',
+    'har-gobind-khorana': 'File:34. Tagung 1984 Mediziner; Eröffnung am 25.6.- Har Gorbind Khorana - LABW - Staatsarchiv Freiburg W 134 Nr. 122979a.jpeg',
+    'cr-rao': 'File:Calyampudi Radhakrishna Rao at ISI Chennai (cropped).JPG',
+    'ec-george-sudarshan': 'File:George Sudarshan.jpg',
+    'aditya-l1': 'File:Aditya-L1 spacecraft.jpg',
+    'ramachandran-plot': 'File:General-case Ramachandran data and contours T8000.png',
+    // The article's own lead image, pinned because the card needed a named crop
+    // (CROP_OVERRIDES below).
+    'tessy-thomas': 'File:Tessy thomas.png',
+    'mangalyaan': 'File:Mars Orbiter Mission Over Mars (15237158879).jpg',
   },
   temples: {
     // Pinned free Commons files (each licence-checked through the Commons API) where
@@ -865,6 +967,59 @@ const FILE_OVERRIDE = FILE_OVERRIDES[category] || {}
 // the part of the photo to keep: 'west', 'centre', 'east' (or 'north' / 'south' for a
 // tall photo), or 'entropy' for sharp's other strategy.
 const CROP_OVERRIDES = {
+  'indian-politics': {
+    'jayaprakash-narayan': 'centre',
+    'ram-manohar-lohia': 'centre',
+    'rashtrapati-bhavan': 'centre',
+    'supreme-court': 'centre',
+    'reserve-bank-of-india': 'centre',
+  },
+  'indian-cinema': {
+    'naushad': 'centre',
+    'ramoji-film-city': 'centre',
+    'm-g-ramachandran': 'centre',
+    'k-l-saigal': 'centre',
+    'dr-rajkumar': 'centre',
+    'smita-patil': 'centre',
+    'shyam-benegal': 'centre',
+  },
+  monuments: {
+    'jhansi-fort': 'centre',
+    'jahaz-mahal': 'west',
+    'somnath-temple': 'east',
+    'bhojeshwar-temple': 'entropy',
+    'mattancherry-palace': 'west',
+    'bekal-fort': 'centre',
+    'bom-jesus-basilica': 'centre',
+    'victoria-memorial': 'centre',
+    'howrah-bridge': 'west',
+    'dakshineswar-temple': 'centre',
+    'jagannath-temple-puri': 'centre',
+    'golghar-patna': 'west',
+    'rang-ghar': 'centre',
+    'brihadeeswarar-temple': 'west',
+    'orchha-fort': 'centre',
+    'jallianwala-bagh': 'centre',
+    'stone-chariot-hampi': 'centre',
+    'itimad-ud-daulah': 'centre',
+    'hoysaleswara-temple': 'east',
+  },
+  science: {
+    'csir': 'centre',
+    'physical-research-laboratory': 'centre',
+    'raman-research-institute': 'centre',
+    'raman-effect': 'centre',
+    'decimal-place-value': 'west',
+    'charaka': 'west',
+    'tejas': 'entropy',
+    'chandrayaan-3': 'west',
+    'bhaskara-ii': 'centre',
+    'satyendra-nath-bose': 'centre',
+    'cr-rao': 'centre',
+    'ramachandran-plot': 'centre',
+    'tessy-thomas': 'centre',
+    'mangalyaan': 'west',
+  },
   temples: {
     'gangotri': 'centre',
     'dilwara-jain-temples': 'centre',
@@ -902,9 +1057,11 @@ const CROP_OVERRIDE = CROP_OVERRIDES[category] || {}
 const cropPosition = (id) =>
   !CROP_OVERRIDE[id] ? sharp.strategy.attention : CROP_OVERRIDE[id] === 'entropy' ? sharp.strategy.entropy : CROP_OVERRIDE[id]
 
-// Accept only genuinely free licenses.
+// Accept only genuinely free licenses. "CC BY-NC", "CC BY-ND" and "CC BY-NC-SA" also
+// begin "CC BY", so NonCommercial and NoDerivatives licences are rejected by name,
+// in the short form (an "nc" or "nd" part) and the long one.
 const FREE = /(public domain|^pd|cc0|cc[ -]by([ -]sa)?|creative commons attribution|godl)/i
-const NONFREE = /(non[- ]free|fair use|all rights reserved|copyright)/i
+const NONFREE = /(non[- ]free|fair use|all rights reserved|copyright|[ _-]n[cd](?![a-z])|non[- ]?commercial|no[- ]?deriv)/i
 
 const strip = (s) => (s ? s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '')
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -1007,13 +1164,16 @@ async function one(id, title) {
   }
 }
 
-// Incremental: keep prior successes (by attribution entry), only fetch the rest.
+// Incremental: a card that has its .webp is left alone, whether or not this machine
+// has an attribution entry for it. The attribution file is git-ignored, so in a fresh
+// checkout it is missing: going by it alone would fetch the whole deck again and
+// overwrite the painted illustrations of the cards listed above that got no photo.
 const attrPath = join(root, `.art/${category}.attribution.json`)
 const done = new Map()
 if (existsSync(attrPath)) for (const e of JSON.parse(readFileSync(attrPath, 'utf8'))) done.set(e.id, e)
 
-const todo = Object.entries(MAP).filter(([id]) => !done.has(id) || !existsSync(join(outDir, `${id}.webp`)))
-console.log(`Already have ${done.size}; fetching ${todo.length} remaining...`)
+const todo = Object.entries(MAP).filter(([id]) => !existsSync(join(outDir, `${id}.webp`)))
+console.log(`Already have ${Object.keys(MAP).length - todo.length}; fetching ${todo.length} remaining...`)
 
 const failed = []
 for (const [id, title] of todo) {
