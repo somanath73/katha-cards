@@ -534,7 +534,8 @@ const MAPS = {
   // mantras and concepts keep the emblem. Four samagri cards keep it too, because
   // Commons has no free photo that shows the thing itself (checked Dec 2026): toran
   // (only embroidered door hangings, not the mango-leaf festoon), akshata, ganga-jal
-  // and tirtha.
+  // and tirtha. yajnopavita keeps it by the owner's choice (Dec 2026): its photo
+  // showed a recognisable person at a family rite.
   'pooja-vidhi': {
     'kalasha': 'Kalasha',
     'coconut': 'Coconut',
@@ -551,7 +552,6 @@ const MAPS = {
     'shankha': 'Shankha',
     'pooja-thali': 'Puja thali',
     'mauli': 'Kalava',
-    'yajnopavita': 'Yajnopavita',
     'rudraksha': 'Rudraksha',
     'japa-mala': 'Japamala',
     'yantra': 'Sri Yantra',
@@ -582,21 +582,24 @@ const MAPS = {
   //    is shows another rite or deity, a poster or drawing, or a private close-up):
   //    rudrabhishek, pradosh-vrat, chopda-pooja, avani-avittam, mangala-gauri-vrat,
   //    ahoi-ashtami, jagran, chandi-homa, ayush-homa, agnihotra, seemantham,
-  //    namakarana.
+  //    namakarana;
+  //  - home and family rites whose free photo showed recognisable people in a
+  //    private moment (four of them children). A free licence covers copyright,
+  //    not the consent of the people pictured, so the owner chose the emblem for
+  //    these (Dec 2026): govardhan-pooja, bhai-dooj, kojagari-lakshmi-pooja,
+  //    thai-pongal, go-pooja, annaprashana, mundan, vidyarambham, upanayana,
+  //    vivaha, saptapadi, shashtiabdapurti, shraddha.
   poojas: {
     'ganesh-chaturthi-pooja': 'Ganesh Chaturthi',
     'lakshmi-pooja-diwali': 'Lakshmi Puja',
     'dhanteras-pooja': 'Dhanteras',
     'naraka-chaturdashi': 'Naraka Chaturdashi',
-    'govardhan-pooja': 'Govardhan Puja',
-    'bhai-dooj': 'Bhai Dooj',
     'durga-pooja': 'Durga Puja',
     'ghatasthapana': 'Ghatasthapana',
     'kanya-pooja': 'Kanya Puja',
     'ayudha-pooja': 'Ayudha Puja',
     'vijayadashami-pooja': 'Vijayadashami',
     'navaratri-golu': 'Golu',
-    'kojagari-lakshmi-pooja': 'Sharad Purnima',
     'kali-pooja': 'Kali Puja',
     'saraswati-pooja': 'Vasant Panchami',
     'maha-shivaratri': 'Maha Shivaratri',
@@ -608,7 +611,6 @@ const MAPS = {
     'raksha-bandhan-pooja': 'Raksha Bandhan',
     'holika-dahan': 'Holika Dahan',
     'makar-sankranti-pooja': 'Makar Sankranti',
-    'thai-pongal': 'Pongal (festival)',
     'ratha-saptami': 'Ratha Saptami',
     'ugadi-gudi-padwa': 'Gudi Padwa',
     'vishukkani': 'Vishu',
@@ -632,7 +634,6 @@ const MAPS = {
     'vahana-pooja': 'Vahana Puja',
     'navagraha-pooja': 'Navagraha',
     'shani-pooja': 'Shani',
-    'go-pooja': 'Gopastami',
     'ganga-aarti': 'Ganga Aarti',
     'kumbhabhishekam': 'Kumbhabhishekam',
     'brahmotsavam': 'Srivari Brahmotsavam',
@@ -645,17 +646,9 @@ const MAPS = {
     'ganapati-homa': 'Ganapati Homa',
     'sudarshana-homa': 'Sudarshana Homa',
     'athirathram': 'Athirathram',
-    'annaprashana': 'Annaprashana',
-    'mundan': 'Chudakarana',
-    'vidyarambham': 'Vidyarambham',
-    'upanayana': 'Upanayana',
-    'vivaha': 'Hindu wedding',
     'kanyadaan': 'Kanyadaan',
-    'saptapadi': 'Saptapadi',
     'mangalsutra': 'Mangala sutra',
     'haldi-ceremony': 'Gaye holud',
-    'shashtiabdapurti': 'Shashti Purti',
-    'shraddha': 'Śrāddha',
     'kanwar-yatra': 'Kanwar Yatra',
     'kumbh-mela-snan': 'Kumbh Mela',
     'puri-rath-yatra': 'Ratha Yatra (Puri)',
@@ -835,14 +828,11 @@ const FILE_OVERRIDES = {
     // too small for a 600x900 card.
     'lakshmi-pooja-diwali': 'File:Diwali Lakshmi Poojan.jpg',
     'naraka-chaturdashi': 'File:Narkasur effigy in Goa.jpg',
-    'govardhan-pooja': 'File:Annakut Puja 21.jpg',
-    'bhai-dooj': 'File:Bhai Dooj (Bhai Phonta).jpg',
     'ghatasthapana': 'File:घटस्थापना.jpg',
     // The washing of the girl's feet that the card describes.
     'kanya-pooja': 'File:Kumari Puja at Voice Of World 12.jpg',
     'ayudha-pooja': 'File:Ayuthapooja.jpg',
     'navaratri-golu': 'File:Golu display Australia 2021 Golu arrangement.jpg',
-    'kojagari-lakshmi-pooja': 'File:Kojagari Lakshmi Puja - Bengali Brahman Family - Howrah 20171005185841.jpg',
     'saraswati-pooja': 'File:Saraswati Idol in tha spring.jpg',
     'skanda-shashti': 'File:Soorasamharam.JPG',
     'gowri-habba': 'File:Gowri Habba - Swarna Gowri Vratha.jpg',
@@ -851,9 +841,6 @@ const FILE_OVERRIDES = {
     'ganga-aarti': 'File:Ganga Aarti Varanasi.jpg',
     'kumbhabhishekam': 'File:Sri Pathirakaali Amman Lord Veerabhadra Swamy temple kumbabishekam 2014.JPG',
     'sudarshana-homa': 'File:Sudarshana homam.j.jpg',
-    'annaprashana': 'File:AnnaPrashan (Anna Prashan) - Hindu First Rice Eating Ceremony.JPG',
-    'mundan': 'File:MundanOfMathil.jpg',
-    'vivaha': 'File:Hindu Wedding Ceremony 01.jpg',
     'kanyadaan': 'File:Kanyadaan1306.jpg',
     'pandharpur-wari': 'File:Warkari.jpg',
     'makar-sankranti-pooja': 'File:Hindu Devotees Taking Holy Dip In Ganga - Makar Sankranti Observance - Kolkata 2018-01-14 6646.JPG',
@@ -862,12 +849,8 @@ const FILE_OVERRIDES = {
     'anant-chaturdashi': 'File:Immersion-de-Ganesh.jpg',
     'janmashtami-pooja': 'File:Dahi Handi Krishna Janamashtmi Janmashtmi festival.jpg',
     'vahana-pooja': 'File:CLA200 CDI.jpg',
-    // Cow worship at Gai Tihar in Nepal; the article's lead photo is only 400x300.
-    'go-pooja': 'File:The Cow Worship.jpg',
-    'vidyarambham': 'File:Sssm aksharabhyasam.jpg',
     'varalakshmi-vratam': 'File:Varalakshmi Vratham in the USA.jpg',
     'mandala-vratam': 'File:Sabarimala pilgrims walking.jpg',
-    'shashtiabdapurti': 'File:Chinalingala Dussera 2018 Samoohika Shashtipoorthi Mahothsavam - 27.jpg',
     'ganapati-homa': 'File:Ganapathi-Homam.JPG',
     // A model of the ritual's clay and wooden implements beside the bird-shaped altar
     // (the whole bird is too wide for a portrait card).
@@ -913,7 +896,6 @@ const CROP_OVERRIDES = {
   poojas: {
     'kanya-pooja': 'centre',
     'anant-chaturdashi': 'east',
-    'go-pooja': 'centre',
   },
 }
 const CROP_OVERRIDE = CROP_OVERRIDES[category] || {}
