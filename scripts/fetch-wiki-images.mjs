@@ -1,8 +1,13 @@
 // Sources REAL, freely-licensed lead images from Wikimedia for a curated set of
-// Indian Politics cards (people / buildings / national symbols). Only accepts
-// public-domain / CC / GODL-India licenses; records attribution; downscales to webp.
-// Cards not listed here, or whose image isn't clearly free, are left for illustration.
-// Run after `npm i sharp --no-save`:  node scripts/fetch-wiki-images.mjs
+// cards per deck (people / buildings / national symbols / temples / dishes ...). Only
+// accepts public-domain / CC / GODL-India licenses; records attribution; downscales to
+// webp. Cards not listed here, or whose image isn't clearly free, keep their emblem.
+// Run after `npm i sharp --no-save`:  node scripts/fetch-wiki-images.mjs <deck>
+//   1. this script     -> public/data/<deck>/art/<cardId>.webp + .art/<deck>.attribution.json
+//                         (a card is fetched once; delete its .webp to fetch it again)
+//   2. node scripts/update-cards-images.mjs <deck>   -> sets "image" on the cards with art
+//   3. copy the attribution entries of the cards that kept their photo to
+//      public/data/<deck>/credits.json (the in-deck "Image credits" panel reads it)
 import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -321,6 +326,334 @@ const MAPS = {
     'aryabhatiya': 'Aryabhatiya',
     'bakhshali-manuscript': 'Bakhshali manuscript',
   },
+  temples: {
+    // Left out on purpose, so it keeps its emblem: shrinathji-nathdwara. Commons has
+    // no free photo of the temple itself (checked Dec 2026), only a 275x189 crop of
+    // a gateway, pichwai paintings and views of the town.
+    'kedarnath': 'Kedarnath Temple',
+    'badrinath': 'Badrinath Temple',
+    'gangotri': 'Gangotri Temple',
+    'yamunotri': 'Yamunotri Temple',
+    'tungnath': 'Tungnath',
+    'vaishno-devi': 'Vaishno Devi Temple',
+    'amarnath': 'Amarnath Temple',
+    'martand-sun-temple': 'Martand Sun Temple',
+    'jwala-ji': 'Jwalamukhi temple, Himachal Pradesh',
+    'hidimba-devi-temple': 'Hidimba Devi Temple',
+    'harmandir-sahib': 'Golden Temple',
+    'akshardham-delhi': 'Swaminarayan Akshardham (Delhi)',
+    'laxminarayan-temple-delhi': 'Laxminarayan Temple',
+    'kashi-vishwanath-temple': 'Kashi Vishwanath Temple',
+    'ram-mandir-ayodhya': 'Ram Mandir',
+    'krishna-janmasthan': 'Krishna Janmasthan Temple Complex',
+    'banke-bihari': 'Banke Bihari Temple',
+    'brahma-temple-pushkar': 'Brahma Temple, Pushkar',
+    'karni-mata': 'Karni Mata Temple',
+    'dilwara-jain-temples': 'Dilwara Temples',
+    'ranakpur-jain-temple': 'Ranakpur Jain temple',
+    'khatu-shyam': 'Khatu Shyam Temple',
+    'somnath': 'Somnath Temple',
+    'dwarka-dwarkadhish': 'Dwarkadhish Temple',
+    'nageshwar': 'Nageshvara Jyotirlinga',
+    'ambaji': 'Ambaji Temple',
+    'sun-temple-modhera': 'Sun Temple, Modhera',
+    'palitana': 'Palitana temples',
+    'mahakaleshwar': 'Mahakaleshwar Jyotirlinga',
+    'omkareshwar': 'Omkareshwar Temple',
+    'kandariya-mahadeva': 'Kandariya Mahadeva Temple',
+    'ram-raja-orchha': 'Ram Raja Temple',
+    'chausath-yogini-mitaoli': 'Chausath Yogini Temple, Mitaoli',
+    'danteshwari': 'Danteshwari Temple',
+    'trimbakeshwar': 'Trimbakeshwar Shiva Temple',
+    'bhimashankar': 'Bhimashankar Temple',
+    'grishneshwar': 'Grishneshwar Temple',
+    'kailasa-temple-ellora': 'Kailasa Temple, Ellora',
+    'siddhivinayak': 'Siddhivinayak Temple, Mumbai',
+    'shirdi-sai-baba': 'Shri Sai Baba Temple, Shirdi',
+    'mahalakshmi-kolhapur': 'Mahalakshmi Temple, Kolhapur',
+    'vitthal-pandharpur': 'Vithoba Temple, Pandharpur',
+    'shani-shingnapur': 'Shani Shingnapur',
+    'mangeshi': 'Mangueshi Temple',
+    'puri-jagannath': 'Jagannath Temple, Puri',
+    'konark-surya-temple': 'Konark Sun Temple',
+    'lingaraj-bhubaneswar': 'Lingaraja Temple',
+    'mukteshwar': 'Mukteshvara Temple, Bhubaneswar',
+    'dakshineswar-kali': 'Dakshineswar Kali Temple',
+    'kalighat': 'Kalighat Kali Temple',
+    'belur-math': 'Belur Math',
+    'bishnupur-terracotta': 'Temples of Bishnupur',
+    'mahabodhi-bodh-gaya': 'Mahabodhi Temple',
+    'vishnupad-gaya': 'Vishnupad Temple',
+    'baidyanath-dham': 'Baidyanath Temple',
+    'kamakhya': 'Kamakhya Temple',
+    'tripura-sundari': 'Tripura Sundari Temple',
+    'govindajee-imphal': 'Shree Govindajee Temple',
+    'nartiang-durga': 'Nartiang Durga Temple',
+    'siddheshwar-dham-namchi': 'Siddhesvara Dham',
+    'virupaksha-hampi': 'Virupaksha Temple, Hampi',
+    'vitthala-temple-hampi': 'Vitthala Temple, Hampi',
+    'belur-chennakeshava': 'Chennakeshava Temple, Belur',
+    'durga-temple-aihole': 'Durga temple, Aihole',
+    'udupi-krishna': 'Udupi Sri Krishna Matha',
+    'dharmasthala': 'Dharmasthala Temple',
+    'murudeshwar': 'Murdeshwar',
+    'chamundeshwari': 'Chamundeshwari Temple',
+    'sringeri-sharada': 'Sringeri Sharada Peetham',
+    'shravanabelagola': 'Shravanabelagola',
+    'tirumala-venkateswara': 'Venkateswara Temple, Tirumala',
+    'srisailam-mallikarjuna': 'Mallikarjuna Temple, Srisailam',
+    'srikalahasti': 'Srikalahasteeswara temple',
+    'kanaka-durga': 'Kanaka Durga Temple',
+    'simhachalam': 'Varaha Lakshmi Narasimha temple, Simhachalam',
+    'lepakshi-veerabhadra': 'Veerabhadra Temple, Lepakshi',
+    'yadadri': 'Lakshmi Narasimha Temple, Yadadri',
+    'bhadrachalam': 'Bhadrachalam Temple',
+    'ramappa-rudreshwara': 'Ramappa Temple',
+    'thousand-pillar-temple': 'Thousand Pillar Temple',
+    'madurai-meenakshi': 'Meenakshi Temple',
+    'brihadisvara-thanjavur': 'Brihadisvara Temple, Thanjavur',
+    'srirangam': 'Ranganathaswamy Temple, Srirangam',
+    'chidambaram-nataraja': 'Nataraja Temple, Chidambaram',
+    'arunachaleswarar': 'Arunachalesvara Temple',
+    'ekambareswarar': 'Ekambareswarar Temple (Kanchipuram)',
+    'kanchi-kamakshi': 'Kamakshi Amman Temple',
+    'jambukeswarar': 'Jambukeswarar Temple, Thiruvanaikaval',
+    'rameswaram': 'Ramanathaswamy Temple',
+    'palani-murugan': 'Palani Murugan Temple',
+    'kapaleeshwarar': 'Kapaleeshwarar Temple',
+    'shore-temple-mamallapuram': 'Shore Temple',
+    'kanyakumari-amman': 'Bhagavathy Amman Temple, Kanyakumari',
+    'anantha-padmanabhaswamy': 'Padmanabhaswamy Temple',
+    'sabarimala': 'Sabarimala Temple',
+    'guruvayur': 'Guruvayur Temple',
+    'vadakkunnathan': 'Vadakkunnathan Temple',
+    'attukal-bhagavathy': 'Attukal Temple',
+    'manakula-vinayagar': 'Manakula Vinayagar Temple',
+  },
+  'traditional-foods': {
+    // Left out on purpose (no free photo of the dish itself on Commons, checked
+    // Dec 2026), so these keep their emblem: skyu, kafuli, bajra-khichdi,
+    // bhutte-ka-kees, fara, bore-baasi, sattu-sharbat, mizo-bai (the one free
+    // photo is a small shot of a whole Mizo meal).
+    'rogan-josh': 'Rogan josh',
+    'wazwan': 'Wazwan',
+    'kahwa': 'Kahwah',
+    'butter-tea': 'Butter tea',
+    'himachali-dham': 'Dham (food)',
+    'siddu': 'Siddu (bread)', // pinned below; plain 'Siddu' redirects to a politician
+    'bal-mithai': 'Bal Mithai',
+    'sarson-da-saag': 'Sarson ka saag',
+    'amritsari-kulcha': 'Kulcha',
+    'lassi': 'Lassi',
+    'butter-chicken': 'Butter chicken',
+    'chole-bhature': 'Chole bhature',
+    'paranthe-wali-gali': 'Paranthe Wali Gali',
+    'daulat-ki-chaat': 'Daulat ki chaat',
+    'galouti-kebab': 'Galouti kebab',
+    'awadhi-biryani': 'Awadhi biryani',
+    'agra-petha': 'Petha',
+    'mathura-peda': 'Mathura peda',
+    'banarasi-paan': 'Paan',
+    'thandai': 'Thandai',
+    'dal-baati-churma': 'Dal baati',
+    'laal-maas': 'Laal maans',
+    'ker-sangri': 'Ker sangri',
+    'ghevar': 'Ghevar',
+    'pyaaz-kachori': 'Pyaaz Kachori',
+    'dhokla': 'Dhokla',
+    'thepla': 'Thepla',
+    'undhiyu': 'Undhiyu',
+    'khandvi': 'Khandvi (food)',
+    'fafda-jalebi': 'Fafda',
+    'vada-pav': 'Vada pav',
+    'pav-bhaji': 'Pav bhaji',
+    'misal-pav': 'Misal',
+    'puran-poli': 'Puran poli',
+    'ukadiche-modak': 'Modak',
+    'goan-fish-curry': 'Fish curry',
+    'vindaloo': 'Vindaloo',
+    'bebinca': 'Bebinca',
+    'indori-poha': 'Indori poha',
+    'dal-bafla': 'Dal bafla',
+    'litti-chokha': 'Litti (dish)',
+    'thekua': 'Thekua',
+    'silao-khaja': 'Silao Khaja',
+    'dhuska': 'Dhooska',
+    'mishti-doi': 'Mishti doi',
+    'sandesh': 'Sandesh (confectionery)',
+    'shorshe-ilish': 'Shorshe ilish',
+    'kathi-roll': 'Kati roll',
+    'kolkata-biryani': 'Kolkata biryani',
+    'phuchka': 'Panipuri',
+    'rasgulla': 'Rasgulla',
+    'chhena-poda': 'Chhena poda',
+    'dalma': 'Dalma (food)',
+    'pakhala': 'Pakhala',
+    'dahibara-aloodum': 'Dahibara Aludam',
+    'masor-tenga': 'Masor tenga',
+    'khar': 'Khar (cuisine)',
+    'assam-tea': 'Assam tea',
+    'thukpa': 'Thukpa',
+    'momo': 'Momo (food)',
+    'sel-roti': 'Sel roti',
+    'pork-with-bamboo-shoot': 'Naga cuisine',
+    'axone': 'Akhuni',
+    'eromba': 'Eromba',
+    'chak-hao-kheer': 'Chak-hao',
+    'jadoh': 'Jadoh',
+    'mui-borok': 'Tripuri cuisine',
+    'bisi-bele-bath': 'Bisi bele bath',
+    'mysore-pak': 'Mysore pak',
+    'ragi-mudde': 'Ragi mudde',
+    'masala-dosa': 'Masala dosa',
+    'pandi-curry': 'Pandi curry',
+    'sadya': 'Sadya',
+    'appam-stew': 'Appam',
+    'puttu-kadala': 'Puttu',
+    'karimeen-pollichathu': 'Karimeen pollichathu',
+    'palada-payasam': 'Payasam',
+    'idli-sambar': 'Idli',
+    'ven-pongal': 'Pongal (dish)',
+    'chettinad-chicken': 'Chicken Chettinad',
+    'filter-coffee': 'Indian filter coffee',
+    // 'Tirunelveli halwa' redirects to the city; the halwa's own photo leads the
+    // article on Iruttu Kadai, the shop that made it famous.
+    'tirunelveli-halwa': 'Iruttu Kadai',
+    'jigarthanda': 'Jigarthanda (drink)',
+    'pesarattu': 'Pesarattu',
+    'pulihora': 'Pulihora',
+    'gongura-pachadi': 'Gongura',
+    'pootharekulu': 'Pootharekulu',
+    'tirupati-laddu': 'Tirupati laddu',
+    'hyderabadi-biryani': 'Hyderabadi biryani',
+    'hyderabadi-haleem': 'Hyderabadi haleem',
+    'qubani-ka-meetha': 'Qubani-ka-Meetha',
+    'irani-chai': 'Irani chai',
+  },
+  // Pooja Vidhi: only the samagri cards (physical things) get photos. Steps,
+  // mantras and concepts keep the emblem. Four samagri cards keep it too, because
+  // Commons has no free photo that shows the thing itself (checked Dec 2026): toran
+  // (only embroidered door hangings, not the mango-leaf festoon), akshata, ganga-jal
+  // and tirtha. yajnopavita keeps it by the owner's choice (Dec 2026): its photo
+  // showed a recognisable person at a family rite.
+  'pooja-vidhi': {
+    'kalasha': 'Kalasha',
+    'coconut': 'Coconut',
+    'kumkum': 'Kumkuma',
+    'haldi': 'Turmeric',
+    'vibhuti': 'Vibhuti',
+    'tilaka': 'Tilaka',
+    'tulsi': 'Tulasi in Hinduism',
+    'bilva': 'Aegle marmelos',
+    'durva': 'Cynodon dactylon',
+    'diya': 'Diya (lamp)',
+    'karpura': 'Camphor',
+    'ghanta': 'Ghanta',
+    'shankha': 'Shankha',
+    'pooja-thali': 'Puja thali',
+    'mauli': 'Kalava',
+    'rudraksha': 'Rudraksha',
+    'japa-mala': 'Japamala',
+    'yantra': 'Sri Yantra',
+    'shaligrama': 'Shaligram',
+    'shiva-linga': 'Lingam',
+    'murti': 'Murti',
+    'rangoli-kolam': 'Rangoli',
+    'swastika': 'Swastika',
+    'havan-kund': 'Homa (ritual)',
+    'ghee': 'Ghee',
+    'darbha': 'Desmostachya bipinnata',
+    'panchamrita': 'Panchamrita',
+    'prasada': 'Prasada',
+    'bhog': 'Chhappan Bhog',
+    'navadhanya': 'Navadhanya',
+    'nirmalya': 'Nirmalya',
+    'padma': 'Nelumbo nucifera',
+    'famous-prasadams': 'Tirupati Laddu',
+  },
+  // Poojas & Vrats: only observances that are widely photographed. Left out on
+  // purpose, so they keep their emblem:
+  //  - vows, recitations, a mantra's fire rite and auspicious days, which have
+  //    nothing of their own to photograph: suprabhatam, akhand-ramayan-path,
+  //    bhagavata-saptah, ekadashi-vrat, shravan-somvar, sankashti-chaturthi,
+  //    santoshi-maa-vrat, weekday-vrats, chaturmas, mahamrityunjaya-homa,
+  //    sixteen-samskaras, akshaya-tritiya;
+  //  - rites with no suitable free photo on Commons (searched Dec 2026; what there
+  //    is shows another rite or deity, a poster or drawing, or a private close-up):
+  //    rudrabhishek, pradosh-vrat, chopda-pooja, avani-avittam, mangala-gauri-vrat,
+  //    ahoi-ashtami, jagran, chandi-homa, ayush-homa, agnihotra, seemantham,
+  //    namakarana;
+  //  - home and family rites whose free photo showed recognisable people in a
+  //    private moment (four of them children). A free licence covers copyright,
+  //    not the consent of the people pictured, so the owner chose the emblem for
+  //    these (Dec 2026): govardhan-pooja, bhai-dooj, kojagari-lakshmi-pooja,
+  //    thai-pongal, go-pooja, annaprashana, mundan, vidyarambham, upanayana,
+  //    vivaha, saptapadi, shashtiabdapurti, shraddha.
+  poojas: {
+    'ganesh-chaturthi-pooja': 'Ganesh Chaturthi',
+    'lakshmi-pooja-diwali': 'Lakshmi Puja',
+    'dhanteras-pooja': 'Dhanteras',
+    'naraka-chaturdashi': 'Naraka Chaturdashi',
+    'durga-pooja': 'Durga Puja',
+    'ghatasthapana': 'Ghatasthapana',
+    'kanya-pooja': 'Kanya Puja',
+    'ayudha-pooja': 'Ayudha Puja',
+    'vijayadashami-pooja': 'Vijayadashami',
+    'navaratri-golu': 'Golu',
+    'kali-pooja': 'Kali Puja',
+    'saraswati-pooja': 'Vasant Panchami',
+    'maha-shivaratri': 'Maha Shivaratri',
+    'janmashtami-pooja': 'Krishna Janmashtami',
+    'rama-navami-pooja': 'Rama Navami',
+    'hanuman-jayanti-pooja': 'Hanuman Jayanti',
+    'guru-purnima-pooja': 'Guru Purnima',
+    'nag-panchami-pooja': 'Naga Panchami',
+    'raksha-bandhan-pooja': 'Raksha Bandhan',
+    'holika-dahan': 'Holika Dahan',
+    'makar-sankranti-pooja': 'Makar Sankranti',
+    'ratha-saptami': 'Ratha Saptami',
+    'ugadi-gudi-padwa': 'Gudi Padwa',
+    'vishukkani': 'Vishu',
+    'onam-pooja': 'Onam',
+    'bathukamma': 'Bathukamma',
+    'bonalu': 'Bonalu',
+    'chhath-pooja': 'Chhath',
+    'vishwakarma-pooja': 'Vishwakarma Puja',
+    'tulsi-vivah': 'Tulasi Vivaha',
+    'kartik-purnima': 'Dev Deepawali (Varanasi)',
+    'karthigai-deepam': 'Karthika Deepam',
+    'skanda-shashti': 'Skanda Shashti',
+    'thaipusam': 'Thaipusam',
+    'vaikuntha-ekadashi': 'Vaikuntha Ekadashi',
+    'anant-chaturdashi': 'Anant Chaturdashi',
+    'gowri-habba': 'Gowri Habba',
+    'gangaur': 'Gangaur',
+    'satyanarayan-pooja': 'Satyanarayana Puja',
+    'griha-pravesh': 'Griha Pravesh',
+    'bhoomi-pooja': 'Bhumi Puja',
+    'vahana-pooja': 'Vahana Puja',
+    'navagraha-pooja': 'Navagraha',
+    'shani-pooja': 'Shani',
+    'ganga-aarti': 'Ganga Aarti',
+    'kumbhabhishekam': 'Kumbhabhishekam',
+    'brahmotsavam': 'Srivari Brahmotsavam',
+    'karva-chauth': 'Karva Chauth',
+    'vat-savitri': 'Vat Purnima',
+    'teej': 'Teej',
+    'varalakshmi-vratam': 'Varalakshmi Vratam',
+    'jitiya-vrat': 'Jivitputrika',
+    'mandala-vratam': 'Sabarimala',
+    'ganapati-homa': 'Ganapati Homa',
+    'sudarshana-homa': 'Sudarshana Homa',
+    'athirathram': 'Athirathram',
+    'kanyadaan': 'Kanyadaan',
+    'mangalsutra': 'Mangala sutra',
+    'haldi-ceremony': 'Gaye holud',
+    'kanwar-yatra': 'Kanwar Yatra',
+    'kumbh-mela-snan': 'Kumbh Mela',
+    'puri-rath-yatra': 'Ratha Yatra (Puri)',
+    'pandharpur-wari': 'Pandharpur Wari',
+  },
 }
 const MAP = MAPS[category] || {}
 
@@ -373,8 +706,201 @@ const FILE_OVERRIDES = {
     'wootz-steel': 'File:South Indian Wootz Steel Sword.jpg',
     'green-revolution': 'File:Agriculture in India tractor farming Punjab preparing field for a wheat crop without burning previous crop stalk.jpg',
   },
+  temples: {
+    // Pinned free Commons files (each licence-checked through the Commons API) where
+    // the article's lead image was missing, non-free (GFDL / Free Art License), too
+    // small for a 600x900 card, or did not show the temple itself (a crowd, a side
+    // gate, the town, a night shot, a watermark, a tower lost in the crop).
+    'gangotri': 'File:Gangotri temple in Uttarakhand..jpg',
+    'yamunotri': 'File:Yamunotri Temple - panoramio.jpg',
+    'vaishno-devi': 'File:Vaishno Devi Bhawan 2.jpg',
+    'laxminarayan-temple-delhi': 'File:Sri Laxminarayan temple, New Delhi, India (2010).jpg',
+    // A hand-tinted lantern slide of about 1915 that shows the gold-plated spire and
+    // dome; the article's modern lead photo is only 621x452.
+    'kashi-vishwanath-temple': 'File:Benares- The Golden Temple, India, ca. 1915 (IMP-CSCNWW33-OS14-66).jpg',
+    // The temple's own main gate; the article's lead photo shows the sign of another
+    // Vrindavan shrine (Radha Sneh Bihari).
+    'banke-bihari': 'File:Bankebihari temple main gate Vrindavan.JPG',
+    'brahma-temple-pushkar': 'File:Pushkar Brahma Temple, at Pushkar in Rajasthan 09.jpg',
+    // The carved marble ceiling the temples are famous for (the monuments deck shows the outside).
+    'dilwara-jain-temples': 'File:DILWADA TEMPLE.JPG',
+    'ranakpur-jain-temple': 'File:Jain Temple Ranakpur.jpg',
+    'ambaji': 'File:0081323 Arasuri Ambaji mandir, Shakti Peeth, north Gujarat 044.jpg',
+    'palitana': 'File:Palitana temples 13.jpg',
+    // The Dantewada temple the card is about, not its namesake in Jagdalpur.
+    'danteshwari': 'File:0011122 Dantewada Danteswari Mata Mandir Chattisgarh 060.jpg',
+    'trimbakeshwar': 'File:Trimbakeshwar Shiva Temple, Trimbak, Nashik District, Maharastra.jpg',
+    'bhimashankar': 'File:Bhimashankar temple 2, pune.jpg',
+    // Seen from the cliff it was cut out of; the centre crop leaves out a date stamp.
+    'kailasa-temple-ellora': 'File:TOP VIEW OF KAILASH TEMPLE ELLORA.jpg',
+    'konark-surya-temple': 'File:Sun Temple Main Structure, Konark, Orissa.jpg',
+    'dakshineswar-kali': 'File:Dakshineswar Kali Temple, North 24 Parganas district, India.jpg',
+    'kalighat': 'File:Kalighat Temple, Kalighat.jpg',
+    'bishnupur-terracotta': 'File:Jor Bangla Temple, Bishnupur, West Bengal, India.jpg',
+    'nartiang-durga': 'File:Nartiang Durga Temple -3.jpg',
+    'siddheshwar-dham-namchi': 'File:The statue of Shiva at Char dham, Namchi.jpg',
+    'vitthala-temple-hampi': 'File:Hampi Garuda stone chariot.jpg',
+    'durga-temple-aihole': 'File:Durga Temple - Aihole with cloud.jpg',
+    'shravanabelagola': 'File:The Gommateshwara Statue, Shravanabelagola 01.jpg',
+    'srisailam-mallikarjuna': 'File:Night view of Srisailam Temple South Gopuram.jpg',
+    'simhachalam': 'File:Simhachalam temple front.jpg',
+    'yadadri': 'File:Sri Lakshminarasimha Swamy Temple Yadagirigutta Yadadri Telangana 10.jpg',
+    'madurai-meenakshi': 'File:Golden Lily Pond and South Gopuram at Meenakshi Amman Temple , Madurai.jpg',
+    'brihadisvara-thanjavur': 'File:Brihadisvara Temple, Thanjavur, Tamil Nadu, India.jpg',
+    'kapaleeshwarar': 'File:CHK11-Kapaleeshwarar-temple-East-gopuram-1.jpg',
+    'kanyakumari-amman': 'File:Kanyakumari Bhagavathy Amman.jpg',
+    'sabarimala': 'File:Sabarimala 4.jpg',
+    'guruvayur': 'File:009392022 Guruvayur temple, Kerala 024.jpg',
+    'attukal-bhagavathy': 'File:Attukal Bhagavathy temple 1.jpg',
+  },
+  'traditional-foods': {
+    // Pinned free Commons files (each licence-checked through the Commons API) where
+    // the article's lead image was missing, non-free, too small for a 600x900 card,
+    // or showed something other than the dish (a redirect to a wider article, a
+    // restaurant front, a postage stamp, a version cooked abroad).
+    'kahwa': 'File:Kashmiri Kahwa (51549).jpg',
+    'himachali-dham': 'File:Kangri Dham with chana dal , maani and white rice.jpg',
+    'siddu': 'File:Siddu – Traditional Steamed Bread from Himachal Pradesh.jpg',
+    'sarson-da-saag': 'File:Sarson ka Saag aur Makki ki roti.jpg',
+    'amritsari-kulcha': 'File:Amritsari kulcha with cholle.jpg',
+    'daulat-ki-chaat': 'File:Daulat ki chat, Delhi, India.jpg',
+    'awadhi-biryani': 'File:Lucknowi Mutton Matka Dum Biriyani.jpg',
+    'mathura-peda': 'File:Pera - Sweet - Banke Bihari Mandir Area - Vrindavan - 2013-02-22 4793.JPG',
+    'banarasi-paan': 'File:Varanasi paan.jpg',
+    'dal-baati-churma': 'File:"Delectable Dal Baati Churma".jpg',
+    'ker-sangri': 'File:Ker Sangri.jpg',
+    'dhokla': 'File:Dhokla 4.jpg',
+    'fafda-jalebi': 'File:Fafda Jalebi at Surat.png',
+    'pav-bhaji': 'File:Bhaji pav 2.jpg',
+    'puran-poli': 'File:Puran Poli with Ghee.jpg',
+    'goan-fish-curry': 'File:Goan Mackerel Fish Curry Plate.jpg',
+    'vindaloo': 'File:Vindaloo (50965083556).jpg',
+    'dal-bafla': 'File:Daal Bafla.jpg',
+    'silao-khaja': 'File:Khaja of Silao.jpg',
+    'mishti-doi': 'File:Mishti Doi.jpg',
+    'dalma': 'File:Dalma( ଡାଲମା ).jpg',
+    'masor-tenga': 'File:Masor tenga.jpg',
+    'khar': 'File:Khar of Assam.jpg',
+    'pork-with-bamboo-shoot': 'File:Naga style smoked Pork ribs with bamboo shoots and rice.jpg',
+    'jadoh': 'File:Jadoh.jpg',
+    'sadya': 'File:Onam Sadhya - Grand Traditional Vegetarian Feast Served On A Banana Leaf - WikiConference India 2026 - Kochi 2026-09-04 03499.jpg',
+    'karimeen-pollichathu': 'File:Karimeen Pollichathu.jpg',
+    'palada-payasam': 'File:Pal ada.JPG',
+    'idli-sambar': 'File:Idli Sambar Food by Ms Ujwala Kasambe DSCN9744 (2).jpg',
+    'pesarattu': 'File:Pesarattu with ginger pickel.JPG',
+    'tirupati-laddu': 'File:Tirupati laddu, tirupati , andhra pradesh- DSC 0004.jpg',
+    'irani-chai': 'File:Irani tea.jpg',
+    'bal-mithai': 'File:WP 20150531 13 15 43 Pro.jpg',
+    'laal-maas': 'File:Rajasthani Lal Maas.jpg',
+    'chak-hao-kheer': 'File:Chahao kheer.jpg',
+    'mui-borok': 'File:Tripuri Thali served in Agartala restaurant.jpg',
+    'gongura-pachadi': 'File:Gongura-Onion Chutney FoodBells of WELLBELLS Guntur Andhra.jpg',
+    // The only free photo of the dish; it carries the uploader's caption "Pandi Curry".
+    'pandi-curry': 'File:Pandi Curry.jpg',
+  },
+  'pooja-vidhi': {
+    // Pinned free Commons files (each licence-checked through the Commons API) where
+    // the article has no lead image, or its lead image was a drawing, a botanical
+    // plate, a museum relief or a transparent symbol rather than a photo of the thing,
+    // or too small for a 600x900 card.
+    'kalasha': 'File:Kalasha satyanarayana.jpg',
+    'tilaka': 'File:Sadou Kathmandu 04 04.jpg',
+    // The plant in its courtyard planter, the Tulsi Vrindavan the card describes.
+    'tulsi': 'File:തുളസി-തറ.JPG',
+    'coconut': 'File:Chhat Puja 4.jpg',
+    'haldi': 'File:Curcuma longa roots.jpg',
+    'bilva': 'File:Aegle marmelos 254404400.jpg',
+    'karpura': 'File:কর্পূরদানি.jpg',
+    'mauli': 'File:Mauli or Kalava.jpg',
+    'swastika': 'File:Rangoli for diwali.jpg',
+    'havan-kund': 'File:Vishnu Yagna Kunda.jpg',
+    'darbha': 'File:Desmostachya bipinnata kz04.jpg',
+    'panchamrita': 'File:Panchamrita.jpg',
+    'bhog': 'File:Chappan Bhog.jpg',
+    'navadhanya': 'File:Navadhanyalu nine grains for puja.jpg',
+    'nirmalya': 'File:Nirmalya gangaghat area nashik.jpg',
+    'famous-prasadams': 'File:Thirupathi Laddu.JPG',
+  },
+  poojas: {
+    // Pinned free Commons photographs (each licence-checked through the Commons API)
+    // where the article has no lead image, or its lead image was a painting, a
+    // calendar print, a statue, a photo of something other than the observance, or
+    // too small for a 600x900 card.
+    'lakshmi-pooja-diwali': 'File:Diwali Lakshmi Poojan.jpg',
+    'naraka-chaturdashi': 'File:Narkasur effigy in Goa.jpg',
+    'ghatasthapana': 'File:घटस्थापना.jpg',
+    // The washing of the girl's feet that the card describes.
+    'kanya-pooja': 'File:Kumari Puja at Voice Of World 12.jpg',
+    'ayudha-pooja': 'File:Ayuthapooja.jpg',
+    'navaratri-golu': 'File:Golu display Australia 2021 Golu arrangement.jpg',
+    'saraswati-pooja': 'File:Saraswati Idol in tha spring.jpg',
+    'skanda-shashti': 'File:Soorasamharam.JPG',
+    'gowri-habba': 'File:Gowri Habba - Swarna Gowri Vratha.jpg',
+    'satyanarayan-pooja': 'File:Satyanarayan puja at Sakher Bazar Kolkata 11.jpg',
+    'bhoomi-pooja': 'File:Bhoomi Pooja 3.jpg',
+    'ganga-aarti': 'File:Ganga Aarti Varanasi.jpg',
+    'kumbhabhishekam': 'File:Sri Pathirakaali Amman Lord Veerabhadra Swamy temple kumbabishekam 2014.JPG',
+    'sudarshana-homa': 'File:Sudarshana homam.j.jpg',
+    'kanyadaan': 'File:Kanyadaan1306.jpg',
+    'pandharpur-wari': 'File:Warkari.jpg',
+    'makar-sankranti-pooja': 'File:Hindu Devotees Taking Holy Dip In Ganga - Makar Sankranti Observance - Kolkata 2018-01-14 6646.JPG',
+    'bathukamma': 'File:Bathukamma.jpg',
+    'ugadi-gudi-padwa': 'File:Gudhi Padwa Gudhi cropped.jpg',
+    'anant-chaturdashi': 'File:Immersion-de-Ganesh.jpg',
+    'janmashtami-pooja': 'File:Dahi Handi Krishna Janamashtmi Janmashtmi festival.jpg',
+    'vahana-pooja': 'File:CLA200 CDI.jpg',
+    'varalakshmi-vratam': 'File:Varalakshmi Vratham in the USA.jpg',
+    'mandala-vratam': 'File:Sabarimala pilgrims walking.jpg',
+    'ganapati-homa': 'File:Ganapathi-Homam.JPG',
+    // A model of the ritual's clay and wooden implements beside the bird-shaped altar
+    // (the whole bird is too wide for a portrait card).
+    'athirathram': 'File:ചിതിയുടെയും-ഉപകരണങ്ങളുടെയും മാതൃക.jpg',
+    'guru-purnima-pooja': 'File:Guru Purnima celebration.jpg',
+  },
 }
 const FILE_OVERRIDE = FILE_OVERRIDES[category] || {}
+
+// Cards are 600x900 portrait, so a landscape photo loses most of its width. By
+// default sharp picks the crop ("attention"); where that cuts the subject off, name
+// the part of the photo to keep: 'west', 'centre', 'east' (or 'north' / 'south' for a
+// tall photo), or 'entropy' for sharp's other strategy.
+const CROP_OVERRIDES = {
+  temples: {
+    'gangotri': 'centre',
+    'dilwara-jain-temples': 'centre',
+    'khatu-shyam': 'centre',
+    'somnath': 'east',
+    'danteshwari': 'west',
+    'kailasa-temple-ellora': 'centre',
+    'puri-jagannath': 'centre',
+    'dakshineswar-kali': 'centre',
+    'nartiang-durga': 'centre',
+    'sringeri-sharada': 'centre',
+    'kanaka-durga': 'centre',
+  },
+  'traditional-foods': {
+    'laal-maas': 'centre',
+    'chak-hao-kheer': 'centre',
+    'pandi-curry': 'centre',
+    'pesarattu': 'centre',
+    'galouti-kebab': 'centre',
+    'butter-tea': 'centre',
+    'vada-pav': 'east',
+    'misal-pav': 'east',
+    'dal-bafla': 'centre',
+  },
+  'pooja-vidhi': {
+    'mauli': 'centre',
+    'panchamrita': 'centre',
+  },
+  poojas: {
+    'kanya-pooja': 'centre',
+    'anant-chaturdashi': 'east',
+  },
+}
+const CROP_OVERRIDE = CROP_OVERRIDES[category] || {}
+const cropPosition = (id) =>
+  !CROP_OVERRIDE[id] ? sharp.strategy.attention : CROP_OVERRIDE[id] === 'entropy' ? sharp.strategy.entropy : CROP_OVERRIDE[id]
 
 // Accept only genuinely free licenses.
 const FREE = /(public domain|^pd|cc0|cc[ -]by([ -]sa)?|creative commons attribution|godl)/i
@@ -382,15 +908,19 @@ const NONFREE = /(non[- ]free|fair use|all rights reserved|copyright)/i
 
 const strip = (s) => (s ? s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '')
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
-const UA = 'KathaCards/1.0 (educational trivia app; contact via github.com/somanath73/katha-cards)'
+// Wikimedia's API rate limits (new in 2026) allow a client only 10 requests a
+// minute unless its User-Agent carries contact details as a full URL or an email.
+const UA = 'KathaCards/1.0 (https://github.com/somanath73/katha-cards)'
 
-// Retry on 429 / 5xx with long exponential backoff (rides out IP throttles).
+// Retry on 429 / 5xx with long exponential backoff (rides out IP throttles),
+// never sooner than the server's Retry-After asks.
 async function fetchRetry(url) {
   for (let attempt = 0; attempt < 6; attempt++) {
     const r = await fetch(url, { headers: { 'User-Agent': UA } })
     if (r.ok) return r
     if (r.status === 429 || r.status >= 500) {
-      await sleep(8000 * Math.pow(2, attempt)) // 8s,16s,32s,64s,128s,256s
+      const retryAfter = (Number(r.headers.get('retry-after')) || 0) * 1000
+      await sleep(Math.max(retryAfter + 1000, 8000 * Math.pow(2, attempt))) // 8s,16s,32s,64s,128s,256s
       continue
     }
     throw new Error(`HTTP ${r.status}`)
@@ -426,7 +956,9 @@ async function commonsFileInfo(fileTitle) {
 }
 
 async function commonsLicense(imgUrl) {
-  const file = 'File:' + decodeURIComponent(imgUrl.split('/').pop())
+  // The pageimages API now appends ?utm_source=… tracking parameters to image
+  // URLs; take the file name from the path alone or the lookup finds no such file.
+  const file = 'File:' + decodeURIComponent(new URL(imgUrl).pathname.split('/').pop())
   const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata|url&titles=${encodeURIComponent(file)}`
   const r = await fetchRetry(api)
   const j = await r.json()
@@ -457,10 +989,19 @@ async function one(id, title) {
     const buf = Buffer.from(await res.arrayBuffer())
     const out = join(outDir, `${id}.webp`)
     await sharp(buf, { failOn: 'none' })
-      .resize({ width: 600, height: 900, fit: 'cover', position: sharp.strategy.attention })
-      .webp({ quality: 82 })
+      .rotate() // turn the photo upright by its EXIF orientation, or a phone shot comes out sideways
+      .resize({ width: 600, height: 900, fit: 'cover', position: cropPosition(id) })
+      // Quality 70: every card image is bundled into the iOS and Android apps, so the
+      // weight adds up, and at card size 70 is not visibly different from 82.
+      .webp({ quality: 70, effort: 6 })
       .toFile(out)
-    return { id, ok: true, license, artist, licenseUrl, source: `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`, file: file.replace(/^File:/, '') }
+    file = file.replace(/^File:/, '')
+    // A lead image is credited to the article it came from. A pinned file may not
+    // appear in any article, so it is credited to its own page on Commons.
+    const source = FILE_OVERRIDE[id]
+      ? `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replace(/ /g, '_'))}`
+      : `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`
+    return { id, ok: true, license, artist, licenseUrl, source, file }
   } catch (e) {
     return { id, ok: false, reason: e.message }
   }
@@ -477,8 +1018,11 @@ console.log(`Already have ${done.size}; fetching ${todo.length} remaining...`)
 const failed = []
 for (const [id, title] of todo) {
   const r = await one(id, title)
-  if (r.ok) done.set(id, { id: r.id, artist: r.artist, license: r.license, licenseUrl: r.licenseUrl, source: r.source, file: r.file })
-  else failed.push(r)
+  if (r.ok) {
+    done.set(id, { id: r.id, artist: r.artist, license: r.license, licenseUrl: r.licenseUrl, source: r.source, file: r.file })
+    writeFileSync(attrPath, JSON.stringify([...done.values()], null, 2)) // an interrupted run keeps its progress
+  } else failed.push(r)
+  console.log(r.ok ? `  ok   ${id}  (${r.license})` : `  skip ${id}  (${r.reason})`)
   await sleep(5000) // slow pace to avoid Wikimedia rate limits
 }
 

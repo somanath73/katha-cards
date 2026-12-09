@@ -247,7 +247,8 @@
       "type": "item",
       "emblem": "vessel",
       "palette": "dawn",
-      "description": "A metal or clay pot filled with water, ringed with mango leaves and crowned with a coconut, set up at poojas as a seat for the deity and a sign of abundance."
+      "description": "A metal or clay pot filled with water, ringed with mango leaves and crowned with a coconut, set up at poojas as a seat for the deity and a sign of abundance.",
+      "image": "art/kalasha.webp"
     },
     {
       "id": "coconut",
@@ -257,7 +258,8 @@
       "type": "item",
       "emblem": "tree",
       "palette": "forest",
-      "description": "The 'shriphala' offered whole or broken at almost every rite; its three 'eyes' are popularly linked with three-eyed Shiva, and breaking it is read as the breaking of the ego."
+      "description": "The 'shriphala' offered whole or broken at almost every rite; its three 'eyes' are popularly linked with three-eyed Shiva, and breaking it is read as the breaking of the ego.",
+      "image": "art/coconut.webp"
     },
     {
       "id": "toran",
@@ -287,7 +289,8 @@
       "type": "item",
       "emblem": "sun",
       "palette": "flame",
-      "description": "The red powder of worship, traditionally made from turmeric treated with slaked lime, offered to goddesses and worn on the forehead; sindoor is worn in the hair parting by married women."
+      "description": "The red powder of worship, traditionally made from turmeric treated with slaked lime, offered to goddesses and worn on the forehead; sindoor is worn in the hair parting by married women.",
+      "image": "art/kumkum.webp"
     },
     {
       "id": "haldi",
@@ -297,7 +300,8 @@
       "type": "item",
       "emblem": "sun",
       "palette": "dawn",
-      "description": "Turmeric, the golden root of auspiciousness: used as powder, paste and whole root in worship, to tint rice and threads, and to anoint the bride and groom before a wedding."
+      "description": "Turmeric, the golden root of auspiciousness: used as powder, paste and whole root in worship, to tint rice and threads, and to anoint the bride and groom before a wedding.",
+      "image": "art/haldi.webp"
     },
     {
       "id": "vibhuti",
@@ -307,7 +311,8 @@
       "type": "item",
       "emblem": "trident",
       "palette": "dusk",
-      "description": "The sacred ash, also called bhasma, worn by devotees of Shiva, typically as three horizontal lines across the forehead known as the tripundra."
+      "description": "The sacred ash, also called bhasma, worn by devotees of Shiva, typically as three horizontal lines across the forehead known as the tripundra.",
+      "image": "art/vibhuti.webp"
     },
     {
       "id": "tilaka",
@@ -317,7 +322,8 @@
       "type": "item",
       "emblem": "eye",
       "palette": "flame",
-      "description": "The mark worn on the forehead: Vaishnavas wear the vertical urdhva pundra and Shaivas the three horizontal lines of the tripundra, in sandal paste, kumkum, ash or sacred clay."
+      "description": "The mark worn on the forehead: Vaishnavas wear the vertical urdhva pundra and Shaivas the three horizontal lines of the tripundra, in sandal paste, kumkum, ash or sacred clay.",
+      "image": "art/tilaka.webp"
     },
     {
       "id": "tulsi",
@@ -327,7 +333,8 @@
       "type": "item",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The holy basil plant, revered as a goddess and dear to Vishnu and Krishna, grown in a courtyard planter called a Tulsi Vrindavan and offered in their worship."
+      "description": "The holy basil plant, revered as a goddess and dear to Vishnu and Krishna, grown in a courtyard planter called a Tulsi Vrindavan and offered in their worship.",
+      "image": "art/tulsi.webp"
     },
     {
       "id": "bilva",
@@ -337,7 +344,8 @@
       "type": "item",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The three-lobed leaf of the bael tree (Aegle marmelos), the offering most beloved of Shiva, placed on the linga especially on Mondays and at Maha Shivaratri."
+      "description": "The three-lobed leaf of the bael tree (Aegle marmelos), the offering most beloved of Shiva, placed on the linga especially on Mondays and at Maha Shivaratri.",
+      "image": "art/bilva.webp"
     },
     {
       "id": "durva",
@@ -347,7 +355,8 @@
       "type": "item",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The tender blades of durva grass (Cynodon dactylon) offered to Ganesha, traditionally in bunches of twenty-one."
+      "description": "The tender blades of durva grass (Cynodon dactylon) offered to Ganesha, traditionally in bunches of twenty-one.",
+      "image": "art/durva.webp"
     },
     {
       "id": "diya",
@@ -357,7 +366,8 @@
       "type": "item",
       "emblem": "lamp",
       "palette": "flame",
-      "description": "The small oil or ghee lamp with a cotton wick, of clay or brass, lit before every act of worship and set out in rows at Diwali."
+      "description": "The small oil or ghee lamp with a cotton wick, of clay or brass, lit before every act of worship and set out in rows at Diwali.",
+      "image": "art/diya.webp"
     },
     {
       "id": "karpura",
@@ -367,7 +377,8 @@
       "type": "item",
       "emblem": "fire",
       "palette": "dawn",
-      "description": "The white crystalline camphor burnt at the close of worship; it burns away leaving no residue, a symbol of the ego dissolving without trace."
+      "description": "The white crystalline camphor burnt at the close of worship; it burns away leaving no residue, a symbol of the ego dissolving without trace.",
+      "image": "art/karpura.webp"
     },
     {
       "id": "ghanta",
@@ -377,7 +388,8 @@
       "type": "item",
       "emblem": "bell",
       "palette": "royal",
-      "description": "The handbell rung during worship and the larger bell struck on entering a temple; its sound is said to welcome the gods and drown out distracting noise."
+      "description": "The handbell rung during worship and the larger bell struck on entering a temple; its sound is said to welcome the gods and drown out distracting noise.",
+      "image": "art/ghanta.webp"
     },
     {
       "id": "shankha",
@@ -387,7 +399,8 @@
       "type": "item",
       "emblem": "conch",
       "palette": "ocean",
-      "description": "The conch shell blown at the start of worship and used to pour sacred water; the rare right-turning dakshinavarti shankha is prized and linked with Lakshmi."
+      "description": "The conch shell blown at the start of worship and used to pour sacred water; the rare right-turning dakshinavarti shankha is prized and linked with Lakshmi.",
+      "image": "art/shankha.webp"
     },
     {
       "id": "pooja-thali",
@@ -397,7 +410,8 @@
       "type": "item",
       "emblem": "vessel",
       "palette": "royal",
-      "description": "The tray and small vessels of daily worship: the panchapatra cup and uddharani spoon for holy water, the lamp, bell and incense holder, and bowls of kumkum, rice and flowers."
+      "description": "The tray and small vessels of daily worship: the panchapatra cup and uddharani spoon for holy water, the lamp, bell and incense holder, and bowls of kumkum, rice and flowers.",
+      "image": "art/pooja-thali.webp"
     },
     {
       "id": "ganga-jal",
@@ -417,7 +431,8 @@
       "type": "item",
       "emblem": "chakra",
       "palette": "flame",
-      "description": "The red-and-yellow cotton thread, also called kalava, tied on the wrist at the start of a rite — by custom on the right wrist for men and the left for married women."
+      "description": "The red-and-yellow cotton thread, also called kalava, tied on the wrist at the start of a rite — by custom on the right wrist for men and the left for married women.",
+      "image": "art/mauli.webp"
     },
     {
       "id": "yajnopavita",
@@ -437,7 +452,8 @@
       "type": "item",
       "emblem": "trident",
       "palette": "dusk",
-      "description": "The seeds of the Elaeocarpus tree, worn as beads by devotees of Shiva and said to have sprung from his tears; they are graded by their number of faces, or mukhis."
+      "description": "The seeds of the Elaeocarpus tree, worn as beads by devotees of Shiva and said to have sprung from his tears; they are graded by their number of faces, or mukhis.",
+      "image": "art/rudraksha.webp"
     },
     {
       "id": "japa-mala",
@@ -447,7 +463,8 @@
       "type": "item",
       "emblem": "chakra",
       "palette": "dusk",
-      "description": "The rosary of 108 beads plus a larger 'meru' or guru bead, which the fingers never cross: on reaching it the chanter turns the mala and goes back."
+      "description": "The rosary of 108 beads plus a larger 'meru' or guru bead, which the fingers never cross: on reaching it the chanter turns the mala and goes back.",
+      "image": "art/japa-mala.webp"
     },
     {
       "id": "yantra",
@@ -457,7 +474,8 @@
       "type": "item",
       "emblem": "chakra",
       "palette": "royal",
-      "description": "A sacred geometric diagram used as a focus of worship; the most famous, the Sri Yantra, is built of nine interlocking triangles around a central point, the bindu."
+      "description": "A sacred geometric diagram used as a focus of worship; the most famous, the Sri Yantra, is built of nine interlocking triangles around a central point, the bindu.",
+      "image": "art/yantra.webp"
     },
     {
       "id": "shaligrama",
@@ -467,7 +485,8 @@
       "type": "item",
       "emblem": "conch",
       "palette": "ocean",
-      "description": "The black ammonite fossil stones from the Kali Gandaki river in Nepal, worshipped as natural, uncarved forms of Vishnu."
+      "description": "The black ammonite fossil stones from the Kali Gandaki river in Nepal, worshipped as natural, uncarved forms of Vishnu.",
+      "image": "art/shaligrama.webp"
     },
     {
       "id": "shiva-linga",
@@ -477,7 +496,8 @@
       "type": "item",
       "emblem": "trident",
       "palette": "dusk",
-      "description": "The aniconic emblem of Shiva: a rounded upright set in a base called the yoni or pitha, whose spout carries off the water of the abhisheka, traditionally towards the north."
+      "description": "The aniconic emblem of Shiva: a rounded upright set in a base called the yoni or pitha, whose spout carries off the water of the abhisheka, traditionally towards the north.",
+      "image": "art/shiva-linga.webp"
     },
     {
       "id": "murti",
@@ -487,7 +507,8 @@
       "type": "item",
       "emblem": "temple",
       "palette": "royal",
-      "description": "The consecrated image through which a deity is worshipped, made to the rules of the Shilpa Shastras in stone, wood or metal such as panchaloha, the five-metal alloy."
+      "description": "The consecrated image through which a deity is worshipped, made to the rules of the Shilpa Shastras in stone, wood or metal such as panchaloha, the five-metal alloy.",
+      "image": "art/murti.webp"
     },
     {
       "id": "rangoli-kolam",
@@ -497,7 +518,8 @@
       "type": "item",
       "emblem": "star",
       "palette": "dawn",
-      "description": "Patterns drawn on the ground at the doorway or before the altar: rangoli in coloured powders, kolam in rice flour in Tamil homes, alpana in rice paste in Bengal."
+      "description": "Patterns drawn on the ground at the doorway or before the altar: rangoli in coloured powders, kolam in rice flour in Tamil homes, alpana in rice paste in Bengal.",
+      "image": "art/rangoli-kolam.webp"
     },
     {
       "id": "swastika",
@@ -507,7 +529,8 @@
       "type": "item",
       "emblem": "chakra",
       "palette": "flame",
-      "description": "The ancient hooked cross drawn in kumkum or turmeric on doorways, pots and account books; its name comes from the Sanskrit 'svasti', meaning well-being."
+      "description": "The ancient hooked cross drawn in kumkum or turmeric on doorways, pots and account books; its name comes from the Sanskrit 'svasti', meaning well-being.",
+      "image": "art/swastika.webp"
     },
     {
       "id": "havan-kund",
@@ -517,7 +540,8 @@
       "type": "item",
       "emblem": "fire",
       "palette": "flame",
-      "description": "The fire pit, of brick or copper, in which a homa is performed; the fire is fed with ghee, a herbal mixture called samagri and sticks of sacred wood known as samidha."
+      "description": "The fire pit, of brick or copper, in which a homa is performed; the fire is fed with ghee, a herbal mixture called samagri and sticks of sacred wood known as samidha.",
+      "image": "art/havan-kund.webp"
     },
     {
       "id": "ghee",
@@ -527,7 +551,8 @@
       "type": "item",
       "emblem": "cup",
       "palette": "dawn",
-      "description": "Clarified butter, the chief fuel of sacred lamps and the principal oblation poured into the homa fire; by tradition ghee from cow's milk is preferred."
+      "description": "Clarified butter, the chief fuel of sacred lamps and the principal oblation poured into the homa fire; by tradition ghee from cow's milk is preferred.",
+      "image": "art/ghee.webp"
     },
     {
       "id": "darbha",
@@ -537,7 +562,8 @@
       "type": "item",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The sharp-bladed kusha grass used as a purifier in Vedic rites — spread as a seat, laid around the fire and twisted into the ring called a pavitra, worn on the ring finger."
+      "description": "The sharp-bladed kusha grass used as a purifier in Vedic rites — spread as a seat, laid around the fire and twisted into the ring called a pavitra, worn on the ring finger.",
+      "image": "art/darbha.webp"
     },
     {
       "id": "panchamrita",
@@ -547,7 +573,8 @@
       "type": "item",
       "emblem": "cup",
       "palette": "dawn",
-      "description": "The 'five nectars' — milk, curd, ghee, honey and sugar — mixed to bathe the deity in abhisheka and then shared with the worshippers as prasada."
+      "description": "The 'five nectars' — milk, curd, ghee, honey and sugar — mixed to bathe the deity in abhisheka and then shared with the worshippers as prasada.",
+      "image": "art/panchamrita.webp"
     },
     {
       "id": "tirtha",
@@ -567,7 +594,8 @@
       "type": "item",
       "emblem": "sweet",
       "palette": "dawn",
-      "description": "Whatever has been offered to the deity and comes back as a blessing to be shared — food, flowers, ash or water; the word means grace or favour."
+      "description": "Whatever has been offered to the deity and comes back as a blessing to be shared — food, flowers, ash or water; the word means grace or favour.",
+      "image": "art/prasada.webp"
     },
     {
       "id": "bhog",
@@ -577,7 +605,8 @@
       "type": "item",
       "emblem": "bowl",
       "palette": "royal",
-      "description": "The cooked meal offered to a deity, at its grandest in the Chhappan Bhog of fifty-six dishes for Krishna and the Mahaprasad of Puri's Jagannath temple."
+      "description": "The cooked meal offered to a deity, at its grandest in the Chhappan Bhog of fifty-six dishes for Krishna and the Mahaprasad of Puri's Jagannath temple.",
+      "image": "art/bhog.webp"
     },
     {
       "id": "navadhanya",
@@ -587,7 +616,8 @@
       "type": "item",
       "emblem": "bowl",
       "palette": "forest",
-      "description": "The nine grains and pulses offered in worship of the nine planets, each matched to a graha — wheat for the Sun, rice for the Moon, black sesame for Saturn."
+      "description": "The nine grains and pulses offered in worship of the nine planets, each matched to a graha — wheat for the Sun, rice for the Moon, black sesame for Saturn.",
+      "image": "art/navadhanya.webp"
     },
     {
       "id": "nirmalya",
@@ -597,7 +627,8 @@
       "type": "item",
       "emblem": "lotus",
       "palette": "dusk",
-      "description": "The flowers, leaves and garlands already offered to a deity; removed before fresh worship, they are treated as sacred and returned to a river, a tree or the soil."
+      "description": "The flowers, leaves and garlands already offered to a deity; removed before fresh worship, they are treated as sacred and returned to a river, a tree or the soil.",
+      "image": "art/nirmalya.webp"
     },
     {
       "id": "padma",
@@ -607,7 +638,8 @@
       "type": "item",
       "emblem": "lotus",
       "palette": "dawn",
-      "description": "The lotus, seat of Lakshmi and Brahma and India's national flower, prized in worship as a sign of purity because it rises unstained from muddy water."
+      "description": "The lotus, seat of Lakshmi and Brahma and India's national flower, prized in worship as a sign of purity because it rises unstained from muddy water.",
+      "image": "art/padma.webp"
     },
     {
       "id": "famous-prasadams",
@@ -617,7 +649,8 @@
       "type": "item",
       "emblem": "sweet",
       "palette": "flame",
-      "description": "The offerings that have become bywords for their temples: Tirupati's laddu, Palani's panchamirtham, Sabarimala's aravana payasam and Ambalapuzha's pal payasam."
+      "description": "The offerings that have become bywords for their temples: Tirupati's laddu, Palani's panchamirtham, Sabarimala's aravana payasam and Ambalapuzha's pal payasam.",
+      "image": "art/famous-prasadams.webp"
     },
     {
       "id": "om",
