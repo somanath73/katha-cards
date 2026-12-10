@@ -1261,7 +1261,6 @@ button {
   box-shadow: 0 12px 30px -10px rgba(233, 196, 106, 0.5);
 }
 .premium-corner.is-premium {
-  cursor: default;
   color: #241a05;
   border-color: transparent;
   background: linear-gradient(120deg, #f0c75e, #d99a2b);
@@ -1443,6 +1442,13 @@ button {
 }
 .pc-prem.yes {
   color: var(--gold);
+}
+/* member view: one tick column, no header row above the first line */
+.paywall-member .pc-row {
+  grid-template-columns: 1fr 44px;
+}
+.paywall-member .pc-row:first-child {
+  border-top: 0;
 }
 .paywall-free {
   width: 100%;

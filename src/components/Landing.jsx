@@ -140,7 +140,7 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
           <a onClick={scrollToDecks}>Decks</a>
           <a onClick={() => { sfx('open'); onDaily?.() }}>Daily Challenge</a>
           <span className="nav-streak" title="Your daily streak">🔥 {ov.streak > 0 ? `${ov.streak} Day Streak` : 'Start a Streak'}</span>
-          <a className="nav-prem" onClick={() => !premium && onUpgrade()}>
+          <a className="nav-prem" onClick={() => onUpgrade()}>
             {premium ? '👑 Premium' : '♛ Premium'}
           </a>
         </nav>

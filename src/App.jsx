@@ -13,11 +13,13 @@ export default function App() {
   const [category, setCategory] = useState(null)
   const progress = useProgress()
   const { setSync, mergeRemote } = progress
-  const { mode, premium, user, justUpgraded, clearUpgraded, upgrade, restore, signIn, signOut } = usePremium()
+  const { mode, testMode, premium, user, justUpgraded, clearUpgraded, upgrade, restore, signIn, signOut, turnOff } = usePremium()
   const [paywall, setPaywall] = useState(null) // null | reason string
   const [daily, setDaily] = useState(null) // null | { categoryId, deckName, card, key }
   const [dailyLoading, setDailyLoading] = useState(false)
 
+  // Opens the Premium modal: the upgrade offer on the free plan, the member view
+  // once Premium is unlocked. Every Premium button calls this in both states.
   const requestUpgrade = useCallback(
     (reason) => setPaywall(reason || 'Unlock every difficulty and a fresh draw of questions every time.'),
     [],
@@ -78,11 +80,8 @@ export default function App() {
         <button
           type="button"
           className={`premium-corner ${premium ? 'is-premium' : ''}`}
-          onClick={() => {
-            if (!premium) requestUpgrade()
-          }}
-          aria-disabled={premium}
-          title={premium ? 'Premium unlocked' : 'Unlock all difficulties & fresh questions'}
+          onClick={() => requestUpgrade()}
+          title={premium ? 'Premium unlocked — see what is included' : 'Unlock all difficulties & fresh questions'}
         >
           {premium ? '👑 Premium' : '✦ Go Premium'}
         </button>
@@ -116,10 +115,13 @@ export default function App() {
           reason={paywall}
           mode={mode}
           user={user}
+          premium={premium}
+          testMode={testMode}
           onUpgrade={upgrade}
           onRestore={restore}
           onSignIn={signIn}
           onSignOut={signOut}
+          onTurnOff={turnOff}
           onClose={() => setPaywall(null)}
         />
       )}
