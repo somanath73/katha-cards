@@ -37,10 +37,7 @@ export default function BottomNav({ active, premium, dailyLoading, onHome, onDec
         id="premium"
         label="Premium"
         on={premium}
-        onClick={() => {
-          if (premium) sfx('tap')
-          else { sfx('open'); onPremium() }
-        }}
+        onClick={() => { sfx('open'); onPremium() }}
       />
     </nav>
   )

@@ -10,7 +10,7 @@
 // first, and the RevenueCat SDK is only dynamically imported on a real device.
 //
 // TO ACTIVATE (see MOBILE.md):
-//   1. Create the $0.99/yr auto-renewing subscription in App Store Connect and
+//   1. Create the $0.99/month auto-renewing subscription in App Store Connect and
 //      Google Play Console.
 //   2. Add the app in RevenueCat, attach the product to an Offering, and define
 //      an Entitlement (default id below: "premium").

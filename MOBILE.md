@@ -73,8 +73,8 @@ Run `npm run cap:sync` after **every** web code change before building native.
 ### 3a. Create the subscription product
 
 - **App Store Connect** → your app → Subscriptions → create an
-  **auto‑renewable subscription**, e.g. product id `katha_premium_yearly`,
-  price $0.99/yr. Add a localized display name + description.
+  **auto‑renewable subscription**, e.g. product id `katha_premium_monthly`,
+  price $0.99/month. Add a localized display name + description.
 - **Google Play Console** → Monetize → Subscriptions → create the matching
   subscription with the same idea.
 

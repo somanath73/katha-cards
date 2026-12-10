@@ -28,7 +28,7 @@ In **Auth → Providers**, enable **Email** (magic link is on by default). Add y
 site URL + `…/` to the allowed redirect URLs.
 
 ### 2. Stripe
-Create a Product with a recurring **$0.99/year** Price (`price_…`). Then set the
+Create a Product with a recurring **$0.99/month** Price (`price_…`). Then set the
 function secrets:
 ```bash
 supabase secrets set STRIPE_SECRET_KEY=sk_live_... \

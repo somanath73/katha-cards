@@ -38,7 +38,7 @@ WHAT'S INSIDE
 • Plays offline, anywhere
 
 PREMIUM (optional)
-Unlock every difficulty and a fresh, random draw of questions every time, plus the full question bank and all future decks — for one low yearly price. A free plan lets you play easy questions across every deck, forever.
+Unlock every difficulty and a fresh, random draw of questions every time, plus the full question bank and all future decks — for one low monthly price. A free plan lets you play easy questions across every deck, forever.
 
 MORE DECKS ON THE WAY
 Ramayana, Monuments of India, Science & Innovation, and Festivals of India are coming soon.
@@ -74,7 +74,7 @@ WHAT'S INSIDE
 • Plays offline, anywhere
 
 PREMIUM (optional)
-Unlock every difficulty and a fresh, random draw of questions every time, plus the full question bank and all future decks — for one low yearly price. A free plan lets you play easy questions across every deck, forever.
+Unlock every difficulty and a fresh, random draw of questions every time, plus the full question bank and all future decks — for one low monthly price. A free plan lets you play easy questions across every deck, forever.
 
 MORE DECKS ON THE WAY
 Ramayana, Monuments of India, Science & Innovation, and Festivals of India are coming soon.

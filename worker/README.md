@@ -1,7 +1,7 @@
 # Katha Cards — Stripe billing Worker
 
 A tiny Cloudflare Worker that lets the static Katha Cards site sell the
-**$0.99 / year Premium** subscription through Stripe, and tells the app whether
+**$0.99 / month Premium** subscription through Stripe, and tells the app whether
 a device's subscription is active. Until this is deployed, the in-app Upgrade
 button just unlocks Premium locally so you can test the flow.
 
@@ -28,7 +28,7 @@ reinstall, or in another browser. No passwords or magic links required.
 ## One-time setup
 
 ### 1. Stripe
-1. Create a **Product** with a **recurring Price** of `$0.99 / year`. Copy the
+1. Create a **Product** with a **recurring Price** of `$0.99 / month`. Copy the
    price id (`price_...`).
 2. Grab your **Secret key** (`sk_live_...` / `sk_test_...`).
 
@@ -64,7 +64,7 @@ export const BILLING = {
   apiBase: 'https://katha-billing.<you>.workers.dev',
   paymentLink: '',
   price: '$0.99',
-  period: 'year',
+  period: 'month',
 }
 ```
 Rebuild and redeploy the site. Done — the Upgrade button now runs a real Stripe
@@ -76,3 +76,9 @@ If you'd rather not host a backend, create a Stripe **Payment Link** for the
 plan and set `BILLING.paymentLink` to its URL (leave `apiBase` empty). Real
 payment still happens; entitlement is granted on the post-checkout redirect
 (trust-on-return) rather than verified server-side.
+
+In the link's **After payment** settings choose "Don't show confirmation page"
+and redirect to `<site>/?upgrade=success` (for the live site:
+`https://somanath73.github.io/katha-cards/?upgrade=success`). Without that
+redirect a buyer pays and Premium never unlocks. In this mode nothing can look a
+subscription up later, so the app hides "Restore by email".

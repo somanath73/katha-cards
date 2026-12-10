@@ -1,14 +1,18 @@
 import { useState } from 'react'
+import { canRestoreByEmail } from '../lib/premium'
 
 // Account / profile dropdown opened from the top-right avatar.
 //  accounts mode → real magic-link sign-in (signIn) + sign-out.
-//  static mode   → "sign in" restores Premium by the checkout email (restore).
+//  static mode   → "sign in" restores Premium by the checkout email (restore);
+//                  hidden when only a Payment Link is set up, as nothing can then
+//                  look a subscription up by email.
 // The display name is a lightweight local profile (localStorage), no backend needed.
 export default function Profile({ name, onName, premium, mode, user, overall, onUpgrade, onSignIn, onSignOut, onRestore, onClose }) {
   const [email, setEmail] = useState('')
   const [busy, setBusy] = useState(false)
   const [note, setNote] = useState('')
   const accounts = mode === 'accounts'
+  const noRestore = mode === 'static' && !canRestoreByEmail()
 
   const submit = async (e) => {
     e.preventDefault()
@@ -57,6 +61,7 @@ export default function Profile({ name, onName, premium, mode, user, overall, on
         <button className="btn-gold profile-prem" onClick={() => { onClose(); onUpgrade() }}>♛ Go Premium</button>
       )}
 
+      {noRestore ? null : (
       <div className="profile-acct">
         {accounts && user ? (
           <>
@@ -83,6 +88,7 @@ export default function Profile({ name, onName, premium, mode, user, overall, on
           </form>
         )}
       </div>
+      )}
     </div>
   )
 }

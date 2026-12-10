@@ -133,7 +133,7 @@ Stored in localStorage under `katha-progress-v1`: per-card plays, best score
 Every question already carries a `difficulty` of `easy` / `medium` / `hard`.
 
 - **Free** — only the **easy** questions, and the *same* fixed set each time.
-- **Premium** ($0.99/year) — a difficulty picker (all / easy / medium / hard)
+- **Premium** ($0.99/month) — a difficulty picker (all / easy / medium / hard)
   and a fresh, randomised, unseen-preferring draw across the full bank.
 
 Gating lives in `drawQuestions()` ([src/lib/random.js](src/lib/random.js)) and
@@ -151,7 +151,19 @@ statically until you wire one up):
 - **No-accounts mode** — [`worker/`](worker/): a small Cloudflare Worker for
   Checkout + webhook + device/email entitlement (no login). Set `BILLING.apiBase`.
 
-Until either is configured, the Upgrade button unlocks locally for testing.
+A third, simplest option is in use now: a Stripe **Payment Link** in
+`BILLING.paymentLink` ([src/lib/premium.js](src/lib/premium.js)). The Upgrade
+button sends the buyer to it, and Premium unlocks when Stripe sends them back to
+`<site>/?upgrade=success` — so the link's "After payment" setting in Stripe must
+be that redirect, not Stripe's own confirmation page. Nothing checks with Stripe
+afterwards: Premium stays in the browser that paid, and "Restore by email" is
+hidden.
+
+With none of the three configured, the Upgrade button unlocks locally for testing
+(test mode: no payment is taken, and the paywall says so in its small print).
+Once Premium is unlocked, every Premium button opens a member view instead of the
+offer; in test mode it has a "Turn Premium off on this device" link, so the
+upgrade flow can be tried again.
 
 ## Mobile / install (PWA)
 

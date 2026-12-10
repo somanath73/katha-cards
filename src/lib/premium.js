@@ -12,18 +12,34 @@ import { isNative, iapConfigured, isPremiumNative, purchasePremiumNative, restor
 //              follows the customer's EMAIL, so it restores on any device.
 //   paymentLink — a Stripe Payment Link URL. Simpler fallback when no Worker is
 //              deployed: real payment, but entitlement is trust-on-redirect.
-//   price/period — display strings only.
+//              The link's "After payment" setting in Stripe MUST redirect to
+//              <site>/?upgrade=success (not Stripe's own confirmation page):
+//              that return is the only thing that unlocks Premium in this mode.
+//              Nothing can look a subscription up later, so "Restore by email"
+//              is hidden (see canRestoreByEmail).
+//   price/period — display strings only; keep them equal to the Stripe price.
 //
 // With neither set, the Upgrade button unlocks locally so the flow is testable
 // before Stripe is wired up.
 // ---------------------------------------------------------------------------
 export const BILLING = {
   apiBase: '', // e.g. 'https://katha-billing.YOURNAME.workers.dev'
-  paymentLink: '', // e.g. 'https://buy.stripe.com/xxxxxxxx'
+  paymentLink: 'https://buy.stripe.com/aFafZh9Jn6wd7Gs5f8dIA00', // KathaCards, $0.99 USD per month
   price: '$0.99',
-  period: 'year',
+  period: 'month',
   launchNote: 'Launch price', // shown under the price; clear later for normal pricing
 }
+
+// Test mode: nothing takes a payment yet, so the Upgrade button unlocks Premium on
+// the device for free. True on the web while there is no Worker, Payment Link or
+// Supabase backend, and in the native apps while there is no RevenueCat key.
+export const billingTestMode = () =>
+  isNative() ? !iapConfigured() : !BACKEND && !BILLING.apiBase && !BILLING.paymentLink
+
+// "Restore by email" (web, no accounts) needs something that can check who has
+// paid: the Worker. In test mode it is a free unlock like the Upgrade button. With
+// only a Payment Link there is nothing to ask, so the option is not offered.
+export const canRestoreByEmail = () => Boolean(BILLING.apiBase) || billingTestMode()
 
 // At-a-glance Free vs Premium so the paywall shows what free already gives you.
 export const PLAN_COMPARE = [
@@ -183,6 +199,7 @@ export async function restoreByEmail(rawEmail) {
   const email = norm(rawEmail)
   if (!email) return false
   if (!BILLING.apiBase) {
+    if (!billingTestMode()) return false // Payment Link only: nothing can confirm a subscription
     setEmail(email)
     setPremiumLocal(true) // test mode (no backend)
     return true
@@ -344,8 +361,20 @@ export function usePremium() {
 
   const clearUpgraded = useCallback(() => setJustUpgraded(false), [])
 
+  // Test mode only: put this device back on the free plan, so the upgrade flow can
+  // be tried again without clearing site data. With real billing the entitlement
+  // belongs to Stripe or the app store and is not ours to switch off.
+  const turnOff = useCallback(() => {
+    if (!billingTestMode()) return false
+    setPremiumLocal(false)
+    setEmail('')
+    setPremium(false)
+    return true
+  }, [])
+
   return {
     mode: isNative() ? 'native' : BACKEND ? 'accounts' : 'static',
+    testMode: billingTestMode(),
     premium,
     user,
     justUpgraded,
@@ -354,6 +383,7 @@ export function usePremium() {
     restore,
     signIn,
     signOut,
+    turnOff,
   }
 }
 
