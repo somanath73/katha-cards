@@ -1,0 +1,245 @@
+{
+  "cardId": "ajmer-urs",
+  "questions": [
+    {
+      "id": "ajmer-urs-q01",
+      "difficulty": "easy",
+      "q": "In which city is the urs of Khwaja Moinuddin Chishti held?",
+      "options": ["Ajmer", "Delhi", "Hyderabad", "Lucknow"],
+      "answer": 0,
+      "explanation": "The urs is held at the Khwaja's dargah in Ajmer, Rajasthan, which draws pilgrims of many faiths."
+    },
+    {
+      "id": "ajmer-urs-q02",
+      "difficulty": "easy",
+      "q": "By which loving title is Khwaja Moinuddin Chishti, honoured at the Ajmer Urs, widely known?",
+      "options": ["Sultan-ul-Mashaikh", "Garib Nawaz", "Data Ganj Bakhsh", "Mehboob-e-Ilahi"],
+      "answer": 1,
+      "explanation": "Garib Nawaz means benefactor of the poor, the title by which devotees know the saint of Ajmer."
+    },
+    {
+      "id": "ajmer-urs-q03",
+      "difficulty": "easy",
+      "q": "What is an urs, such as the Ajmer Urs, held to mark?",
+      "options": ["A saint's birthday", "The founding of a mosque", "A Sufi saint's death anniversary", "The start of the harvest"],
+      "answer": 2,
+      "explanation": "An urs marks the anniversary of a Sufi saint's death, seen by devotees as the saint's union with God."
+    },
+    {
+      "id": "ajmer-urs-q04",
+      "difficulty": "easy",
+      "q": "What richly embroidered cloth do pilgrims offer at the tomb during the Ajmer Urs?",
+      "options": ["A phulkari dupatta", "A kalamkari banner", "A chadar", "A pashmina shawl"],
+      "answer": 2,
+      "explanation": "Pilgrims carry chadars, often on their heads in procession, to lay on the tomb of the Khwaja."
+    },
+    {
+      "id": "ajmer-urs-q05",
+      "difficulty": "easy",
+      "q": "Which form of Sufi devotional music fills the Ajmer dargah during the urs?",
+      "options": ["Baul song", "Qawwali", "Dhrupad", "Carnatic kriti"],
+      "answer": 1,
+      "explanation": "Qawwals sing through the urs in the dargah's courtyards and the mehfil-khana, an old Chishti tradition."
+    },
+    {
+      "id": "ajmer-urs-q06",
+      "difficulty": "easy",
+      "q": "What are the two great cauldrons of the Ajmer dargah, used to cook food for pilgrims, called?",
+      "options": ["Kadhai", "Degs", "Uruli", "Handis"],
+      "answer": 1,
+      "explanation": "The dargah has two huge cauldrons, a large and a small deg, in which food is cooked and shared out."
+    },
+    {
+      "id": "ajmer-urs-q07",
+      "difficulty": "easy",
+      "q": "Which calendar fixes the dates of the Ajmer Urs?",
+      "options": ["The Gregorian calendar", "The Vikram Samvat", "The Islamic Hijri calendar", "The Saka calendar"],
+      "answer": 2,
+      "explanation": "The urs follows the lunar Hijri calendar, so it moves through the Gregorian year."
+    },
+    {
+      "id": "ajmer-urs-q08",
+      "difficulty": "easy",
+      "q": "How many days does the Ajmer Urs last?",
+      "options": ["Six", "Ten", "Two", "Forty"],
+      "answer": 0,
+      "explanation": "The urs runs for six days, from the first to the sixth of the Islamic month of Rajab."
+    },
+    {
+      "id": "ajmer-urs-q09",
+      "difficulty": "easy",
+      "q": "Khwaja Moinuddin of Ajmer is credited with establishing which Sufi order in India?",
+      "options": ["The Naqshbandi order", "The Qadiri order", "The Suhrawardi order", "The Chishti order"],
+      "answer": 3,
+      "explanation": "The Khwaja brought the Chishti order to India, and it spread from Ajmer to Delhi and beyond."
+    },
+    {
+      "id": "ajmer-urs-q10",
+      "difficulty": "easy",
+      "q": "Which flower's petals are among the best-known offerings at the Ajmer dargah?",
+      "options": ["Marigold", "Lotus", "Rose", "Jasmine"],
+      "answer": 2,
+      "explanation": "Baskets of rose petals are carried to the tomb along with chadars, filling the shrine with their scent."
+    },
+    {
+      "id": "ajmer-urs-q11",
+      "difficulty": "medium",
+      "q": "In which month of the Islamic calendar is the Ajmer Urs held?",
+      "options": ["Ramzan", "Shawwal", "Muharram", "Rajab"],
+      "answer": 3,
+      "explanation": "The urs falls on the first six days of Rajab, the seventh month of the Hijri year."
+    },
+    {
+      "id": "ajmer-urs-q12",
+      "difficulty": "medium",
+      "q": "In which year did Khwaja Moinuddin Chishti, whose death the Ajmer Urs marks, die?",
+      "options": ["1658", "1236", "1857", "1526"],
+      "answer": 1,
+      "explanation": "The saint died at Ajmer in 1236, in the time of the Delhi Sultanate."
+    },
+    {
+      "id": "ajmer-urs-q13",
+      "difficulty": "medium",
+      "q": "The word urs, as in the Ajmer Urs, literally means what?",
+      "options": ["Harvest", "Pilgrimage", "Fasting", "Wedding"],
+      "answer": 3,
+      "explanation": "Urs means wedding, for the saint's death is seen by devotees as his union with the divine beloved."
+    },
+    {
+      "id": "ajmer-urs-q14",
+      "difficulty": "medium",
+      "q": "Why does the Ajmer Urs come about 11 days earlier each Gregorian year?",
+      "options": ["The Hijri calendar is purely lunar", "The dargah sets new dates each year", "It follows the solar equinox", "It moves with the monsoon"],
+      "answer": 0,
+      "explanation": "Twelve lunar months make about 354 days, so Hijri dates such as Rajab drift earlier through the solar year."
+    },
+    {
+      "id": "ajmer-urs-q15",
+      "difficulty": "medium",
+      "q": "Who was Khwaja Moinuddin Chishti's chief disciple and successor, buried in Delhi's Mehrauli?",
+      "options": ["Nizamuddin Auliya", "Baba Farid", "Salim Chishti", "Qutbuddin Bakhtiar Kaki"],
+      "answer": 3,
+      "explanation": "Qutbuddin Bakhtiar Kaki carried the Chishti line to Delhi, where his shrine stands near the Qutb Minar."
+    },
+    {
+      "id": "ajmer-urs-q16",
+      "difficulty": "medium",
+      "q": "The Ajmer Urs begins with the sighting of what?",
+      "options": ["The new crescent moon of Rajab", "The full moon of Ramzan", "The rising of the Pole Star", "The first monsoon cloud"],
+      "answer": 0,
+      "explanation": "Like other Hijri dates, the urs waits on the moon: when the crescent of Rajab is seen, the six days begin."
+    },
+    {
+      "id": "ajmer-urs-q17",
+      "difficulty": "medium",
+      "q": "What is cooked in the great degs of the Ajmer dargah?",
+      "options": ["Mutton korma", "Chicken biryani", "Fish curry", "Sweet rice"],
+      "answer": 3,
+      "explanation": "The degs are used for a vegetarian dish of sweet rice with ghee, sugar and dry fruits, shared as blessed food."
+    },
+    {
+      "id": "ajmer-urs-q18",
+      "difficulty": "medium",
+      "q": "What are the hereditary custodians who serve pilgrims at the Ajmer dargah called?",
+      "options": ["Granthis", "Khadims", "Pujaris", "Archakas"],
+      "answer": 1,
+      "explanation": "The khadims, a hereditary community of the dargah, guide pilgrims and help them make their offerings at the tomb."
+    },
+    {
+      "id": "ajmer-urs-q19",
+      "difficulty": "medium",
+      "q": "Which Mughal emperor is said to have walked to Ajmer to pray at the Khwaja's dargah?",
+      "options": ["Humayun", "Akbar", "Aurangzeb", "Shah Jahan"],
+      "answer": 1,
+      "explanation": "Akbar's journeys on foot to Ajmer are among the best-known stories of royal devotion to the Khwaja."
+    },
+    {
+      "id": "ajmer-urs-q20",
+      "difficulty": "medium",
+      "q": "The Chishti practice of listening to devotional music, as at the Ajmer Urs, is called what?",
+      "options": ["Iftar", "Sama", "Zakat", "Hajj"],
+      "answer": 1,
+      "explanation": "Sama, devotional listening to music and poetry, is central to Chishti practice and gives rise to the urs qawwalis."
+    },
+    {
+      "id": "ajmer-urs-q21",
+      "difficulty": "medium",
+      "q": "In which state is Ajmer, home of the urs of Garib Nawaz?",
+      "options": ["Rajasthan", "Gujarat", "Uttar Pradesh", "Punjab"],
+      "answer": 0,
+      "explanation": "Ajmer lies in central Rajasthan, between the Aravalli hills and the lake town of Pushkar."
+    },
+    {
+      "id": "ajmer-urs-q22",
+      "difficulty": "medium",
+      "q": "Which Hindu pilgrim town with a lake lies just beyond the hills from Ajmer, home of the urs?",
+      "options": ["Mount Abu", "Ranakpur", "Pushkar", "Nathdwara"],
+      "answer": 2,
+      "explanation": "Pushkar, with its sacred lake and Brahma temple, is only a few kilometres from Ajmer across the Nag Pahar hills."
+    },
+    {
+      "id": "ajmer-urs-q23",
+      "difficulty": "hard",
+      "q": "In which present-day country is Chisht, the town that gave the Chishti order of the Ajmer saint its name?",
+      "options": ["Afghanistan", "Iraq", "Uzbekistan", "Iran"],
+      "answer": 0,
+      "explanation": "Chisht lies near Herat in Afghanistan; the order founded there was brought to India by Khwaja Moinuddin."
+    },
+    {
+      "id": "ajmer-urs-q24",
+      "difficulty": "hard",
+      "q": "Which later Chishti saint of Delhi, known as Mehboob-e-Ilahi, stood in the spiritual line of the Ajmer saint?",
+      "options": ["Nizamuddin Auliya", "Bande Nawaz", "Qutbuddin Bakhtiar Kaki", "Salim Chishti"],
+      "answer": 0,
+      "explanation": "Nizamuddin Auliya, whose dargah is in Delhi, came in the Chishti line that began in India with Khwaja Moinuddin of Ajmer."
+    },
+    {
+      "id": "ajmer-urs-q25",
+      "difficulty": "hard",
+      "q": "Which poet, a Chishti disciple in Delhi, is traditionally credited with shaping qawwali, the music of the Ajmer Urs?",
+      "options": ["Amir Khusrau", "Bulleh Shah", "Mirza Ghalib", "Kabir"],
+      "answer": 0,
+      "explanation": "Amir Khusrau, disciple of Nizamuddin Auliya, is traditionally credited with giving qawwali its early form."
+    },
+    {
+      "id": "ajmer-urs-q26",
+      "difficulty": "hard",
+      "q": "Which grand gateway of the Ajmer dargah was built by a ruler of Hyderabad state?",
+      "options": ["Delhi Gate", "Buland Darwaza", "Nizam Gate", "Lahori Gate"],
+      "answer": 2,
+      "explanation": "The Nizam Gate, the main entrance, was built in the early twentieth century by Mir Osman Ali Khan, the Nizam of Hyderabad."
+    },
+    {
+      "id": "ajmer-urs-q27",
+      "difficulty": "hard",
+      "q": "According to the dargah's tradition, which Mughal emperor gave the smaller of the two degs?",
+      "options": ["Bahadur Shah Zafar", "Humayun", "Babur", "Jahangir"],
+      "answer": 3,
+      "explanation": "Tradition credits the larger deg to Akbar and the smaller one to his son Jahangir, who spent long periods at Ajmer."
+    },
+    {
+      "id": "ajmer-urs-q28",
+      "difficulty": "hard",
+      "q": "Which Mughal emperor built a white marble mosque within the Ajmer dargah complex?",
+      "options": ["Bahadur Shah Zafar", "Shah Jahan", "Babur", "Humayun"],
+      "answer": 1,
+      "explanation": "The Shahjahani Masjid, of white marble, was raised by Shah Jahan inside the dargah complex."
+    },
+    {
+      "id": "ajmer-urs-q29",
+      "difficulty": "hard",
+      "q": "Which lake, built by a Chauhan ruler in the twelfth century, lies in Ajmer, the city of the urs?",
+      "options": ["Gadisar", "Fateh Sagar", "Ana Sagar", "Pichola"],
+      "answer": 2,
+      "explanation": "Ana Sagar was made by Arnoraja, grandfather of Prithviraj Chauhan; Pichola and Fateh Sagar are in Udaipur, Gadisar in Jaisalmer."
+    },
+    {
+      "id": "ajmer-urs-q30",
+      "difficulty": "hard",
+      "q": "Before the Ajmer Urs begins, the urs flag is hoisted on which gateway of the dargah?",
+      "options": ["The Lahori Gate", "The Delhi Gate", "The Kashmiri Gate", "The Buland Darwaza"],
+      "answer": 3,
+      "explanation": "The flag-hoisting on the dargah's Buland Darwaza, at the end of the month before Rajab, announces the coming urs."
+    }
+  ]
+}

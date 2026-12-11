@@ -1,0 +1,245 @@
+{
+  "cardId": "easter",
+  "questions": [
+    {
+      "id": "easter-q01",
+      "difficulty": "easy",
+      "q": "What does Easter mark for Christians?",
+      "options": ["The birth of Jesus", "The resurrection of Jesus", "The ascension of Jesus", "The baptism of Jesus"],
+      "answer": 1,
+      "explanation": "Easter celebrates the resurrection of Jesus on the third day after the crucifixion, and closes Holy Week and the season of Lent."
+    },
+    {
+      "id": "easter-q02",
+      "difficulty": "easy",
+      "q": "Which day, recalling the crucifixion of Jesus, falls two days before Easter Sunday?",
+      "options": ["Good Friday", "Maundy Thursday", "Ash Wednesday", "Palm Sunday"],
+      "answer": 0,
+      "explanation": "Good Friday recalls the crucifixion, and Easter Sunday follows two days later."
+    },
+    {
+      "id": "easter-q03",
+      "difficulty": "easy",
+      "q": "With which apostle is Malayattoor hill in Keralam, climbed by pilgrims at Easter time, linked by tradition?",
+      "options": ["St Paul", "St Peter", "St Andrew", "St Thomas"],
+      "answer": 3,
+      "explanation": "Malayattoor is linked by tradition with St Thomas, who is believed to have prayed on the hilltop, and its chief pilgrimage season is Lent and Easter."
+    },
+    {
+      "id": "easter-q04",
+      "difficulty": "easy",
+      "q": "What is the season of fasting and prayer before Easter called?",
+      "options": ["Ordinary Time", "Epiphany", "Advent", "Lent"],
+      "answer": 3,
+      "explanation": "Lent leads up to Easter; Advent, by contrast, is the season of preparation before Christmas."
+    },
+    {
+      "id": "easter-q05",
+      "difficulty": "easy",
+      "q": "What do Easter eggs traditionally symbolise?",
+      "options": ["Victory in war", "Wealth", "New life", "A good harvest"],
+      "answer": 2,
+      "explanation": "The egg, from which new life breaks out, is an old symbol of the resurrection and of new life."
+    },
+    {
+      "id": "easter-q06",
+      "difficulty": "easy",
+      "q": "What is the week leading up to Easter, from Palm Sunday onwards, called?",
+      "options": ["Pentecost Week", "Octave Week", "Holy Week", "Advent Week"],
+      "answer": 2,
+      "explanation": "Holy Week runs from Palm Sunday through Maundy Thursday and Good Friday to Easter, and Easter closes it."
+    },
+    {
+      "id": "easter-q07",
+      "difficulty": "easy",
+      "q": "On which day does the season of fasting before Easter begin in the Latin Church?",
+      "options": ["Ash Wednesday", "Holy Saturday", "Maundy Thursday", "Palm Sunday"],
+      "answer": 0,
+      "explanation": "In the Latin Church the season begins on Ash Wednesday, when ashes are marked on the forehead."
+    },
+    {
+      "id": "easter-q08",
+      "difficulty": "easy",
+      "q": "Palm Sunday, a week before Easter, recalls Jesus's entry into which city?",
+      "options": ["Rome", "Nazareth", "Jerusalem", "Bethlehem"],
+      "answer": 2,
+      "explanation": "Palm Sunday recalls crowds waving palm branches as Jesus rode into Jerusalem, and churches in India give out palm fronds on the day."
+    },
+    {
+      "id": "easter-q09",
+      "difficulty": "easy",
+      "q": "In which months does Easter usually fall?",
+      "options": ["September or October", "March or April", "June or July", "December or January"],
+      "answer": 1,
+      "explanation": "Easter moves with the moon and falls between late March and late April."
+    },
+    {
+      "id": "easter-q10",
+      "difficulty": "easy",
+      "q": "On which day of the week is Easter celebrated?",
+      "options": ["Sunday", "Saturday", "Friday", "Monday"],
+      "answer": 0,
+      "explanation": "Easter is always a Sunday, since the Gospels place the empty tomb on the first day of the week."
+    },
+    {
+      "id": "easter-q11",
+      "difficulty": "medium",
+      "q": "Maundy Thursday, in the week before Easter, recalls which event?",
+      "options": ["The Sermon on the Mount", "The Last Supper", "The resurrection", "The crucifixion"],
+      "answer": 1,
+      "explanation": "Maundy Thursday recalls Jesus's Last Supper with his disciples and, in many churches, his washing of their feet."
+    },
+    {
+      "id": "easter-q12",
+      "difficulty": "medium",
+      "q": "What do many pilgrims carry as they climb Malayattoor hill in the weeks before Easter?",
+      "options": ["Pots of milk", "Wooden crosses", "Lit torches", "Kavadis"],
+      "answer": 1,
+      "explanation": "Many pilgrims climb the steep path to the hilltop shrine carrying wooden crosses, some of them heavy, as an act of penance."
+    },
+    {
+      "id": "easter-q13",
+      "difficulty": "medium",
+      "q": "In which district of Keralam is the Malayattoor pilgrimage centre?",
+      "options": ["Thrissur", "Idukki", "Ernakulam", "Kottayam"],
+      "answer": 2,
+      "explanation": "Malayattoor is in Ernakulam district, near Kalady, and its hilltop shrine draws pilgrims through Lent and Easter."
+    },
+    {
+      "id": "easter-q14",
+      "difficulty": "medium",
+      "q": "According to tradition, what marks of the apostle are shown on the rock at Malayattoor's hilltop?",
+      "options": ["His footprints", "His handprint", "His seal", "His staff"],
+      "answer": 0,
+      "explanation": "Pilgrims are shown footprints on the rock that tradition holds were left by St Thomas when he prayed there."
+    },
+    {
+      "id": "easter-q15",
+      "difficulty": "medium",
+      "q": "In the Western reckoning, Easter is the first Sunday after which event?",
+      "options": ["The first new moon of spring", "The winter solstice", "The first full moon of spring", "The feast of the Epiphany"],
+      "answer": 2,
+      "explanation": "Easter is the first Sunday after the church's full moon falling on or after 21 March, the date the church takes for the spring equinox."
+    },
+    {
+      "id": "easter-q16",
+      "difficulty": "medium",
+      "q": "The forty days of fasting before Easter recall Jesus's fast in which place?",
+      "options": ["The wilderness", "Bethlehem", "The Temple in Jerusalem", "The Sea of Galilee"],
+      "answer": 0,
+      "explanation": "The Gospels tell of Jesus fasting forty days in the wilderness, and Lent recalls that fast."
+    },
+    {
+      "id": "easter-q17",
+      "difficulty": "medium",
+      "q": "Which large candle is lit at the Easter Vigil, the night before Easter Sunday?",
+      "options": ["The Sabbath candle", "The Advent candle", "The votive lamp", "The Paschal candle"],
+      "answer": 3,
+      "explanation": "The Paschal candle, lit from a new fire at the Easter Vigil, stands for the risen Christ and burns through the Easter season."
+    },
+    {
+      "id": "easter-q18",
+      "difficulty": "medium",
+      "q": "On Maundy Thursday, many Syrian Christian homes in Keralam share which unleavened bread?",
+      "options": ["Idiyappam", "Pathiri", "Puttu", "Pesaha appam"],
+      "answer": 3,
+      "explanation": "Pesaha appam, eaten with a sweet coconut-milk drink, is broken by the head of the family on Pesaha, the Malayalam name for Maundy Thursday."
+    },
+    {
+      "id": "easter-q19",
+      "difficulty": "medium",
+      "q": "The Last Supper before Easter is linked in the Gospels with which Jewish feast?",
+      "options": ["Hanukkah", "Yom Kippur", "Purim", "Passover"],
+      "answer": 3,
+      "explanation": "The Last Supper took place at Passover, and the Malayalam word Pesaha comes from Pesach, the Hebrew name of that feast."
+    },
+    {
+      "id": "easter-q20",
+      "difficulty": "medium",
+      "q": "According to the Gospels, who was among the first to find Jesus's tomb empty on Easter morning?",
+      "options": ["Pontius Pilate", "Judas Iscariot", "Mary Magdalene", "John the Baptist"],
+      "answer": 2,
+      "explanation": "All four Gospels place Mary Magdalene at the empty tomb on the first Easter morning."
+    },
+    {
+      "id": "easter-q21",
+      "difficulty": "medium",
+      "q": "Which Christian feast falls fifty days after Easter?",
+      "options": ["Advent Sunday", "Ascension", "Pentecost", "Epiphany"],
+      "answer": 2,
+      "explanation": "Pentecost comes on the fiftieth day of the Easter season; the Ascension falls earlier, on the fortieth day."
+    },
+    {
+      "id": "easter-q22",
+      "difficulty": "medium",
+      "q": "What are Keralam's Syrian Christians, for whom Malayattoor is a great shrine, also called, from an old name for followers of Jesus of Nazareth?",
+      "options": ["Copts", "Nasranis", "Armenians", "Maronites"],
+      "answer": 1,
+      "explanation": "Nasrani comes from Nazarene, and the Nasranis hold that the apostle Thomas brought the faith to Keralam."
+    },
+    {
+      "id": "easter-q23",
+      "difficulty": "hard",
+      "q": "Which church council of 325 CE is credited with setting a common rule for the date of Easter?",
+      "options": ["The Council of Trent", "The Council of Ephesus", "The Council of Chalcedon", "The Council of Nicaea"],
+      "answer": 3,
+      "explanation": "The Council of Nicaea, called by Emperor Constantine in 325, sought a single date for Easter across the churches."
+    },
+    {
+      "id": "easter-q24",
+      "difficulty": "hard",
+      "q": "What is the hilltop shrine at Malayattoor called?",
+      "options": ["Edathua", "Kurisumudi", "Bharananganam", "Arthunkal"],
+      "answer": 1,
+      "explanation": "Kurisumudi means the hilltop of the cross; the other three are well-known churches elsewhere in Keralam."
+    },
+    {
+      "id": "easter-q25",
+      "difficulty": "hard",
+      "q": "On the bank of which river does Malayattoor lie?",
+      "options": ["Periyar", "Pamba", "Chalakudy", "Bharathapuzha"],
+      "answer": 0,
+      "explanation": "Malayattoor lies on the Periyar, across the river from Kalady, and its hill rises above the town."
+    },
+    {
+      "id": "easter-q26",
+      "difficulty": "hard",
+      "q": "The great feast at Malayattoor, called Puthunjayar, falls on which day?",
+      "options": ["Pentecost Sunday", "Christmas Day", "Ash Wednesday", "The Sunday after Easter"],
+      "answer": 3,
+      "explanation": "Puthunjayar, New Sunday, is the Sunday after Easter and is the high point of the Malayattoor pilgrimage season."
+    },
+    {
+      "id": "easter-q27",
+      "difficulty": "hard",
+      "q": "According to tradition, at which ancient port did the apostle honoured at Malayattoor land in Keralam?",
+      "options": ["Kochi", "Kodungallur", "Kollam", "Kozhikode"],
+      "answer": 1,
+      "explanation": "Tradition holds that St Thomas landed at Kodungallur, the old port of Muziris, in AD 52."
+    },
+    {
+      "id": "easter-q28",
+      "difficulty": "hard",
+      "q": "What do the Syrian Christians of Keralam call the Great Lent before Easter?",
+      "options": ["Moonu Nombu", "Valiya Nombu", "Irupathanchu Nombu", "Ettu Nombu"],
+      "answer": 1,
+      "explanation": "Valiya Nombu, the great fast, leads to Easter; Ettu Nombu is an eight-day fast in September and Irupathanchu Nombu the fast before Christmas."
+    },
+    {
+      "id": "easter-q29",
+      "difficulty": "hard",
+      "q": "What are the three days from the evening of Maundy Thursday to Easter Sunday called?",
+      "options": ["The Paschal Triduum", "The Easter Octave", "The Novena", "The Ember Days"],
+      "answer": 0,
+      "explanation": "The Paschal Triduum covers Maundy Thursday evening, Good Friday, Holy Saturday and Easter Sunday as one great celebration."
+    },
+    {
+      "id": "easter-q30",
+      "difficulty": "hard",
+      "q": "What is the latest date on which Easter can fall in the Western reckoning?",
+      "options": ["25 April", "30 April", "15 May", "31 March"],
+      "answer": 0,
+      "explanation": "Easter can fall as early as 22 March and as late as 25 April in the Western reckoning used by the Syro-Malabar and Latin churches."
+    }
+  ]
+}

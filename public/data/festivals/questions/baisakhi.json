@@ -1,0 +1,245 @@
+{
+  "cardId": "baisakhi",
+  "questions": [
+    {
+      "id": "baisakhi-q01",
+      "difficulty": "easy",
+      "q": "Which Sikh Guru founded the Khalsa on Baisakhi?",
+      "options": ["Guru Gobind Singh", "Guru Har Rai", "Guru Arjan Dev", "Guru Nanak"],
+      "answer": 0,
+      "explanation": "Guru Gobind Singh, the tenth Guru, founded the Khalsa on Baisakhi, and Sikhs remember the day as the Khalsa's birth."
+    },
+    {
+      "id": "baisakhi-q02",
+      "difficulty": "easy",
+      "q": "In Punjab, Baisakhi celebrates the harvest of which crop?",
+      "options": ["Cotton", "Rice", "Wheat", "Sugarcane"],
+      "answer": 2,
+      "explanation": "Baisakhi comes as the golden wheat, the main rabi crop of Punjab, is ready to be cut."
+    },
+    {
+      "id": "baisakhi-q03",
+      "difficulty": "easy",
+      "q": "Which energetic folk dance, done to the dhol, is the signature of Baisakhi in Punjab?",
+      "options": ["Lavani", "Ghoomar", "Garba", "Bhangra"],
+      "answer": 3,
+      "explanation": "Bhangra began as a harvest dance of Punjabi farmers, and Baisakhi fairs ring with it."
+    },
+    {
+      "id": "baisakhi-q04",
+      "difficulty": "easy",
+      "q": "On which dates does Baisakhi usually fall?",
+      "options": ["14 or 15 January", "13 or 14 April", "1 or 2 May", "21 or 22 March"],
+      "answer": 1,
+      "explanation": "Baisakhi follows the solar calendar and usually falls on 13 or 14 April, the first day of Vaisakh."
+    },
+    {
+      "id": "baisakhi-q05",
+      "difficulty": "easy",
+      "q": "In which year was the Khalsa founded on Baisakhi?",
+      "options": ["1699", "1606", "1708", "1675"],
+      "answer": 0,
+      "explanation": "The Khalsa was founded on Baisakhi in 1699; 1675 is the year of Guru Tegh Bahadur's martyrdom and 1708 of Guru Gobind Singh's death."
+    },
+    {
+      "id": "baisakhi-q06",
+      "difficulty": "easy",
+      "q": "At which town was the Khalsa founded on Baisakhi?",
+      "options": ["Anandpur Sahib", "Amritsar", "Nanded", "Patna"],
+      "answer": 0,
+      "explanation": "The Khalsa was founded at Anandpur Sahib in the Shivalik foothills of Punjab, where Sikhs gather in great numbers at Baisakhi."
+    },
+    {
+      "id": "baisakhi-q07",
+      "difficulty": "easy",
+      "q": "The first five Sikhs initiated into the Khalsa are called the Panj Pyare; what does that mean?",
+      "options": ["The five pure ones", "The five beloved ones", "The five brave ones", "The five wise ones"],
+      "answer": 1,
+      "explanation": "By Sikh tradition, five men offered their heads at the Guru's call and became the Panj Pyare, the five beloved ones."
+    },
+    {
+      "id": "baisakhi-q08",
+      "difficulty": "easy",
+      "q": "What are the Sikh processions held on Baisakhi called?",
+      "options": ["Rath yatras", "Car festivals", "Nagar kirtans", "Teppotsavams"],
+      "answer": 2,
+      "explanation": "Nagar kirtans, led by the Panj Pyare and carrying the Guru Granth Sahib, move through the streets singing hymns."
+    },
+    {
+      "id": "baisakhi-q09",
+      "difficulty": "easy",
+      "q": "Which folk dance do Punjabi women perform at Baisakhi?",
+      "options": ["Bihu", "Gidda", "Mohiniyattam", "Kathak"],
+      "answer": 1,
+      "explanation": "Gidda, with clapping and teasing boliyan, is the women's dance of Punjab, performed alongside the men's bhangra."
+    },
+    {
+      "id": "baisakhi-q10",
+      "difficulty": "easy",
+      "q": "Baisakhi marks the first day of which solar month?",
+      "options": ["Chaitra", "Vaisakh", "Kartik", "Magh"],
+      "answer": 1,
+      "explanation": "Baisakhi, also spelt Vaisakhi, takes its name from Vaisakh, the month it opens."
+    },
+    {
+      "id": "baisakhi-q11",
+      "difficulty": "medium",
+      "q": "Which of these is one of the Five Ks worn by initiated Sikhs of the Khalsa?",
+      "options": ["Kundal", "Kalava", "Kamandal", "Kara"],
+      "answer": 3,
+      "explanation": "The Five Ks are kesh, kangha, kara, kachera and kirpan; the kara is a steel bracelet."
+    },
+    {
+      "id": "baisakhi-q12",
+      "difficulty": "medium",
+      "q": "The name Singh, taken by men of the Khalsa, means what?",
+      "options": ["Lion", "King", "Saint", "Warrior"],
+      "answer": 0,
+      "explanation": "Guru Gobind Singh gave Khalsa men the name Singh, lion, and women the name Kaur."
+    },
+    {
+      "id": "baisakhi-q13",
+      "difficulty": "medium",
+      "q": "The name Kaur, taken by women of the Khalsa, is usually explained as meaning what?",
+      "options": ["Sister", "Devotee", "Mother", "Princess"],
+      "answer": 3,
+      "explanation": "Kaur is commonly explained as princess, a name of dignity given to Sikh women alongside Singh for men."
+    },
+    {
+      "id": "baisakhi-q14",
+      "difficulty": "medium",
+      "q": "Which Takht at Anandpur Sahib marks the place where the Khalsa was founded?",
+      "options": ["Takht Sri Hazur Sahib", "Takht Sri Patna Sahib", "Takht Sri Damdama Sahib", "Takht Sri Kesgarh Sahib"],
+      "answer": 3,
+      "explanation": "Takht Sri Kesgarh Sahib stands where the Khalsa was created in 1699 and is one of the five Takhts of Sikhism."
+    },
+    {
+      "id": "baisakhi-q15",
+      "difficulty": "medium",
+      "q": "Which Odisha new year falls at the same solar turning as Baisakhi?",
+      "options": ["Pana Sankranti", "Kartika Purnima", "Raja Parba", "Nuakhai"],
+      "answer": 0,
+      "explanation": "Pana Sankranti, or Maha Vishuba Sankranti, opens the Odia year in mid-April, like Baisakhi in Punjab."
+    },
+    {
+      "id": "baisakhi-q16",
+      "difficulty": "medium",
+      "q": "Which sweet offering of wheat flour, ghee and sugar is served at gurdwaras on Baisakhi?",
+      "options": ["Panchamrit", "Kada prasad", "Modak", "Payasam"],
+      "answer": 1,
+      "explanation": "Kada prasad, a rich halwa, is given to all who come to the gurdwara, along with the meal of the langar."
+    },
+    {
+      "id": "baisakhi-q17",
+      "difficulty": "medium",
+      "q": "By Sikh tradition, what did Guru Gobind Singh stir the amrit with in 1699?",
+      "options": ["A kirpan", "A trident", "A khanda", "A wooden ladle"],
+      "answer": 2,
+      "explanation": "The amrit was stirred in an iron bowl with the khanda, a double-edged sword, while hymns were recited."
+    },
+    {
+      "id": "baisakhi-q18",
+      "difficulty": "medium",
+      "q": "Which tongs-like percussion instrument jingles in Punjabi Baisakhi songs?",
+      "options": ["Ghatam", "Morchang", "Kartal", "Chimta"],
+      "answer": 3,
+      "explanation": "The chimta, a long pair of iron tongs with jingles, keeps time in Punjabi folk songs and bhangra."
+    },
+    {
+      "id": "baisakhi-q19",
+      "difficulty": "medium",
+      "q": "What does the word Khalsa mean?",
+      "options": ["Brave", "Pure", "Strong", "Chosen"],
+      "answer": 1,
+      "explanation": "Khalsa means pure, and also those belonging directly to the Guru, the sense in which Guru Gobind Singh used it."
+    },
+    {
+      "id": "baisakhi-q20",
+      "difficulty": "medium",
+      "q": "Which Sikh greeting means that the Khalsa belongs to Waheguru and victory belongs to Waheguru?",
+      "options": ["Sat Sri Akal", "Bole So Nihal", "Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh", "Raj Karega Khalsa"],
+      "answer": 2,
+      "explanation": "This greeting, often shortened to Fateh, is exchanged among Sikhs; Sat Sri Akal means truth is the timeless Lord."
+    },
+    {
+      "id": "baisakhi-q21",
+      "difficulty": "medium",
+      "q": "By what name do Sikhs also mark Baisakhi as the Khalsa's founding day?",
+      "options": ["Khalsa Sajna Divas", "Prakash Purab", "Shaheedi Divas", "Bandi Chhor Divas"],
+      "answer": 0,
+      "explanation": "Khalsa Sajna Divas, the day the Khalsa was created, is the name Sikhs give to the Baisakhi commemoration."
+    },
+    {
+      "id": "baisakhi-q22",
+      "difficulty": "medium",
+      "q": "Which drum leads the bhangra at Baisakhi fairs in Punjab?",
+      "options": ["The mridangam", "The dhol", "The chenda", "The pung"],
+      "answer": 1,
+      "explanation": "The big two-headed dhol, beaten with two sticks, drives the bhangra at every Baisakhi mela."
+    },
+    {
+      "id": "baisakhi-q23",
+      "difficulty": "hard",
+      "q": "By Sikh tradition, who was the first of the Panj Pyare to answer Guru Gobind Singh's call?",
+      "options": ["Daya Singh", "Himmat Singh", "Mohkam Singh", "Dharam Singh"],
+      "answer": 0,
+      "explanation": "Bhai Daya Ram of Lahore rose first and became Daya Singh; Dharam, Himmat, Mohkam and Sahib Singh followed."
+    },
+    {
+      "id": "baisakhi-q24",
+      "difficulty": "hard",
+      "q": "In which district of Punjab does Anandpur Sahib, where the Khalsa was founded, lie?",
+      "options": ["Bathinda", "Rupnagar", "Faridkot", "Gurdaspur"],
+      "answer": 1,
+      "explanation": "Anandpur Sahib is in Rupnagar district, also called Ropar, in the Shivalik foothills."
+    },
+    {
+      "id": "baisakhi-q25",
+      "difficulty": "hard",
+      "q": "Baisakhi draws a large mela at Talwandi Sabo, the seat of which Takht?",
+      "options": ["Takht Sri Damdama Sahib", "Takht Sri Patna Sahib", "Akal Takht", "Takht Sri Kesgarh Sahib"],
+      "answer": 0,
+      "explanation": "Talwandi Sabo in Bathinda district is home to Takht Sri Damdama Sahib, where Baisakhi brings a great gathering."
+    },
+    {
+      "id": "baisakhi-q26",
+      "difficulty": "hard",
+      "q": "Which Sikh Guru is traditionally credited with making Baisakhi one of the gatherings of the Sikhs at Goindwal?",
+      "options": ["Guru Angad Dev", "Guru Ram Das", "Guru Hargobind", "Guru Amar Das"],
+      "answer": 3,
+      "explanation": "Guru Amar Das is credited with calling Sikhs to gather at Goindwal on Baisakhi, long before the Khalsa was founded."
+    },
+    {
+      "id": "baisakhi-q27",
+      "difficulty": "hard",
+      "q": "By Sikh tradition, what sweet was added to the water of the amrit in 1699?",
+      "options": ["Honey", "Rock salt", "Jaggery", "Patase"],
+      "answer": 3,
+      "explanation": "Patase, sugar puffs, were added to the water of the amrit, so that the Khalsa's strength would come with sweetness."
+    },
+    {
+      "id": "baisakhi-q28",
+      "difficulty": "hard",
+      "q": "Which river flows past Anandpur Sahib?",
+      "options": ["The Beas", "The Chenab", "The Sutlej", "The Ravi"],
+      "answer": 2,
+      "explanation": "Anandpur Sahib lies near the Sutlej as it leaves the hills, a short way below the Bhakra dam."
+    },
+    {
+      "id": "baisakhi-q29",
+      "difficulty": "hard",
+      "q": "What is the Khalsa initiation rite, begun on Baisakhi in 1699, called?",
+      "options": ["Akhand Path", "Anand Karaj", "Khande di Pahul", "Charan Pahul"],
+      "answer": 2,
+      "explanation": "Khande di Pahul, initiation with the khanda, replaced the earlier charan pahul; Anand Karaj is the Sikh wedding."
+    },
+    {
+      "id": "baisakhi-q30",
+      "difficulty": "hard",
+      "q": "Baisakhi falls at the sun's entry into which sign of the zodiac?",
+      "options": ["Cancer", "Libra", "Aries", "Capricorn"],
+      "answer": 2,
+      "explanation": "Baisakhi is Mesha Sankranti, the sun's entry into Mesha, Aries, which also sets Vishu, Bohag Bihu and other mid-April new years."
+    }
+  ]
+}

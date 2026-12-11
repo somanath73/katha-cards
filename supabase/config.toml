@@ -1,0 +1,12 @@
+# Settings read by the Supabase CLI (`npx supabase functions deploy`).
+# project_id is only a local name; `supabase link` picks the real project.
+project_id = "katha-cards"
+
+# Stripe calls the webhook with no Supabase credentials, so the platform's JWT
+# check is off there; the function verifies Stripe's signature instead.
+[functions.stripe-webhook]
+verify_jwt = false
+
+# Called by the app with the signed-in player's session token.
+[functions.create-checkout]
+verify_jwt = true

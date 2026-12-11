@@ -15,6 +15,36 @@ import sharp from 'sharp'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const category = process.argv[2] || 'indian-politics'
+
+// Decks whose card pictures are generated locally (ComfyUI), not fetched. On a clone
+// without .art/ this script would fetch every mapped card again and write the Wikimedia
+// photos over those pictures, so it stops here unless asked to do exactly that.
+const PAINTED_DECKS = ['traditional-foods', 'pooja-vidhi', 'poojas']
+if (PAINTED_DECKS.includes(category) && !process.argv.includes('--replace-painted')) {
+  console.error(
+    `${category}: this deck's pictures are generated locally, not fetched from Wikimedia.\n` +
+      'Running this script would overwrite them. Add --replace-painted if that is what you want.',
+  )
+  process.exit(1)
+}
+// Decks whose pictures were made FROM the fetched photos (people and clutter removed, light
+// and framing changed, with a local image model). Their credits.json marks every such card
+// "adapted". Fetching again would put the plain photos back over them and leave credits
+// that say "adapted" beside pictures that are not.
+// 'science' is mixed: 44 cards keep their fetched photos, 14 show a better photo cut to the card
+// by hand (two of them with a small retouch), 12 were remade from a photo with the image model,
+// and 30 show pictures generated locally (no photo, so no credit); fetching again would
+// overwrite all four kinds.
+const RETOUCHED_DECKS = ['temples', 'monuments', 'science']
+if (RETOUCHED_DECKS.includes(category) && !process.argv.includes('--replace-retouched')) {
+  console.error(
+    `${category}: this deck's pictures were made from the Wikimedia photos and then retouched.\n` +
+      'Running this script would write the plain photos back over them.\n' +
+      'Add --replace-retouched if that is what you want (then rebuild credits.json too).',
+  )
+  process.exit(1)
+}
+
 const outDir = join(root, `public/data/${category}/art`)
 mkdirSync(outDir, { recursive: true })
 mkdirSync(join(root, '.art'), { recursive: true })
@@ -325,6 +355,9 @@ const MAPS = {
     'wootz-steel': 'Wootz steel',
     'aryabhatiya': 'Aryabhatiya',
     'bakhshali-manuscript': 'Bakhshali manuscript',
+    // Pinned files (FILE_OVERRIDES below), so these two lines are labels only.
+    'the-zero': '0',
+    'seamless-celestial-globe': 'Celestial globe',
   },
   temples: {
     // Left out on purpose, so it keeps its emblem: shrinathji-nathdwara. Commons has
@@ -530,15 +563,46 @@ const MAPS = {
     'qubani-ka-meetha': 'Qubani-ka-Meetha',
     'irani-chai': 'Irani chai',
   },
-  // Pooja Vidhi: only the samagri cards (physical things) get photos. Steps,
-  // mantras and concepts keep the emblem. Four samagri cards keep it too, because
-  // Commons has no free photo that shows the thing itself (checked Dec 2026): toran
-  // (only embroidered door hangings, not the mango-leaf festoon), akshata, ganga-jal
-  // and tirtha. yajnopavita keeps it by the owner's choice (Dec 2026): its photo
-  // showed a recognisable person at a family rite.
+  // Pooja Process (deck id pooja-vidhi): the samagri cards (physical things) take a photo of the thing.
+  // Steps, mantras and concepts take a free Commons image only where one shows the
+  // card's own subject (added Dec 2026): a photo of the act or the object, a
+  // painting, manuscript or sculpture of the deity or the text, or a plate from
+  // S. C. Belnos's "The Sundhya, or the Daily Prayers of the Brahmins" (1851).
+  // Those are all pinned files (FILE_OVERRIDES below), so the article named on
+  // such a line is a label only and is never looked up.
+  // Twelve cards keep the emblem, because Commons has nothing free that shows them
+  // (searched Dec 2026): akshata, tirtha, sankalpa, om-jai-jagdish-hare,
+  // shanti-mantra, bija-mantras, manasa-pooja, muhurta, gotra, atithi-devo-bhava,
+  // navadha-bhakti, pancha-mahayajna.
+  // yajnopavita: its first photo showed a recognisable person at a family rite, so
+  // the owner chose the emblem (Dec 2026). It now shows the thread alone; keep it
+  // to images with no person in them.
   'pooja-vidhi': {
+    'achamana': 'Achamana',
+    'pranayama': 'Pranayama',
+    'vighneshwara-pooja': 'Ganesha',
+    'dhyana-avahana': 'Puja (Hinduism)',
+    'asana-padya-arghya': 'Arghya',
+    'abhisheka': 'Abhisheka',
+    'vastra-alankara': 'Puja (Hinduism)',
+    'gandha': 'Sandalwood',
+    'pushpa': 'Puja (Hinduism)',
+    'dhupa': 'Dhupa',
+    'deepa': 'Nilavilakku',
+    'naivedya': 'Naivedya',
+    'tambula': 'Paan',
+    'aarti': 'Arti (Hinduism)',
+    'pradakshina': 'Parikrama',
+    'namaskara': 'Ashtanga Namaskara',
+    'mantra-pushpanjali': 'Mantrapushpanjali',
+    'visarjana': 'Durga Puja',
+    'archana': 'Archana (Hinduism)',
+    'prana-pratishtha': 'Prana pratishtha',
+    'ahuti-purnahuti': 'Homa (ritual)',
+    'japa': 'Japa',
     'kalasha': 'Kalasha',
     'coconut': 'Coconut',
+    'toran': 'Toran (art)',
     'kumkum': 'Kumkuma',
     'haldi': 'Turmeric',
     'vibhuti': 'Vibhuti',
@@ -551,7 +615,9 @@ const MAPS = {
     'ghanta': 'Ghanta',
     'shankha': 'Shankha',
     'pooja-thali': 'Puja thali',
+    'ganga-jal': 'Ganges',
     'mauli': 'Kalava',
+    'yajnopavita': 'Upanayana',
     'rudraksha': 'Rudraksha',
     'japa-mala': 'Japamala',
     'yantra': 'Sri Yantra',
@@ -570,39 +636,72 @@ const MAPS = {
     'nirmalya': 'Nirmalya',
     'padma': 'Nelumbo nucifera',
     'famous-prasadams': 'Tirupati Laddu',
+    'om': 'Om',
+    'gayatri-mantra': 'Gayatri Mantra',
+    'mahamrityunjaya-mantra': 'Mahamrityunjaya Mantra',
+    'vakratunda-mahakaya': 'Ganesha',
+    'sahasranama': 'Vishnu Sahasranama',
+    'hanuman-chalisa': 'Hanuman Chalisa',
+    'sri-rudram': 'Shri Rudram',
+    'vedic-suktas': 'Purusha Sukta',
+    'om-namah-shivaya': 'Om Namah Shivaya',
+    'shodashopachara': 'Puja (Hinduism)',
+    'panchopachara': 'Puja (Hinduism)',
+    'dakshina-dana': 'Dāna',
+    'agni-deva': 'Agni',
+    'mudras': 'Mudra',
+    'bhajan-kirtan': 'Kirtan',
+    'panchanga': 'Panchangam',
+    'tithi': 'Tithi',
+    'rahu-kala': 'Rahu',
+    'pooja-room': 'Puja (Hinduism)',
+    'purohit-yajamana': 'Purohita',
+    'upavasa': 'Upavasa',
+    'darshan': 'Darshan (Indian religions)',
+    'temple-parts': 'Hindu temple architecture',
+    'agamas': 'Agama (Hinduism)',
+    'number-108': 'Japamala',
+    'vrat-katha': 'Satyanarayana Puja',
+    'sattvic-food': 'Sattvic diet',
+    'panchayatana-pooja': 'Panchayatana puja',
+    'homa': 'Homa (ritual)',
+    'utsava-murti': 'Utsava',
   },
-  // Poojas & Vrats: only observances that are widely photographed. Left out on
-  // purpose, so they keep their emblem:
-  //  - vows, recitations, a mantra's fire rite and auspicious days, which have
-  //    nothing of their own to photograph: suprabhatam, akhand-ramayan-path,
-  //    bhagavata-saptah, ekadashi-vrat, shravan-somvar, sankashti-chaturthi,
-  //    santoshi-maa-vrat, weekday-vrats, chaturmas, mahamrityunjaya-homa,
-  //    sixteen-samskaras, akshaya-tritiya;
-  //  - rites with no suitable free photo on Commons (searched Dec 2026; what there
-  //    is shows another rite or deity, a poster or drawing, or a private close-up):
-  //    rudrabhishek, pradosh-vrat, chopda-pooja, avani-avittam, mangala-gauri-vrat,
-  //    ahoi-ashtami, jagran, chandi-homa, ayush-homa, agnihotra, seemantham,
-  //    namakarana;
-  //  - home and family rites whose free photo showed recognisable people in a
-  //    private moment (four of them children). A free licence covers copyright,
-  //    not the consent of the people pictured, so the owner chose the emblem for
-  //    these (Dec 2026): govardhan-pooja, bhai-dooj, kojagari-lakshmi-pooja,
-  //    thai-pongal, go-pooja, annaprashana, mundan, vidyarambham, upanayana,
-  //    vivaha, saptapadi, shashtiabdapurti, shraddha.
+  // Poojas & Vrats: a free Commons image where one shows the observance itself or,
+  // for a vow, a recitation or a holy period (added Dec 2026), its deity, its text
+  // or its fasting food. Fifteen cards keep the emblem:
+  //  - ten with nothing of their own to picture, or nothing free on Commons that
+  //    shows them (searched Dec 2026; what there is shows another rite or deity, a
+  //    poster or drawing, or a private close-up): akshaya-tritiya, suprabhatam,
+  //    avani-avittam, weekday-vrats, mahamrityunjaya-homa, ayush-homa,
+  //    sixteen-samskaras, seemantham, namakarana, chopda-pooja;
+  //  - five home and family rites. The first photos of thirteen such cards showed
+  //    recognisable people in a private moment (four of them children). A free
+  //    licence covers copyright, not the consent of the people pictured, so the
+  //    owner chose the emblem for all thirteen (Dec 2026). Five still keep it:
+  //    mundan, upanayana, saptapadi, shashtiabdapurti, shraddha. The other eight
+  //    now use an image with no person in it (an object, a painting, a sculpture):
+  //    govardhan-pooja, bhai-dooj, kojagari-lakshmi-pooja, thai-pongal, go-pooja,
+  //    annaprashana, vidyarambham, vivaha. Do not pin a photo of people to any of
+  //    the thirteen.
   poojas: {
     'ganesh-chaturthi-pooja': 'Ganesh Chaturthi',
     'lakshmi-pooja-diwali': 'Lakshmi Puja',
     'dhanteras-pooja': 'Dhanteras',
     'naraka-chaturdashi': 'Naraka Chaturdashi',
+    'govardhan-pooja': 'Govardhan Puja',
+    'bhai-dooj': 'Bhai Dooj',
     'durga-pooja': 'Durga Puja',
     'ghatasthapana': 'Ghatasthapana',
     'kanya-pooja': 'Kanya Puja',
     'ayudha-pooja': 'Ayudha Puja',
     'vijayadashami-pooja': 'Vijayadashami',
     'navaratri-golu': 'Golu',
+    'kojagari-lakshmi-pooja': 'Sharad Purnima',
     'kali-pooja': 'Kali Puja',
     'saraswati-pooja': 'Vasant Panchami',
     'maha-shivaratri': 'Maha Shivaratri',
+    'rudrabhishek': 'Abhisheka',
     'janmashtami-pooja': 'Krishna Janmashtami',
     'rama-navami-pooja': 'Rama Navami',
     'hanuman-jayanti-pooja': 'Hanuman Jayanti',
@@ -611,6 +710,7 @@ const MAPS = {
     'raksha-bandhan-pooja': 'Raksha Bandhan',
     'holika-dahan': 'Holika Dahan',
     'makar-sankranti-pooja': 'Makar Sankranti',
+    'thai-pongal': 'Pongal (festival)',
     'ratha-saptami': 'Ratha Saptami',
     'ugadi-gudi-padwa': 'Gudi Padwa',
     'vishukkani': 'Vishu',
@@ -634,18 +734,35 @@ const MAPS = {
     'vahana-pooja': 'Vahana Puja',
     'navagraha-pooja': 'Navagraha',
     'shani-pooja': 'Shani',
+    'go-pooja': 'Mattu Pongal',
     'ganga-aarti': 'Ganga Aarti',
+    'jagran': 'Jagran',
     'kumbhabhishekam': 'Kumbhabhishekam',
     'brahmotsavam': 'Srivari Brahmotsavam',
+    'akhand-ramayan-path': 'Ramcharitmanas',
+    'bhagavata-saptah': 'Bhagavata Purana',
     'karva-chauth': 'Karva Chauth',
     'vat-savitri': 'Vat Purnima',
     'teej': 'Teej',
+    'ekadashi-vrat': 'Ekadashi',
+    'pradosh-vrat': 'Pradosha',
+    'shravan-somvar': 'Shravana (month)',
+    'mangala-gauri-vrat': 'Mangala Gauri Vrata',
+    'sankashti-chaturthi': 'Sankashti Chaturthi',
     'varalakshmi-vratam': 'Varalakshmi Vratam',
+    'santoshi-maa-vrat': 'Santoshi Mata',
+    'ahoi-ashtami': 'Ahoi Ashtami',
     'jitiya-vrat': 'Jivitputrika',
     'mandala-vratam': 'Sabarimala',
+    'chaturmas': 'Chaturmasya',
     'ganapati-homa': 'Ganapati Homa',
+    'chandi-homa': 'Chandi Homa',
     'sudarshana-homa': 'Sudarshana Homa',
+    'agnihotra': 'Agnihotra',
     'athirathram': 'Athirathram',
+    'annaprashana': 'Annaprashana',
+    'vidyarambham': 'Vidyarambham',
+    'vivaha': 'Kalyanasundara',
     'kanyadaan': 'Kanyadaan',
     'mangalsutra': 'Mangala sutra',
     'haldi-ceremony': 'Gaye holud',
@@ -676,19 +793,23 @@ const FILE_OVERRIDES = {
   },
   monuments: {
     // Pinned free Commons files where the auto-picked infobox image was non-free
-    // (GFDL/FAL) or missing. Each verified CC/PD via the Commons API.
-    'humayuns-tomb': "File:Humayun's Tomb, buildings in Delhi 05.jpg",
-    'agra-fort': 'File:20191204 Moat and walls of Agra Fort 0925 6582.jpg',
-    'itimad-ud-daulah': 'File:Itimad-ud-Daulah Agra 01.jpg',
+    // (GFDL/FAL) or missing. Each verified CC/PD via the Commons API. Nine were changed
+    // on 2026-12-10 to photos that show the whole monument (the cards' pictures are made
+    // from them; this deck is guarded by RETOUCHED_DECKS).
+    'humayuns-tomb': "File:Humayun's Tomb, Delhi 1.jpg",
+    'agra-fort': 'File:Amar Singh gate, Agra Fort.jpg',
+    'itimad-ud-daulah': 'File:India (Agra) Tomb of Itimad-Ud-Daulah built by Empress Nur Jahan (32384871154).jpg',
     'dilwara-temples': 'File:Dilwara temple at mount abu.jpg',
-    'gateway-of-india': 'File:Gateway of India , Mumbai, India.jpg',
-    'mysore-palace': 'File:Mysore Palace, Mysuru, Karnataka, India.jpg',
+    'gateway-of-india': 'File:Gateway Of India.jpg',
+    'mysore-palace': 'File:Mysore Palace full front view.jpg',
     'bara-imambara': 'File:View of Bara Imambara, Lucknow.jpg',
     'ellora-caves': 'File:Ellora Cave 16 Kailasa Temple.jpg',
     'stone-chariot-hampi': 'File:Stone Chariot, Hampi 4.jpg',
     'jahaz-mahal': 'File:Jahaz Mahal, Mandu at evening.jpg',
     'rock-fort-trichy': 'File:ROCKFORT TEMPLE, Trichy.jpg',
-    'howrah-bridge': 'File:Howrah Bridge 02.jpg',
+    'howrah-bridge': 'File:The Howrah Bridge, Kolkata, India.jpg',
+    'hazarduari-palace': 'File:Hazarduari Palace (Murshidabad) - Front.JPG',
+    'warangal-fort': 'File:A torana, gate to sacred precinct, Warangal Fort Park and Museum, Telangana, India - 8.jpg',
   },
   science: {
     // Pinned free Commons files where the infobox image was non-free or missing
@@ -705,6 +826,27 @@ const FILE_OVERRIDES = {
     'jaipur-foot': 'File:Dr Koneru Satya Prasad with child amputees provided with jaipur foot.jpg',
     'wootz-steel': 'File:South Indian Wootz Steel Sword.jpg',
     'green-revolution': 'File:Agriculture in India tractor farming Punjab preparing field for a wheat crop without burning previous crop stalk.jpg',
+    // Dec 2026: better photos for 17 cards, each picked by hand and licence-checked through
+    // the Commons API. The card pictures were then cut from the full-size files by hand (the
+    // part that shows the subject above the card's title), three were cleaned with a local
+    // image model and two carry a small retouch: see .content/_tools/foodgen/README.md,
+    // "Science & Innovation". A fresh fetch would centre-crop the plain files again.
+    'slv-3': 'File:SLV-3 launch.jpg',
+    'the-zero': 'File:0121521 Chaturbhuj Temple, Gwalior Fort, Madhya Pradesh 37 (where is zero in this Hindu inscription).jpg',
+    'seamless-celestial-globe': 'File:At the Science Museum, London 2025 033.jpg',
+    'asima-chatterjee': 'File:Asima Chatterjee - Calcutta 1993-03-29 35.tif',
+    'anna-mani': 'File:Statue of Anna Mani.jpg',
+    'vainu-bappu': 'File:40-inch telescope building at Vainu Bappu Observatory.JPG',
+    'sushruta': 'File:Shushrut statue.jpg',
+    'charaka': 'File:Charak statue.jpg',
+    'isro': 'File:Isro headquarters.jpg',
+    'physical-research-laboratory': 'File:P R L.JPG',
+    'chandrayaan-1': 'File:Chandrayaan-1-02.jpg',
+    'raman-research-institute': 'File:Raman Research Institute, C.V. Raman Avenue, Sadashivanagar, Bengaluru, India (2020).jpg',
+    'tejas': 'File:HAL Tejas (LA-5018) of Squadron 18 Flying Bullets.jpg',
+    'tessy-thomas': 'File:Tessy thomas.png',
+    'iit': 'File:IIT Kharagpur 2016.jpg',
+    'chandrayaan-3': 'File:Chandrayaan-3 – Image of Vikram lander on lunar surface taken by Pragyan rover navcam at 1104 IST, 30 August 2023 from 15 meters away (without text).webp',
   },
   temples: {
     // Pinned free Commons files (each licence-checked through the Commons API) where
@@ -820,6 +962,97 @@ const FILE_OVERRIDES = {
     'navadhanya': 'File:Navadhanyalu nine grains for puja.jpg',
     'nirmalya': 'File:Nirmalya gangaghat area nashik.jpg',
     'famous-prasadams': 'File:Thirupathi Laddu.JPG',
+    // Steps, mantras and concepts (added Dec 2026). Each file was picked by hand and
+    // licence-checked through the Commons API: it shows the card's own subject, is not
+    // used by another card, and shows no recognisable person in a private moment
+    // (priests, performers and worshippers at public temples and festivals only).
+    // The "Illustration from the Daily Prayers of the Brahmins" files are plates of
+    // S. C. Belnos's 1851 book, which drew the daily worship step by step. This plate
+    // shows the vessels, among them the achamani spoons used for the sipping.
+    'achamana': 'File:Illustration from the Daily Prayers of the Brahmins (1851) by Sophie Charlotte Belnos, digitally enhanced by rawpixel-com 13.jpg',
+    'pranayama': 'File:Illustration from the Daily Prayers of the Brahmins (1851) by Sophie Charlotte Belnos, digitally enhanced by rawpixel-com 5.jpg',
+    'vighneshwara-pooja': 'File:Haldi vinayaka natural.jpg',
+    // Belnos's plate of the worshipper seated in meditation.
+    'dhyana-avahana': 'File:Illustration from the Daily Prayers of the Brahmins (1851) by Sophie Charlotte Belnos, digitally enhanced by rawpixel-com 10.jpg',
+    'asana-padya-arghya': 'File:Illustration from the Daily Prayers of the Brahmins (1851) by Sophie Charlotte Belnos, digitally enhanced by rawpixel-com 6.jpg',
+    'abhisheka': 'File:Bathing the Divine.jpg',
+    'vastra-alankara': 'File:Alankara.jpg',
+    'gandha': 'File:A depiction of Sandal paste in a bowl.JPG',
+    'pushpa': 'File:Detail of Deity\'s Hand Holding Flowers - Lord Kataragama Temple - Kandy - Sri Lanka (14133241632).jpg',
+    'dhupa': 'File:Incense Burner Dhunachi.jpg',
+    'deepa': 'File:Nilavilak,a tradition lamp.jpg',
+    'naivedya': 'File:Banglar Bhog.jpg',
+    'tambula': 'File:Areca-Betel Plate.jpg',
+    'aarti': 'File:Varanasi, ganga aarti (6299989162).jpg',
+    // The circumambulation corridor around the sanctum of an 18th-century temple.
+    'pradakshina': 'File:011721 Venkat Bihari temple, Kalinjar Fort, Uttar Pradesh 044.jpg',
+    // The full prostration at a public temple; the worshipper's face is hidden.
+    'namaskara': 'File:Sashtanga Namaskara in Sri Mariamman Temple Singapore (2023) - IMG 03.jpg',
+    'mantra-pushpanjali': 'File:Pushpanjali - Maha Ashtami - Durga Puja - Biswamilani Club - Padmapukur Water Treatment Plant Road - Howrah 2015-10-21 6082.JPG',
+    'visarjana': 'File:Durga Idol Immersion - River Hooghly - Baghbazar Ghat - Kolkata 2014-10-03 9234.jpg',
+    'archana': 'File:Bageshwori Temple Nepalgunj Banke Nepal Rajesh Dhungana (9).jpg',
+    // Chokkhudan: an artisan paints in the eyes of a Durga image, the opening of the
+    // eyes that the card describes.
+    'prana-pratishtha': 'File:Idol making at Kumortuli.jpg',
+    'ahuti-purnahuti': 'File:Havan kund ( Fire pit ).jpg',
+    // Belnos's 1851 plate of the Gayatri japa, "The secret prayer".
+    'japa': 'File:Gayatri japa.jpg',
+    // A harvest toran of mango leaves, ears of new rice and flowers over a doorway.
+    'toran': 'File:Navi toran.jpg',
+    // A silver urn made to carry Ganga water, City Palace, Jaipur.
+    'ganga-jal': 'File:City Palace Jaipur 2022 July -- silver urn of Ganga Jal.jpg',
+    // The thread alone. The card's first photo showed a recognisable person at a
+    // family rite, so the owner chose the emblem (Dec 2026). Keep this card to images
+    // with no person in them.
+    'yajnopavita': 'File:Janeu of Maithil Brahmin.jpg',
+    'om': 'File:Golden Mandala with Om symbol at Hindu temple in Malaysia.jpg',
+    // Belnos's plate "Soorya": the worshipper faces the Sun, to whom the verse is
+    // addressed.
+    'gayatri-mantra': 'File:Illustration from the Daily Prayers of the Brahmins (1851) by Sophie Charlotte Belnos, digitally enhanced by rawpixel-com 7.jpg',
+    // The Mahamrityunjaya temple at Jageshwar, a shrine of Shiva as the conqueror of
+    // death. Commons has no free image of the verse itself.
+    'mahamrityunjaya-mantra': 'File:Mahamrityunjaya temple front facade (6133259805).jpg',
+    'vakratunda-mahakaya': 'File:Ganesha in the Indian Museum, Kolkata.jpg',
+    'sahasranama': 'File:Vishnu sahasranama manuscript, c1690.jpg',
+    // A Ravi Varma Press print of the 1910s (British Museum).
+    'hanuman-chalisa': 'File:Hanuman fetches the herb-bearing mountain, in a print from the Ravi Varma Press, 1910\'s.jpg',
+    // Belnos's plate of the worship of the Shiva linga, at which the hymn is chanted.
+    'sri-rudram': 'File:Illustration from the Daily Prayers of the Brahmins (1851) by Sophie Charlotte Belnos, digitally enhanced by rawpixel-com 15.jpg',
+    // The Purusha Sukta (Rigveda 10.90) in Max Muller's printed edition.
+    'vedic-suktas': 'File:The Rig Veda.jpg',
+    'om-namah-shivaya': 'File:India statue of nataraja.jpg',
+    // The offerings laid out for a Vishnu pooja. Cropped 'east' to the offerings: the
+    // rest of the photo shows the worshipper.
+    'shodashopachara': 'File:Vishnu Puja - Howrah 2012-12-16 2051.JPG',
+    'panchopachara': 'File:Illustration from the Daily Prayers of the Brahmins (1851) by Sophie Charlotte Belnos, digitally enhanced by rawpixel-com 14.jpg',
+    // A Ravi Varma Press print, about 1910, of a lady giving alms at a temple.
+    'dakshina-dana': 'File:Mandodari based on Raja Ravi Varma\'s painting (cropped).jpg',
+    'agni-deva': 'File:Agni deva.JPG',
+    'mudras': 'File:Illustration from the Daily Prayers of the Brahmins (1851) by Sophie Charlotte Belnos, digitally enhanced by rawpixel-com 17.jpg',
+    'bhajan-kirtan': 'File:Kirtan at Bishnupur.jpg',
+    'panchanga': 'File:Hindu calendar 1871-72.jpg',
+    // A thin crescent: the tithi is read from the Moon's phase.
+    'tithi': 'File:Lumiere cendrée (12273290216).jpg',
+    // Rahu, from a 13th-century set of the nine planets from Odisha (British Museum).
+    'rahu-kala': 'File:The Nine Planets - Rahu - Orissa, India, 13th Century - British Museum.jpg',
+    'pooja-room': 'File:Hindu Household shrine 20160103 042351.jpg',
+    'purohit-yajamana': 'File:Hindu priest by Xandrieth Xs.jpg',
+    'upavasa': 'File:Sabudana Khichidi-Home-AndhraPradesh-006.jpg',
+    'darshan': 'File:Devotees offering prayers at a sanctum in Chennakesava temple at Belur.jpg',
+    'temple-parts': 'File:Khajuraho - Kandariya Mahadeo Temple.jpg',
+    // A copy made about 1912 of the Nihsvasatattvasamhita, one of the Shaiva Agamas
+    // (Wellcome Collection).
+    'agamas': 'File:A copy of the tantric work Nihsvasatattvasamhita Wellcome L0031385.jpg',
+    // A japa mala of turmeric beads.
+    'number-108': 'File:Turmericmala.JPG',
+    // The altar set up for a Satyanarayan Katha in Himachal Pradesh.
+    'vrat-katha': 'File:A Satyanarayan katha mandal altar at Mandalgarh, Rohru, Pabbar Valley, Himachal Pradesh.jpg',
+    'sattvic-food': 'File:Srirangam Prasadam.JPG',
+    'panchayatana-pooja': 'File:Ganesha pachayatana.jpg',
+    // A haviryajna performed by a Nambudiri in Kerala.
+    'homa': 'File:Yajna1.jpg',
+    // The processional images of Venugopala Swamy and his consorts at a Brahmotsavam.
+    'utsava-murti': 'File:Sree Venugopala Swamy .jpg',
   },
   poojas: {
     // Pinned free Commons photographs (each licence-checked through the Commons API)
@@ -856,6 +1089,52 @@ const FILE_OVERRIDES = {
     // (the whole bird is too wide for a portrait card).
     'athirathram': 'File:ചിതിയുടെയും-ഉപകരണങ്ങളുടെയും മാതൃക.jpg',
     'guru-purnima-pooja': 'File:Guru Purnima celebration.jpg',
+    // Added Dec 2026. For a vow, a recitation or a holy period the image is its deity,
+    // its text or its fasting food. For the cards the owner put back on the emblem
+    // (listed in the comment above this deck in MAPS) it is an object, a painting or
+    // a sculpture with no person in it, used on purpose in place of a photo.
+    // Krishna lifting Mount Govardhan, a Kangra painting (Cleveland Museum of Art).
+    'govardhan-pooja': 'File:India, Pahari Hills, Kangra School, 18th century - Krishna Lifting Mt. Govardhana - 2001.45 - Cleveland Museum of Art.jpg',
+    // The aarti thali alone.
+    'bhai-dooj': 'File:Bhai Dooj Pooja Aarti Thali.jpg',
+    // The clay image and the offerings; no worshipper in the photo.
+    'kojagari-lakshmi-pooja': 'File:Kojagori Lokkhi Pujo.jpg',
+    // Milk poured over the linga of the Thanjavur temple. The original is only
+    // 1410x651, so the card is a little soft; the sharper free photos of the rite show
+    // worshippers' faces close up.
+    'rudrabhishek': 'File:Dugdh Abhishek of Shivalingam inside Tanjore Temple.jpg',
+    // The pot of rice boiling over, which gives the festival its name.
+    'thai-pongal': 'File:Pongum pongal.jpg',
+    // A cow with horns painted for Pongal.
+    'go-pooja': 'File:Pongal cow.jpg',
+    // The jyoti lit at the start of a Jagran.
+    'jagran': 'File:Jagran jyoti.jpg',
+    // A Ramcharitmanas manuscript in the National Museum, New Delhi.
+    'akhand-ramayan-path': 'File:Ramcharitmanas, Lucknow, Uttar Pradesh, National Museum, New Delhi.jpg',
+    'bhagavata-saptah': 'File:Bhagavata Purana manuscript, 18 century.jpg',
+    // A fasting-day lunch for Ashadhi Ekadashi in Maharashtra.
+    'ekadashi-vrat': 'File:Ekadashi Lunch.jpg',
+    // Pradosha Murti, a 13th-century bronze of Shiva and Parvati.
+    'pradosh-vrat': 'File:Pradosha Murthy - 13th century - Mayuram Taluk, Nagapattinam district.jpg',
+    // A linga dressed with flowers and oil lamps for a Shravan Monday.
+    'shravan-somvar': 'File:Vishnu Somnath Temple.jpg',
+    'mangala-gauri-vrat': 'File:मंगळागौर पूजा.jpg',
+    // Ganesha, for whom the fast is kept: the Dagdusheth Ganpati of Pune.
+    'sankashti-chaturthi': 'File:Ganpati Celebration Pune Preeti-Parashar 03.jpg',
+    'santoshi-maa-vrat': 'File:Shree Santoshi Mata (cropped).jpg',
+    // The Ahoi Mata picture painted for the fast.
+    'ahoi-ashtami': 'File:Ahoy! Glory to Ahoi Mata.jpg',
+    // Vishnu asleep on Shesha, an 11th-century relief (LACMA): the four months are
+    // his sleep.
+    'chaturmas': 'File:Vishnu in His Cosmic Sleep LACMA M.79.111 (6 of 10).jpg',
+    'chandi-homa': 'File:Chandi Path Yagna 21.jpg',
+    'agnihotra': 'File:Brahmana performing fire sacrifice.JPG',
+    // The rice served on a banana leaf for a Choroonu; no person in the photo.
+    'annaprashana': 'File:Choroonu 000.jpg',
+    // Saraswati, to whom the first letters are offered, in Ravi Varma's painting.
+    'vidyarambham': 'File:Goddess Saraswati - Raja Ravi Varma.jpg',
+    // A divine wedding in stone: Vishnu gives Meenakshi's hand to Shiva (Madurai).
+    'vivaha': 'File:Vishnu presiding over the marriage of Shiva and Parvati (Meenakshi), Meenakshi Temple, Madurai (1) (37269099960).jpg',
   },
 }
 const FILE_OVERRIDE = FILE_OVERRIDES[category] || {}
@@ -892,10 +1171,42 @@ const CROP_OVERRIDES = {
   'pooja-vidhi': {
     'mauli': 'centre',
     'panchamrita': 'centre',
+    'achamana': 'centre',
+    'pranayama': 'centre',
+    'dhyana-avahana': 'centre',
+    'asana-padya-arghya': 'centre',
+    'gandha': 'centre',
+    'deepa': 'east',
+    'namaskara': 'centre',
+    'mantra-pushpanjali': 'centre',
+    'visarjana': 'centre',
+    'japa': 'centre',
+    'toran': 'west',
+    'ganga-jal': 'centre',
+    'om': 'centre',
+    'gayatri-mantra': 'centre',
+    'sri-rudram': 'centre',
+    'shodashopachara': 'east',
+    'panchopachara': 'centre',
+    'mudras': 'centre',
+    'bhajan-kirtan': 'centre',
+    'agamas': 'centre',
+    'number-108': 'centre',
+    'vrat-katha': 'east',
+    'sattvic-food': 'centre',
+    'utsava-murti': 'centre',
   },
   poojas: {
     'kanya-pooja': 'centre',
     'anant-chaturdashi': 'east',
+    'bhai-dooj': 'centre',
+    'kojagari-lakshmi-pooja': 'centre',
+    'rudrabhishek': 'centre',
+    'jagran': 'centre',
+    'pradosh-vrat': 'centre',
+    'mangala-gauri-vrat': 'centre',
+    'chaturmas': 'west',
+    'chandi-homa': 'centre',
   },
 }
 const CROP_OVERRIDE = CROP_OVERRIDES[category] || {}

@@ -1,17 +1,19 @@
 import { useState } from 'react'
 import { isMuted, toggleMuted } from '../lib/sound'
+import { useI18n } from '../i18n'
 
 // Speaker on/off button. Reused in the home nav and the deck header; the
 // preference is global and persisted by the sound lib.
 export default function SoundToggle({ className = 'nav-icon' }) {
   const [on, setOn] = useState(!isMuted())
+  const { t } = useI18n()
   return (
     <button
       type="button"
       className={className}
-      aria-label={on ? 'Mute sounds' : 'Unmute sounds'}
+      aria-label={t(on ? 'sound.mute' : 'sound.unmute')}
       aria-pressed={on}
-      title={on ? 'Sound on' : 'Sound off'}
+      title={t(on ? 'sound.on' : 'sound.off')}
       onClick={() => setOn(!toggleMuted())}
     >
       <svg

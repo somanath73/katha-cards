@@ -1,0 +1,245 @@
+{
+  "cardId": "karvy-case",
+  "questions": [
+    {
+      "id": "karvy-case-q01",
+      "difficulty": "easy",
+      "q": "Which regulator stopped Karvy Stock Broking from taking new clients in 2019?",
+      "options": ["The ED", "SEBI", "IRDAI", "The RBI"],
+      "answer": 1,
+      "explanation": "SEBI's interim order of 22 November 2019 barred Karvy from taking new clients while the misuse of client shares was examined."
+    },
+    {
+      "id": "karvy-case-q02",
+      "difficulty": "easy",
+      "q": "According to an exchange report, what had Karvy Stock Broking done with its clients' shares?",
+      "options": ["Turned them into bonds", "Sold them to foreign funds", "Pledged them for its own loans", "Lent them to short sellers"],
+      "answer": 2,
+      "explanation": "Client shares meant to sit safely in investors' names were pledged to lenders to raise money for the broker itself."
+    },
+    {
+      "id": "karvy-case-q03",
+      "difficulty": "easy",
+      "q": "Which Karvy chairman did SEBI bar from the securities market in its final order?",
+      "options": ["C. Parthasarathy", "C. R. Bhansali", "Jignesh Shah", "Ketan Parekh"],
+      "answer": 0,
+      "explanation": "SEBI's final order barred Karvy Stock Broking and its chairman C. Parthasarathy and imposed penalties on both."
+    },
+    {
+      "id": "karvy-case-q04",
+      "difficulty": "easy",
+      "q": "Whose preliminary report led SEBI to act against Karvy Stock Broking in 2019?",
+      "options": ["The CBI's", "The NSE's", "The RBI's", "The BSE's"],
+      "answer": 1,
+      "explanation": "The National Stock Exchange's preliminary inspection report found that Karvy had pledged and misused client securities."
+    },
+    {
+      "id": "karvy-case-q05",
+      "difficulty": "easy",
+      "q": "In which city is the Karvy group based?",
+      "options": ["Chennai", "Hyderabad", "Bengaluru", "Mumbai"],
+      "answer": 1,
+      "explanation": "Karvy grew from Hyderabad into one of India's largest retail stockbrokers before the 2019 case."
+    },
+    {
+      "id": "karvy-case-q06",
+      "difficulty": "easy",
+      "q": "What happened to Karvy Stock Broking's membership of the NSE in November 2020?",
+      "options": ["It was merged with another broker", "It was expelled as a defaulter", "It was upgraded to a clearing member", "It was suspended for a week"],
+      "answer": 1,
+      "explanation": "On 23 November 2020 the NSE declared Karvy a defaulter and expelled it."
+    },
+    {
+      "id": "karvy-case-q07",
+      "difficulty": "easy",
+      "q": "Which agency arrested Karvy chairman C. Parthasarathy in January 2022?",
+      "options": ["The ED", "The SFIO", "The NIA", "The CBI"],
+      "answer": 0,
+      "explanation": "The Enforcement Directorate arrested him in its money-laundering case; he and another accused were later granted bail."
+    },
+    {
+      "id": "karvy-case-q08",
+      "difficulty": "easy",
+      "q": "For how many years did SEBI's final order bar Karvy Stock Broking and its chairman?",
+      "options": ["Seven", "Twenty", "Two", "Ten"],
+      "answer": 0,
+      "explanation": "The final order of 28 April 2023 barred both for seven years and imposed penalties of Rs 21 crore in all."
+    },
+    {
+      "id": "karvy-case-q09",
+      "difficulty": "easy",
+      "q": "What did the Karvy case reveal about some brokers?",
+      "options": ["They faked their profits", "They ran a lottery scheme", "They misused clients' shares", "They issued fake stamp paper"],
+      "answer": 2,
+      "explanation": "The case showed that a broker holding clients' shares could misuse them, which led SEBI to tighten the rules on pledges."
+    },
+    {
+      "id": "karvy-case-q10",
+      "difficulty": "easy",
+      "q": "In which accounts, held with depositories, do investors keep the shares that Karvy misused?",
+      "options": ["Demat accounts", "Escrow accounts", "PPF accounts", "Savings accounts"],
+      "answer": 0,
+      "explanation": "Shares are held electronically in demat accounts, and Karvy had moved client shares out of them to pledge for loans."
+    },
+    {
+      "id": "karvy-case-q11",
+      "difficulty": "medium",
+      "q": "Through what authority, given by clients, were brokers like Karvy able to move shares out of clients' demat accounts?",
+      "options": ["A court order", "A gift deed", "A nomination form", "A power of attorney"],
+      "answer": 3,
+      "explanation": "Clients often signed a broad power of attorney when opening an account; the Karvy case showed how it could be misused."
+    },
+    {
+      "id": "karvy-case-q12",
+      "difficulty": "medium",
+      "q": "What happened for about 2.35 lakh Karvy clients by November 2020?",
+      "options": ["They were moved to a bank", "They lost all their holdings", "They became Karvy shareholders", "Their funds and securities were settled"],
+      "answer": 3,
+      "explanation": "The exchanges and depositories settled funds and securities worth about Rs 2,300 crore to about 2.35 lakh investors."
+    },
+    {
+      "id": "karvy-case-q13",
+      "difficulty": "medium",
+      "q": "Besides barring them, what else did SEBI's final order impose on Karvy and C. Parthasarathy?",
+      "options": ["Prison terms", "A ban on travel abroad", "A bank licence", "Monetary penalties"],
+      "answer": 3,
+      "explanation": "SEBI's order of 28 April 2023 fined Karvy Stock Broking Rs 13 crore and Parthasarathy Rs 8 crore; a SEBI order can bar and fine, but only a criminal court can impose a prison term."
+    },
+    {
+      "id": "karvy-case-q14",
+      "difficulty": "medium",
+      "q": "What kind of SEBI order first acted against Karvy in November 2019?",
+      "options": ["An interim order", "A final order", "A settlement order", "A court decree"],
+      "answer": 0,
+      "explanation": "An interim order stops possible harm quickly; SEBI's final order against Karvy came only in April 2023."
+    },
+    {
+      "id": "karvy-case-q15",
+      "difficulty": "medium",
+      "q": "Which agency attached assets worth about Rs 1,984 crore in the Karvy case?",
+      "options": ["The Central Bureau of Investigation", "The Income Tax Department", "The Enforcement Directorate", "The SFIO"],
+      "answer": 2,
+      "explanation": "The ED attached about Rs 1,984.84 crore of assets as part of its money-laundering case."
+    },
+    {
+      "id": "karvy-case-q16",
+      "difficulty": "medium",
+      "q": "What does it mean to pledge shares?",
+      "options": ["To convert them into bonds", "To use them as security for a loan", "To sell them at a fixed price", "To give them away to charity"],
+      "answer": 1,
+      "explanation": "A pledge lets a lender sell the shares if the loan is not repaid; at Karvy, clients' shares were pledged for the broker's own loans."
+    },
+    {
+      "id": "karvy-case-q17",
+      "difficulty": "medium",
+      "q": "Which two depositories hold Indian investors' shares in demat form?",
+      "options": ["NSDL and CDSL", "SEBI and the RBI", "NSE and BSE", "CAMS and NPCI"],
+      "answer": 0,
+      "explanation": "National Securities Depository and Central Depository Services hold shares electronically; the exchanges only handle trading."
+    },
+    {
+      "id": "karvy-case-q18",
+      "difficulty": "medium",
+      "q": "Which SEBI online system takes investors' complaints against brokers such as Karvy?",
+      "options": ["Sachet", "Chakshu", "CPGRAMS", "SCORES"],
+      "answer": 3,
+      "explanation": "SCORES, the SEBI Complaints Redress System, routes complaints to the broker; its second version went live in April 2024."
+    },
+    {
+      "id": "karvy-case-q19",
+      "difficulty": "medium",
+      "q": "Under which law were the 2022 arrest of Karvy's chairman and the attachment of assets made?",
+      "options": ["BUDS Act 2019", "FEMA 1999", "IT Act 2000", "PMLA 2002"],
+      "answer": 3,
+      "explanation": "The Prevention of Money Laundering Act 2002 lets the Enforcement Directorate arrest suspects and attach property linked to crime."
+    },
+    {
+      "id": "karvy-case-q20",
+      "difficulty": "medium",
+      "q": "To whom did Karvy pledge clients' shares, as widely reported?",
+      "options": ["Mutual fund investors", "Banks and finance companies", "Foreign stock exchanges", "The Reserve Bank of India"],
+      "answer": 1,
+      "explanation": "Lenders gave Karvy loans against client shares, and a dispute later arose between those lenders and the investors."
+    },
+    {
+      "id": "karvy-case-q21",
+      "difficulty": "medium",
+      "q": "In which year did SEBI pass its final order against Karvy Stock Broking?",
+      "options": ["2025", "2019", "2023", "2020"],
+      "answer": 2,
+      "explanation": "SEBI's final order came on 28 April 2023, about three and a half years after its interim order."
+    },
+    {
+      "id": "karvy-case-q22",
+      "difficulty": "medium",
+      "q": "What simple habit would have helped Karvy's clients spot the misuse of their shares early?",
+      "options": ["Sharing passwords with the broker", "Checking demat statements regularly", "Keeping share certificates on paper", "Changing broker every year"],
+      "answer": 1,
+      "explanation": "Depositories send statements of holdings and pledges, and a pledge the investor never made is a warning sign to report at once."
+    },
+    {
+      "id": "karvy-case-q23",
+      "difficulty": "hard",
+      "q": "Which SEBI system, introduced in 2020, keeps pledged shares in the client's own demat account?",
+      "options": ["The power of attorney system", "The badla system", "The margin pledge system", "The pool account system"],
+      "answer": 2,
+      "explanation": "From 2020 shares given as margin are pledged in favour of the broker but stay in the client's account, so they cannot be quietly moved."
+    },
+    {
+      "id": "karvy-case-q24",
+      "difficulty": "hard",
+      "q": "Which instruction, introduced in 2022, limits what brokers may do with clients' demat shares?",
+      "options": ["DDPI", "ECS", "KYC", "ASBA"],
+      "answer": 0,
+      "explanation": "The Demat Debit and Pledge Instruction allows only set uses of a client's shares, unlike the open-ended power of attorney of the past."
+    },
+    {
+      "id": "karvy-case-q25",
+      "difficulty": "hard",
+      "q": "Which registrar and fintech company grew out of the Karvy group's registry business?",
+      "options": ["CAMS", "Link Intime", "KFin Technologies", "Bigshare Services"],
+      "answer": 2,
+      "explanation": "Karvy Fintech was sold to new owners before the broking scandal and became KFin Technologies."
+    },
+    {
+      "id": "karvy-case-q26",
+      "difficulty": "hard",
+      "q": "What is the single statement that depositories send investors, listing all their demat holdings?",
+      "options": ["Form 26AS", "Contract note", "Annual Information Return", "Consolidated Account Statement"],
+      "answer": 3,
+      "explanation": "The CAS shows holdings across all demat accounts and mutual funds, and checking it is one way to spot shares moved without consent."
+    },
+    {
+      "id": "karvy-case-q27",
+      "difficulty": "hard",
+      "q": "On an Indian stock exchange, what does it mean when a broker such as Karvy is declared a defaulter?",
+      "options": ["It was named best performer", "It failed to meet its obligations", "It was merged with another broker", "It missed a filing deadline once"],
+      "answer": 1,
+      "explanation": "A defaulter is a member that cannot meet its dues to the exchange or clients; it is expelled and its assets are used to pay claims."
+    },
+    {
+      "id": "karvy-case-q28",
+      "difficulty": "hard",
+      "q": "Which tribunal hears appeals against SEBI orders such as its 2023 order against Karvy?",
+      "options": ["Income Tax Appellate Tribunal", "Debts Recovery Tribunal", "National Company Law Tribunal", "Securities Appellate Tribunal"],
+      "answer": 3,
+      "explanation": "Appeals against SEBI orders go to the Securities Appellate Tribunal in Mumbai and then to the Supreme Court."
+    },
+    {
+      "id": "karvy-case-q29",
+      "difficulty": "hard",
+      "q": "Under which SEBI regulations are stockbrokers such as Karvy registered?",
+      "options": ["Stock Brokers Regulations", "Investment Advisers Regulations", "Portfolio Managers Regulations", "Research Analysts Regulations"],
+      "answer": 0,
+      "explanation": "SEBI's stockbroker regulations set out how brokers must hold and use client money and securities."
+    },
+    {
+      "id": "karvy-case-q30",
+      "difficulty": "hard",
+      "q": "Karvy Stock Broking was also a depository participant; what does a depository participant do?",
+      "options": ["Lists companies on an exchange", "Sets the price of shares", "Opens and runs demat accounts", "Insures bank deposits"],
+      "answer": 2,
+      "explanation": "A depository participant is the agent of NSDL or CDSL through whom investors hold demat accounts."
+    }
+  ]
+}

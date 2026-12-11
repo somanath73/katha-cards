@@ -1,0 +1,245 @@
+{
+  "cardId": "speak-asia-case",
+  "questions": [
+    {
+      "id": "speak-asia-case-q01",
+      "difficulty": "easy",
+      "q": "What were the people who paid to join Speak Asia Online called?",
+      "options": ["Panelists", "Franchisees", "Shareholders", "Depositors"],
+      "answer": 0,
+      "explanation": "Members paid a fee to join Speak Asia as panelists and were promised earnings for filling in online surveys."
+    },
+    {
+      "id": "speak-asia-case-q02",
+      "difficulty": "easy",
+      "q": "Speak Asia Online promised its members earnings for doing what?",
+      "options": ["Selling insurance policies", "Filling in online surveys", "Delivering parcels", "Driving bike taxis"],
+      "answer": 1,
+      "explanation": "Speak Asia signed up lakhs of people who paid a fee and were promised money for completing online surveys."
+    },
+    {
+      "id": "speak-asia-case-q03",
+      "difficulty": "easy",
+      "q": "In which year did the authorities shut down Speak Asia Online?",
+      "options": ["2016", "2005", "2011", "2019"],
+      "answer": 2,
+      "explanation": "Authorities shut Speak Asia down in 2011, after lakhs of people had paid to join it."
+    },
+    {
+      "id": "speak-asia-case-q04",
+      "difficulty": "easy",
+      "q": "The police of which city filed a long charge-sheet in the Speak Asia case?",
+      "options": ["Mumbai", "Kolkata", "Hyderabad", "Bengaluru"],
+      "answer": 0,
+      "explanation": "Mumbai's Economic Offences Wing investigated the scheme and filed a charge-sheet of over 5,000 pages."
+    },
+    {
+      "id": "speak-asia-case-q05",
+      "difficulty": "easy",
+      "q": "What did a person have to do before they could earn from Speak Asia's surveys?",
+      "options": ["Pay a fee to join", "Buy a smartphone from it", "Pass an exam", "Open an account with the RBI"],
+      "answer": 0,
+      "explanation": "Joiners paid a fee to become panelists; having to pay before you can earn is a classic warning sign."
+    },
+    {
+      "id": "speak-asia-case-q06",
+      "difficulty": "easy",
+      "q": "What does EOW, the unit that charged the Speak Asia accused, stand for?",
+      "options": ["Economic Offences Wing", "Enforcement Operations Wing", "External Operations Wing", "Electronic Offences Watch"],
+      "answer": 0,
+      "explanation": "The Economic Offences Wing of the Mumbai Police investigates financial frauds and filed the Speak Asia charge-sheet."
+    },
+    {
+      "id": "speak-asia-case-q07",
+      "difficulty": "easy",
+      "q": "In which year did Mumbai's EOW file its charge-sheet in the Speak Asia case?",
+      "options": ["2021", "2017", "2013", "2009"],
+      "answer": 2,
+      "explanation": "The EOW filed its charge-sheet in December 2013, after the scheme had been shut down in 2011."
+    },
+    {
+      "id": "speak-asia-case-q08",
+      "difficulty": "easy",
+      "q": "CERT-In's advice for any job or earning offer that asks you to pay first is what?",
+      "options": ["Never pay for a job offer", "Pay only half up front", "Pay only by UPI", "Pay if friends have joined"],
+      "answer": 0,
+      "explanation": "CERT-In's 2024 advisory tells people never to pay for a job offer; schemes like Speak Asia asked joiners to pay a fee first."
+    },
+    {
+      "id": "speak-asia-case-q09",
+      "difficulty": "easy",
+      "q": "Speak Asia's scheme was run mainly through what?",
+      "options": ["Post offices", "Bank branches", "The internet", "Village panchayats"],
+      "answer": 2,
+      "explanation": "Speak Asia Online signed up members and gave them surveys over the internet."
+    },
+    {
+      "id": "speak-asia-case-q10",
+      "difficulty": "easy",
+      "q": "Which agency registered a money-laundering case in the Speak Asia matter in 2012?",
+      "options": ["Enforcement Directorate", "National Investigation Agency", "Narcotics Control Bureau", "Directorate of Revenue Intelligence"],
+      "answer": 0,
+      "explanation": "The ED registered a money-laundering case in 2012 and attached about Rs 101 crore in bank balances."
+    },
+    {
+      "id": "speak-asia-case-q11",
+      "difficulty": "medium",
+      "q": "In which month was Speak Asia shut down?",
+      "options": ["August", "January", "December", "May"],
+      "answer": 3,
+      "explanation": "The authorities shut Speak Asia down in May 2011."
+    },
+    {
+      "id": "speak-asia-case-q12",
+      "difficulty": "medium",
+      "q": "What did the ED attach in the Speak Asia case?",
+      "options": ["Farmland in Punjab", "Gold bars in a vault", "A fleet of bike taxis", "About Rs 101 crore in bank balances"],
+      "answer": 3,
+      "explanation": "The ED attached about Rs 101 crore lying in bank accounts under its money-laundering case."
+    },
+    {
+      "id": "speak-asia-case-q13",
+      "difficulty": "medium",
+      "q": "Mumbai's Economic Offences Wing, which charged the Speak Asia accused, is a part of which force?",
+      "options": ["Maharashtra Anti-Terrorism Squad", "Mumbai Police", "Enforcement Directorate", "Central Bureau of Investigation"],
+      "answer": 1,
+      "explanation": "The EOW is a specialised wing of the Mumbai Police that handles large financial frauds."
+    },
+    {
+      "id": "speak-asia-case-q14",
+      "difficulty": "medium",
+      "q": "About how many people joined Speak Asia as panelists, by the various accounts?",
+      "options": ["A few thousand", "Only its staff", "A few hundred", "Lakhs of people"],
+      "answer": 3,
+      "explanation": "Accounts vary from about 19 to 24 lakh panelists, all of whom paid a fee to join."
+    },
+    {
+      "id": "speak-asia-case-q15",
+      "difficulty": "medium",
+      "q": "In which month did Mumbai's EOW file the Speak Asia charge-sheet?",
+      "options": ["August", "December", "May", "February"],
+      "answer": 1,
+      "explanation": "The EOW filed the charge-sheet of over 5,000 pages in December 2013."
+    },
+    {
+      "id": "speak-asia-case-q16",
+      "difficulty": "medium",
+      "q": "Which present-day scam also promises pay for simple online work, paying small sums at first?",
+      "options": ["SIM-swap fraud", "Task scam", "Digital arrest scam", "Card skimming"],
+      "answer": 1,
+      "explanation": "In task scams, people are paid small amounts for liking videos or rating places, then asked for larger deposits that are frozen."
+    },
+    {
+      "id": "speak-asia-case-q17",
+      "difficulty": "medium",
+      "q": "What does it mean that Mumbai's EOW filed a charge-sheet in the Speak Asia case?",
+      "options": ["It placed charges before a court", "The money was refunded", "The case was closed", "The accused were convicted"],
+      "answer": 0,
+      "explanation": "A charge-sheet lays out charges and evidence for trial; it is not a verdict, and only a court can convict."
+    },
+    {
+      "id": "speak-asia-case-q18",
+      "difficulty": "medium",
+      "q": "Under which law did the ED register its 2012 case in the Speak Asia matter?",
+      "options": ["Consumer Protection Act", "Prevention of Money Laundering Act", "Foreign Contribution Act", "Information Technology Act"],
+      "answer": 1,
+      "explanation": "The ED's case was registered under the PMLA, which lets it attach money it says came from crime."
+    },
+    {
+      "id": "speak-asia-case-q19",
+      "difficulty": "medium",
+      "q": "Which 1978 law bans money-circulation schemes, the kind in which money passes up from new joiners?",
+      "options": ["Societies Registration Act", "Chit Funds Act", "Prize Chits and Money Circulation Schemes Act", "Indian Contract Act"],
+      "answer": 2,
+      "explanation": "The Prize Chits and Money Circulation Schemes (Banning) Act 1978 bans prize chits and money circulation; the Chit Funds Act of 1982 regulates lawful chits."
+    },
+    {
+      "id": "speak-asia-case-q20",
+      "difficulty": "medium",
+      "q": "Where should a person in India report an online earning scheme that has taken their money?",
+      "options": ["A WhatsApp group of members", "The scheme's own helpline", "The scheme's top recruiter", "1930 or cybercrime.gov.in"],
+      "answer": 3,
+      "explanation": "Financial cyber fraud is reported on the 1930 helpline or the National Cyber Crime Reporting Portal, cybercrime.gov.in."
+    },
+    {
+      "id": "speak-asia-case-q21",
+      "difficulty": "medium",
+      "q": "According to the US FTC, a multi-level marketing business is an illegal pyramid when rewards come mainly from what?",
+      "options": ["Recruiting new members", "Government subsidies", "Interest on bank deposits", "Selling to real customers"],
+      "answer": 0,
+      "explanation": "The FTC says an MLM becomes a pyramid when pay depends mainly on recruitment rather than retail sales; most participants lose money."
+    },
+    {
+      "id": "speak-asia-case-q22",
+      "difficulty": "medium",
+      "q": "Which global scheme on this deck, launched in 2014, was sold through a pyramid of recruiters?",
+      "options": ["Barings", "Wirecard", "OneCoin", "Enron"],
+      "answer": 2,
+      "explanation": "OneCoin was pitched as a cryptocurrency and sold through layers of recruiters; US authorities put losses at over $4 billion."
+    },
+    {
+      "id": "speak-asia-case-q23",
+      "difficulty": "hard",
+      "q": "In which year were India's Consumer Protection (Direct Selling) Rules, barring pyramid and money-circulation schemes, notified?",
+      "options": ["2013", "2016", "2011", "2021"],
+      "answer": 3,
+      "explanation": "The Direct Selling Rules were notified on 28 December 2021 and bar direct sellers from promoting pyramid or money-circulation schemes."
+    },
+    {
+      "id": "speak-asia-case-q24",
+      "difficulty": "hard",
+      "q": "Which US agency defines when a multi-level marketing business becomes an illegal pyramid?",
+      "options": ["Federal Reserve", "Federal Trade Commission", "Federal Communications Commission", "Federal Deposit Insurance Corporation"],
+      "answer": 1,
+      "explanation": "The FTC's guidance on multi-level marketing explains how to tell a lawful business from an illegal pyramid scheme."
+    },
+    {
+      "id": "speak-asia-case-q25",
+      "difficulty": "hard",
+      "q": "In July 2011, after complaints from members, Mumbai's EOW arrested which Speak Asia executive and three others?",
+      "options": ["Its statutory auditor", "Its chief operating officer", "Its government liaison officer", "Its Singapore bank manager"],
+      "answer": 1,
+      "explanation": "The Economic Offences Wing arrested Speak Asia's chief operating officer and three others in July 2011, two months after the scheme was shut down."
+    },
+    {
+      "id": "speak-asia-case-q26",
+      "difficulty": "hard",
+      "q": "In December 2023 the government blocked over 100 websites running which scam, which also promised pay for online tasks?",
+      "options": ["Lottery prize scams", "Fake loan apps", "Digital arrest calls", "Task-based part-time job scams"],
+      "answer": 3,
+      "explanation": "I4C's threat analytics unit identified the sites, run by overseas actors, and MeitY blocked them under the IT Act."
+    },
+    {
+      "id": "speak-asia-case-q27",
+      "difficulty": "hard",
+      "q": "In which country was Speak Asia Online's parent company registered?",
+      "options": ["Malaysia", "Mauritius", "Hong Kong", "Singapore"],
+      "answer": 3,
+      "explanation": "Speak Asia Online was run by a Singapore-registered company, which took fees from lakhs of panelists in India."
+    },
+    {
+      "id": "speak-asia-case-q28",
+      "difficulty": "hard",
+      "q": "Under the 1978 Prize Chits and Money Circulation Schemes Act, what is the maximum prison term for running such a scheme?",
+      "options": ["Ten years", "Life", "Three years", "Three months"],
+      "answer": 2,
+      "explanation": "Section 4 provides up to three years, a fine up to Rs 5,000, or both, with a minimum of one year without special reasons."
+    },
+    {
+      "id": "speak-asia-case-q29",
+      "difficulty": "hard",
+      "q": "In 2011 officials said Speak Asia, though it signed up lakhs of Indians, had not done what in India?",
+      "options": ["Held money in bank accounts", "Registered as a company", "Run its website for Indians", "Taken fees from members"],
+      "answer": 1,
+      "explanation": "Speak Asia was run from Singapore and, officials said in 2011, had not registered as a company in India."
+    },
+    {
+      "id": "speak-asia-case-q30",
+      "difficulty": "hard",
+      "q": "Which body maintains the National Cyber Crime Reporting Portal, where online earning frauds can be reported?",
+      "options": ["SEBI, in Mumbai", "CERT-In, under MeitY", "I4C, under the Home Ministry", "NPCI, in Mumbai"],
+      "answer": 2,
+      "explanation": "The Indian Cyber Crime Coordination Centre runs cybercrime.gov.in and the 1930 helpline; CERT-In handles cyber-security incidents."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "sahara-sebi-case",
+  "questions": [
+    {
+      "id": "sahara-sebi-case-q01",
+      "difficulty": "easy",
+      "q": "Through which regulator did the Supreme Court order two Sahara companies to refund investors in 2012?",
+      "options": ["IRDAI", "NABARD", "SEBI", "RBI"],
+      "answer": 2,
+      "explanation": "The court ordered the refunds to be made through SEBI, which had first acted against the bond sales."
+    },
+    {
+      "id": "sahara-sebi-case-q02",
+      "difficulty": "easy",
+      "q": "Which Sahara chief was jailed in 2014 in the Sahara–SEBI case?",
+      "options": ["Vijay Mallya", "Sudipta Sen", "Gautam Kundu", "Subrata Roy"],
+      "answer": 3,
+      "explanation": "Subrata Roy founded the Sahara group in 1978 and led it until his death."
+    },
+    {
+      "id": "sahara-sebi-case-q03",
+      "difficulty": "easy",
+      "q": "What kind of bonds had the two Sahara companies sold to millions of people?",
+      "options": ["Sovereign gold bonds", "Optionally fully convertible debentures", "Perpetual preference shares", "Tax-free infrastructure bonds"],
+      "answer": 1,
+      "explanation": "Sahara raised the money through optionally fully convertible debentures, or OFCDs, sold through a vast agent network."
+    },
+    {
+      "id": "sahara-sebi-case-q04",
+      "difficulty": "easy",
+      "q": "Who mainly bought the Sahara OFCDs, according to the case record?",
+      "options": ["Insurance companies", "Public sector banks", "Small investors across India", "Foreign pension funds"],
+      "answer": 2,
+      "explanation": "The bonds were sold through agents to millions of small investors, many in small towns, which is why SEBI treated it as a public issue."
+    },
+    {
+      "id": "sahara-sebi-case-q05",
+      "difficulty": "easy",
+      "q": "In which year did Subrata Roy die?",
+      "options": ["2014", "2018", "2023", "2021"],
+      "answer": 2,
+      "explanation": "Subrata Roy died on 14 November 2023, with the Sahara refund matter unresolved."
+    },
+    {
+      "id": "sahara-sebi-case-q06",
+      "difficulty": "easy",
+      "q": "In which city was the Sahara India Pariwar headquartered?",
+      "options": ["Kanpur", "Lucknow", "Kolkata", "Patna"],
+      "answer": 1,
+      "explanation": "The Sahara group was run from Lucknow, where its sprawling Sahara Shahar campus stood."
+    },
+    {
+      "id": "sahara-sebi-case-q07",
+      "difficulty": "easy",
+      "q": "Why was Subrata Roy jailed in 2014?",
+      "options": ["For an election offence", "For not obeying the refund order", "For a tax raid on his offices", "For a road accident case"],
+      "answer": 1,
+      "explanation": "The Supreme Court sent him to jail in 2014 because Sahara had not complied with its orders to refund the investors."
+    },
+    {
+      "id": "sahara-sebi-case-q08",
+      "difficulty": "easy",
+      "q": "In which Delhi jail was Subrata Roy held after 2014?",
+      "options": ["Yerawada Jail", "Tihar Jail", "Arthur Road Jail", "Puzhal Jail"],
+      "answer": 1,
+      "explanation": "Roy was held in Tihar Jail in Delhi, where the court let him hold talks on selling assets to raise money for the refunds."
+    },
+    {
+      "id": "sahara-sebi-case-q09",
+      "difficulty": "easy",
+      "q": "In which year did refunds to depositors of Sahara's co-operative societies begin through a government portal?",
+      "options": ["2023", "2020", "2016", "2012"],
+      "answer": 0,
+      "explanation": "The CRCS-Sahara refund portal opened on 18 July 2023 for depositors of four Sahara co-operative societies."
+    },
+    {
+      "id": "sahara-sebi-case-q10",
+      "difficulty": "easy",
+      "q": "By which honorific was Subrata Roy widely known?",
+      "options": ["Netaji", "Gurudev", "Bapuji", "Saharashri"],
+      "answer": 3,
+      "explanation": "Roy was called Saharashri within the group, which styled itself a family, the Sahara India Pariwar."
+    },
+    {
+      "id": "sahara-sebi-case-q11",
+      "difficulty": "medium",
+      "q": "At what rate of interest did the Supreme Court order the Sahara OFCD money refunded in 2012?",
+      "options": ["15% a year", "50% a year", "5% a year", "30% a year"],
+      "answer": 0,
+      "explanation": "The court ordered the money returned to investors with interest at 15% a year, through SEBI."
+    },
+    {
+      "id": "sahara-sebi-case-q12",
+      "difficulty": "medium",
+      "q": "Whom did the CRCS-Sahara refund portal repay?",
+      "options": ["Sahara's lending banks", "Sahara airline staff", "Sahara OFCD bondholders", "Sahara co-operative depositors"],
+      "answer": 3,
+      "explanation": "The portal repaid depositors of four Sahara co-operative societies, a different group from the OFCD holders in the SEBI case."
+    },
+    {
+      "id": "sahara-sebi-case-q13",
+      "difficulty": "medium",
+      "q": "Which ministry runs the CRCS-Sahara refund portal?",
+      "options": ["Ministry of Corporate Affairs", "Ministry of Cooperation", "Ministry of Consumer Affairs", "Ministry of Finance"],
+      "answer": 1,
+      "explanation": "The portal is run under the Central Registrar of Cooperative Societies, which falls under the Ministry of Cooperation."
+    },
+    {
+      "id": "sahara-sebi-case-q14",
+      "difficulty": "medium",
+      "q": "In the CRCS-Sahara portal, what does CRCS stand for?",
+      "options": ["Central Registry of Credit Schemes", "Central Refund and Claims Service", "Central Registrar of Cooperative Societies", "Committee for Recovery of Cooperative Savings"],
+      "answer": 2,
+      "explanation": "The Central Registrar of Cooperative Societies oversees multi-state co-operatives, including the four Sahara societies."
+    },
+    {
+      "id": "sahara-sebi-case-q15",
+      "difficulty": "medium",
+      "q": "Sahara argued its OFCDs were a private placement; what did the courts hold them to be?",
+      "options": ["A bank deposit", "A gift scheme", "A public issue", "A chit fund"],
+      "answer": 2,
+      "explanation": "Because the bonds were offered to millions of people, the courts held them to be a public issue, subject to SEBI's rules."
+    },
+    {
+      "id": "sahara-sebi-case-q16",
+      "difficulty": "medium",
+      "q": "Subrata Roy was the subject of an episode of which 2020 Netflix documentary series?",
+      "options": ["Trial by Fire", "Delhi Crime", "Scam 1992", "Bad Boy Billionaires: India"],
+      "answer": 3,
+      "explanation": "Bad Boy Billionaires: India had episodes on Subrata Roy, Vijay Mallya and Nirav Modi."
+    },
+    {
+      "id": "sahara-sebi-case-q17",
+      "difficulty": "medium",
+      "q": "Which hill township near Lonavala was the Sahara group's showpiece project?",
+      "options": ["Aamby Valley City", "Lavasa", "Mahabaleshwar", "Matheran"],
+      "answer": 0,
+      "explanation": "Aamby Valley City in the Sahyadri hills was Sahara's luxury township, and the Supreme Court later ordered it put up for auction."
+    },
+    {
+      "id": "sahara-sebi-case-q18",
+      "difficulty": "medium",
+      "q": "Sahara co-owned a Formula One team with which businessman from the Kingfisher card?",
+      "options": ["Vijay Mallya", "Nirav Modi", "Naresh Goyal", "Rana Kapoor"],
+      "answer": 0,
+      "explanation": "Sahara bought into Mallya's Force India team in 2011, and it raced as Sahara Force India."
+    },
+    {
+      "id": "sahara-sebi-case-q19",
+      "difficulty": "medium",
+      "q": "In 2016 Subrata Roy came out of Tihar Jail on what basis?",
+      "options": ["Acquittal at trial", "Parole granted by the Supreme Court", "Completion of his sentence", "A presidential pardon"],
+      "answer": 1,
+      "explanation": "The Supreme Court granted him parole in 2016 and went on extending it, while the refund dispute continued."
+    },
+    {
+      "id": "sahara-sebi-case-q20",
+      "difficulty": "medium",
+      "q": "Which two Sahara companies did the 2012 Supreme Court order concern?",
+      "options": ["SIRECL and SHICL", "SIRECL and SCCSL", "SIFCL and SHICL", "SHICL and AVCL"],
+      "answer": 0,
+      "explanation": "Sahara India Real Estate Corporation (SIRECL) and Sahara Housing Investment Corporation (SHICL) had sold the OFCDs."
+    },
+    {
+      "id": "sahara-sebi-case-q21",
+      "difficulty": "medium",
+      "q": "Which Bengal deposit group, on another card, collapsed in 2013, months after the Sahara order?",
+      "options": ["PACL", "Agri Gold", "Saradha", "Speak Asia"],
+      "answer": 2,
+      "explanation": "The Saradha group of Kolkata collapsed in April 2013; Speak Asia was shut in 2011 and PACL faced SEBI's order in 2014."
+    },
+    {
+      "id": "sahara-sebi-case-q22",
+      "difficulty": "medium",
+      "q": "Which tribunal hears appeals against SEBI orders, as Sahara's did?",
+      "options": ["National Company Law Tribunal", "Central Administrative Tribunal", "Securities Appellate Tribunal", "Debts Recovery Tribunal"],
+      "answer": 2,
+      "explanation": "Appeals against SEBI orders go to the Securities Appellate Tribunal and then to the Supreme Court."
+    },
+    {
+      "id": "sahara-sebi-case-q23",
+      "difficulty": "hard",
+      "q": "Under the Companies Act 1956, an offer of securities to at least how many people was a public issue?",
+      "options": ["50", "5", "5,000", "500"],
+      "answer": 0,
+      "explanation": "An offer to 50 or more persons counted as a public issue; Sahara's OFCDs reached millions, so SEBI's rules applied."
+    },
+    {
+      "id": "sahara-sebi-case-q24",
+      "difficulty": "hard",
+      "q": "Which SEBI whole-time member passed the 2011 order directing Sahara to refund the OFCD money?",
+      "options": ["C. B. Bhave", "U. K. Sinha", "Rajeev Kumar Agarwal", "K. M. Abraham"],
+      "answer": 3,
+      "explanation": "K. M. Abraham's order of June 2011 was upheld on appeal and then by the Supreme Court in August 2012."
+    },
+    {
+      "id": "sahara-sebi-case-q25",
+      "difficulty": "hard",
+      "q": "Which Union minister launched the CRCS-Sahara refund portal?",
+      "options": ["Nirmala Sitharaman", "Piyush Goyal", "Ashwini Vaishnaw", "Amit Shah"],
+      "answer": 3,
+      "explanation": "Amit Shah, as Minister of Cooperation, launched the portal on 18 July 2023 for depositors of the four Sahara co-operatives."
+    },
+    {
+      "id": "sahara-sebi-case-q26",
+      "difficulty": "hard",
+      "q": "The Sahara group's airline, Air Sahara, was bought in 2007 by which airline?",
+      "options": ["Kingfisher Airlines", "SpiceJet", "IndiGo", "Jet Airways"],
+      "answer": 3,
+      "explanation": "Jet Airways bought Air Sahara in 2007 and renamed it JetLite."
+    },
+    {
+      "id": "sahara-sebi-case-q27",
+      "difficulty": "hard",
+      "q": "Who was SEBI's chairman when the Supreme Court ruled against Sahara in August 2012?",
+      "options": ["C. B. Bhave", "U. K. Sinha", "Ajay Tyagi", "M. Damodaran"],
+      "answer": 1,
+      "explanation": "U. K. Sinha headed SEBI from 2011 to 2017, the years of the Sahara refund orders and Roy's jailing."
+    },
+    {
+      "id": "sahara-sebi-case-q28",
+      "difficulty": "hard",
+      "q": "An \"optionally fully convertible\" debenture, as Sahara sold, may be converted by the holder into what?",
+      "options": ["Equity shares", "Fixed deposits", "Gold bonds", "Land titles"],
+      "answer": 0,
+      "explanation": "The holder can choose to convert the debenture into the company's shares; otherwise it is repaid like a bond."
+    },
+    {
+      "id": "sahara-sebi-case-q29",
+      "difficulty": "hard",
+      "q": "In which city did Subrata Roy die?",
+      "options": ["New Delhi", "Mumbai", "Lucknow", "Kolkata"],
+      "answer": 1,
+      "explanation": "Roy died in a Mumbai hospital on 14 November 2023 after a long illness."
+    },
+    {
+      "id": "sahara-sebi-case-q30",
+      "difficulty": "hard",
+      "q": "Which other collective scheme on this deck did SEBI order in 2014 to refund about Rs 49,100 crore?",
+      "options": ["PACL", "Saradha", "Heera Gold", "Speak Asia"],
+      "answer": 0,
+      "explanation": "SEBI's order of 22 August 2014 against PACL was another giant refund case, later handed by the Supreme Court to the Lodha Committee."
+    }
+  ]
+}

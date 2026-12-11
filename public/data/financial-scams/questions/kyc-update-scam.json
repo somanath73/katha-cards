@@ -1,0 +1,245 @@
+{
+  "cardId": "kyc-update-scam",
+  "questions": [
+    {
+      "id": "kyc-update-scam-q01",
+      "difficulty": "easy",
+      "q": "What does KYC stand for in banking?",
+      "options": ["Know Your Credit", "Know Your Customer", "Keep Your Card", "Key Yield Certificate"],
+      "answer": 1,
+      "explanation": "KYC is the process by which banks verify who their customers are, which is why fraudsters find it a convincing excuse."
+    },
+    {
+      "id": "kyc-update-scam-q02",
+      "difficulty": "easy",
+      "q": "A caller says your account will be blocked today unless you share the OTP just sent to you. What should you do?",
+      "options": ["Hang up and call the bank's official number", "Share it quickly to avoid the block", "Read out only half of the OTP", "Ask for an employee ID, then share it"],
+      "answer": 0,
+      "explanation": "Banks do not ask for OTPs or PINs on calls; end the call and contact the bank yourself through its official channels."
+    },
+    {
+      "id": "kyc-update-scam-q03",
+      "difficulty": "easy",
+      "q": "Which threat does the KYC update scam use to create panic?",
+      "options": ["Your exam result is withheld", "A relative has been arrested", "You have won a lottery prize", "Your account or SIM will be blocked"],
+      "answer": 3,
+      "explanation": "The message claims the account or SIM will be blocked unless KYC is updated at once, so the target acts in a hurry."
+    },
+    {
+      "id": "kyc-update-scam-q04",
+      "difficulty": "easy",
+      "q": "Where can you report a suspected KYC fraud call or SMS, even if no money was lost?",
+      "options": ["DigiLocker", "eMigrate", "Chakshu", "SCORES"],
+      "answer": 2,
+      "explanation": "Chakshu, on the Sanchar Saathi platform, takes reports of suspected fraud calls and messages so the numbers can be acted on."
+    },
+    {
+      "id": "kyc-update-scam-q05",
+      "difficulty": "easy",
+      "q": "If money has already been taken after a KYC call, which helpline should you call?",
+      "options": ["1909", "1800 11 3090", "14422", "1930"],
+      "answer": 3,
+      "explanation": "1930 is the national cyber-fraud helpline; a quick report helps banks freeze the money before it is moved on."
+    },
+    {
+      "id": "kyc-update-scam-q06",
+      "difficulty": "easy",
+      "q": "Where should you find the number to call your bank about a KYC message?",
+      "options": ["The SMS you received", "The bank's official website or branch", "A social media post", "The first internet search result"],
+      "answer": 1,
+      "explanation": "RBI advises contacting the bank directly through numbers on its official website or at the branch, never ones the message supplies."
+    },
+    {
+      "id": "kyc-update-scam-q07",
+      "difficulty": "easy",
+      "q": "Why do KYC scam messages insist you act within hours?",
+      "options": ["To rush you before you can check", "Because banks close at night", "Because KYC law demands same-day updates", "To save you a late fee"],
+      "answer": 0,
+      "explanation": "RBI names false urgency as a warning sign; genuine KYC updates do not need to be done within hours on a stranger's word."
+    },
+    {
+      "id": "kyc-update-scam-q08",
+      "difficulty": "easy",
+      "q": "A \"bank officer\" asks you to install an app from a link to finish your KYC. What is the danger?",
+      "options": ["It can hand your data or phone to fraudsters", "It will charge you a monthly fee", "It will slow down your phone", "It will change your phone's language"],
+      "answer": 0,
+      "explanation": "RBI warns that KYC fraudsters ask customers to install unverified apps through links, which can capture details or give control."
+    },
+    {
+      "id": "kyc-update-scam-q09",
+      "difficulty": "easy",
+      "q": "Which regulator issued a caution in February 2024 against frauds in the name of KYC updation?",
+      "options": ["IRDAI", "TRAI", "RBI", "SEBI"],
+      "answer": 2,
+      "explanation": "RBI's press release of 2 February 2024 warned of calls, SMS and emails seeking KYC details and listed what never to share."
+    },
+    {
+      "id": "kyc-update-scam-q10",
+      "difficulty": "easy",
+      "q": "Which of these does RBI say you should never share with anyone?",
+      "options": ["Your bank's official helpline", "Your bank's branch address", "Your branch's opening hours", "Your OTP or card PIN"],
+      "answer": 3,
+      "explanation": "RBI lists login details, card details, PINs, passwords and OTPs as things never to share, whoever asks."
+    },
+    {
+      "id": "kyc-update-scam-q11",
+      "difficulty": "medium",
+      "q": "Chakshu is a feature of Sanchar Saathi, run by which government department?",
+      "options": ["Department of Consumer Affairs", "Department of Posts", "Department of Financial Services", "Department of Telecommunications"],
+      "answer": 3,
+      "explanation": "Sanchar Saathi is the Department of Telecommunications' citizen platform for reporting fraud and managing mobile connections."
+    },
+    {
+      "id": "kyc-update-scam-q12",
+      "difficulty": "medium",
+      "q": "Under TRAI's 2025 direction, genuine service calls from commercial banks come from which number series?",
+      "options": ["1600", "1909", "1930", "140"],
+      "answer": 0,
+      "explanation": "From 1 January 2026, commercial banks had to make service and transaction calls from 1600-series numbers."
+    },
+    {
+      "id": "kyc-update-scam-q13",
+      "difficulty": "medium",
+      "q": "If you share an OTP with a KYC caller and money is taken, how do RBI's liability rules treat the loss until you report it?",
+      "options": ["The bank refunds it in full", "You bear it", "The telecom company covers it", "The government pays it back"],
+      "answer": 1,
+      "explanation": "RBI's 2017 rules treat sharing credentials as customer negligence, so the customer bears the loss until the fraud is reported."
+    },
+    {
+      "id": "kyc-update-scam-q14",
+      "difficulty": "medium",
+      "q": "Do banks ask customers to refresh their KYC from time to time?",
+      "options": ["No, KYC is done only once", "Only when you change your phone", "Yes, every single month", "Yes, at intervals based on risk"],
+      "answer": 3,
+      "explanation": "RBI's KYC rules require periodic updates, more often for higher-risk customers, which is why the scam's pretext sounds plausible."
+    },
+    {
+      "id": "kyc-update-scam-q15",
+      "difficulty": "medium",
+      "q": "What does RBI call fraudulent phone calls that cite KYC updates or SIM unblocking?",
+      "options": ["Skimming", "Phishing", "Vishing", "Spoofing"],
+      "answer": 2,
+      "explanation": "RBI's January 2022 caution described vishing calls posing as bank or telecom staff and citing KYC or SIM unblocking."
+    },
+    {
+      "id": "kyc-update-scam-q16",
+      "difficulty": "medium",
+      "q": "Besides a bank account, KYC scam messages commonly claim what else will be blocked?",
+      "options": ["Your mobile SIM", "Your driving licence", "Your passport", "Your voter ID"],
+      "answer": 0,
+      "explanation": "Fake telecom KYC messages claim the SIM will be switched off, pushing the target to call a number or open a link."
+    },
+    {
+      "id": "kyc-update-scam-q17",
+      "difficulty": "medium",
+      "q": "You realise you shared an OTP with a KYC caller. What should you do first?",
+      "options": ["Wait for the bank to call you", "Call your bank to freeze the account", "Call back the fraudster's number", "Uninstall your banking app"],
+      "answer": 1,
+      "explanation": "Alert the bank at once to stop further debits, then report on 1930 or cybercrime.gov.in."
+    },
+    {
+      "id": "kyc-update-scam-q18",
+      "difficulty": "medium",
+      "q": "Why is searching online for your bank's helpline risky when checking a KYC message?",
+      "options": ["Search engines charge for calls", "Helplines work only at branches", "Search listings can show fraudsters' numbers", "Banks have no helplines"],
+      "answer": 2,
+      "explanation": "Police and RBI warn that numbers found through internet search or map listings may be fake; use the bank's official website or app."
+    },
+    {
+      "id": "kyc-update-scam-q19",
+      "difficulty": "medium",
+      "q": "Why is sharing an OTP so dangerous?",
+      "options": ["It deletes your bank account", "It lets someone approve a payment as you", "It changes your mobile number", "It reveals your home address"],
+      "answer": 1,
+      "explanation": "An OTP is the final key that approves a login or transaction, so whoever has it can act in your name."
+    },
+    {
+      "id": "kyc-update-scam-q20",
+      "difficulty": "medium",
+      "q": "What is the name of RBI's public awareness campaign on frauds and safe banking?",
+      "options": ["RBI Kehta Hai", "Jago Grahak Jago", "Mutual Funds Sahi Hai", "Satyamev Jayate"],
+      "answer": 0,
+      "explanation": "RBI Kehta Hai carries RBI's safety messages; Jago Grahak Jago is the consumer affairs campaign and Mutual Funds Sahi Hai is AMFI's."
+    },
+    {
+      "id": "kyc-update-scam-q21",
+      "difficulty": "medium",
+      "q": "On which national portal can you file a complaint after losing money to a KYC scam?",
+      "options": ["cybercrime.gov.in", "sancharsaathi.gov.in", "rbi.org.in", "scores.sebi.gov.in"],
+      "answer": 0,
+      "explanation": "The National Cyber Crime Reporting Portal takes complaints of financial cyber fraud; Chakshu is for suspected calls without a loss."
+    },
+    {
+      "id": "kyc-update-scam-q22",
+      "difficulty": "medium",
+      "q": "What does a genuine bank do if your KYC is due for an update?",
+      "options": ["Sends a link to an unknown app", "Asks for your OTP over the phone", "Informs you and asks you to use its own channels", "Threatens to block you within hours"],
+      "answer": 2,
+      "explanation": "RBI advises that on any request for KYC updation you contact your bank directly, through numbers on its official website or at the branch."
+    },
+    {
+      "id": "kyc-update-scam-q23",
+      "difficulty": "hard",
+      "q": "In which year was Chakshu, the facility for reporting suspected fraud calls and messages, launched?",
+      "options": ["2016", "2024", "2019", "2021"],
+      "answer": 1,
+      "explanation": "Chakshu was launched on 4 March 2024 by the telecom minister Ashwini Vaishnaw as part of Sanchar Saathi."
+    },
+    {
+      "id": "kyc-update-scam-q24",
+      "difficulty": "hard",
+      "q": "Under TRAI's rules, which number series is used for promotional calls?",
+      "options": ["155260", "140", "1930", "1600"],
+      "answer": 1,
+      "explanation": "Promotional calls use the 140 series and can be blocked through Do-Not-Disturb, unlike 1600-series service calls."
+    },
+    {
+      "id": "kyc-update-scam-q25",
+      "difficulty": "hard",
+      "q": "Which regulator directed banks and other financial firms to use the 1600 number series for service calls?",
+      "options": ["NPCI", "SEBI", "TRAI", "RBI"],
+      "answer": 2,
+      "explanation": "TRAI's direction of 19 November 2025 set deadlines for entities regulated by RBI, SEBI and PFRDA to shift to 1600 numbers."
+    },
+    {
+      "id": "kyc-update-scam-q26",
+      "difficulty": "hard",
+      "q": "In RBI's KYC rules, what are documents such as a passport, voter ID or Aadhaar called?",
+      "options": ["Proof of standing papers", "Know-your-customer slips", "Certified identity notes", "Officially valid documents"],
+      "answer": 3,
+      "explanation": "RBI's KYC directions list \"officially valid documents\" that banks may accept to verify identity and address."
+    },
+    {
+      "id": "kyc-update-scam-q27",
+      "difficulty": "hard",
+      "q": "Which body runs India's Central KYC Records Registry?",
+      "options": ["NSDL", "CIBIL", "NPCI", "CERSAI"],
+      "answer": 3,
+      "explanation": "CERSAI operates the Central KYC Records Registry, which lets regulated firms share a customer's verified KYC record."
+    },
+    {
+      "id": "kyc-update-scam-q28",
+      "difficulty": "hard",
+      "q": "In which year did RBI first issue its Master Direction on Know Your Customer?",
+      "options": ["2016", "2005", "2020", "2010"],
+      "answer": 0,
+      "explanation": "RBI's KYC Master Direction of 2016, amended many times since, sets out how banks verify and update customer identity."
+    },
+    {
+      "id": "kyc-update-scam-q29",
+      "difficulty": "hard",
+      "q": "Before its February 2024 release, RBI had already warned about KYC frauds in which year?",
+      "options": ["2018", "2021", "2015", "2012"],
+      "answer": 1,
+      "explanation": "RBI issued an earlier caution on KYC frauds on 13 September 2021, and again in 2022, before its 2024 release."
+    },
+    {
+      "id": "kyc-update-scam-q30",
+      "difficulty": "hard",
+      "q": "Which Sanchar Saathi facility lets you see the mobile connections registered in your name?",
+      "options": ["DND", "KYM", "TAFCOP", "CEIR"],
+      "answer": 2,
+      "explanation": "TAFCOP shows the connections in your name, useful after a SIM-related scam; CEIR is for blocking lost or stolen handsets."
+    }
+  ]
+}

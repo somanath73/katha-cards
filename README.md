@@ -53,7 +53,9 @@ as each card's `type`:
 
 The deck screen builds its filter chips from this map, the card face prints the
 key, and `scripts/validate-data.mjs` checks every card against it. Temples of
-India (regions), Pooja Vidhi, Poojas & Vrats and Traditional Foods work this way.
+India (regions), Pooja Process, Poojas & Vrats, Traditional Foods, Andhra
+Politics (leaders, parties, events, schemes, places) and Financial Scams (Indian
+cases, world cases, scam types, watchdogs, staying safe) work this way.
 
 Card artwork is generated, not stored: each card renders as an SVG tarot frame
 (emblem glyph + palette + roman numeral), so the whole deck weighs a few KB and
@@ -123,6 +125,56 @@ different answer positions, and refuses a bank with the wrong counts, a repeated
 option or an "all of the above". `--check` validates without writing. The card
 lists of these decks come from `scripts/seed-<deck>.mjs`.
 
+## Languages
+
+The app speaks English (the default), Telugu and Hindi. The choice sits on the
+first screen and in the profile, is remembered on the device (`katha-lang-v1`)
+and sets the page's `lang`. English is the source: a translation never changes
+an English data file, and whatever is not translated yet is shown in English.
+
+| What | Where | Loaded |
+| --- | --- | --- |
+| The app's own text, deck names and taglines | `src/i18n/en.js` (bundled), `te.js`, `hi.js` | only the chosen language's file |
+| Card titles, sub-titles, descriptions, a deck's own type labels | `public/data/<deck>/i18n/<lang>/cards.json` | with the deck |
+| Questions | `public/data/<deck>/i18n/<lang>/questions/<cardId>.json` | with the card's quiz |
+
+A translated question file holds text only — the question, the four options in
+the English order and the explanation. It has no answer key: the right answer
+is always read from the English bank. Every translated item also carries a hash
+of the English text it was made from, so when the English wording changes the
+app shows English for that item and the check below reports it as stale.
+
+Translations are written as text drafts and compiled, like the question banks:
+
+```
+node scripts/i18n-source.mjs <deck>                 # English text → .content/_i18n/src/<deck>/
+node scripts/i18n-source.mjs <deck> --first3        # the three questions a free player gets, 25 cards to a file
+node scripts/i18n-source.mjs <deck> --rest          # only what is not translated yet; lists what each language still needs
+.content/_i18n/<lang>/<deck>/cards-N.txt            # translated card text (git-ignored)
+.content/_i18n/<lang>/<deck>/first3-N.txt           # translated questions of many cards (git-ignored)
+.content/_i18n/<lang>/<deck>/<cardId>.txt           # one card's translated questions (git-ignored)
+node scripts/build-i18n.mjs <deck> <te|hi> [--cards a,b] [--check] [--warnings]
+node scripts/validate-i18n.mjs [deck] [te|hi]       # translated files line up with the English ones
+node scripts/validate-i18n.mjs --app                # the app's own text: every key, placeholder and script
+```
+
+A card's questions can be translated in pieces. The build joins a card's own
+draft with the shared drafts (`first3-N.txt`, `daily-N.txt`), in the English
+order. A bank that does not hold every question yet is partial: the app looks
+questions up by id and shows the missing ones in English.
+
+When an English question or card text is changed after it was translated, its
+translation is stale. The build remembers what each translation was compiled
+against (`.content/_i18n/<lang>/<deck>/_built/`, git-ignored), leaves a stale
+one out so that the app shows English for it, and lists its id. Translate it
+again and build; where the old translation still fits the new English, pass
+`--keep <cardId or questionId,...>` to the build. On a machine without those
+`_built` files the build cannot tell, so translate again before building there.
+
+A new piece of app text needs its key in all three files of `src/i18n/`;
+`validate-i18n.mjs --app` fails when one is missing. A new deck needs
+`deck.<id>.name` and `deck.<id>.tag` there too.
+
 ## Player progress
 
 Stored in localStorage under `katha-progress-v1`: per-card plays, best score
@@ -133,7 +185,7 @@ Stored in localStorage under `katha-progress-v1`: per-card plays, best score
 Every question already carries a `difficulty` of `easy` / `medium` / `hard`.
 
 - **Free** — only the **easy** questions, and the *same* fixed set each time.
-- **Premium** ($0.99/month) — a difficulty picker (all / easy / medium / hard)
+- **Premium** ($1/month) — a difficulty picker (all / easy / medium / hard)
   and a fresh, randomised, unseen-preferring draw across the full bank.
 
 Gating lives in `drawQuestions()` ([src/lib/random.js](src/lib/random.js)) and
@@ -143,10 +195,12 @@ the difficulty picker in the card reveal. Premium state is in
 Billing is **Stripe**. Two deployment options, both optional (the app works
 statically until you wire one up):
 
-- **Accounts mode (recommended)** — [`supabase/`](supabase/): magic-link sign-in,
-  server-verified entitlement, **content-protected** medium/hard questions (RLS),
-  cross-device progress sync, and a daily free allowance. Turns on when the
-  `VITE_SUPABASE_*` env vars are set (see [.env.example](.env.example) +
+- **Accounts mode (recommended)** — [`supabase/`](supabase/): Sign up / Sign in
+  (email and password, with an emailed link as the way back in), cross-device
+  progress sync and a daily free allowance. "Pay now" keeps using the Payment
+  Link below until `VITE_SERVER_CHECKOUT=true`, which adds server-verified
+  entitlement and **content-protected** medium/hard questions (RLS). Turns on
+  when the `VITE_SUPABASE_*` env vars are set (see [.env.example](.env.example) +
   [supabase/README](supabase/README.md)).
 - **No-accounts mode** — [`worker/`](worker/): a small Cloudflare Worker for
   Checkout + webhook + device/email entitlement (no login). Set `BILLING.apiBase`.

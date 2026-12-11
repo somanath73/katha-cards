@@ -1,0 +1,245 @@
+{
+  "cardId": "fatf",
+  "questions": [
+    {
+      "id": "fatf-q01",
+      "difficulty": "easy",
+      "q": "In which city was the Financial Action Task Force set up in 1989?",
+      "options": ["Paris", "Brussels", "Washington, DC", "Geneva"],
+      "answer": 0,
+      "explanation": "FATF was founded at a summit held in Paris in July 1989, and its secretariat is based in the same city."
+    },
+    {
+      "id": "fatf-q02",
+      "difficulty": "easy",
+      "q": "The FATF was set up to fight what, before adding terrorist financing to its work?",
+      "options": ["Tariff evasion", "Money laundering", "Currency manipulation", "Insider trading"],
+      "answer": 1,
+      "explanation": "FATF was created to fight money laundering; the financing of terrorism was added to its work later."
+    },
+    {
+      "id": "fatf-q03",
+      "difficulty": "easy",
+      "q": "In which year did India become a member of the FATF?",
+      "options": ["1989", "2018", "2010", "2001"],
+      "answer": 2,
+      "explanation": "India joined FATF as a full member in 2010, more than two decades after the body was founded."
+    },
+    {
+      "id": "fatf-q04",
+      "difficulty": "easy",
+      "q": "Which group of countries set up the FATF in 1989?",
+      "options": ["BRICS", "The G7", "OPEC", "The G20"],
+      "answer": 1,
+      "explanation": "The leaders of the G7 created FATF at their 1989 summit, amid concern over the laundering of drug money."
+    },
+    {
+      "id": "fatf-q05",
+      "difficulty": "easy",
+      "q": "FATF's list of \"jurisdictions under increased monitoring\" is popularly called what?",
+      "options": ["The red list", "The green list", "The grey list", "The white list"],
+      "answer": 2,
+      "explanation": "Countries on the grey list have agreed to fix weaknesses within set timeframes, under FATF's closer watch."
+    },
+    {
+      "id": "fatf-q06",
+      "difficulty": "easy",
+      "q": "FATF's core anti-money-laundering standards are known as what?",
+      "options": ["The 25 Core Principles", "The 10 Commandments", "The 12 Pillars", "The 40 Recommendations"],
+      "answer": 3,
+      "explanation": "The FATF Recommendations, 40 in number, set the global standard; the 25 Core Principles belong to the Basel Committee."
+    },
+    {
+      "id": "fatf-q07",
+      "difficulty": "easy",
+      "q": "In June 2024, FATF's mutual evaluation placed India in which category?",
+      "options": ["Regular follow-up", "Enhanced follow-up", "Increased monitoring", "Call for action"],
+      "answer": 0,
+      "explanation": "India's evaluation, adopted at the June 2024 plenary, put it in regular follow-up, reporting back on progress in the usual way."
+    },
+    {
+      "id": "fatf-q08",
+      "difficulty": "easy",
+      "q": "Which international organisation houses the FATF secretariat?",
+      "options": ["IMF", "OECD", "World Bank", "United Nations"],
+      "answer": 1,
+      "explanation": "The FATF secretariat sits at the Organisation for Economic Co-operation and Development in Paris."
+    },
+    {
+      "id": "fatf-q09",
+      "difficulty": "easy",
+      "q": "FATF's list of high-risk jurisdictions subject to a \"call for action\" is popularly called what?",
+      "options": ["The grey list", "The red list", "The watch list", "The black list"],
+      "answer": 3,
+      "explanation": "The black list names the highest-risk jurisdictions, against which FATF asks members to apply enhanced checks or countermeasures."
+    },
+    {
+      "id": "fatf-q10",
+      "difficulty": "easy",
+      "q": "How often does the FATF hold its plenary meetings?",
+      "options": ["Once a year", "Three times a year", "Every five years", "Every month"],
+      "answer": 1,
+      "explanation": "FATF's plenary, its decision-making body, meets three times a year and updates its lists after each meeting."
+    },
+    {
+      "id": "fatf-q11",
+      "difficulty": "medium",
+      "q": "In which city was the June 2024 FATF plenary that adopted India's mutual evaluation held?",
+      "options": ["Singapore", "Tokyo", "Paris", "New Delhi"],
+      "answer": 0,
+      "explanation": "The plenary in Singapore adopted India's mutual evaluation report in June 2024."
+    },
+    {
+      "id": "fatf-q12",
+      "difficulty": "medium",
+      "q": "What is FATF's peer review of a country's anti-money-laundering system called?",
+      "options": ["Article IV consultation", "Sovereign rating", "Stress test", "Mutual evaluation"],
+      "answer": 3,
+      "explanation": "In a mutual evaluation, assessors from other members review a country's laws and how well they work; Article IV reviews are the IMF's."
+    },
+    {
+      "id": "fatf-q13",
+      "difficulty": "medium",
+      "q": "After which event did FATF extend its mandate to terrorist financing?",
+      "options": ["The Enron collapse", "The Asian financial crisis", "The 9/11 attacks", "The dot-com crash"],
+      "answer": 2,
+      "explanation": "Within weeks of the attacks of September 2001, FATF added terrorist financing to its work."
+    },
+    {
+      "id": "fatf-q14",
+      "difficulty": "medium",
+      "q": "FATF's name in French gives which acronym?",
+      "options": ["BRI", "FMI", "OCDE", "GAFI"],
+      "answer": 3,
+      "explanation": "In French it is the Groupe d'action financière, GAFI; OCDE, FMI and BRI are the French names of the OECD, IMF and BIS."
+    },
+    {
+      "id": "fatf-q15",
+      "difficulty": "medium",
+      "q": "Which FATF-style regional body for the Asia-Pacific counts India as a member?",
+      "options": ["MONEYVAL", "ESAAMLG", "Asia/Pacific Group on Money Laundering", "GAFILAT"],
+      "answer": 2,
+      "explanation": "India belongs to the Asia/Pacific Group; MONEYVAL covers Europe, ESAAMLG eastern and southern Africa and GAFILAT Latin America."
+    },
+    {
+      "id": "fatf-q16",
+      "difficulty": "medium",
+      "q": "Which Indian official became FATF Vice-President in July 2026?",
+      "options": ["Sanjay Malhotra", "Vivek Aggarwal", "Tuhin Kanta Pandey", "Rahul Navin"],
+      "answer": 1,
+      "explanation": "Vivek Aggarwal, a senior Indian civil servant, was named FATF Vice-President for the year July 2026 to June 2027."
+    },
+    {
+      "id": "fatf-q17",
+      "difficulty": "medium",
+      "q": "FATF standards require every country to have a financial intelligence unit; what is India's called?",
+      "options": ["FIU-IND", "CERT-In", "SFIO", "CERSAI"],
+      "answer": 0,
+      "explanation": "The Financial Intelligence Unit–India receives suspicious transaction reports from banks and others under the PMLA."
+    },
+    {
+      "id": "fatf-q18",
+      "difficulty": "medium",
+      "q": "Which South Asian country was removed from FATF's grey list in October 2022 after four years on it?",
+      "options": ["Bangladesh", "Nepal", "Pakistan", "Sri Lanka"],
+      "answer": 2,
+      "explanation": "Pakistan was grey-listed in June 2018 and removed in October 2022 after completing its action plans."
+    },
+    {
+      "id": "fatf-q19",
+      "difficulty": "medium",
+      "q": "In 2018 and 2019, FATF extended its standards explicitly to which kind of business?",
+      "options": ["Casinos", "Virtual asset service providers", "Real-estate agents", "Dealers in gold"],
+      "answer": 1,
+      "explanation": "FATF's changes of 2018 and 2019 brought crypto exchanges and other virtual asset service providers under its standards."
+    },
+    {
+      "id": "fatf-q20",
+      "difficulty": "medium",
+      "q": "FATF's \"travel rule\" requires payment transfers, including crypto transfers, to carry what?",
+      "options": ["Sender and recipient details", "A tax stamp", "Central bank approval", "A fixed processing fee"],
+      "answer": 0,
+      "explanation": "The rule makes originator and beneficiary information travel with a transfer, so funds can be traced."
+    },
+    {
+      "id": "fatf-q21",
+      "difficulty": "medium",
+      "q": "FATF mutual evaluations rate a country on technical compliance and on what else?",
+      "options": ["Effectiveness", "Growth", "Profitability", "Liquidity"],
+      "answer": 0,
+      "explanation": "Technical compliance checks the laws on paper; effectiveness checks whether they work in practice."
+    },
+    {
+      "id": "fatf-q22",
+      "difficulty": "medium",
+      "q": "Which Indian law is the main one through which India meets FATF's anti-money-laundering standards?",
+      "options": ["The BUDS Act 2019", "The IT Act 2000", "FEMA 1999", "The PMLA 2002"],
+      "answer": 3,
+      "explanation": "The Prevention of Money Laundering Act 2002 criminalises laundering and sets up reporting duties for banks and others."
+    },
+    {
+      "id": "fatf-q23",
+      "difficulty": "hard",
+      "q": "At the 1989 G7 summit in Paris that set up FATF, by what name is the summit known?",
+      "options": ["Summit of Versailles", "Summit of the Arch", "Summit of the Louvre", "Summit of the Seine"],
+      "answer": 1,
+      "explanation": "The 1989 G7 meeting was held at the new Grande Arche de la Défense, hence the Summit of the Arch."
+    },
+    {
+      "id": "fatf-q24",
+      "difficulty": "hard",
+      "q": "Which FATF Recommendation covers new technologies, including virtual assets?",
+      "options": ["Recommendation 15", "Recommendation 1", "Recommendation 40", "Recommendation 29"],
+      "answer": 0,
+      "explanation": "Recommendation 15 deals with new technologies and, since 2018–19, virtual assets and their service providers."
+    },
+    {
+      "id": "fatf-q25",
+      "difficulty": "hard",
+      "q": "Which FATF Recommendation requires each country to set up a financial intelligence unit?",
+      "options": ["Recommendation 29", "Recommendation 15", "Recommendation 16", "Recommendation 10"],
+      "answer": 0,
+      "explanation": "Recommendation 29 covers FIUs; 10 is customer due diligence and 16 covers wire transfers, the travel rule."
+    },
+    {
+      "id": "fatf-q26",
+      "difficulty": "hard",
+      "q": "Besides its Asia-Pacific regional body, which other FATF-style regional body counts India as a member?",
+      "options": ["Caribbean FATF", "Eurasian Group", "GIABA", "MONEYVAL"],
+      "answer": 1,
+      "explanation": "India is a member of both the Asia/Pacific Group on Money Laundering and the Eurasian Group, the EAG."
+    },
+    {
+      "id": "fatf-q27",
+      "difficulty": "hard",
+      "q": "In which year did FATF first issue its 40 Recommendations?",
+      "options": ["2012", "2001", "1990", "1989"],
+      "answer": 2,
+      "explanation": "The first 40 Recommendations came in 1990, a year after FATF's founding; they were revised in 2012."
+    },
+    {
+      "id": "fatf-q28",
+      "difficulty": "hard",
+      "q": "Giles Thomson, who became FATF President on 1 July 2026, is from which country?",
+      "options": ["Canada", "Australia", "New Zealand", "United Kingdom"],
+      "answer": 3,
+      "explanation": "Thomson of the UK took office for two years from 1 July 2026, with India's Vivek Aggarwal as Vice-President."
+    },
+    {
+      "id": "fatf-q29",
+      "difficulty": "hard",
+      "q": "FATF standards require extra checks on \"politically exposed persons\". Who are they?",
+      "options": ["Foreign students", "Journalists covering politics", "People holding prominent public posts", "First-time voters"],
+      "answer": 2,
+      "explanation": "Politically exposed persons hold or held prominent public functions, so banks must apply enhanced due diligence to them."
+    },
+    {
+      "id": "fatf-q30",
+      "difficulty": "hard",
+      "q": "FATF asks countries to identify the person who ultimately owns or controls a company. What is that person called?",
+      "options": ["The company secretary", "The nominee director", "The registered agent", "The beneficial owner"],
+      "answer": 3,
+      "explanation": "Knowing the beneficial owner stops criminals hiding behind shell companies and nominees."
+    }
+  ]
+}

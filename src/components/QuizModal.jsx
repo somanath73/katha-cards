@@ -3,19 +3,29 @@ import confetti from 'canvas-confetti'
 import Emblem from './Emblem'
 import { CardBack } from './TarotCard'
 import { paletteFor } from '../data/palettes'
-import { drawQuestions, toRoman } from '../lib/random'
+import { drawQuestions, toRoman, withExtraQuestions } from '../lib/random'
 import { withV } from '../lib/imgver'
 import { sfx } from '../lib/sound'
 import { FREE_DAILY_DRAWS, freeDrawsLeft, noteFreeDraw } from '../lib/premium'
 import { fetchPremiumQuestions } from '../lib/account'
 import { BACKEND } from '../lib/supabase'
+import { useI18n } from '../i18n'
+import { fetchBankText, localizeQuestion } from '../i18n/data'
 
 const DIFF_TABS = ['all', 'easy', 'medium', 'hard']
 
+// `card` arrives with its title, sub-title and blurb already in the player's
+// language (the deck screen and the Daily Challenge see to that). The questions
+// are drawn from the English bank, which holds the answer key, and each one is
+// then shown in the player's language where a translation of it exists.
 export default function QuizModal({ card, categoryId, progress, premium, onUpgrade, onClose, daily = false, deckName }) {
+  const { t, rich, lang } = useI18n()
   const pal = paletteFor(card.palette)
   const imgSrc = card.image ? withV(`${import.meta.env.BASE_URL}data/${categoryId}/${card.image}`) : null
   const [bank, setBank] = useState(null)
+  // This card's questions in the chosen language: undefined while being fetched,
+  // null when there are none (English, or a card not translated yet).
+  const [bankText, setBankText] = useState(lang === 'en' ? null : undefined)
   const [missing, setMissing] = useState(false)
   const [flipped, setFlipped] = useState(false)
   const [stage, setStage] = useState('reveal') // reveal | quiz | result
@@ -47,16 +57,33 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
           retryRef.current = setTimeout(load, 4000)
         })
     load()
-    const t = setTimeout(() => {
+    const flipTimer = setTimeout(() => {
       setFlipped(true)
       sfx('flip')
     }, 350)
     return () => {
       dead = true
       clearTimeout(retryRef.current)
-      clearTimeout(t)
+      clearTimeout(flipTimer)
     }
   }, [card.id, categoryId])
+
+  useEffect(() => {
+    let dead = false
+    setBankText(lang === 'en' ? null : undefined)
+    if (lang !== 'en') {
+      fetchBankText(categoryId, card.id, lang).then((m) => {
+        if (!dead) setBankText(m)
+      })
+    }
+    return () => {
+      dead = true
+    }
+  }, [card.id, categoryId, lang])
+
+  // The draw button waits for both, so a round is never half in each language
+  // only because the translation arrived a moment late.
+  const ready = Boolean(bank) && bankText !== undefined
 
   const begin = async () => {
     const diff = daily ? 'hard' : premium ? difficulty : 'easy'
@@ -69,7 +96,7 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
       return
     }
     let pool = bank
-    // Content protection: in accounts mode the static bank holds only easy
+    // Content protection: in accounts mode the static bank may hold only the easy
     // questions — fetch the protected medium/hard set from the server.
     if (BACKEND && diff !== 'easy' && (premium || daily)) {
       let pq = premiumQs
@@ -79,11 +106,13 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
         setPremiumQs(pq)
         setLoadingPremium(false)
       }
-      pool = [...bank, ...pq]
+      pool = withExtraQuestions(bank, pq)
     }
     // premium:true forces a real difficulty-filtered draw — the daily challenge
     // serves Hard to everyone, regardless of the player's plan.
-    setQs(drawQuestions(pool, 3, progress.seenFor(card.id), { difficulty: diff, premium: premium || daily }))
+    const drawn = drawQuestions(pool, 3, progress.seenFor(card.id), { difficulty: diff, premium: premium || daily })
+    // Wording only: the answer index and the difficulty stay the English question's.
+    setQs(drawn.map((q) => localizeQuestion(q, bankText)))
     if (limited) noteFreeDraw()
     sfx('flip')
     setStage('quiz')
@@ -100,7 +129,7 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
   const pickDifficulty = (d) => {
     if (!premium && d !== 'easy') {
       sfx('locked')
-      onUpgrade(`"${d.charAt(0).toUpperCase() + d.slice(1)}" questions are a Premium feature.`)
+      onUpgrade(t('quiz.premiumFeature', { d: t(`diff.${d}`) }))
       return
     }
     sfx('tap')
@@ -138,6 +167,7 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
   }
 
   const q = qs[qi]
+  const bold = { b: (s) => <b>{s}</b> }
 
   return (
     <div className="modal" onClick={(e) => e.target === e.currentTarget && close()}>
@@ -145,7 +175,7 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
         className="modal-box"
         style={{ '--c1': pal.c1, '--c2': pal.c2, '--accent': pal.accent, '--glow': pal.glow }}
       >
-        <button className="modal-x" onClick={close} aria-label="Close">
+        <button className="modal-x" onClick={close} aria-label={t('quiz.close')}>
           ✕
         </button>
 
@@ -175,14 +205,14 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
               </div>
             </div>
             <p className="reveal-desc">{card.description}</p>
-            {bank ? (
+            {ready ? (
               <>
                 {daily && (
                   <div className="daily-banner">
-                    🗓️ Daily Challenge{deckName ? ` · ${deckName}` : ''} · <b>Hard</b>
+                    🗓️ {t('quiz.daily')}{deckName ? ` · ${deckName}` : ''} · <b>{t('diff.hard')}</b>
                   </div>
                 )}
-                <div className="diff-pick" role="group" aria-label="Question difficulty" hidden={daily}>
+                <div className="diff-pick" role="group" aria-label={t('quiz.diffGroup')} hidden={daily}>
                   {DIFF_TABS.map((d) => {
                     const locked = !premium && d !== 'easy'
                     const on = (premium ? difficulty : 'easy') === d
@@ -196,30 +226,26 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
                         aria-pressed={on}
                       >
                         {locked && <span className="diff-lock">🔒</span>}
-                        {d === 'all' ? 'All' : d}
+                        {t(`diff.${d}`)}
                       </button>
                     )
                   })}
                 </div>
                 <button className="btn-gold pulse" onClick={begin} disabled={loadingPremium}>
                   {loadingPremium
-                    ? 'Summoning questions…'
+                    ? t('quiz.summoning')
                     : daily
-                      ? "Begin today's challenge"
-                      : `Draw 3 ${premium ? (difficulty === 'all' ? '' : `${difficulty} `) : 'easy '}questions`}
+                      ? t('quiz.beginDaily')
+                      : t(`quiz.draw.${premium ? difficulty : 'easy'}`)}
                 </button>
                 {!premium && !daily && (
                   <button className="reveal-upsell linklike" onClick={() => onUpgrade()}>
-                    Free plan · easy questions only. <b>Go Premium</b> for medium, hard &amp; fresh draws →
+                    {rich('quiz.upsell', bold)}
                   </button>
                 )}
               </>
             ) : (
-              <p className="inscribe">
-                {missing
-                  ? "The scribes are still inscribing this card's questions — it will unlock automatically…"
-                  : 'Opening the scrolls…'}
-              </p>
+              <p className="inscribe">{t(missing ? 'quiz.inscribing' : 'quiz.opening')}</p>
             )}
           </div>
         )}
@@ -233,7 +259,7 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
                   <span key={i} className={`qdot ${i < qi ? 'done' : i === qi ? 'now' : ''}`} />
                 ))}
               </div>
-              <span className={`diff diff-${q.difficulty}`}>{q.difficulty}</span>
+              <span className={`diff diff-${q.difficulty}`}>{t(`diff.${q.difficulty}`)}</span>
             </div>
             <h3 className="quiz-q">{q.q}</h3>
             <div className="opts">
@@ -255,10 +281,10 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
             {picked !== null && (
               <div className="after">
                 <p className="explain">
-                  <b>{picked === q.answer ? '✦ Right!' : '✦ Not quite.'}</b> {q.explanation}
+                  <b>✦ {t(picked === q.answer ? 'quiz.right' : 'quiz.wrong')}</b> {q.explanation}
                 </p>
                 <button className="btn-gold" onClick={next}>
-                  {qi < qs.length - 1 ? 'Next →' : 'See result'}
+                  {t(qi < qs.length - 1 ? 'quiz.next' : 'quiz.seeResult')}
                 </button>
               </div>
             )}
@@ -278,29 +304,19 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
                 </span>
               ))}
             </div>
-            <h3>
-              {score === 3
-                ? 'Legendary!'
-                : score === 2
-                  ? 'Well played!'
-                  : score === 1
-                    ? 'The epic is long…'
-                    : 'The dice betrayed you.'}
-            </h3>
-            <p>
-              You answered {score} of 3 on <b>{card.title}</b>.
-            </p>
+            <h3>{t(`result.${Math.max(0, Math.min(3, score))}`)}</h3>
+            <p>{rich('result.line', bold, { score, title: card.title })}</p>
             <div className="result-actions">
               <button className="btn-gold" onClick={begin}>
-                {premium ? 'Draw 3 new questions' : 'Replay easy questions'}
+                {t(premium ? 'result.drawNew' : 'result.replay')}
               </button>
               <button className="btn-ghost" onClick={close}>
-                Back to the deck
+                {t('result.back')}
               </button>
             </div>
             {!premium && (
               <button className="reveal-upsell linklike" onClick={() => onUpgrade()}>
-                <b>Go Premium</b> to unlock medium, hard &amp; a fresh draw every time →
+                {rich('result.upsell', bold)}
               </button>
             )}
           </div>
@@ -311,17 +327,14 @@ export default function QuizModal({ card, categoryId, progress, premium, onUpgra
             <div className="result-stars">
               <span className="rstar lit">🌙</span>
             </div>
-            <h3>That's today's free legends</h3>
-            <p>
-              You've played your {FREE_DAILY_DRAWS} free rounds for today. Come back tomorrow — or go
-              Premium for unlimited play and every difficulty.
-            </p>
+            <h3>{t('limit.title')}</h3>
+            <p>{t('limit.body', { n: FREE_DAILY_DRAWS })}</p>
             <div className="result-actions">
-              <button className="btn-gold" onClick={() => onUpgrade('Unlimited rounds & every difficulty.')}>
-                Go Premium
+              <button className="btn-gold" onClick={() => onUpgrade(t('limit.reason'))}>
+                {t('premium.go')}
               </button>
               <button className="btn-ghost" onClick={close}>
-                Back to the deck
+                {t('result.back')}
               </button>
             </div>
           </div>

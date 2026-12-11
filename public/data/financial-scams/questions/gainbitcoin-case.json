@@ -1,0 +1,245 @@
+{
+  "cardId": "gainbitcoin-case",
+  "questions": [
+    {
+      "id": "gainbitcoin-case-q01",
+      "difficulty": "easy",
+      "q": "Who ran GainBitcoin, the scheme that took bitcoin from investors?",
+      "options": ["Sanjay Bhati", "Amit Bhardwaj", "Mansoor Khan", "Nirmal Singh Bhangoo"],
+      "answer": 1,
+      "explanation": "Amit Bhardwaj ran GainBitcoin; Sanjay Bhati headed the Bike Bot firm, Mansoor Khan IMA and Bhangoo PACL."
+    },
+    {
+      "id": "gainbitcoin-case-q02",
+      "difficulty": "easy",
+      "q": "What did GainBitcoin take from investors?",
+      "options": ["Bitcoin", "Postal stamps", "Land titles", "Gold"],
+      "answer": 0,
+      "explanation": "GainBitcoin took bitcoin from investors and promised them fixed monthly returns, then stopped paying."
+    },
+    {
+      "id": "gainbitcoin-case-q03",
+      "difficulty": "easy",
+      "q": "To which agency did the Supreme Court send all the GainBitcoin cases in December 2023?",
+      "options": ["SEBI", "RBI", "CBI", "NIA"],
+      "answer": 2,
+      "explanation": "On 13 December 2023 the Supreme Court transferred all the GainBitcoin FIRs to the Central Bureau of Investigation."
+    },
+    {
+      "id": "gainbitcoin-case-q04",
+      "difficulty": "easy",
+      "q": "What kind of returns did GainBitcoin promise?",
+      "options": ["Fixed monthly returns", "A share of mining losses", "A single payout at maturity", "Returns that tracked bitcoin"],
+      "answer": 0,
+      "explanation": "GainBitcoin promised fixed monthly returns on the bitcoin investors handed over, and then stopped paying."
+    },
+    {
+      "id": "gainbitcoin-case-q05",
+      "difficulty": "easy",
+      "q": "In which year did GainBitcoin's Amit Bhardwaj die?",
+      "options": ["2017", "2022", "2025", "2019"],
+      "answer": 1,
+      "explanation": "Amit Bhardwaj died in January 2022, before the Supreme Court sent the cases to the CBI."
+    },
+    {
+      "id": "gainbitcoin-case-q06",
+      "difficulty": "easy",
+      "q": "In which year did GainBitcoin begin taking bitcoin from investors?",
+      "options": ["2020", "2015", "2009", "2012"],
+      "answer": 1,
+      "explanation": "GainBitcoin was run by Amit Bhardwaj from 2015."
+    },
+    {
+      "id": "gainbitcoin-case-q07",
+      "difficulty": "easy",
+      "q": "In which year did the CBI make its first arrest in the GainBitcoin case?",
+      "options": ["2023", "2026", "2018", "2022"],
+      "answer": 1,
+      "explanation": "The CBI made its first arrest in the case in March 2026, after the Supreme Court had handed it the investigation."
+    },
+    {
+      "id": "gainbitcoin-case-q08",
+      "difficulty": "easy",
+      "q": "Where was the accused in the CBI's first GainBitcoin arrest stopped by immigration officers?",
+      "options": ["Mumbai airport", "Kolkata airport", "Chennai port", "Wagah border"],
+      "answer": 0,
+      "explanation": "Immigration officers stopped him at Mumbai airport in March 2026, and the CBI then formally arrested him."
+    },
+    {
+      "id": "gainbitcoin-case-q09",
+      "difficulty": "easy",
+      "q": "Why is a fixed monthly return on bitcoin, as GainBitcoin promised, a warning sign?",
+      "options": ["Bitcoin pays bank interest", "Bitcoin's price swings sharply", "Bitcoin is issued by the RBI", "Bitcoin cannot be sent abroad"],
+      "answer": 1,
+      "explanation": "An asset whose price rises and falls sharply cannot reliably pay a fixed return; the US SEC lists overly consistent returns as a red flag."
+    },
+    {
+      "id": "gainbitcoin-case-q10",
+      "difficulty": "easy",
+      "q": "What did GainBitcoin eventually stop doing, according to the case?",
+      "options": ["Paying investors", "Filing tax returns", "Advertising online", "Accepting new staff"],
+      "answer": 0,
+      "explanation": "After taking bitcoin with the promise of fixed monthly returns, GainBitcoin stopped paying investors."
+    },
+    {
+      "id": "gainbitcoin-case-q11",
+      "difficulty": "medium",
+      "q": "What is a Look Out Circular, under which the GainBitcoin accused was stopped at an airport?",
+      "options": ["A warrant to search a house", "A notice to appear on television", "A court order freezing bank accounts", "An alert to stop a person leaving India"],
+      "answer": 3,
+      "explanation": "A Look Out Circular alerts immigration officers to stop or report a named person at ports and airports."
+    },
+    {
+      "id": "gainbitcoin-case-q12",
+      "difficulty": "medium",
+      "q": "The CBI's first GainBitcoin arrest was of a co-founder of which firm?",
+      "options": ["Pearls Group", "I Monetary Advisory", "Darwin Labs", "Garvit Innovative Promoters"],
+      "answer": 2,
+      "explanation": "The CBI arrested the co-founder and chief technology officer of Darwin Labs in March 2026."
+    },
+    {
+      "id": "gainbitcoin-case-q13",
+      "difficulty": "medium",
+      "q": "Which Delhi court remanded the CBI's first GainBitcoin arrestee to judicial custody?",
+      "options": ["Saket court", "Tis Hazari court", "Rouse Avenue court", "Karkardooma court"],
+      "answer": 2,
+      "explanation": "The Rouse Avenue court in New Delhi, which hears many CBI cases, sent him to judicial custody."
+    },
+    {
+      "id": "gainbitcoin-case-q14",
+      "difficulty": "medium",
+      "q": "What does it mean when an accused, like the one in the GainBitcoin case, is sent to judicial custody?",
+      "options": ["He is held in jail on a court's order", "He is found guilty", "He is freed on a bond", "He is questioned at the CBI office"],
+      "answer": 0,
+      "explanation": "Judicial custody means jail under the court's control; police or CBI custody is when the agency holds the accused for questioning."
+    },
+    {
+      "id": "gainbitcoin-case-q15",
+      "difficulty": "medium",
+      "q": "In which month of 2024 did the CBI register its own FIR in the GainBitcoin case?",
+      "options": ["November", "April", "January", "July"],
+      "answer": 0,
+      "explanation": "The CBI registered its FIR in November 2024, eleven months after the Supreme Court transferred the cases to it."
+    },
+    {
+      "id": "gainbitcoin-case-q16",
+      "difficulty": "medium",
+      "q": "What did the CBI carry out in February 2025 in the GainBitcoin case?",
+      "options": ["A trial of the founder", "A refund to all investors", "Searches at about 60 places", "An auction of bitcoin"],
+      "answer": 2,
+      "explanation": "The CBI searched about 60 locations in February 2025, a year before its first arrest."
+    },
+    {
+      "id": "gainbitcoin-case-q17",
+      "difficulty": "medium",
+      "q": "Early GainBitcoin cases filed in 2018 invoked which Maharashtra law protecting depositors?",
+      "options": ["Maharashtra Money-Lending Act", "MPID Act", "Maharashtra Stamp Act", "Maharashtra Co-operative Societies Act"],
+      "answer": 1,
+      "explanation": "Cases registered in Maharashtra in 2018 cited the Maharashtra Protection of Interest of Depositors (in Financial Establishments) Act along with the IPC and IT Act."
+    },
+    {
+      "id": "gainbitcoin-case-q18",
+      "difficulty": "medium",
+      "q": "Which other scheme on this deck also promised fixed monthly returns, but from bike taxis?",
+      "options": ["PACL", "Rose Valley", "Speak Asia", "Bike Bot"],
+      "answer": 3,
+      "explanation": "Garvit Innovative Promoters of Greater Noida sold investors bike taxis it would run for them, promising monthly returns, until 2019."
+    },
+    {
+      "id": "gainbitcoin-case-q19",
+      "difficulty": "medium",
+      "q": "Which global cryptocurrency scheme, launched in 2014, is also on this deck?",
+      "options": ["Theranos", "Archegos", "Wirecard", "OneCoin"],
+      "answer": 3,
+      "explanation": "OneCoin was pitched as a cryptocurrency and sold through a pyramid of recruiters; US authorities put losses at over $4 billion."
+    },
+    {
+      "id": "gainbitcoin-case-q20",
+      "difficulty": "medium",
+      "q": "A Ponzi scheme, the pattern alleged in cases like GainBitcoin, pays older investors with what?",
+      "options": ["Exchange fees", "Government grants", "New investors' money", "Mining profits"],
+      "answer": 2,
+      "explanation": "The US SEC defines a Ponzi scheme as one that pays existing investors with funds from new investors, so it collapses when new money stops."
+    },
+    {
+      "id": "gainbitcoin-case-q21",
+      "difficulty": "medium",
+      "q": "Where should a person in India report losing money to a crypto investment scheme?",
+      "options": ["The scheme's Telegram group", "The person who referred them", "The crypto exchange's chat", "1930 or cybercrime.gov.in"],
+      "answer": 3,
+      "explanation": "Financial cyber fraud is reported on the 1930 helpline or the National Cyber Crime Reporting Portal, cybercrime.gov.in."
+    },
+    {
+      "id": "gainbitcoin-case-q22",
+      "difficulty": "medium",
+      "q": "According to CERT-In's 2024 advisory, in which form do dating scammers often ask for money once they have won trust?",
+      "options": ["Postal orders", "Cryptocurrency", "Demand drafts", "Cheques"],
+      "answer": 1,
+      "explanation": "CERT-In warns that in dating and emotional scams trust is built over time and money is then requested, often in crypto."
+    },
+    {
+      "id": "gainbitcoin-case-q23",
+      "difficulty": "hard",
+      "q": "What role did the CBI's first GainBitcoin arrestee hold at Darwin Labs?",
+      "options": ["Chief technology officer", "Head of marketing", "Chief financial officer", "Company secretary"],
+      "answer": 0,
+      "explanation": "The man arrested in March 2026 was described as co-founder and chief technology officer of Darwin Labs."
+    },
+    {
+      "id": "gainbitcoin-case-q24",
+      "difficulty": "hard",
+      "q": "Could GainBitcoin's investors claim DICGC deposit insurance on the bitcoin they handed over?",
+      "options": ["No, it covers only bank deposits", "Only for senior citizens", "Yes, up to Rs 5 lakh each", "Yes, if bought through an exchange"],
+      "answer": 0,
+      "explanation": "The DICGC insures deposits in banks, up to Rs 5 lakh per depositor per bank; crypto handed to a scheme has no such cover."
+    },
+    {
+      "id": "gainbitcoin-case-q25",
+      "difficulty": "hard",
+      "q": "What happens to criminal charges against an accused who dies before the trial ends, as with Abdul Karim Telgi?",
+      "options": ["He is convicted in absence", "They pass to his heirs", "They turn into civil suits", "They abate"],
+      "answer": 3,
+      "explanation": "Charges abate on an accused's death; in Telgi's case the charges abated in 2017 and his co-accused were later acquitted."
+    },
+    {
+      "id": "gainbitcoin-case-q26",
+      "difficulty": "hard",
+      "q": "Which phrase from the MHA describes a scam where trust is built before money is taken, often in crypto?",
+      "options": ["Bust-out fraud", "Salami slicing", "Pig butchering", "Pump and dump"],
+      "answer": 2,
+      "explanation": "The MHA describes pig butchering as fattening a pig before slaughter; it is believed to have begun in China around 2016."
+    },
+    {
+      "id": "gainbitcoin-case-q27",
+      "difficulty": "hard",
+      "q": "Police of which city arrested GainBitcoin's Amit Bhardwaj in 2018, years before the CBI took over?",
+      "options": ["Nashik", "Nagpur", "Aurangabad", "Pune"],
+      "answer": 3,
+      "explanation": "Pune Police's economic offences and cyber teams arrested Bhardwaj in April 2018 over complaints from investors in the city."
+    },
+    {
+      "id": "gainbitcoin-case-q28",
+      "difficulty": "hard",
+      "q": "In which month did GainBitcoin's Amit Bhardwaj die?",
+      "options": ["November", "January", "April", "August"],
+      "answer": 1,
+      "explanation": "Amit Bhardwaj died in January 2022, almost two years before the Supreme Court sent the cases to the CBI."
+    },
+    {
+      "id": "gainbitcoin-case-q29",
+      "difficulty": "hard",
+      "q": "Without a court order, what would the CBI have needed before investigating the GainBitcoin FIRs in each state?",
+      "options": ["A request from the accused", "The RBI governor's approval", "The state government's consent", "SEBI's permission"],
+      "answer": 2,
+      "explanation": "Under the Delhi Special Police Establishment Act the CBI needs a state's consent, unless a court orders otherwise, as the Supreme Court did here."
+    },
+    {
+      "id": "gainbitcoin-case-q30",
+      "difficulty": "hard",
+      "q": "Which body maintains the 1930 helpline and cybercrime.gov.in, where crypto frauds are reported?",
+      "options": ["CERT-In, under MeitY", "The RBI's Sachet desk", "SEBI, in Mumbai", "I4C, under the Home Ministry"],
+      "answer": 3,
+      "explanation": "The Indian Cyber Crime Coordination Centre runs the 1930 helpline and the National Cyber Crime Reporting Portal."
+    }
+  ]
+}

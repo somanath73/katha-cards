@@ -1,0 +1,245 @@
+{
+  "cardId": "sebi-valid-upi-handles",
+  "questions": [
+    {
+      "id": "sebi-valid-upi-handles-q01",
+      "difficulty": "easy",
+      "q": "Which word appears in the special UPI handles that SEBI-registered brokers and mutual funds use to collect money?",
+      "options": ["@valid", "@verified", "@safe", "@sebi"],
+      "answer": 0,
+      "explanation": "Registered brokers and mutual funds collect investors' money through UPI IDs with an \"@valid\" handle, so impostors are easier to spot."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q02",
+      "difficulty": "easy",
+      "q": "What mark appears on the payment screen when paying to an \"@valid\" UPI ID?",
+      "options": ["A blue tick in a circle", "A gold star with a crown", "A green thumbs-up in a triangle", "A red shield with a lock"],
+      "answer": 2,
+      "explanation": "The green triangle with a thumbs-up icon tells the investor the payee is a verified SEBI-registered entity."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q03",
+      "difficulty": "easy",
+      "q": "From which month and year did SEBI's \"@valid\" UPI handles go live?",
+      "options": ["April 2024", "January 2023", "July 2026", "October 2025"],
+      "answer": 3,
+      "explanation": "The validated handles and the SEBI Check tool went live on 1 October 2025."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q04",
+      "difficulty": "easy",
+      "q": "Which SEBI tool lets investors confirm a UPI ID or bank account before paying a market firm?",
+      "options": ["Sachet", "Chakshu", "SEBI Check", "SCORES"],
+      "answer": 2,
+      "explanation": "SEBI Check verifies the UPI ID, or the bank account and IFSC, of a registered intermediary; SCORES is SEBI's complaint system."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q05",
+      "difficulty": "easy",
+      "q": "Who must collect investors' money through \"@valid\" UPI IDs?",
+      "options": ["Banks collecting loan instalments", "SEBI-registered brokers and mutual funds", "Every shop that accepts UPI", "Insurance agents selling policies"],
+      "answer": 1,
+      "explanation": "The framework applies to SEBI-registered intermediaries such as brokers and mutual funds when they collect funds from investors."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q06",
+      "difficulty": "easy",
+      "q": "A \"stock tips\" group admin asks you to pay into a personal UPI ID for an \"IPO allotment\". What should you do?",
+      "options": ["Pay a small amount first as a test", "Pay through a friend's account instead", "Ask for screenshots of past profits", "Refuse, and verify on SEBI Check"],
+      "answer": 3,
+      "explanation": "Registered firms collect investors' money through \"@valid\" handles, not personal UPI IDs; SEBI Check helps expose impostors."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q07",
+      "difficulty": "easy",
+      "q": "Which regulator introduced the \"@valid\" UPI handles for investors' payments?",
+      "options": ["SEBI", "NPCI", "IRDAI", "RBI"],
+      "answer": 0,
+      "explanation": "The Securities and Exchange Board of India brought in the validated handles to help investors pay only genuine intermediaries."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q08",
+      "difficulty": "easy",
+      "q": "Which of these looks like a SEBI-validated UPI ID for a registered broker?",
+      "options": ["brokerdesk@paytm", "abc.brk@upi", "abcbroker@ybl", "abc.brk@validhdfc"],
+      "answer": 3,
+      "explanation": "A validated ID carries a category tag and the \"@valid\" handle; ordinary handles such as @ybl or @paytm do not mark a registered firm."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q09",
+      "difficulty": "easy",
+      "q": "In a validated UPI ID such as xyz.mf@validicici, what does \"mf\" stand for?",
+      "options": ["Market finance", "Money transfer", "Mutual fund", "Merchant firm"],
+      "answer": 2,
+      "explanation": "The tag before \"@valid\" shows what kind of SEBI-registered entity the payee is."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q10",
+      "difficulty": "easy",
+      "q": "A caller from \"your broker\" gives the UPI ID support.brk@ybl for adding funds. What is the warning sign?",
+      "options": ["It contains the letters brk", "It is too short to be real", "It lacks the @valid handle", "It is written in lowercase"],
+      "answer": 2,
+      "explanation": "Registered brokers collect through \"@valid\" handles shown with a green thumbs-up; any other ID for broker payments needs checking."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q11",
+      "difficulty": "medium",
+      "q": "In a validated ID like abc.brk@validhdfc, what does \"brk\" show?",
+      "options": ["The payee is a broker", "The bank's branch code", "The account is blocked", "A brokerage fee is due"],
+      "answer": 0,
+      "explanation": "\"brk\" marks a broker, while \"mf\" marks a mutual fund, so investors can see what kind of firm they are paying."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q12",
+      "difficulty": "medium",
+      "q": "What can SEBI Check verify besides a UPI ID?",
+      "options": ["A demat password", "A PAN card", "An Aadhaar number", "A bank account number and IFSC"],
+      "answer": 3,
+      "explanation": "Investors can check that a bank account and IFSC belong to a registered intermediary before sending money."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q13",
+      "difficulty": "medium",
+      "q": "On the same day the \"@valid\" handles went live, 1 October 2025, NPCI stopped which UPI feature?",
+      "options": ["Person-to-person collect requests", "Autopay mandates", "Payments by QR code", "UPI Lite wallets"],
+      "answer": 0,
+      "explanation": "NPCI ended peer-to-peer collect requests, a feature often misused to trick people into approving payments."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q14",
+      "difficulty": "medium",
+      "q": "How do \"@valid\" handles protect investors?",
+      "options": ["They show the payee is a registered firm", "They insure the money invested", "They waive brokerage charges", "They guarantee a profit on trades"],
+      "answer": 0,
+      "explanation": "The handles help investors tell genuine intermediaries from impostors; they say nothing about returns."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q15",
+      "difficulty": "medium",
+      "q": "In May 2025 SEBI warned of rising stock-market scams on which platforms?",
+      "options": ["Television and radio", "WhatsApp and Telegram", "Newspapers and posters", "LinkedIn and email"],
+      "answer": 1,
+      "explanation": "SEBI urged investors not to join unknown groups and to beware fake \"institutional accounts\" offered by people posing as registered firms."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q16",
+      "difficulty": "medium",
+      "q": "Where should an investor complain about a SEBI-registered broker that mishandled a payment?",
+      "options": ["The DICGC", "Chakshu", "SEBI SCORES", "The RBI Ombudsman"],
+      "answer": 2,
+      "explanation": "SCORES handles complaints against registered market entities; money lost to impostors goes to 1930."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q17",
+      "difficulty": "medium",
+      "q": "You paid an impostor posing as a broker and lost the money. Where should you report it quickly?",
+      "options": ["1909", "14422", "1930", "1963"],
+      "answer": 2,
+      "explanation": "Fraud is reported to the police through 1930 or cybercrime.gov.in, where a quick report may help freeze the money."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q18",
+      "difficulty": "medium",
+      "q": "When do you need to enter your UPI PIN?",
+      "options": ["Each time you open the app", "Only when sending money", "Whenever someone requests it", "Only when receiving money"],
+      "answer": 1,
+      "explanation": "NPCI's safety advice is that a UPI PIN is never needed to receive money; a request for it means money will leave your account."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q19",
+      "difficulty": "medium",
+      "q": "SEBI announced the \"@valid\" handles in which month of 2025?",
+      "options": ["June", "March", "December", "January"],
+      "answer": 0,
+      "explanation": "SEBI announced the plan on 11 June 2025, and the handles went live on 1 October 2025."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q20",
+      "difficulty": "medium",
+      "q": "In a validated ID like abc.brk@validhdfc, what does \"hdfc\" refer to?",
+      "options": ["The broker's own name", "The stock exchange used", "The bank behind the handle", "The investor's home branch"],
+      "answer": 2,
+      "explanation": "The handle combines \"@valid\" with the name of the bank that provides it, as in @validhdfc or @validicici."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q21",
+      "difficulty": "medium",
+      "q": "Who was SEBI's chairman when the \"@valid\" handles went live in October 2025?",
+      "options": ["Madhabi Puri Buch", "Ajay Tyagi", "U. K. Sinha", "Tuhin Kanta Pandey"],
+      "answer": 3,
+      "explanation": "Tuhin Kanta Pandey took charge as SEBI's 11th chairman on 1 March 2025."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q22",
+      "difficulty": "medium",
+      "q": "Which organisation runs UPI, the payment system on which the \"@valid\" handles work?",
+      "options": ["CDSL", "NPCI", "SEBI", "NSE"],
+      "answer": 1,
+      "explanation": "The National Payments Corporation of India runs UPI; SEBI set the rules for how its registered firms collect money through it."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q23",
+      "difficulty": "hard",
+      "q": "SEBI Check verifies the payment details of which kind of entities?",
+      "options": ["Bank borrowers", "Registered intermediaries", "Telecom subscribers", "Listed companies' shareholders"],
+      "answer": 1,
+      "explanation": "SEBI Check confirms that a UPI ID or bank account belongs to a SEBI-registered intermediary such as a broker."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q24",
+      "difficulty": "hard",
+      "q": "Which SEBI regulations of 2003 prohibit fraudulent and unfair trade practices in the securities market?",
+      "options": ["LODR Regulations", "ICDR Regulations", "SAST Regulations", "PFUTP Regulations"],
+      "answer": 3,
+      "explanation": "The Prohibition of Fraudulent and Unfair Trade Practices Regulations are SEBI's main rules against market fraud such as pump-and-dump."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q25",
+      "difficulty": "hard",
+      "q": "In SEBI's Sadhna Broadcast final order of May 2025, misleading videos on which platform were used to push up the share price?",
+      "options": ["YouTube", "Instagram", "Telegram", "WhatsApp"],
+      "answer": 0,
+      "explanation": "SEBI's order of 29 May 2025 said misleading YouTube videos had been used to push up the Sadhna Broadcast share price, and barred the 59 people and firms it named for one to five years."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q26",
+      "difficulty": "hard",
+      "q": "Which RBI step also helps customers tell real financial websites from fakes?",
+      "options": ["Closing bank websites", "Moving bank sites to .bank.in", "Ending all UPI payments", "Making OTPs optional"],
+      "answer": 1,
+      "explanation": "The RBI required banks to move their websites to the .bank.in domain by 31 October 2025, so look-alike sites are easier to spot."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q27",
+      "difficulty": "hard",
+      "q": "From August 2024, SEBI barred registered entities from associating with whom?",
+      "options": ["Retail investors", "Unregistered finfluencers", "Foreign investors", "Bank relationship managers"],
+      "answer": 1,
+      "explanation": "The rules stop brokers and other regulated firms from working with unregistered social-media influencers who give advice or claim returns."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q28",
+      "difficulty": "hard",
+      "q": "Which fake offer did SEBI warn about in 2025, made by people posing as registered intermediaries?",
+      "options": ["Post office savings schemes", "Free demat accounts at banks", "Tax-free government bonds", "Special \"institutional\" trading accounts"],
+      "answer": 3,
+      "explanation": "SEBI warned of offers of \"institutional\" or FPI accounts with special access, made by people posing as registered firms."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q29",
+      "difficulty": "hard",
+      "q": "Before 1 October 2025, how was a UPI collect request between individuals often misused in frauds?",
+      "options": ["Victims shared it to block a SIM", "Victims approved it thinking they would receive money", "Victims scanned it at an ATM to withdraw cash", "Victims used it to verify a broker"],
+      "answer": 1,
+      "explanation": "Approving a collect request with a PIN sends money, not receives it; NPCI ended person-to-person collect requests from October 2025."
+    },
+    {
+      "id": "sebi-valid-upi-handles-q30",
+      "difficulty": "hard",
+      "q": "Besides SEBI Check, where can an investor confirm that a broker is registered before dealing with it?",
+      "options": ["SEBI's list of registered intermediaries", "A finfluencer's video review", "The broker's own WhatsApp group", "A search-engine advertisement"],
+      "answer": 0,
+      "explanation": "SEBI publishes its registered intermediaries on sebi.gov.in, and its advisories urge investors to verify any firm there first."
+    }
+  ]
+}

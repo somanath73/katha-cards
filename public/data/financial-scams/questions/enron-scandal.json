@@ -1,0 +1,245 @@
+{
+  "cardId": "enron-scandal",
+  "questions": [
+    {
+      "id": "enron-scandal-q01",
+      "difficulty": "easy",
+      "q": "Where did Enron keep the debts it hid from investors, according to the public record of the scandal?",
+      "options": ["In numbered Swiss bank accounts", "In loans to its own employees", "In gold bars in a Houston vault", "In off-balance-sheet partnerships"],
+      "answer": 3,
+      "explanation": "Enron parked debts and losses in special partnerships kept off its balance sheet, so its accounts looked far healthier than they were."
+    },
+    {
+      "id": "enron-scandal-q02",
+      "difficulty": "easy",
+      "q": "Which accounting firm, Enron's auditor, collapsed after the Enron scandal?",
+      "options": ["Arthur Andersen", "KPMG", "PricewaterhouseCoopers", "Deloitte"],
+      "answer": 0,
+      "explanation": "Arthur Andersen, one of the world's largest accounting firms, lost almost all its clients in 2002 and stopped auditing public companies."
+    },
+    {
+      "id": "enron-scandal-q03",
+      "difficulty": "easy",
+      "q": "Which US law of 2002, passed after the Enron and WorldCom scandals, tightened rules on company accounts and auditors?",
+      "options": ["The Glass-Steagall Act", "The Securities Act", "The Sarbanes-Oxley Act", "The Dodd-Frank Act"],
+      "answer": 2,
+      "explanation": "The Sarbanes-Oxley Act made chief executives and finance chiefs certify their accounts and set up a new board to oversee auditors."
+    },
+    {
+      "id": "enron-scandal-q04",
+      "difficulty": "easy",
+      "q": "In which US city was Enron based?",
+      "options": ["Dallas", "Chicago", "Atlanta", "Houston"],
+      "answer": 3,
+      "explanation": "Enron was a Houston energy giant, and the trial of its two top bosses was held in a Houston federal court in 2006."
+    },
+    {
+      "id": "enron-scandal-q05",
+      "difficulty": "easy",
+      "q": "In which month and year did Enron file for bankruptcy?",
+      "options": ["December 2001", "March 2000", "July 2002", "September 2001"],
+      "answer": 0,
+      "explanation": "Enron filed for bankruptcy on 2 December 2001, weeks after admitting that its past profits had been overstated."
+    },
+    {
+      "id": "enron-scandal-q06",
+      "difficulty": "easy",
+      "q": "In which line of business was Enron best known?",
+      "options": ["Retail banking", "Energy and gas trading", "Telephone services", "Car manufacturing"],
+      "answer": 1,
+      "explanation": "Enron grew from a gas-pipeline company into a giant trader of natural gas, electricity and other energy contracts."
+    },
+    {
+      "id": "enron-scandal-q07",
+      "difficulty": "easy",
+      "q": "Which Enron chief executive was convicted in 2006 and released from prison in 2019?",
+      "options": ["Bernard Ebbers", "Kenneth Lay", "Jeffrey Skilling", "Calisto Tanzi"],
+      "answer": 2,
+      "explanation": "Jeffrey Skilling was convicted in May 2006 after a Houston trial, and was released in February 2019 after more than a decade in custody."
+    },
+    {
+      "id": "enron-scandal-q08",
+      "difficulty": "easy",
+      "q": "Which Enron founder and chairman was convicted in May 2006 but died that July, before he could be sentenced?",
+      "options": ["Kenneth Lay", "Jeffrey Skilling", "Richard Causey", "Andrew Fastow"],
+      "answer": 0,
+      "explanation": "Kenneth Lay died on 5 July 2006, and because he died before his appeal his conviction was vacated under US law."
+    },
+    {
+      "id": "enron-scandal-q09",
+      "difficulty": "easy",
+      "q": "Enron's collapse cost many of its employees most of their retirement savings. Why?",
+      "options": ["The company spent their pensions on a stadium", "Their pension plans held mostly Enron shares", "Their savings were kept in Enron's own bank", "The pension fund was invested in WorldCom"],
+      "answer": 1,
+      "explanation": "Many staff held their 401(k) retirement savings largely in Enron shares, which became almost worthless as the company failed."
+    },
+    {
+      "id": "enron-scandal-q10",
+      "difficulty": "easy",
+      "q": "The Enron scandal is a classic case of what kind of wrongdoing?",
+      "options": ["A lottery scam", "Insider bank robbery", "Accounting fraud", "Counterfeit currency"],
+      "answer": 2,
+      "explanation": "Enron's accounts hid debts and inflated profits, making it a textbook accounting fraud alongside WorldCom and Parmalat."
+    },
+    {
+      "id": "enron-scandal-q11",
+      "difficulty": "medium",
+      "q": "Which Enron vice-president warned chairman Kenneth Lay in August 2001 that the company might implode in a wave of accounting scandals?",
+      "options": ["Bethany McLean", "Coleen Rowley", "Cynthia Cooper", "Sherron Watkins"],
+      "answer": 3,
+      "explanation": "Sherron Watkins wrote to Lay in August 2001, and Time later named her one of its 2002 Persons of the Year with Cynthia Cooper and Coleen Rowley."
+    },
+    {
+      "id": "enron-scandal-q12",
+      "difficulty": "medium",
+      "q": "Which journalist's Fortune article of March 2001, Is Enron Overpriced?, was among the first public doubts about the company?",
+      "options": ["Dan McCrum", "Gretchen Morgenson", "John Carreyrou", "Bethany McLean"],
+      "answer": 3,
+      "explanation": "Bethany McLean asked how Enron actually made its money, months before the collapse; she later co-wrote The Smartest Guys in the Room."
+    },
+    {
+      "id": "enron-scandal-q13",
+      "difficulty": "medium",
+      "q": "What was Enron's chief financial officer Andrew Fastow best known for running?",
+      "options": ["Its London electricity business", "The off-balance-sheet partnerships", "The company's internal audit team", "Its pension fund"],
+      "answer": 1,
+      "explanation": "Fastow ran the special partnerships, such as the LJM entities, that took debts and losses off Enron's books."
+    },
+    {
+      "id": "enron-scandal-q14",
+      "difficulty": "medium",
+      "q": "Which accounting method, booking expected future profits from a deal at once, did Enron use widely and controversially?",
+      "options": ["Last-in, first-out accounting", "Cash accounting", "Mark-to-market accounting", "Historical-cost accounting"],
+      "answer": 2,
+      "explanation": "Mark-to-market let Enron book the estimated value of long contracts on day one, so reported profits could run far ahead of cash."
+    },
+    {
+      "id": "enron-scandal-q15",
+      "difficulty": "medium",
+      "q": "What was the 2005 documentary about Enron directed by Alex Gibney called?",
+      "options": ["Too Big to Fail", "The Big Short", "Inside Job", "Enron: The Smartest Guys in the Room"],
+      "answer": 3,
+      "explanation": "The film was based on the book by Bethany McLean and Peter Elkind and was nominated for an Academy Award."
+    },
+    {
+      "id": "enron-scandal-q16",
+      "difficulty": "medium",
+      "q": "What did the US Supreme Court do in May 2005 to Arthur Andersen's 2002 conviction?",
+      "options": ["It sent the partners to prison", "It doubled the fine", "It reversed the conviction", "It upheld the conviction"],
+      "answer": 2,
+      "explanation": "The Supreme Court found the jury instructions flawed and reversed the conviction on 31 May 2005, but the firm had already collapsed."
+    },
+    {
+      "id": "enron-scandal-q17",
+      "difficulty": "medium",
+      "q": "For what was Arthur Andersen convicted in June 2002 in connection with Enron?",
+      "options": ["Tax evasion", "Obstruction of justice", "Insider trading", "Money laundering"],
+      "answer": 1,
+      "explanation": "The charge arose from the shredding of Enron-related documents; the US Supreme Court reversed the conviction in 2005."
+    },
+    {
+      "id": "enron-scandal-q18",
+      "difficulty": "medium",
+      "q": "Which Indian state was home to Enron's Dabhol power project?",
+      "options": ["Karnataka", "Maharashtra", "Andhra Pradesh", "Gujarat"],
+      "answer": 1,
+      "explanation": "Enron was the main backer of the Dabhol power plant in Ratnagiri district, Maharashtra, which was later revived as Ratnagiri Gas and Power."
+    },
+    {
+      "id": "enron-scandal-q19",
+      "difficulty": "medium",
+      "q": "Which board did the Sarbanes-Oxley Act create after Enron to oversee the auditors of US listed companies?",
+      "options": ["The FASB", "The FINRA", "The FDIC", "The PCAOB"],
+      "answer": 3,
+      "explanation": "The Public Company Accounting Oversight Board took over the supervision of auditors, which the profession had largely policed itself."
+    },
+    {
+      "id": "enron-scandal-q20",
+      "difficulty": "medium",
+      "q": "Which Houston energy company agreed to buy Enron in November 2001 but pulled out weeks later?",
+      "options": ["Dynegy", "Chevron", "ExxonMobil", "Halliburton"],
+      "answer": 0,
+      "explanation": "Dynegy's rescue deal collapsed in late November 2001, and Enron filed for bankruptcy days later."
+    },
+    {
+      "id": "enron-scandal-q21",
+      "difficulty": "medium",
+      "q": "In which month and year did Jeffrey Skilling suddenly resign as Enron's chief executive, after only months in the job?",
+      "options": ["August 2001", "May 2006", "December 2001", "January 2000"],
+      "answer": 0,
+      "explanation": "Skilling quit in August 2001, citing personal reasons; Kenneth Lay took back the top job as the crisis grew."
+    },
+    {
+      "id": "enron-scandal-q22",
+      "difficulty": "medium",
+      "q": "The fall of Arthur Andersen after Enron turned the Big Five accounting firms into what?",
+      "options": ["The Big Three", "The Big Four", "The Magic Circle", "The Big Six"],
+      "answer": 1,
+      "explanation": "With Andersen gone, Deloitte, EY, KPMG and PwC remained, known ever since as the Big Four."
+    },
+    {
+      "id": "enron-scandal-q23",
+      "difficulty": "hard",
+      "q": "Which two companies merged in 1985 to form Enron?",
+      "options": ["Houston Natural Gas and InterNorth", "Mobil and Superior Oil", "Gulf Oil and Chevron", "Texaco and Getty Oil"],
+      "answer": 0,
+      "explanation": "Kenneth Lay led the merged company, which took the name Enron in 1986 and grew into an energy-trading giant."
+    },
+    {
+      "id": "enron-scandal-q24",
+      "difficulty": "hard",
+      "q": "Which British playwright's 2009 play Enron turned the scandal into a stage drama?",
+      "options": ["Lucy Prebble", "Caryl Churchill", "David Hare", "Tom Stoppard"],
+      "answer": 0,
+      "explanation": "Lucy Prebble's Enron opened at Chichester in 2009 and transferred to London's West End and then to Broadway."
+    },
+    {
+      "id": "enron-scandal-q25",
+      "difficulty": "hard",
+      "q": "Who co-wrote the 2003 book The Smartest Guys in the Room with Bethany McLean?",
+      "options": ["Michael Lewis", "Kurt Eichenwald", "Peter Elkind", "Andrew Ross Sorkin"],
+      "answer": 2,
+      "explanation": "McLean and Elkind, both of Fortune, wrote the book that became Alex Gibney's 2005 documentary."
+    },
+    {
+      "id": "enron-scandal-q26",
+      "difficulty": "hard",
+      "q": "Enron traders were accused of profiting from which US state's electricity crisis of 2000 and 2001?",
+      "options": ["California", "New York", "Florida", "Texas"],
+      "answer": 0,
+      "explanation": "US energy regulators later found that Enron had manipulated California's power market while the state suffered blackouts."
+    },
+    {
+      "id": "enron-scandal-q27",
+      "difficulty": "hard",
+      "q": "Which baseball team's Houston ballpark opened in 2000 as Enron Field and was renamed after the collapse?",
+      "options": ["Chicago Cubs", "Houston Astros", "Atlanta Braves", "Texas Rangers"],
+      "answer": 1,
+      "explanation": "The Astros' ballpark lost the Enron name after the bankruptcy and became Minute Maid Park in 2002."
+    },
+    {
+      "id": "enron-scandal-q28",
+      "difficulty": "hard",
+      "q": "Which section of the Sarbanes-Oxley Act requires companies and their auditors to report on internal controls over financial reporting?",
+      "options": ["Section 302", "Section 404", "Section 16", "Section 10(b)"],
+      "answer": 1,
+      "explanation": "Section 404 is the best known and most costly part of the 2002 Act; Section 302 deals with the personal certification of accounts."
+    },
+    {
+      "id": "enron-scandal-q29",
+      "difficulty": "hard",
+      "q": "To how many years in prison was Jeffrey Skilling resentenced in 2013?",
+      "options": ["150 years", "25 years", "6 years", "14 years"],
+      "answer": 3,
+      "explanation": "Skilling's original sentence was cut to 14 years in a 2013 resentencing deal, and he was released in February 2019."
+    },
+    {
+      "id": "enron-scandal-q30",
+      "difficulty": "hard",
+      "q": "From which consulting firm did Jeffrey Skilling join Enron?",
+      "options": ["Bain & Company", "Accenture", "McKinsey & Company", "Boston Consulting Group"],
+      "answer": 2,
+      "explanation": "Skilling advised Enron as a McKinsey consultant before joining it in 1990, and he built its trading business before becoming chief executive."
+    }
+  ]
+}

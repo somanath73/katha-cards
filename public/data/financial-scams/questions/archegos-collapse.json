@@ -1,0 +1,245 @@
+{
+  "cardId": "archegos-collapse",
+  "questions": [
+    {
+      "id": "archegos-collapse-q01",
+      "difficulty": "easy",
+      "q": "Who founded Archegos Capital, the family office that collapsed in March 2021?",
+      "options": ["Ken Griffin", "Ray Dalio", "Bill Ackman", "Bill Hwang"],
+      "answer": 3,
+      "explanation": "Bill Hwang ran Archegos Capital Management in New York; he was convicted of fraud and market manipulation in July 2024."
+    },
+    {
+      "id": "archegos-collapse-q02",
+      "difficulty": "easy",
+      "q": "Which Swiss bank lost about $5.5 billion when Archegos collapsed?",
+      "options": ["Credit Suisse", "UBS", "Julius Baer", "Pictet"],
+      "answer": 0,
+      "explanation": "Credit Suisse took the largest single loss, about $5.5 billion, part of over $10 billion lost by banks in all."
+    },
+    {
+      "id": "archegos-collapse-q03",
+      "difficulty": "easy",
+      "q": "To how many years in prison was Bill Hwang sentenced in November 2024?",
+      "options": ["5 years", "25 years", "18 years", "150 years"],
+      "answer": 2,
+      "explanation": "A New York federal judge sentenced Hwang on 20 November 2024 to 18 years, after his conviction that July."
+    },
+    {
+      "id": "archegos-collapse-q04",
+      "difficulty": "easy",
+      "q": "What kind of firm was Archegos Capital Management?",
+      "options": ["A pension fund", "A family office", "A crypto exchange", "A retail bank"],
+      "answer": 1,
+      "explanation": "Archegos was a family office investing Hwang's own fortune, which let it operate with little public disclosure."
+    },
+    {
+      "id": "archegos-collapse-q05",
+      "difficulty": "easy",
+      "q": "In which year did Archegos Capital collapse?",
+      "options": ["2008", "2018", "2023", "2021"],
+      "answer": 3,
+      "explanation": "Archegos collapsed in late March 2021, when it could not meet banks' demands for more collateral."
+    },
+    {
+      "id": "archegos-collapse-q06",
+      "difficulty": "easy",
+      "q": "Of what was Bill Hwang convicted in July 2024?",
+      "options": ["Breaking sanctions", "Tax evasion", "Fraud and market manipulation", "Bribing officials"],
+      "answer": 2,
+      "explanation": "A New York jury found him guilty on 10 July 2024 of fraud and market manipulation over the way Archegos built and hid its bets."
+    },
+    {
+      "id": "archegos-collapse-q07",
+      "difficulty": "easy",
+      "q": "Who were left with losses of over $10 billion when Archegos collapsed?",
+      "options": ["Indian mutual funds", "Crypto exchanges", "Small savers at local banks", "The banks that dealt with it"],
+      "answer": 3,
+      "explanation": "The banks that had financed Archegos's trades were left holding falling shares, with combined losses of over $10 billion."
+    },
+    {
+      "id": "archegos-collapse-q08",
+      "difficulty": "easy",
+      "q": "When Archegos's bets fell in March 2021, banks demanded more collateral. What is such a demand called?",
+      "options": ["A rights issue", "A short squeeze", "A margin call", "A bank run"],
+      "answer": 2,
+      "explanation": "A margin call asks a borrower to add money when positions bought on credit fall; Archegos could not pay, and the banks sold."
+    },
+    {
+      "id": "archegos-collapse-q09",
+      "difficulty": "easy",
+      "q": "Archegos's huge bets were mainly on what?",
+      "options": ["Shares of listed companies", "Commercial property", "Government bonds", "Crypto tokens"],
+      "answer": 0,
+      "explanation": "Archegos built very large positions in a small number of listed shares, mostly through deals with banks."
+    },
+    {
+      "id": "archegos-collapse-q10",
+      "difficulty": "easy",
+      "q": "Archegos multiplied the size of its bets with borrowed money. What is this practice called?",
+      "options": ["Arbitrage", "Leverage", "Hedging", "Diversification"],
+      "answer": 1,
+      "explanation": "Leverage made Archegos's positions many times larger than its own capital, so a modest fall in prices wiped it out."
+    },
+    {
+      "id": "archegos-collapse-q11",
+      "difficulty": "medium",
+      "q": "Which bank suffered the second-largest Archegos loss, after Credit Suisse?",
+      "options": ["Goldman Sachs", "Nomura", "Wells Fargo", "Deutsche Bank"],
+      "answer": 1,
+      "explanation": "Japan's Nomura reported the next-biggest loss, while banks that sold early, such as Goldman Sachs, escaped largely unhurt."
+    },
+    {
+      "id": "archegos-collapse-q12",
+      "difficulty": "medium",
+      "q": "A fall in the shares of which US media company set off the margin calls on Archegos?",
+      "options": ["ViacomCBS", "Walt Disney", "Netflix", "Warner Music"],
+      "answer": 0,
+      "explanation": "ViacomCBS shares dropped after a share sale in March 2021, and the losses on Archegos's huge stake triggered the banks' demands."
+    },
+    {
+      "id": "archegos-collapse-q13",
+      "difficulty": "medium",
+      "q": "A family office such as Archegos manages the money of whom?",
+      "options": ["A single wealthy family", "A national government", "A company's pension members", "Many small investors"],
+      "answer": 0,
+      "explanation": "Because a family office invests only one family's wealth, it faces far lighter reporting rules than funds that take outside money."
+    },
+    {
+      "id": "archegos-collapse-q14",
+      "difficulty": "medium",
+      "q": "Which hedge fund did Bill Hwang run before Archegos?",
+      "options": ["Tiger Asia", "Tiger Global", "Third Point", "Pershing Square"],
+      "answer": 0,
+      "explanation": "Hwang ran Tiger Asia, a hedge fund focused on Asian shares, before he set up Archegos to manage his own fortune."
+    },
+    {
+      "id": "archegos-collapse-q15",
+      "difficulty": "medium",
+      "q": "Bill Hwang trained under which hedge-fund pioneer, making him one of the \"Tiger cubs\"?",
+      "options": ["George Soros", "Julian Robertson", "John Paulson", "Warren Buffett"],
+      "answer": 1,
+      "explanation": "Julian Robertson's Tiger Management produced many protégés known as Tiger cubs, Hwang among them."
+    },
+    {
+      "id": "archegos-collapse-q16",
+      "difficulty": "medium",
+      "q": "In the same month as Archegos, Credit Suisse was also hit by the collapse of which finance firm?",
+      "options": ["Evergrande", "Wirecard", "Greensill Capital", "Lehman Brothers"],
+      "answer": 2,
+      "explanation": "Greensill Capital, linked to funds Credit Suisse had sold to clients, failed in March 2021, the same month as Archegos."
+    },
+    {
+      "id": "archegos-collapse-q17",
+      "difficulty": "medium",
+      "q": "The banks that lent to Archegos and handled its trades acted as its what?",
+      "options": ["Rating agencies", "Prime brokers", "Custodian trustees", "Auditors"],
+      "answer": 1,
+      "explanation": "Prime brokers lend to hedge funds and family offices and execute their trades; several of Archegos's prime brokers lost heavily."
+    },
+    {
+      "id": "archegos-collapse-q18",
+      "difficulty": "medium",
+      "q": "Which bank took over Credit Suisse in 2023, two years after its Archegos losses?",
+      "options": ["HSBC", "Julius Baer", "UBS", "Deutsche Bank"],
+      "answer": 2,
+      "explanation": "UBS took over Credit Suisse in a rescue arranged by Swiss authorities in March 2023, after years of losses and scandals."
+    },
+    {
+      "id": "archegos-collapse-q19",
+      "difficulty": "medium",
+      "q": "Over roughly how long did Archegos's positions unravel in March 2021?",
+      "options": ["Several months", "A few days", "About two years", "Over a decade"],
+      "answer": 1,
+      "explanation": "Within days of the first margin calls, the banks had sold off Archegos's holdings and the family office was finished."
+    },
+    {
+      "id": "archegos-collapse-q20",
+      "difficulty": "medium",
+      "q": "How was Bill Hwang found guilty in July 2024?",
+      "options": ["By a settlement", "In his absence", "By pleading guilty", "By a jury after a trial"],
+      "answer": 3,
+      "explanation": "Hwang contested the charges at a trial in New York, where a jury convicted him in July 2024."
+    },
+    {
+      "id": "archegos-collapse-q21",
+      "difficulty": "medium",
+      "q": "Besides ViacomCBS, which US media company owning channels like Animal Planet was a big Archegos holding?",
+      "options": ["Fox Corporation", "Netflix", "Comcast", "Discovery"],
+      "answer": 3,
+      "explanation": "Discovery shares also plunged in March 2021 as banks dumped the large blocks they had held for Archegos."
+    },
+    {
+      "id": "archegos-collapse-q22",
+      "difficulty": "medium",
+      "q": "In which country was Bill Hwang born before he moved to the United States?",
+      "options": ["South Korea", "Taiwan", "Japan", "China"],
+      "answer": 0,
+      "explanation": "Hwang was born in South Korea and emigrated to the United States, where he built his career on Wall Street."
+    },
+    {
+      "id": "archegos-collapse-q23",
+      "difficulty": "hard",
+      "q": "Banks unwound Archegos's positions by selling large lots of shares in single deals known as what?",
+      "options": ["Bought deals", "Rights issues", "Buybacks", "Block trades"],
+      "answer": 3,
+      "explanation": "Block trades dumped huge holdings on the market at once, sending the prices of Archegos's stocks tumbling."
+    },
+    {
+      "id": "archegos-collapse-q24",
+      "difficulty": "hard",
+      "q": "Which US prosecutor's office brought the criminal case against Bill Hwang?",
+      "options": ["Southern District of New York", "Northern District of California", "Eastern District of Virginia", "District of Columbia"],
+      "answer": 0,
+      "explanation": "Federal prosecutors in Manhattan, the Southern District of New York, brought the case that ended in Hwang's conviction in July 2024."
+    },
+    {
+      "id": "archegos-collapse-q25",
+      "difficulty": "hard",
+      "q": "Which judge sentenced Bill Hwang to 18 years in November 2024?",
+      "options": ["Alvin Hellerstein", "Jed Rakoff", "Denny Chin", "Lewis Kaplan"],
+      "answer": 0,
+      "explanation": "Judge Alvin Hellerstein of the federal court in Manhattan presided over Hwang's trial and passed the sentence."
+    },
+    {
+      "id": "archegos-collapse-q26",
+      "difficulty": "hard",
+      "q": "Family offices like Archegos are largely exempt from registering as investment advisers with which US regulator?",
+      "options": ["FINRA", "The SEC", "The OCC", "The FDIC"],
+      "answer": 1,
+      "explanation": "The SEC's family-office exemption meant Archegos filed little public information, one reason its risks went unseen."
+    },
+    {
+      "id": "archegos-collapse-q27",
+      "difficulty": "hard",
+      "q": "Under the total return swaps Archegos used, who held the underlying shares?",
+      "options": ["Archegos itself", "The stock exchange", "A court trustee", "The banks"],
+      "answer": 3,
+      "explanation": "The banks held the shares and passed the gains and losses to Archegos, so its true stakes did not appear in public filings."
+    },
+    {
+      "id": "archegos-collapse-q28",
+      "difficulty": "hard",
+      "q": "The word Archegos comes from which language?",
+      "options": ["Hebrew", "Greek", "Latin", "Korean"],
+      "answer": 1,
+      "explanation": "Archegos is a Greek word for a leader or founder, used in the New Testament; Hwang chose it for his family office."
+    },
+    {
+      "id": "archegos-collapse-q29",
+      "difficulty": "hard",
+      "q": "Besides leverage, what made Archegos's bets especially dangerous?",
+      "options": ["They were held only in cash", "They were spread over thousands of stocks", "They were concentrated in a few stocks", "They were hedged with gold"],
+      "answer": 2,
+      "explanation": "Huge, borrowed bets on a handful of shares meant a fall in a few stocks could wipe out the whole firm."
+    },
+    {
+      "id": "archegos-collapse-q30",
+      "difficulty": "hard",
+      "q": "Which British bank was brought down in 1995 by hidden trading losses, a case often recalled after Archegos?",
+      "options": ["Northern Rock", "Lloyds", "Barings", "Midland"],
+      "answer": 2,
+      "explanation": "Barings collapsed in February 1995 after losses hidden by a single trader, Nick Leeson; Northern Rock's 2007 failure was a run on deposits."
+    }
+  ]
+}

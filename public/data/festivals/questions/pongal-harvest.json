@@ -1,0 +1,245 @@
+{
+  "cardId": "pongal-harvest",
+  "questions": [
+    {
+      "id": "pongal-harvest-q01",
+      "difficulty": "easy",
+      "q": "What joyful cry goes up as the rice and milk boil over the pot at Pongal?",
+      "options": ["Kai Po Che", "Pongalo Pongal", "Jai Jagannath", "Ganpati Bappa Morya"],
+      "answer": 1,
+      "explanation": "Families shout Pongalo Pongal as the pot overflows, a sign of abundance for the year ahead."
+    },
+    {
+      "id": "pongal-harvest-q02",
+      "difficulty": "easy",
+      "q": "Pongal is the four-day harvest festival of which state?",
+      "options": ["Karnataka", "Gujarat", "Tamil Nadu", "Odisha"],
+      "answer": 2,
+      "explanation": "Pongal is Tamil Nadu's great harvest festival, also kept by Tamil communities across the world."
+    },
+    {
+      "id": "pongal-harvest-q03",
+      "difficulty": "easy",
+      "q": "On the third day of Pongal, Mattu Pongal, which animals are honoured?",
+      "options": ["Cattle", "Elephants", "Snakes", "Horses"],
+      "answer": 0,
+      "explanation": "On Mattu Pongal cows and bullocks are bathed, their horns painted and adorned, and fed pongal in thanks for their work."
+    },
+    {
+      "id": "pongal-harvest-q04",
+      "difficulty": "easy",
+      "q": "What does the Tamil word pongal broadly mean?",
+      "options": ["Sweet rice", "First harvest", "Boiling over", "Sun's return"],
+      "answer": 2,
+      "explanation": "Pongal means boiling over, after the rice and milk that are let to overflow from the pot as a sign of plenty."
+    },
+    {
+      "id": "pongal-harvest-q05",
+      "difficulty": "easy",
+      "q": "With the start of which Tamil month does Pongal begin, in mid-January?",
+      "options": ["Aadi", "Thai", "Chithirai", "Karthigai"],
+      "answer": 1,
+      "explanation": "Thai Pongal falls on the first day of Thai, the solar Tamil month that begins in mid-January."
+    },
+    {
+      "id": "pongal-harvest-q06",
+      "difficulty": "easy",
+      "q": "What is the first day of Pongal, when old things are discarded and burnt, called?",
+      "options": ["Bhogi", "Mattu Pongal", "Thai Pongal", "Kaanum Pongal"],
+      "answer": 0,
+      "explanation": "On Bhogi homes are cleaned and old belongings burnt in bonfires, making way for the new."
+    },
+    {
+      "id": "pongal-harvest-q07",
+      "difficulty": "easy",
+      "q": "Which deity is chiefly thanked on Thai Pongal, the main day of the festival?",
+      "options": ["Murugan", "Ganesha", "Indra, the rain god", "Surya, the Sun"],
+      "answer": 3,
+      "explanation": "The pongal of the main day is cooked in the open and offered to Surya, the Sun, for the harvest."
+    },
+    {
+      "id": "pongal-harvest-q08",
+      "difficulty": "easy",
+      "q": "Which sweet stalks, standing by the pot, are a symbol of Pongal?",
+      "options": ["Bamboo", "Corn stalks", "Banana stems", "Sugarcane"],
+      "answer": 3,
+      "explanation": "Sugarcane stalks are set up beside the pongal pot and chewed by children through the festival."
+    },
+    {
+      "id": "pongal-harvest-q09",
+      "difficulty": "easy",
+      "q": "Which drawings of rice flour decorate Tamil doorsteps at Pongal?",
+      "options": ["Aripan", "Kolam", "Mandana", "Alpana"],
+      "answer": 1,
+      "explanation": "Kolam patterns, often large and coloured for Pongal, are drawn at the threshold; mandana, alpana and aripan are other regions' floor arts."
+    },
+    {
+      "id": "pongal-harvest-q10",
+      "difficulty": "easy",
+      "q": "What is the fourth day of Pongal, given to outings and visits to family, called?",
+      "options": ["Mattu Pongal", "Bhogi", "Thai Pongal", "Kaanum Pongal"],
+      "answer": 3,
+      "explanation": "Kaanum means to see or visit, and on Kaanum Pongal families go visiting and crowd beaches and parks."
+    },
+    {
+      "id": "pongal-harvest-q11",
+      "difficulty": "medium",
+      "q": "Which sweet pongal is made with rice, moong dal and jaggery?",
+      "options": ["Sakkarai pongal", "Puliyodarai", "Thayir sadam", "Ven pongal"],
+      "answer": 0,
+      "explanation": "Sakkarai pongal is the sweet, jaggery-rich pongal offered on the main day; ven pongal is its savoury cousin."
+    },
+    {
+      "id": "pongal-harvest-q12",
+      "difficulty": "medium",
+      "q": "What is the savoury pongal, made with pepper, cumin and ghee, called?",
+      "options": ["Bisi bele bath", "Sakkarai pongal", "Puliyodarai", "Ven pongal"],
+      "answer": 3,
+      "explanation": "Ven, meaning white, pongal is a savoury dish of rice and dal tempered with pepper, cumin, curry leaves and ghee."
+    },
+    {
+      "id": "pongal-harvest-q13",
+      "difficulty": "medium",
+      "q": "Which plant is tied round the neck of the pongal pot?",
+      "options": ["A tulsi sprig", "A turmeric plant", "A mango sprig", "A betel vine"],
+      "answer": 1,
+      "explanation": "A fresh turmeric plant, leaves and root, is tied round the pot as a sign of auspiciousness."
+    },
+    {
+      "id": "pongal-harvest-q14",
+      "difficulty": "medium",
+      "q": "According to tradition, which god is honoured on Bhogi, the first day of Pongal?",
+      "options": ["Indra", "Varuna", "Shiva", "Surya"],
+      "answer": 0,
+      "explanation": "Bhogi is traditionally linked with Indra, god of rain and clouds, thanked for the rains that brought the harvest."
+    },
+    {
+      "id": "pongal-harvest-q15",
+      "difficulty": "medium",
+      "q": "Which Tamil saying, often quoted at Pongal, promises that a way will open with the new month?",
+      "options": ["Yaadhum oore yaavarum kelir", "Thai pirandhal vazhi pirakkum", "Kaatrinile varum geetham", "Kalvi karka kasadara"],
+      "answer": 1,
+      "explanation": "When Thai is born, a way is born, goes the saying, voicing the hope that the harvest month brings."
+    },
+    {
+      "id": "pongal-harvest-q16",
+      "difficulty": "medium",
+      "q": "Tamil Nadu's Thiruvalluvar Day holiday falls on the same day as which day of the Pongal festival?",
+      "options": ["Mattu Pongal", "Kaanum Pongal", "Bhogi", "Thai Pongal"],
+      "answer": 0,
+      "explanation": "Tamil Nadu's holiday list puts Thiruvalluvar Day on the day after Thai Pongal, the day of Mattu Pongal, with Uzhavar Thirunal after it."
+    },
+    {
+      "id": "pongal-harvest-q17",
+      "difficulty": "medium",
+      "q": "On Mattu Pongal, which part of the cattle is painted and decorated?",
+      "options": ["Their horns", "Their hooves", "Their tails", "Their eyes"],
+      "answer": 0,
+      "explanation": "The horns of cows and bullocks are painted in bright colours and capped or hung with bells and garlands."
+    },
+    {
+      "id": "pongal-harvest-q18",
+      "difficulty": "medium",
+      "q": "Which crop's harvest above all is celebrated at Pongal?",
+      "options": ["Cotton", "Rice", "Millet", "Wheat"],
+      "answer": 1,
+      "explanation": "Pongal follows the paddy harvest, and the new rice is cooked in the festival pot."
+    },
+    {
+      "id": "pongal-harvest-q19",
+      "difficulty": "medium",
+      "q": "In the same season as Pongal, what is the festival called in Gujarat?",
+      "options": ["Lohri", "Uttarayan", "Bihu", "Onam"],
+      "answer": 1,
+      "explanation": "Pongal coincides with Makar Sankranti, kept as Uttarayan in Gujarat, Magh Bihu in Assam and Maghi in Punjab."
+    },
+    {
+      "id": "pongal-harvest-q20",
+      "difficulty": "medium",
+      "q": "On Kaanum Pongal, crowds of families picnic on which famous Chennai beach?",
+      "options": ["Juhu Beach", "Calangute Beach", "Marina Beach", "Puri Beach"],
+      "answer": 2,
+      "explanation": "Kaanum Pongal is a day of outings, and Chennai's Marina Beach is thronged with families."
+    },
+    {
+      "id": "pongal-harvest-q21",
+      "difficulty": "medium",
+      "q": "In the Pongal-season custom of Kanu Pidi, what do women in many Tamil homes set out on leaves for birds, praying for their brothers?",
+      "options": ["Flower garlands", "Sugarcane pieces", "Sesame sweets", "Coloured rice balls"],
+      "answer": 3,
+      "explanation": "In Kanu Pidi, kept in the days after Thai Pongal, women place balls of coloured rice on leaves for crows and other birds and pray for their brothers' welfare."
+    },
+    {
+      "id": "pongal-harvest-q22",
+      "difficulty": "medium",
+      "q": "In which month, just before Pongal, are kolams drawn at dawn throughout the cold season?",
+      "options": ["Aippasi", "Vaikasi", "Margazhi", "Panguni"],
+      "answer": 2,
+      "explanation": "Margazhi, from mid-December to mid-January, is a month of dawn kolams and devotional songs that leads into Thai and Pongal."
+    },
+    {
+      "id": "pongal-harvest-q23",
+      "difficulty": "hard",
+      "q": "What is the custom of tying neem and other leaves over doorways on Bhogi called?",
+      "options": ["Kolam podu", "Paal kaachal", "Kaappu kattu", "Kanu pidi"],
+      "answer": 2,
+      "explanation": "In kaappu kattu, sprigs of neem, avaram and other plants are tied at the doorway on Bhogi to ward off harm."
+    },
+    {
+      "id": "pongal-harvest-q24",
+      "difficulty": "hard",
+      "q": "Which book by Thiruvalluvar, honoured on Thiruvalluvar Day during Pongal, is a classic of Tamil ethics?",
+      "options": ["Tolkappiyam", "Silappatikaram", "Thirukkural", "Kamba Ramayanam"],
+      "answer": 2,
+      "explanation": "The Thirukkural, in 1,330 couplets on virtue, wealth and love, is the work of Thiruvalluvar."
+    },
+    {
+      "id": "pongal-harvest-q25",
+      "difficulty": "hard",
+      "q": "Which other name is used in Karnataka and Andhra Pradesh for the festival kept on Thai Pongal day?",
+      "options": ["Sankranti", "Onam", "Ugadi", "Vishu"],
+      "answer": 0,
+      "explanation": "In the neighbouring Telugu and Kannada lands the same day is kept as Sankranti, with Bhogi before it as in Tamil Nadu."
+    },
+    {
+      "id": "pongal-harvest-q26",
+      "difficulty": "hard",
+      "q": "Which neighbouring country's Tamil community also keeps Thai Pongal as a major festival?",
+      "options": ["Sri Lanka", "Bhutan", "Nepal", "Myanmar"],
+      "answer": 0,
+      "explanation": "Tamils of Sri Lanka keep Thai Pongal much as in Tamil Nadu, and it is widely celebrated in their communities abroad."
+    },
+    {
+      "id": "pongal-harvest-q27",
+      "difficulty": "hard",
+      "q": "In Telugu homes on Bhogi, which fruits are showered over young children's heads in the Bhogi pallu custom?",
+      "options": ["Grapes", "Jujube berries", "Mango slices", "Pomegranate seeds"],
+      "answer": 1,
+      "explanation": "Small regi pandlu, Indian jujube berries, mixed with coins and flowers, are poured over children to bless them."
+    },
+    {
+      "id": "pongal-harvest-q28",
+      "difficulty": "hard",
+      "q": "In the Pongal season, which zodiac sign does the sun enter on Thai 1?",
+      "options": ["Sagittarius", "Aries", "Aquarius", "Capricorn"],
+      "answer": 3,
+      "explanation": "Thai 1 is Makar Sankranti, when the sun enters Makara, Capricorn, and its northward journey is celebrated."
+    },
+    {
+      "id": "pongal-harvest-q29",
+      "difficulty": "hard",
+      "q": "Thai Pongal opens the six months of the sun's northward journey, known by what name?",
+      "options": ["Dakshinayana", "Chaturmas", "Uttarayana", "Adhika masa"],
+      "answer": 2,
+      "explanation": "From Makar Sankranti the sun is held to move north for six months, the Uttarayana; the southward half is Dakshinayana."
+    },
+    {
+      "id": "pongal-harvest-q30",
+      "difficulty": "hard",
+      "q": "Whose Thiruppavai is sung at dawn through Margazhi, the month that leads into Pongal?",
+      "options": ["Avvaiyar", "Meera", "Karaikkal Ammaiyar", "Andal"],
+      "answer": 3,
+      "explanation": "The thirty verses of Andal's Thiruppavai are sung in temples and homes through the cold dawns of Margazhi."
+    }
+  ]
+}

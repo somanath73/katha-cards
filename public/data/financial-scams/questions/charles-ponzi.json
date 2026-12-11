@@ -1,0 +1,245 @@
+{
+  "cardId": "charles-ponzi",
+  "questions": [
+    {
+      "id": "charles-ponzi-q01",
+      "difficulty": "easy",
+      "q": "What return did Charles Ponzi promise his investors?",
+      "options": ["200% in a month", "25% in a year", "10% in a year", "50% in 45 days"],
+      "answer": 3,
+      "explanation": "Ponzi promised 50% in 45 days, a return no genuine business could sustain, and paid early investors with later investors' money."
+    },
+    {
+      "id": "charles-ponzi-q02",
+      "difficulty": "easy",
+      "q": "What did Charles Ponzi claim was the source of his profits?",
+      "options": ["Cuban sugar plantations", "International postal reply coupons", "Brazilian coffee futures", "Russian railway bonds"],
+      "answer": 1,
+      "explanation": "He claimed to profit from international postal reply coupons, but the returns he paid came from newer investors' money."
+    },
+    {
+      "id": "charles-ponzi-q03",
+      "difficulty": "easy",
+      "q": "How did Charles Ponzi actually pay his earlier investors?",
+      "options": ["From bank loans", "From coupon trading profits", "With money from newer investors", "From property rents"],
+      "answer": 2,
+      "explanation": "Paying old investors with new investors' money became the defining mark of a Ponzi scheme, named after him."
+    },
+    {
+      "id": "charles-ponzi-q04",
+      "difficulty": "easy",
+      "q": "In which US city did Charles Ponzi run his famous scheme?",
+      "options": ["Philadelphia", "Chicago", "New York", "Boston"],
+      "answer": 3,
+      "explanation": "Ponzi ran his scheme in Boston from December 1919 to August 1920."
+    },
+    {
+      "id": "charles-ponzi-q05",
+      "difficulty": "easy",
+      "q": "To which crime did Charles Ponzi plead guilty after his scheme collapsed?",
+      "options": ["Tax evasion", "Mail fraud", "Bank robbery", "Counterfeiting"],
+      "answer": 1,
+      "explanation": "Ponzi pleaded guilty to mail fraud on 1 November 1920 and was sentenced to five years in federal prison."
+    },
+    {
+      "id": "charles-ponzi-q06",
+      "difficulty": "easy",
+      "q": "To which country was Charles Ponzi deported in 1934?",
+      "options": ["Portugal", "Italy", "Brazil", "Canada"],
+      "answer": 1,
+      "explanation": "Ponzi, who was born in Italy, was deported there in 1934 after serving his prison terms."
+    },
+    {
+      "id": "charles-ponzi-q07",
+      "difficulty": "easy",
+      "q": "In which city did Charles Ponzi die in 1949?",
+      "options": ["Rome", "Rio de Janeiro", "Lisbon", "Buenos Aires"],
+      "answer": 1,
+      "explanation": "Ponzi died in Rio de Janeiro on 18 January 1949, far from the Boston where his name had become a byword."
+    },
+    {
+      "id": "charles-ponzi-q08",
+      "difficulty": "easy",
+      "q": "In which year did Charles Ponzi's scheme collapse?",
+      "options": ["1934", "1929", "1908", "1920"],
+      "answer": 3,
+      "explanation": "The scheme ran from December 1919 and collapsed in August 1920."
+    },
+    {
+      "id": "charles-ponzi-q09",
+      "difficulty": "easy",
+      "q": "According to the US SEC, when does a Ponzi scheme collapse?",
+      "options": ["When the founder retires", "When interest rates rise", "When shares are listed", "When new money stops coming in"],
+      "answer": 3,
+      "explanation": "The SEC explains that a Ponzi scheme needs a constant flow of new money to pay earlier investors and collapses when that flow dries up."
+    },
+    {
+      "id": "charles-ponzi-q10",
+      "difficulty": "easy",
+      "q": "Which old saying describes how Charles Ponzi paid his earlier investors?",
+      "options": ["Robbing Peter to pay Paul", "Putting all eggs in one basket", "Penny wise, pound foolish", "A bird in the hand"],
+      "answer": 0,
+      "explanation": "Taking from new investors to pay earlier ones is robbing Peter to pay Paul, the heart of every Ponzi scheme."
+    },
+    {
+      "id": "charles-ponzi-q11",
+      "difficulty": "medium",
+      "q": "Which newspaper's reporting on Charles Ponzi won a Pulitzer Prize?",
+      "options": ["The New York Times", "The Boston Post", "The Washington Post", "The Chicago Tribune"],
+      "answer": 1,
+      "explanation": "The Boston Post's investigation of Ponzi in 1920 won the 1921 Pulitzer Prize for Public Service."
+    },
+    {
+      "id": "charles-ponzi-q12",
+      "difficulty": "medium",
+      "q": "Under which international body are the reply vouchers that Ponzi claimed to trade issued?",
+      "options": ["Universal Postal Union", "International Monetary Fund", "League of Nations", "International Telecommunication Union"],
+      "answer": 0,
+      "explanation": "The Universal Postal Union's reply coupons let a sender prepay a reply from another country."
+    },
+    {
+      "id": "charles-ponzi-q13",
+      "difficulty": "medium",
+      "q": "The vouchers at the centre of Ponzi's story could be exchanged for what?",
+      "options": ["Railway tickets", "Gold coins", "Postage stamps", "Government bonds"],
+      "answer": 2,
+      "explanation": "A reply coupon bought in one country could be exchanged for postage stamps in another, which Ponzi said he could profit from."
+    },
+    {
+      "id": "charles-ponzi-q14",
+      "difficulty": "medium",
+      "q": "What was the claimed basis of the profits Ponzi said he made from his vouchers?",
+      "options": ["Interest paid by post offices", "Rising share prices", "Price gaps between countries", "Fees charged to letter writers"],
+      "answer": 2,
+      "explanation": "He said coupons bought cheaply abroad could be redeemed for more in the US; in reality the scheme ran on new investors' money."
+    },
+    {
+      "id": "charles-ponzi-q15",
+      "difficulty": "medium",
+      "q": "About how long did Charles Ponzi's scheme run in Boston?",
+      "options": ["About eight years", "About three weeks", "About eight months", "About thirty years"],
+      "answer": 2,
+      "explanation": "It ran from December 1919 to August 1920, growing fast on word of mouth before it collapsed."
+    },
+    {
+      "id": "charles-ponzi-q16",
+      "difficulty": "medium",
+      "q": "After his guilty plea, how long a federal prison sentence did Charles Ponzi receive?",
+      "options": ["Five years", "Twenty years", "Life", "One year"],
+      "answer": 0,
+      "explanation": "He received five years for mail fraud and later faced further proceedings before his deportation in 1934."
+    },
+    {
+      "id": "charles-ponzi-q17",
+      "difficulty": "medium",
+      "q": "Which 2019 Indian law bans unregulated deposit schemes, the kind that include Ponzi schemes?",
+      "options": ["Banning of Unregulated Deposit Schemes Act", "Companies Act", "Chit Funds Act", "Securities and Exchange Board of India Act"],
+      "answer": 0,
+      "explanation": "The BUDS Act 2019 bans any deposit scheme not regulated by one of the bodies listed in its First Schedule, such as SEBI or the RBI."
+    },
+    {
+      "id": "charles-ponzi-q18",
+      "difficulty": "medium",
+      "q": "Which of these is a red flag of a Ponzi scheme listed by the US SEC?",
+      "options": ["Overly consistent returns", "Returns that rise and fall", "A licensed seller", "A registered investment"],
+      "answer": 0,
+      "explanation": "The SEC warns of overly consistent returns, high returns with little risk, unregistered investments and unlicensed sellers."
+    },
+    {
+      "id": "charles-ponzi-q19",
+      "difficulty": "medium",
+      "q": "In an illegal pyramid scheme, as the US FTC describes it, rewards come mainly from what?",
+      "options": ["Retail sales to customers", "Interest on deposits", "Recruiting new members", "Dividends from shares"],
+      "answer": 2,
+      "explanation": "A pyramid pays for recruitment rather than real sales; a Ponzi scheme instead pays old investors with new investors' money."
+    },
+    {
+      "id": "charles-ponzi-q20",
+      "difficulty": "medium",
+      "q": "A scheme promises very high returns with \"no risk\", as Ponzi's did. How does the US SEC see such a promise?",
+      "options": ["As normal for a bank deposit", "As a red flag of fraud", "As a sign of a regulated fund", "As a government guarantee"],
+      "answer": 1,
+      "explanation": "High returns with little or no risk head the SEC's list of Ponzi warning signs."
+    },
+    {
+      "id": "charles-ponzi-q21",
+      "difficulty": "medium",
+      "q": "Which New York financier, arrested in December 2008, pleaded guilty to running a vast Ponzi scheme?",
+      "options": ["Allen Stanford", "Michael Milken", "Ivan Boesky", "Bernie Madoff"],
+      "answer": 3,
+      "explanation": "Bernie Madoff pleaded guilty in March 2009 and was sentenced to 150 years; Stanford was convicted at trial in 2012."
+    },
+    {
+      "id": "charles-ponzi-q22",
+      "difficulty": "medium",
+      "q": "In India, which RBI portal takes complaints about unregulated deposit schemes such as Ponzi schemes?",
+      "options": ["Sachet", "SCORES", "Chakshu", "Daksh"],
+      "answer": 0,
+      "explanation": "Sachet, at sachet.rbi.org.in, takes complaints about unregulated deposit-taking; SCORES is SEBI's and Chakshu the telecom department's."
+    },
+    {
+      "id": "charles-ponzi-q23",
+      "difficulty": "hard",
+      "q": "Which financial journalist pointed out that far too few of the vouchers Ponzi claimed to trade existed to support his claims?",
+      "options": ["Clarence Barron", "Henry Luce", "Charles Dow", "Joseph Pulitzer"],
+      "answer": 0,
+      "explanation": "Clarence Barron, later linked with Barron's magazine, noted that the coupons in circulation could not possibly cover Ponzi's dealings."
+    },
+    {
+      "id": "charles-ponzi-q24",
+      "difficulty": "hard",
+      "q": "Before his Boston scheme, Charles Ponzi had been jailed in which country for forging a cheque?",
+      "options": ["England", "Mexico", "Canada", "Cuba"],
+      "answer": 2,
+      "explanation": "Ponzi served a prison term in Canada after a cheque forgery in Montreal, years before his Boston scheme."
+    },
+    {
+      "id": "charles-ponzi-q25",
+      "difficulty": "hard",
+      "q": "What was Charles Ponzi's first name at birth?",
+      "options": ["Carlo", "Cesare", "Claudio", "Carmine"],
+      "answer": 0,
+      "explanation": "He was born Carlo Ponzi in Italy and used the name Charles after emigrating to America."
+    },
+    {
+      "id": "charles-ponzi-q26",
+      "difficulty": "hard",
+      "q": "Which investigator warned the US SEC from 2000 onwards about a New York fund later exposed as a vast Ponzi scheme?",
+      "options": ["Preet Bharara", "Harry Markopolos", "Eliot Spitzer", "Robert Morgenthau"],
+      "answer": 1,
+      "explanation": "Harry Markopolos made submissions to the SEC in 2000, 2001 and 2005, the last titled \"The World's Largest Hedge Fund is a Fraud\"."
+    },
+    {
+      "id": "charles-ponzi-q27",
+      "difficulty": "hard",
+      "q": "CERT-In's 2024 advisory on online scams groups Ponzi and pyramid schemes under which label?",
+      "options": ["Chit funds", "High-yield investment programs", "Multi-level marketing plans", "Systematic investment plans"],
+      "answer": 1,
+      "explanation": "CERT-In's October 2024 advisory on online scams lists Ponzi and pyramid schemes among high-yield investment programs to avoid."
+    },
+    {
+      "id": "charles-ponzi-q28",
+      "difficulty": "hard",
+      "q": "What was the name of the company Charles Ponzi set up in Boston to take investors' money?",
+      "options": ["Atlantic Postal Company", "International Coupon Bank", "Boston Mail Trust", "Securities Exchange Company"],
+      "answer": 3,
+      "explanation": "Ponzi ran his scheme through the Securities Exchange Company, which issued notes promising 50% in 45 days."
+    },
+    {
+      "id": "charles-ponzi-q29",
+      "difficulty": "hard",
+      "q": "Which 1934 US law created the Securities and Exchange Commission, which defines a Ponzi scheme for investors?",
+      "options": ["Sherman Antitrust Act", "Glass-Steagall Act", "Dodd-Frank Act", "Securities Exchange Act"],
+      "answer": 3,
+      "explanation": "The Securities Exchange Act of 1934 created the SEC, whose investor site describes Ponzi schemes and their warning signs."
+    },
+    {
+      "id": "charles-ponzi-q30",
+      "difficulty": "hard",
+      "q": "At the height of his scheme in 1920, Charles Ponzi used investors' money to buy into which Boston bank?",
+      "options": ["State Street Trust", "First National Bank of Boston", "Hanover Trust Company", "Shawmut Bank"],
+      "answer": 2,
+      "explanation": "Ponzi bought a large stake in the Hanover Trust Company in July 1920; Massachusetts's bank commissioner took control of the bank on 11 August 1920 as the scheme collapsed."
+    }
+  ]
+}

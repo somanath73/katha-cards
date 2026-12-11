@@ -2,9 +2,11 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import Emblem from './Emblem'
 import Profile from './Profile'
 import SoundToggle from './SoundToggle'
+import LangPicker from './LangPicker'
 import { CATEGORIES } from '../data/categories'
 import { paletteFor } from '../data/palettes'
 import { sfx } from '../lib/sound'
+import { useI18n } from '../i18n'
 
 const NAME_KEY = 'katha-name-v1'
 const loadName = () => {
@@ -21,6 +23,8 @@ const cover = (id) => `${base}covers/${id}.webp`
 // Per-deck editorial metadata: category group (for the filter chips) and a
 // representative difficulty label. The completion % shown on each tile is REAL —
 // it comes from saved progress (deckPct), not from here.
+// Group and difficulty are keys here; the words shown come from the language
+// files ('group.<name>', 'diff.<easy|medium|hard>').
 const META = {
   mahabharat: { group: 'Mythology', diff: 'Hard' },
   mythology: { group: 'Mythology', diff: 'Hard' },
@@ -36,6 +40,8 @@ const META = {
   poojas: { group: 'Faith', diff: 'Easy' },
   'traditional-foods': { group: 'Culture', diff: 'Easy' },
   festivals: { group: 'Culture', diff: 'Easy' },
+  'andhra-politics': { group: 'Society', diff: 'Medium' },
+  'financial-scams': { group: 'Society', diff: 'Medium' },
 }
 const GROUPS = ['All', 'Mythology', 'History', 'Faith', 'Society', 'Culture']
 const FAN_ORDER = ['kings-kingdoms', 'mahabharat', 'mythology', 'freedom-struggle', 'indian-politics', 'indian-cinema']
@@ -55,7 +61,8 @@ const Ic = ({ d, fill }) => (
   </svg>
 )
 
-export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress, mode, user, signIn, signOut, restore }) {
+export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress, mode, payBy, paying, user, onAuth, onPayNow, onSetPassword, signOut, restore }) {
+  const { t, rich, deckText, lang } = useI18n()
   const [active, setActive] = useState(2) // Mythology centered, as in the design
   const [group, setGroup] = useState('All')
   const [q, setQ] = useState('')
@@ -109,15 +116,21 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
 
   const scrollToDecks = () => document.getElementById('decks')?.scrollIntoView({ behavior: 'smooth' })
 
+  // "Sign up", "Sign in" and "Pay now" live in the profile menu (top right) and in
+  // the Premium window, not on this screen itself.
+
+  // A search finds a deck by its name or tagline in the chosen language or in English.
   const visible = useMemo(() => {
     const needle = q.trim().toLowerCase()
     return CATEGORIES.filter((c) => {
       const m = META[c.id] || {}
       const okGroup = group === 'All' || m.group === group
-      const okQ = !needle || `${c.name} ${c.tagline}`.toLowerCase().includes(needle)
+      const d = deckText(c)
+      const okQ = !needle || `${d.name} ${d.tagline} ${c.name} ${c.tagline}`.toLowerCase().includes(needle)
       return okGroup && okQ
     })
-  }, [group, q])
+    // deckText changes with the language
+  }, [group, q, lang]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const move = (delta) => {
     sfx('nav')
@@ -132,28 +145,30 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
           <span className="nav-mark"><Emblem name="chakra" /></span>
           <span className="nav-brand-txt">
             <span className="nav-logo">KATHA <b>CARDS</b></span>
-            <span className="nav-tag">A test of memory. A tribute to legends.</span>
+            <span className="nav-tag">{t('nav.tagline')}</span>
           </span>
         </div>
         <nav className="nav-links">
-          <a className="on">Home</a>
-          <a onClick={scrollToDecks}>Decks</a>
-          <a onClick={() => { sfx('open'); onDaily?.() }}>Daily Challenge</a>
-          <span className="nav-streak" title="Your daily streak">🔥 {ov.streak > 0 ? `${ov.streak} Day Streak` : 'Start a Streak'}</span>
+          <a className="on">{t('nav.home')}</a>
+          <a onClick={scrollToDecks}>{t('nav.decks')}</a>
+          <a onClick={() => { sfx('open'); onDaily?.() }}>{t('nav.daily')}</a>
+          <span className="nav-streak" title={t('nav.streakTitle')}>
+            🔥 {ov.streak > 0 ? t(ov.streak === 1 ? 'nav.streak.one' : 'nav.streak.other', { n: ov.streak }) : t('nav.streakStart')}
+          </span>
           <a className="nav-prem" onClick={() => onUpgrade()}>
-            {premium ? '👑 Premium' : '♛ Premium'}
+            {premium ? '👑' : '♛'} {t('nav.premium')}
           </a>
         </nav>
         <div className="nav-right">
           <label className="nav-search">
             <Ic d={I.search} />
-            <input placeholder="Search decks, topics…" value={q} onChange={(e) => setQ(e.target.value)} />
+            <input placeholder={t('nav.search')} value={q} onChange={(e) => setQ(e.target.value)} />
             <kbd>⌘K</kbd>
           </label>
           <SoundToggle />
-          <button className="nav-icon" aria-label="Notifications"><Ic d={I.bell} /></button>
+          <button className="nav-icon" aria-label={t('nav.notifications')}><Ic d={I.bell} /></button>
           <div className="nav-acct" ref={acctRef}>
-            <button className="nav-ava" aria-label="Your profile" aria-expanded={menu} onClick={() => setMenu((m) => !m)}>
+            <button className="nav-ava" aria-label={t('nav.profile')} aria-expanded={menu} onClick={() => setMenu((m) => !m)}>
               <span>{name ? name.trim()[0].toUpperCase() : '🪔'}</span>
             </button>
             {menu && (
@@ -162,10 +177,14 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
                 onName={saveName}
                 premium={premium}
                 mode={mode}
+                payBy={payBy}
+                paying={paying}
                 user={user}
                 overall={ov}
                 onUpgrade={onUpgrade}
-                onSignIn={signIn}
+                onPayNow={onPayNow}
+                onAuth={onAuth}
+                onSetPassword={onSetPassword}
                 onSignOut={signOut}
                 onRestore={restore}
                 onClose={() => setMenu(false)}
@@ -178,12 +197,14 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
       {/* ---------------- hero ---------------- */}
       <section className="hero2">
         <div className="hero2-left">
-          <span className="hero-badge">✦ India's Best Trivia Experience</span>
+          {/* The language choice comes first, so it is seen before any English text. */}
+          <LangPicker className="hero2-lang" />
+          <span className="hero-badge">✦ {t('hero.badge')}</span>
           <h1 className="hero2-title">Katha <span>Cards</span></h1>
-          <p className="hero2-sub">Flip a card. Face three epic questions. Master the timeless stories that shaped India.</p>
+          <p className="hero2-sub">{t('hero.sub')}</p>
           <div className="hero2-cta">
-            <button className="btn-gold" onClick={() => pick(live[0])}><Ic d={I.bolt} fill /> Start Playing</button>
-            <button className="btn-ghost big" onClick={scrollToDecks}><Ic d={I.grid} /> Explore Decks</button>
+            <button className="btn-gold" onClick={() => pick(live[0])}><Ic d={I.bolt} fill /> {t('hero.start')}</button>
+            <button className="btn-ghost big" onClick={scrollToDecks}><Ic d={I.grid} /> {t('hero.explore')}</button>
           </div>
         </div>
 
@@ -193,6 +214,7 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
               const off = i - active
               const abs = Math.abs(off)
               const pal = paletteFor(c.palette)
+              const deckName = deckText(c).name
               return (
                 <button
                   key={c.id}
@@ -204,20 +226,20 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
                     '--glow': pal.glow,
                   }}
                   onClick={() => { if (off === 0) pick(c); else { sfx('nav'); setActive(i) } }}
-                  aria-label={c.name}
+                  aria-label={deckName}
                 >
                   <img src={cover(c.id)} alt="" loading="lazy" onError={(e) => (e.currentTarget.style.opacity = 0)} />
                   <span className="fan-emblem"><Emblem name={c.emblem} /></span>
-                  <span className="fan-name">{c.name}</span>
+                  <span className="fan-name">{deckName}</span>
                 </button>
               )
             })}
           </div>
 
           <div className="fan-ctrl">
-            <button onClick={() => move(-1)} aria-label="Previous"><Ic d={I.chevL} /></button>
+            <button onClick={() => move(-1)} aria-label={t('hero.prev')}><Ic d={I.chevL} /></button>
             <div className="dots">{fan.map((_, i) => <i key={i} className={i === active ? 'on' : ''} onClick={() => { sfx('nav'); setActive(i) }} />)}</div>
-            <button onClick={() => move(1)} aria-label="Next"><Ic d={I.chevR} /></button>
+            <button onClick={() => move(1)} aria-label={t('hero.next')}><Ic d={I.chevR} /></button>
           </div>
         </div>
       </section>
@@ -225,48 +247,48 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
       {/* ---------------- continue + stats ---------------- */}
       <section className="cbar">
         <div className="cbar-resume">
-          <span className="cbar-h">▣ Continue Playing</span>
+          <span className="cbar-h">▣ {t('home.continue')}</span>
           <div className="cbar-deck">
             <img src={cover(resume.id)} alt="" />
             <div className="cbar-info">
-              <b>{resume.name}</b>
-              <span>{resume.tagline}</span>
+              <b>{deckText(resume).name}</b>
+              <span>{deckText(resume).tagline}</span>
               <div className="cbar-prog"><i style={{ width: `${resumePct}%` }} /></div>
             </div>
-            <button className="btn-ghost" onClick={() => pick(resume)}>{ov.lastDeck ? '↺ Resume' : '▶ Start'}</button>
+            <button className="btn-ghost" onClick={() => pick(resume)}>{ov.lastDeck ? `↺ ${t('home.resume')}` : `▶ ${t('home.start')}`}</button>
           </div>
         </div>
         <div className="cbar-stats">
-          <Stat icon="🗂️" label="Decks Played" value={`${ov.decksPlayed} / ${live.length}`} tint="#9b8cff" />
-          <Stat icon="🏆" label="Quizzes Completed" value={String(ov.quizzes)} tint="#f6c453" />
-          <Stat icon="🎯" label="Accuracy" value={ov.quizzes ? `${ov.accuracy}%` : '—'} tint="#ff6b6b" />
-          <Stat icon="🔥" label="Longest Streak" value={`${ov.longest} ${ov.longest === 1 ? 'Day' : 'Days'}`} tint="#ffa24d" />
+          <Stat icon="🗂️" label={t('stat.decksPlayed')} value={`${ov.decksPlayed} / ${live.length}`} tint="#9b8cff" />
+          <Stat icon="🏆" label={t('stat.quizzes')} value={String(ov.quizzes)} tint="#f6c453" />
+          <Stat icon="🎯" label={t('stat.accuracy')} value={ov.quizzes ? `${ov.accuracy}%` : '—'} tint="#ff6b6b" />
+          <Stat icon="🔥" label={t('stat.longest')} value={t(ov.longest === 1 ? 'stat.day' : 'stat.days', { n: ov.longest })} tint="#ffa24d" />
         </div>
       </section>
 
       {/* ---------------- decks ---------------- */}
       <section className="decks" id="decks">
         <aside className="trending">
-          <h3><Ic d={I.bolt} fill /> Trending Decks</h3>
+          <h3><Ic d={I.bolt} fill /> {t('home.trending')}</h3>
           <button className="trend-card" onClick={() => pick(trending)} style={{ '--accent': paletteFor(trending.palette).accent }}>
             <img src={cover(trending.id)} alt="" />
             <span className="trend-rank">1</span>
             <div className="trend-body">
-              <b>{trending.name}</b>
-              <span>{trending.tagline}</span>
-              <span className="trend-cta">Play Now →</span>
+              <b>{deckText(trending).name}</b>
+              <span>{deckText(trending).tagline}</span>
+              <span className="trend-cta">{t('home.playNow')}</span>
             </div>
           </button>
         </aside>
 
         <div className="decks-main">
           <div className="decks-head">
-            <h3>♛ Choose Your Deck</h3>
+            <h3>♛ {t('home.choose')}</h3>
             <div className="chips">
               {GROUPS.map((g) => (
-                <button key={g} className={`chip ${group === g ? 'on' : ''}`} onClick={() => { sfx('tap'); setGroup(g) }}>{g}</button>
+                <button key={g} className={`chip ${group === g ? 'on' : ''}`} onClick={() => { sfx('tap'); setGroup(g) }}>{t(`group.${g}`)}</button>
               ))}
-              <a className="view-all" onClick={scrollToDecks}>View All →</a>
+              <a className="view-all" onClick={scrollToDecks}>{t('home.viewAll')}</a>
             </div>
           </div>
 
@@ -274,6 +296,8 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
             {visible.map((c) => {
               const pal = paletteFor(c.palette)
               const m = META[c.id] || {}
+              const d = deckText(c)
+              const diff = (m.diff || 'easy').toLowerCase()
               const pct = c.live && progress?.deckPct ? progress.deckPct(c.id) : 0
               return (
                 <button
@@ -286,34 +310,32 @@ export default function Landing({ onEnter, premium, onUpgrade, onDaily, progress
                     <img src={cover(c.id)} alt="" loading="lazy" onError={(e) => (e.currentTarget.style.opacity = 0)} />
                     <span className="deckcard-emblem"><Emblem name={c.emblem} /></span>
                     <span className="deckcard-mark">🔖</span>
-                    {!c.live && <span className="deckcard-soon">🔒 Soon</span>}
+                    {!c.live && <span className="deckcard-soon">🔒 {t('deckcard.soon')}</span>}
                   </div>
                   <div className="deckcard-body">
-                    <b className="deckcard-name">{c.name}</b>
-                    <p className="deckcard-tag">{c.tagline}</p>
+                    <b className="deckcard-name">{d.name}</b>
+                    <p className="deckcard-tag">{d.tagline}</p>
                     <div className="deckcard-foot">
-                      <span className="deckcard-acc">{c.live ? (pct > 0 ? `◔ ${pct}%` : '✦ New') : ''}</span>
-                      <span className="deckcard-count">100 Cards</span>
+                      <span className="deckcard-acc">{c.live ? (pct > 0 ? `◔ ${pct}%` : `✦ ${t('deckcard.new')}`) : ''}</span>
+                      <span className="deckcard-count">{t('deckcard.count')}</span>
                       <span className={`deckcard-play ${c.live ? '' : 'off'}`}><Ic d={I.play} fill /></span>
                     </div>
-                    <span className={`deckcard-diff diff-${(m.diff || 'easy').toLowerCase()}`}>{c.live ? m.diff : 'Coming soon'}</span>
+                    <span className={`deckcard-diff diff-${diff}`}>{c.live ? t(`diff.${diff}`) : t('deckcard.comingSoon')}</span>
                   </div>
                 </button>
               )
             })}
-            {!visible.length && <p className="empty">No decks match “{q}”.</p>}
+            {!visible.length && <p className="empty">{t('home.noDecks', { q })}</p>}
           </div>
         </div>
       </section>
 
       <footer className="foot">
         {premium ? (
-          <span>👑 Premium unlocked — every difficulty across all decks.</span>
+          <span>👑 {t('foot.premium')}</span>
         ) : (
           <span>
-            Made with 🪔 · Free plan plays easy questions.{' '}
-            <button className="linklike" onClick={() => onUpgrade()}>Go Premium</button>{' '}
-            for every difficulty &amp; fresh questions.
+            {rich('foot.free', { a: (s) => <button className="linklike" onClick={() => onUpgrade()}>{s}</button> })}
           </span>
         )}
       </footer>

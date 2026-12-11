@@ -1,0 +1,245 @@
+{
+  "cardId": "medaram-jatara",
+  "questions": [
+    {
+      "id": "medaram-jatara-q01",
+      "difficulty": "easy",
+      "q": "In which state is the Medaram Jatara held?",
+      "options": ["Odisha", "Karnataka", "Telangana", "Chhattisgarh"],
+      "answer": 2,
+      "explanation": "The Jatara is held at Medaram in Mulugu district of Telangana, in forest country near the Godavari valley."
+    },
+    {
+      "id": "medaram-jatara-q02",
+      "difficulty": "easy",
+      "q": "Which two goddesses are honoured at the Medaram Jatara?",
+      "options": ["Sammakka and Saralamma", "Bathukamma and Gauramma", "Mutyalamma and Peddamma", "Yellamma and Pochamma"],
+      "answer": 0,
+      "explanation": "The Jatara honours Sammakka and her daughter Saralamma, revered by the Koya people and by pilgrims from far beyond."
+    },
+    {
+      "id": "medaram-jatara-q03",
+      "difficulty": "easy",
+      "q": "The Medaram Jatara is the festival of which tribal people?",
+      "options": ["The Khasi", "The Koya", "The Santhal", "The Bhil"],
+      "answer": 1,
+      "explanation": "The Koya, a tribal people of the Godavari region, keep the Jatara, and their priests lead its rites."
+    },
+    {
+      "id": "medaram-jatara-q04",
+      "difficulty": "easy",
+      "q": "How often is the main Medaram Jatara held?",
+      "options": ["Every six years", "Every twelve years", "Every two years", "Every year"],
+      "answer": 2,
+      "explanation": "The great Jatara is held every two years, in the month of Magha."
+    },
+    {
+      "id": "medaram-jatara-q05",
+      "difficulty": "easy",
+      "q": "What is the classic offering of devotees at the Medaram Jatara?",
+      "options": ["Rice", "Coconut oil", "Jaggery", "Sandalwood"],
+      "answer": 2,
+      "explanation": "Devotees offer jaggery to the goddesses, often in great blocks, and the Jatara grounds are heaped with it."
+    },
+    {
+      "id": "medaram-jatara-q06",
+      "difficulty": "easy",
+      "q": "The jaggery offered at the Medaram Jatara is called bangaram. What does bangaram mean in Telugu?",
+      "options": ["Harvest", "Sweet", "Gold", "Blessing"],
+      "answer": 2,
+      "explanation": "Bangaram means gold, and devotees offer jaggery to the goddesses as their gold."
+    },
+    {
+      "id": "medaram-jatara-q07",
+      "difficulty": "easy",
+      "q": "In which lunar month is the Medaram Jatara held?",
+      "options": ["Chaitra", "Magha", "Shravana", "Kartika"],
+      "answer": 1,
+      "explanation": "The Jatara falls in Magha, around the full moon, usually in January or February."
+    },
+    {
+      "id": "medaram-jatara-q08",
+      "difficulty": "easy",
+      "q": "How much jaggery do many devotees offer at the Medaram Jatara?",
+      "options": ["Seven small balls", "Their own weight", "A single handful", "One coconut shell"],
+      "answer": 1,
+      "explanation": "Many devotees are weighed against jaggery and offer an amount equal to their own weight, or that of a child, in fulfilment of a vow."
+    },
+    {
+      "id": "medaram-jatara-q09",
+      "difficulty": "easy",
+      "q": "How is Saralamma related to Sammakka in the Medaram legend?",
+      "options": ["Sister", "Mother", "Aunt", "Daughter"],
+      "answer": 3,
+      "explanation": "Saralamma, also called Sarakka, is Sammakka's daughter, and the two are worshipped together at Medaram."
+    },
+    {
+      "id": "medaram-jatara-q10",
+      "difficulty": "easy",
+      "q": "In what kind of country does Medaram, home of the Jatara, lie?",
+      "options": ["Forest", "Snow mountains", "Desert", "Coastal islands"],
+      "answer": 0,
+      "explanation": "Medaram lies in the forests of the Godavari valley, and its goddesses are brought from and returned to the forest."
+    },
+    {
+      "id": "medaram-jatara-q11",
+      "difficulty": "medium",
+      "q": "In which district of Telangana is Medaram, home of the Jatara?",
+      "options": ["Adilabad", "Nizamabad", "Mulugu", "Nalgonda"],
+      "answer": 2,
+      "explanation": "Medaram lies in Tadvai mandal of Mulugu district, in the forests of north-eastern Telangana."
+    },
+    {
+      "id": "medaram-jatara-q12",
+      "difficulty": "medium",
+      "q": "According to legend, Sammakka and her family fought the army of which dynasty?",
+      "options": ["The Kakatiyas", "The Chalukyas", "The Qutb Shahis", "The Vijayanagara kings"],
+      "answer": 0,
+      "explanation": "The legend tells of Koya chiefs who resisted the Kakatiya army, and of Sammakka who fought on after her family fell."
+    },
+    {
+      "id": "medaram-jatara-q13",
+      "difficulty": "medium",
+      "q": "From which hillock is Sammakka brought to the Jatara grounds?",
+      "options": ["Yadagirigutta", "Srisailam", "Bhadrachalam", "Chilakalagutta"],
+      "answer": 3,
+      "explanation": "Priests bring Sammakka down from Chilakalagutta, a forest hillock near Medaram, amid huge crowds."
+    },
+    {
+      "id": "medaram-jatara-q14",
+      "difficulty": "medium",
+      "q": "From which nearby village is Saralamma brought to the Medaram Jatara?",
+      "options": ["Kannepalli", "Bhupalpally", "Eturnagaram", "Mahabubabad"],
+      "answer": 0,
+      "explanation": "Saralamma is brought from her shrine at Kannepalli to the Jatara grounds at Medaram."
+    },
+    {
+      "id": "medaram-jatara-q15",
+      "difficulty": "medium",
+      "q": "The stream Jampanna Vagu at Medaram is named, by legend, after which member of Sammakka's family?",
+      "options": ["Her father", "Her brother", "Her husband", "Her son"],
+      "answer": 3,
+      "explanation": "By legend Sammakka's son Jampanna died in the fight and the stream turned red; pilgrims bathe in it before worship."
+    },
+    {
+      "id": "medaram-jatara-q16",
+      "difficulty": "medium",
+      "q": "According to the legend, Sammakka vanished at Chilakalagutta, leaving behind what?",
+      "options": ["A footprint in stone", "A golden crown", "A broken sword", "A casket of vermilion"],
+      "answer": 3,
+      "explanation": "By the legend a box of kumkum was found where Sammakka disappeared, and she is honoured in that form at the Jatara."
+    },
+    {
+      "id": "medaram-jatara-q17",
+      "difficulty": "medium",
+      "q": "On the last day of the Medaram Jatara, what happens to the goddesses?",
+      "options": ["They stay at Medaram for a year", "They return to the forest", "They are taken to Hyderabad", "They are immersed in the river"],
+      "answer": 1,
+      "explanation": "On the final day the goddesses are taken back into the forest, and the pilgrims disperse."
+    },
+    {
+      "id": "medaram-jatara-q18",
+      "difficulty": "medium",
+      "q": "By what other name is Saralamma of the Medaram Jatara widely known?",
+      "options": ["Yellamma", "Sarakka", "Pochamma", "Nagulamma"],
+      "answer": 1,
+      "explanation": "Saralamma is also called Sarakka, and the festival is often named the Sammakka Sarakka Jatara."
+    },
+    {
+      "id": "medaram-jatara-q19",
+      "difficulty": "medium",
+      "q": "Around which lunar day of Magha is the Medaram Jatara held?",
+      "options": ["The fifth day", "The new moon", "The full moon", "The eleventh day"],
+      "answer": 2,
+      "explanation": "The Jatara is held around Magha Purnima, the full moon of Magha."
+    },
+    {
+      "id": "medaram-jatara-q20",
+      "difficulty": "medium",
+      "q": "What status does the Medaram Jatara have in Telangana?",
+      "options": ["A UNESCO-listed element", "A military ceremony", "A national holiday", "A state festival"],
+      "answer": 3,
+      "explanation": "The Jatara is a state festival, and the government organises transport, camps and services for the pilgrims."
+    },
+    {
+      "id": "medaram-jatara-q21",
+      "difficulty": "medium",
+      "q": "From which city did the Kakatiya kings of the Medaram legend rule?",
+      "options": ["Hampi", "Warangal", "Badami", "Golconda"],
+      "answer": 1,
+      "explanation": "The Kakatiyas ruled from Warangal, then called Orugallu, not far from Medaram."
+    },
+    {
+      "id": "medaram-jatara-q22",
+      "difficulty": "medium",
+      "q": "At the Medaram Jatara, where are the goddesses enshrined for worship?",
+      "options": ["On raised platforms called gaddelu", "In a cave shrine", "In a stone temple tower", "On boats in the stream"],
+      "answer": 0,
+      "explanation": "The goddesses are placed on gaddelu, raised platforms in the open, where pilgrims crowd to offer jaggery."
+    },
+    {
+      "id": "medaram-jatara-q23",
+      "difficulty": "hard",
+      "q": "According to legend, which Kakatiya king's army fought Sammakka's family?",
+      "options": ["Prataparudra", "Kapaya Nayaka", "Ganapati Deva", "Rudrama Devi"],
+      "answer": 0,
+      "explanation": "The legend names the Kakatiya king Prataparudra, whose forces came to Medaram demanding tribute."
+    },
+    {
+      "id": "medaram-jatara-q24",
+      "difficulty": "hard",
+      "q": "According to legend, what was the name of Sammakka's husband?",
+      "options": ["Ramji Gond", "Pagididda Raju", "Alluri Sitarama Raju", "Komaram Bheem"],
+      "answer": 1,
+      "explanation": "Pagididda Raju, a Koya chief of the region, fell in the war, and Sammakka took up the fight after him."
+    },
+    {
+      "id": "medaram-jatara-q25",
+      "difficulty": "hard",
+      "q": "According to legend, what sparked the war between the Koya chiefs of Medaram and the Kakatiyas?",
+      "options": ["A quarrel over a temple", "Unpaid tribute during a drought", "A stolen royal horse", "A refused marriage alliance"],
+      "answer": 1,
+      "explanation": "By the legend a long drought left the Koyas unable to pay tribute, and the Kakatiya army was sent against them."
+    },
+    {
+      "id": "medaram-jatara-q26",
+      "difficulty": "hard",
+      "q": "The Koya people of the Medaram Jatara speak a language closely related to which?",
+      "options": ["Gondi", "Bodo", "Khasi", "Santali"],
+      "answer": 0,
+      "explanation": "Koya is a Dravidian language close to Gondi; Santali and Khasi are Austroasiatic and Bodo is Tibeto-Burman."
+    },
+    {
+      "id": "medaram-jatara-q27",
+      "difficulty": "hard",
+      "q": "Besides Telangana, in which neighbouring state do many Koya people, who keep the Medaram Jatara, live?",
+      "options": ["Punjab", "Assam", "Andhra Pradesh", "Rajasthan"],
+      "answer": 2,
+      "explanation": "Koya communities live along the Godavari in Telangana, Andhra Pradesh, Chhattisgarh and Odisha."
+    },
+    {
+      "id": "medaram-jatara-q28",
+      "difficulty": "hard",
+      "q": "In which mandal of Mulugu district does Medaram lie?",
+      "options": ["Venkatapuram", "Wazeedu", "Mangapet", "Tadvai"],
+      "answer": 3,
+      "explanation": "Medaram is in Tadvai mandal of Mulugu district, in the forests of north-eastern Telangana."
+    },
+    {
+      "id": "medaram-jatara-q29",
+      "difficulty": "hard",
+      "q": "How many days does the main Medaram Jatara traditionally last?",
+      "options": ["One", "Nine", "Twenty-one", "Four"],
+      "answer": 3,
+      "explanation": "The Jatara runs four days, from Saralamma's arrival through Sammakka's coming and the darshan to the goddesses' return to the forest."
+    },
+    {
+      "id": "medaram-jatara-q30",
+      "difficulty": "hard",
+      "q": "The first day of the Medaram Jatara is marked by the arrival of which goddess?",
+      "options": ["Saralamma", "Sammakka", "Nagulamma", "Pochamma"],
+      "answer": 0,
+      "explanation": "Saralamma arrives on the first day, and Sammakka is brought from Chilakalagutta on the second."
+    }
+  ]
+}

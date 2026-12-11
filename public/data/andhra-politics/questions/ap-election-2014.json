@@ -1,0 +1,245 @@
+{
+  "cardId": "ap-election-2014",
+  "questions": [
+    {
+      "id": "ap-election-2014-q01",
+      "difficulty": "easy",
+      "q": "Which party won the most seats in the 2014 Andhra Pradesh assembly election, the first after the division?",
+      "options": ["Bharatiya Janata Party", "Indian National Congress", "Telugu Desam Party", "YSR Congress Party"],
+      "answer": 2,
+      "explanation": "The Telugu Desam Party won a majority in the first assembly election of the residuary state, with the YSR Congress second."
+    },
+    {
+      "id": "ap-election-2014-q02",
+      "difficulty": "easy",
+      "q": "Who was sworn in as chief minister of Andhra Pradesh on 8 June 2014?",
+      "options": ["Y. S. Jagan Mohan Reddy", "N. Chandrababu Naidu", "K. Rosaiah", "N. Kiran Kumar Reddy"],
+      "answer": 1,
+      "explanation": "N. Chandrababu Naidu took oath as the first chief minister of the residuary state and served until May 2019."
+    },
+    {
+      "id": "ap-election-2014-q03",
+      "difficulty": "easy",
+      "q": "How many seats did the Andhra Pradesh assembly have in the 2014 election of the residuary state?",
+      "options": ["175", "294", "225", "119"],
+      "answer": 0,
+      "explanation": "After the division, the residuary state kept 175 of the 294 seats of the united assembly; Telangana had 119."
+    },
+    {
+      "id": "ap-election-2014-q04",
+      "difficulty": "easy",
+      "q": "How many seats did the Telugu Desam Party win in the 2014 Andhra Pradesh assembly election?",
+      "options": ["151", "102", "135", "67"],
+      "answer": 1,
+      "explanation": "The TDP won 102 seats; 135 was its tally in 2024 and 151 the YSR Congress tally in 2019."
+    },
+    {
+      "id": "ap-election-2014-q05",
+      "difficulty": "easy",
+      "q": "How many seats did the YSR Congress Party win in the 2014 Andhra Pradesh assembly election?",
+      "options": ["52", "67", "44", "81"],
+      "answer": 1,
+      "explanation": "The YSR Congress Party won 67 seats in its first assembly general election and became the main opposition."
+    },
+    {
+      "id": "ap-election-2014-q06",
+      "difficulty": "easy",
+      "q": "With which party was the Telugu Desam Party allied in the 2014 Andhra Pradesh election?",
+      "options": ["Telangana Rashtra Samithi", "Bharatiya Janata Party", "Indian National Congress", "Communist Party of India"],
+      "answer": 1,
+      "explanation": "The TDP fought the 2014 election in alliance with the BJP, and joined the NDA government at the Centre."
+    },
+    {
+      "id": "ap-election-2014-q07",
+      "difficulty": "easy",
+      "q": "Which party, founded in March 2014, backed the TDP–BJP alliance without contesting the 2014 election?",
+      "options": ["Lok Satta Party", "Jana Sena Party", "Praja Rajyam Party", "Jai Samaikyandhra Party"],
+      "answer": 1,
+      "explanation": "Pawan Kalyan founded the Jana Sena Party on 14 March 2014 and campaigned for the alliance rather than field candidates."
+    },
+    {
+      "id": "ap-election-2014-q08",
+      "difficulty": "easy",
+      "q": "The 2014 Andhra Pradesh assembly election was held together with which other election?",
+      "options": ["The panchayat elections", "The Lok Sabha general election", "The presidential election", "The Rajya Sabha election"],
+      "answer": 1,
+      "explanation": "The state voted for its assembly and its 25 Lok Sabha seats on the same day in 2014."
+    },
+    {
+      "id": "ap-election-2014-q09",
+      "difficulty": "easy",
+      "q": "Who became Leader of the Opposition in the Andhra Pradesh assembly after the 2014 election?",
+      "options": ["Kodela Siva Prasada Rao", "Pawan Kalyan", "Y. S. Jagan Mohan Reddy", "N. Raghuveera Reddy"],
+      "answer": 2,
+      "explanation": "As leader of the YSR Congress, the largest opposition party with 67 seats, Jagan Mohan Reddy led the Opposition from 2014 to 2019."
+    },
+    {
+      "id": "ap-election-2014-q10",
+      "difficulty": "easy",
+      "q": "Near which city was N. Chandrababu Naidu sworn in as chief minister on 8 June 2014?",
+      "options": ["Guntur", "Tirupati", "Hyderabad", "Visakhapatnam"],
+      "answer": 0,
+      "explanation": "The oath-taking was held on open ground near Guntur, between Guntur and Vijayawada."
+    },
+    {
+      "id": "ap-election-2014-q11",
+      "difficulty": "medium",
+      "q": "On which date did the districts of the residuary Andhra Pradesh vote in the 2014 assembly election?",
+      "options": ["16 May 2014", "12 May 2014", "30 April 2014", "7 May 2014"],
+      "answer": 3,
+      "explanation": "Polling was on 7 May 2014; Telangana had voted on 30 April, and all votes were counted on 16 May."
+    },
+    {
+      "id": "ap-election-2014-q12",
+      "difficulty": "medium",
+      "q": "On which date were the votes of the 2014 Andhra Pradesh assembly election counted?",
+      "options": ["16 May 2014", "26 May 2014", "8 June 2014", "7 May 2014"],
+      "answer": 0,
+      "explanation": "Counting took place on 16 May 2014, the same day as the Lok Sabha results across India."
+    },
+    {
+      "id": "ap-election-2014-q13",
+      "difficulty": "medium",
+      "q": "How many seats did the BJP win in the 2014 Andhra Pradesh assembly election?",
+      "options": ["4", "8", "1", "12"],
+      "answer": 0,
+      "explanation": "The BJP won 4 seats as the TDP's ally in 2014; it won 8 in 2024."
+    },
+    {
+      "id": "ap-election-2014-q14",
+      "difficulty": "medium",
+      "q": "How many seats did the Congress win in the 2014 Andhra Pradesh assembly election?",
+      "options": ["Two", "Twenty-one", "Nine", "None"],
+      "answer": 3,
+      "explanation": "The seats went to the TDP (102), the YSR Congress (67), the BJP (4) and independents (2), leaving the Congress with none."
+    },
+    {
+      "id": "ap-election-2014-q15",
+      "difficulty": "medium",
+      "q": "Which Governor administered the oath to N. Chandrababu Naidu on 8 June 2014?",
+      "options": ["Rameshwar Thakur", "S. Abdul Nazeer", "E. S. L. Narasimhan", "Biswabhusan Harichandan"],
+      "answer": 2,
+      "explanation": "E. S. L. Narasimhan, Governor of both Telangana and Andhra Pradesh at the time, swore Naidu in."
+    },
+    {
+      "id": "ap-election-2014-q16",
+      "difficulty": "medium",
+      "q": "From which constituency was N. Chandrababu Naidu elected in 2014?",
+      "options": ["Hindupur", "Pulivendula", "Mangalagiri", "Kuppam"],
+      "answer": 3,
+      "explanation": "Naidu was first elected from Kuppam in Chittoor district in 1989 and won it again in 2014."
+    },
+    {
+      "id": "ap-election-2014-q17",
+      "difficulty": "medium",
+      "q": "From which constituency was Y. S. Jagan Mohan Reddy elected to the assembly in 2014?",
+      "options": ["Kuppam", "Pulivendula", "Pithapuram", "Kadapa"],
+      "answer": 1,
+      "explanation": "Jagan Mohan Reddy won Pulivendula in Kadapa district in 2014, and won it again in 2019 and 2024."
+    },
+    {
+      "id": "ap-election-2014-q18",
+      "difficulty": "medium",
+      "q": "What was in force in Andhra Pradesh just before N. Chandrababu Naidu was sworn in on 8 June 2014?",
+      "options": ["A national government", "Governor's advisory council", "President's Rule", "A caretaker Congress government"],
+      "answer": 2,
+      "explanation": "President's Rule ran from 1 March to 7 June 2014, and the division of the state took effect during it, on 2 June."
+    },
+    {
+      "id": "ap-election-2014-q19",
+      "difficulty": "medium",
+      "q": "How many districts did Andhra Pradesh have at the time of the 2014 election?",
+      "options": ["10", "23", "26", "13"],
+      "answer": 3,
+      "explanation": "The residuary state had 13 districts in 2014; it reorganised them into 26 in 2022."
+    },
+    {
+      "id": "ap-election-2014-q20",
+      "difficulty": "medium",
+      "q": "How many Lok Sabha seats did the residuary Andhra Pradesh have in the 2014 election?",
+      "options": ["42", "17", "28", "25"],
+      "answer": 3,
+      "explanation": "Of the united state's 42 Lok Sabha seats, 25 went to Andhra Pradesh and 17 to Telangana."
+    },
+    {
+      "id": "ap-election-2014-q21",
+      "difficulty": "medium",
+      "q": "Which TDP MP became Union Minister of Civil Aviation in 2014?",
+      "options": ["Ashok Gajapathi Raju", "Galla Jayadev", "Y. S. Chowdary", "K. Ram Mohan Naidu"],
+      "answer": 0,
+      "explanation": "Ashok Gajapathi Raju, elected from Vizianagaram, held Civil Aviation from 2014 until March 2018."
+    },
+    {
+      "id": "ap-election-2014-q22",
+      "difficulty": "medium",
+      "q": "The 2014 election was the first assembly general election for which party, founded in 2011?",
+      "options": ["YSR Congress Party", "Praja Rajyam Party", "Lok Satta Party", "Jana Sena Party"],
+      "answer": 0,
+      "explanation": "The YSR Congress Party was founded on 12 March 2011 and fought its first assembly general election in 2014."
+    },
+    {
+      "id": "ap-election-2014-q23",
+      "difficulty": "hard",
+      "q": "Who was elected Speaker of the Andhra Pradesh assembly after the 2014 election?",
+      "options": ["Kodela Siva Prasada Rao", "Nadendla Manohar", "Chintakayala Ayyanna Patrudu", "Tammineni Sitaram"],
+      "answer": 0,
+      "explanation": "Kodela Siva Prasada Rao of the TDP was Speaker from 2014 to 2019; Tammineni Sitaram followed him in 2019."
+    },
+    {
+      "id": "ap-election-2014-q24",
+      "difficulty": "hard",
+      "q": "Which of these leaders was one of the two deputy chief ministers appointed in 2014?",
+      "options": ["Chintakayala Ayyanna Patrudu", "Nara Lokesh", "Kodela Siva Prasada Rao", "K. E. Krishna Murthy"],
+      "answer": 3,
+      "explanation": "K. E. Krishna Murthy and Nimmakayala Chinarajappa were made deputy chief ministers in Naidu's 2014 government."
+    },
+    {
+      "id": "ap-election-2014-q25",
+      "difficulty": "hard",
+      "q": "Which actor won the Hindupur assembly seat for the TDP in 2014?",
+      "options": ["Chiranjeevi", "Nandamuri Balakrishna", "Mohan Babu", "Pawan Kalyan"],
+      "answer": 1,
+      "explanation": "Nandamuri Balakrishna won Hindupur in 2014; N. T. Rama Rao had won the same seat in 1989."
+    },
+    {
+      "id": "ap-election-2014-q26",
+      "difficulty": "hard",
+      "q": "In which year had N. Chandrababu Naidu's previous term as chief minister ended, before his return in 2014?",
+      "options": ["2004", "2009", "1999", "1995"],
+      "answer": 0,
+      "explanation": "Naidu was chief minister from 1995 to May 2004, and returned to the post ten years later."
+    },
+    {
+      "id": "ap-election-2014-q27",
+      "difficulty": "hard",
+      "q": "Who was prime minister when N. Chandrababu Naidu was sworn in as chief minister on 8 June 2014?",
+      "options": ["A. B. Vajpayee", "Manmohan Singh", "Narendra Modi", "H. D. Deve Gowda"],
+      "answer": 2,
+      "explanation": "Narendra Modi had been sworn in as prime minister on 26 May 2014, less than two weeks before Naidu took office."
+    },
+    {
+      "id": "ap-election-2014-q28",
+      "difficulty": "hard",
+      "q": "On which date did the Telangana region vote in the 2014 election, a week before the residuary state?",
+      "options": ["12 May 2014", "7 May 2014", "30 April 2014", "24 April 2014"],
+      "answer": 2,
+      "explanation": "Telangana voted on 30 April and the coastal and Rayalaseema districts on 7 May; all votes were counted on 16 May."
+    },
+    {
+      "id": "ap-election-2014-q29",
+      "difficulty": "hard",
+      "q": "How many seats did N. Kiran Kumar Reddy's Jai Samaikyandhra Party win in the 2014 Andhra Pradesh election?",
+      "options": ["One seat", "Five seats", "Three seats", "No seats"],
+      "answer": 3,
+      "explanation": "The Jai Samaikyandhra Party, launched in March 2014, did not win a seat in the 175-member assembly."
+    },
+    {
+      "id": "ap-election-2014-q30",
+      "difficulty": "hard",
+      "q": "Which party had won the most seats in the previous assembly election of 2009, held for the united state?",
+      "options": ["Praja Rajyam Party", "Telangana Rashtra Samithi", "Indian National Congress", "Telugu Desam Party"],
+      "answer": 2,
+      "explanation": "In 2009 the Congress won 156 of 294 seats and the TDP 92; the 2014 vote was the first for the 175-seat residuary assembly."
+    }
+  ]
+}

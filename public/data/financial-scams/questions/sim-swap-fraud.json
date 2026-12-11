@@ -1,0 +1,245 @@
+{
+  "cardId": "sim-swap-fraud",
+  "questions": [
+    {
+      "id": "sim-swap-fraud-q01",
+      "difficulty": "easy",
+      "q": "In SIM swap fraud, what does the criminal obtain?",
+      "options": ["The victim's bank passbook", "A duplicate SIM for the victim's number", "A copy of the victim's debit card", "The victim's stolen handset"],
+      "answer": 1,
+      "explanation": "With a new SIM on the victim's number, the criminal's phone starts receiving the victim's calls and texts, including bank codes."
+    },
+    {
+      "id": "sim-swap-fraud-q02",
+      "difficulty": "easy",
+      "q": "What is the classic warning sign that your number may have been swapped to a fraudster's SIM?",
+      "options": ["Your phone suddenly loses network for no reason", "Your battery starts draining faster than usual", "Your phone asks for a software update", "You receive a promotional call from a bank"],
+      "answer": 0,
+      "explanation": "When a duplicate SIM is activated, the original SIM stops working, so an unexplained loss of network is the alarm bell."
+    },
+    {
+      "id": "sim-swap-fraud-q03",
+      "difficulty": "easy",
+      "q": "Why do SIM swap fraudsters want control of the victim's mobile number?",
+      "options": ["To make free international calls", "To use the victim's mobile data", "To download the victim's photos", "To receive the bank's OTPs"],
+      "answer": 3,
+      "explanation": "Banks send one-time passwords to the registered number, so whoever holds that number can approve transactions."
+    },
+    {
+      "id": "sim-swap-fraud-q04",
+      "difficulty": "easy",
+      "q": "If your phone suddenly loses network for no clear reason, whom should you contact at once?",
+      "options": ["The phone's manufacturer", "Your mobile operator and your bank", "Your home broadband provider", "A local phone repair shop"],
+      "answer": 1,
+      "explanation": "RBI's advice is to call the operator to check for a SIM swap and the bank to block transactions, then report any loss on 1930."
+    },
+    {
+      "id": "sim-swap-fraud-q05",
+      "difficulty": "easy",
+      "q": "What do the letters SIM stand for?",
+      "options": ["Subscriber Information Memory", "Secure Internet Module", "Subscriber Identity Module", "System Identity Manager"],
+      "answer": 2,
+      "explanation": "The Subscriber Identity Module ties a mobile number to a phone, which is why a duplicate SIM hands the number to someone else."
+    },
+    {
+      "id": "sim-swap-fraud-q06",
+      "difficulty": "easy",
+      "q": "Which national helpline should a SIM swap victim call to report money lost from a bank account?",
+      "options": ["1909", "1912", "139", "1930"],
+      "answer": 3,
+      "explanation": "1930 is the national cyber-fraud helpline run under the Home Ministry; quick reports let banks try to hold the stolen money."
+    },
+    {
+      "id": "sim-swap-fraud-q07",
+      "difficulty": "easy",
+      "q": "What does OTP stand for in banking messages?",
+      "options": ["One-Time Password", "Online Transfer Passcode", "Open Transfer Password", "Official Transaction Permit"],
+      "answer": 0,
+      "explanation": "A one-time password is a short code valid for a single login or payment, and it is exactly what a SIM swap aims to intercept."
+    },
+    {
+      "id": "sim-swap-fraud-q08",
+      "difficulty": "easy",
+      "q": "What do criminals often use to persuade an operator to issue them a duplicate SIM?",
+      "options": ["A cloned ATM card", "The victim's stolen identity details", "A fake review on an app store", "A hacked home Wi-Fi router"],
+      "answer": 1,
+      "explanation": "SIM swaps usually rest on identity details stolen or tricked out of the victim earlier, which is why such details should not be shared casually."
+    },
+    {
+      "id": "sim-swap-fraud-q09",
+      "difficulty": "easy",
+      "q": "A caller says your SIM needs an upgrade and asks you to read out a code just sent to your phone. What should you do?",
+      "options": ["Read it out, then change your PIN", "Refuse and hang up", "Read it out if they know your name", "Read out only half of the code"],
+      "answer": 1,
+      "explanation": "Codes sent to your phone should never be shared with a caller; refusing and calling the operator on its official number is the safe step."
+    },
+    {
+      "id": "sim-swap-fraud-q10",
+      "difficulty": "easy",
+      "q": "On which government portal can you check which mobile connections are registered in your name?",
+      "options": ["CoWIN", "e-Shram", "DigiLocker", "Sanchar Saathi"],
+      "answer": 3,
+      "explanation": "Sanchar Saathi, run by the Department of Telecommunications, lets users see the connections issued against their identity."
+    },
+    {
+      "id": "sim-swap-fraud-q11",
+      "difficulty": "medium",
+      "q": "Telecom operators must block what on a new SIM for 24 hours after a swap or replacement?",
+      "options": ["International roaming", "Voice calls only", "Mobile data only", "SMS, incoming and outgoing"],
+      "answer": 3,
+      "explanation": "Barring SMS for a day after a swap stops bank OTPs from reaching a fraudulently issued SIM in the hours that matter most."
+    },
+    {
+      "id": "sim-swap-fraud-q12",
+      "difficulty": "medium",
+      "q": "Under RBI's 2017 liability rule, how is a SIM swap loss treated if the customer reports it more than seven working days later?",
+      "options": ["The bank's board policy decides", "The bank always refunds it in full", "The customer always pays nothing", "The mobile operator repays it"],
+      "answer": 0,
+      "explanation": "Zero liability needs a report within three working days and a capped liability within seven; after that the bank's board policy decides."
+    },
+    {
+      "id": "sim-swap-fraud-q13",
+      "difficulty": "medium",
+      "q": "Which government department instructs telecom operators to apply the SMS bar after a SIM swap?",
+      "options": ["Department of Telecommunications", "Ministry of Electronics and IT", "Reserve Bank of India", "Telecom Regulatory Authority of India"],
+      "answer": 0,
+      "explanation": "The Department of Telecommunications issues the instruction; formal instructions dated 27 September 2022 gave operators 15 days to comply."
+    },
+    {
+      "id": "sim-swap-fraud-q14",
+      "difficulty": "medium",
+      "q": "How does the 24-hour SMS bar after a SIM swap protect bank customers?",
+      "options": ["The old SIM keeps working for a day", "Calls to the number are recorded", "OTPs cannot reach a fraudulent new SIM", "The bank account is frozen for a day"],
+      "answer": 2,
+      "explanation": "Because a new SIM cannot receive texts for a day, a fraudster who gets one cannot immediately collect the victim's one-time passwords."
+    },
+    {
+      "id": "sim-swap-fraud-q15",
+      "difficulty": "medium",
+      "q": "Which 2022 RBI fraud-awareness booklet warns customers about SIM swap fraud?",
+      "options": ["Sachet", "Daksh", "MuleHunter", "BE(A)WARE"],
+      "answer": 3,
+      "explanation": "BE(A)WARE explains common frauds; Daksh is RBI's supervisory system, Sachet a complaints portal and MuleHunter a mule-account detection tool."
+    },
+    {
+      "id": "sim-swap-fraud-q16",
+      "difficulty": "medium",
+      "q": "Why should a SIM swap victim call the bank as well as the mobile operator?",
+      "options": ["To change the phone's IMEI number", "To have the bank reissue the SIM card", "To block transactions using the number", "To get a new mobile number from the bank"],
+      "answer": 2,
+      "explanation": "The bank can freeze or watch the account while the operator restores the number, so stolen OTPs are of no use."
+    },
+    {
+      "id": "sim-swap-fraud-q17",
+      "difficulty": "medium",
+      "q": "On Sanchar Saathi, what can you do about a mobile connection in your name that you never took?",
+      "options": ["Cancel your Aadhaar with it", "Convert it into a landline", "Report it as not yours", "Transfer it to your own phone"],
+      "answer": 2,
+      "explanation": "The connections module lets users flag numbers they do not recognise, so the operator can verify and disconnect them."
+    },
+    {
+      "id": "sim-swap-fraud-q18",
+      "difficulty": "medium",
+      "q": "You got a suspicious call about \"upgrading\" your SIM but lost no money. Where can you report the call?",
+      "options": ["The RBI Ombudsman", "Chakshu on Sanchar Saathi", "RBI's Sachet portal", "SEBI's SCORES portal"],
+      "answer": 1,
+      "explanation": "Chakshu takes reports of suspected fraud calls and messages; money already lost should be reported on 1930 instead."
+    },
+    {
+      "id": "sim-swap-fraud-q19",
+      "difficulty": "medium",
+      "q": "How many mobile connections may one person hold in most of India, the limit Sanchar Saathi helps enforce?",
+      "options": ["Five", "Nine", "Twelve", "Fifteen"],
+      "answer": 1,
+      "explanation": "The limit is nine connections per person, and six in Jammu and Kashmir, Assam and the North-East."
+    },
+    {
+      "id": "sim-swap-fraud-q20",
+      "difficulty": "medium",
+      "q": "Under RBI's 2017 rule, a third-party fraud such as a SIM swap reported within how many working days carries zero customer liability?",
+      "options": ["Three", "Fifteen", "Thirty", "Seven"],
+      "answer": 0,
+      "explanation": "Zero liability applies to third-party breaches reported within three working days where the customer was not negligent."
+    },
+    {
+      "id": "sim-swap-fraud-q21",
+      "difficulty": "medium",
+      "q": "Which body runs the 1930 helpline to which SIM swap losses are reported?",
+      "options": ["Telecom Regulatory Authority of India", "Indian Cyber Crime Coordination Centre", "Department of Telecommunications", "Reserve Bank of India"],
+      "answer": 1,
+      "explanation": "The Indian Cyber Crime Coordination Centre (I4C), under the Home Ministry, runs 1930 and the national cybercrime portal."
+    },
+    {
+      "id": "sim-swap-fraud-q22",
+      "difficulty": "medium",
+      "q": "A text says your SIM replacement request is being processed, but you made no such request. What should you do first?",
+      "options": ["Call your mobile operator at once", "Reply to the text to cancel it", "Switch the phone off for a day", "Wait to see if the network drops"],
+      "answer": 0,
+      "explanation": "An unexpected replacement notice may signal a swap in progress; the operator can stop it, and the bank should be alerted too."
+    },
+    {
+      "id": "sim-swap-fraud-q23",
+      "difficulty": "hard",
+      "q": "The Telecommunications (Telecom Cyber Security) Rules 2024 were made under which law?",
+      "options": ["Information Technology Act 2000", "Indian Telegraph Act 1885", "Telecommunications Act 2023", "TRAI Act 1997"],
+      "answer": 2,
+      "explanation": "The rules were notified on 21 November 2024 under the new Telecommunications Act; the 24-hour SMS bar after a swap comes from earlier instructions."
+    },
+    {
+      "id": "sim-swap-fraud-q24",
+      "difficulty": "hard",
+      "q": "From which year does the telecom department's 24-hour SMS bar after a SIM swap date?",
+      "options": ["2019", "2010", "2016", "2024"],
+      "answer": 2,
+      "explanation": "The bar dates from 2016; formal instructions reissued in September 2022 gave operators 15 days to comply."
+    },
+    {
+      "id": "sim-swap-fraud-q25",
+      "difficulty": "hard",
+      "q": "What is the Sanchar Saathi module that shows the mobile connections registered in your name commonly called?",
+      "options": ["TAFCOP", "Chakshu", "KYM", "CEIR"],
+      "answer": 0,
+      "explanation": "TAFCOP covers connections in your name; CEIR blocks lost or stolen handsets, Chakshu takes fraud reports and KYM checks a handset's genuineness."
+    },
+    {
+      "id": "sim-swap-fraud-q26",
+      "difficulty": "hard",
+      "q": "In which year was the Sanchar Saathi mobile app launched?",
+      "options": ["2025", "2019", "2023", "2021"],
+      "answer": 0,
+      "explanation": "The app was launched on 17 January 2025; the Sanchar Saathi portal had gone live in May 2023 and the Chakshu module in March 2024."
+    },
+    {
+      "id": "sim-swap-fraud-q27",
+      "difficulty": "hard",
+      "q": "In Jammu and Kashmir, Assam and the North-East, how many mobile connections may one person hold?",
+      "options": ["Nine", "Twelve", "Three", "Six"],
+      "answer": 3,
+      "explanation": "The limit there is six, lower than the nine allowed per person in the rest of India."
+    },
+    {
+      "id": "sim-swap-fraud-q28",
+      "difficulty": "hard",
+      "q": "Calls to 1930 feed which system, set up in 2021, that lets banks and police put holds on stolen money?",
+      "options": ["CEIR", "CRILC", "CERSAI", "CFCFRMS"],
+      "answer": 3,
+      "explanation": "The Citizen Financial Cyber Fraud Reporting and Management System links police with banks; CRILC is an RBI credit database and CEIR blocks stolen handsets."
+    },
+    {
+      "id": "sim-swap-fraud-q29",
+      "difficulty": "hard",
+      "q": "Your phone shows no service for hours, yet a friend says your number rang when they called. What does this most likely suggest?",
+      "options": ["Your handset's IMEI has been blocked", "Your operator is upgrading its towers", "Your number is active on another SIM", "Your number has been put on DND"],
+      "answer": 2,
+      "explanation": "Calls reaching your number while your own SIM is dead point to a duplicate SIM; call the operator and the bank straight away."
+    },
+    {
+      "id": "sim-swap-fraud-q30",
+      "difficulty": "hard",
+      "q": "RBI requires banks' websites to use which domain, to help customers tell real bank sites from copies?",
+      "options": [".bank.com", ".bank.in", ".rbi.in", ".gov.in"],
+      "answer": 1,
+      "explanation": "RBI set 31 October 2025 as the deadline for banks to move to the .bank.in domain, registered through IDRBT."
+    }
+  ]
+}

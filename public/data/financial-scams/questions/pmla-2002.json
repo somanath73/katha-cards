@@ -1,0 +1,245 @@
+{
+  "cardId": "pmla-2002",
+  "questions": [
+    {
+      "id": "pmla-2002-q01",
+      "difficulty": "easy",
+      "q": "The Prevention of Money Laundering Act, the PMLA, was passed by Parliament in which year?",
+      "options": ["2002", "1999", "1992", "2008"],
+      "answer": 0,
+      "explanation": "The PMLA carries the year 2002 in its name, but it was brought into force only some years later."
+    },
+    {
+      "id": "pmla-2002-q02",
+      "difficulty": "easy",
+      "q": "Which central agency investigates money-laundering offences under the PMLA?",
+      "options": ["Central Bureau of Investigation", "National Investigation Agency", "Enforcement Directorate", "Serious Fraud Investigation Office"],
+      "answer": 2,
+      "explanation": "The Enforcement Directorate, under the Finance Ministry, investigates PMLA cases and can attach property linked to crime."
+    },
+    {
+      "id": "pmla-2002-q03",
+      "difficulty": "easy",
+      "q": "In which July 2022 case did the Supreme Court uphold the main provisions of the PMLA?",
+      "options": ["K. S. Puttaswamy", "Vijay Madanlal Choudhary", "Kesavananda Bharati", "Shreya Singhal"],
+      "answer": 1,
+      "explanation": "In Vijay Madanlal Choudhary v Union of India, decided on 27 July 2022, the court upheld the Act's main provisions."
+    },
+    {
+      "id": "pmla-2002-q04",
+      "difficulty": "easy",
+      "q": "From which date did the PMLA come into force?",
+      "options": ["1 July 2005", "1 July 2017", "26 January 2003", "1 April 2002"],
+      "answer": 0,
+      "explanation": "Passed in 2002, the PMLA took effect on 1 July 2005, along with its record-keeping rules for banks."
+    },
+    {
+      "id": "pmla-2002-q05",
+      "difficulty": "easy",
+      "q": "What does the PMLA make a crime?",
+      "options": ["Hiding or using the proceeds of crime", "Paying income tax after the due date", "Holding an account in a foreign bank", "Buying shares with borrowed money"],
+      "answer": 0,
+      "explanation": "The PMLA targets laundering: concealing, possessing or using money and property that came from a crime."
+    },
+    {
+      "id": "pmla-2002-q06",
+      "difficulty": "easy",
+      "q": "Under the PMLA, what can the Enforcement Directorate do to property believed to be proceeds of crime?",
+      "options": ["Hand it to the victims at once", "Tax it at a higher rate", "Auction it within a week", "Attach it"],
+      "answer": 3,
+      "explanation": "The ED can provisionally attach such property so it cannot be sold or moved while the case goes on."
+    },
+    {
+      "id": "pmla-2002-q07",
+      "difficulty": "easy",
+      "q": "The crimes that can lead to a money-laundering case under the PMLA are listed where?",
+      "options": ["In the Act's Schedule", "In the Income Tax Act", "In the Constitution's Ninth Schedule", "In RBI master circulars"],
+      "answer": 0,
+      "explanation": "The PMLA's Schedule lists the predicate, or \"scheduled\", offences whose proceeds can be the subject of a laundering case."
+    },
+    {
+      "id": "pmla-2002-q08",
+      "difficulty": "easy",
+      "q": "Besides the PMLA, which law on foreign exchange does the Enforcement Directorate enforce?",
+      "options": ["The SEBI Act 1992", "FEMA 1999", "The Companies Act 2013", "The Banking Regulation Act 1949"],
+      "answer": 1,
+      "explanation": "The ED enforces the Foreign Exchange Management Act 1999 alongside the PMLA and the Fugitive Economic Offenders Act 2018."
+    },
+    {
+      "id": "pmla-2002-q09",
+      "difficulty": "easy",
+      "q": "Money laundering is often described in three stages: placement, layering and what?",
+      "options": ["Conversion", "Integration", "Settlement", "Extraction"],
+      "answer": 1,
+      "explanation": "Dirty money is placed in the system, layered through many transfers to hide its trail, then integrated back as seemingly clean wealth."
+    },
+    {
+      "id": "pmla-2002-q10",
+      "difficulty": "easy",
+      "q": "The KYC checks banks run when you open an account rest partly on rules made under which law?",
+      "options": ["The BUDS Act 2019", "The FEO Act 2018", "The PMLA 2002", "The IT Act 2000"],
+      "answer": 2,
+      "explanation": "Rules under the PMLA require banks and other reporting entities to verify customers and keep records of their transactions."
+    },
+    {
+      "id": "pmla-2002-q11",
+      "difficulty": "medium",
+      "q": "Which body confirms a provisional attachment of property made by the ED under the PMLA?",
+      "options": ["The Lokpal", "The Adjudicating Authority", "The Comptroller and Auditor General", "The Central Vigilance Commission"],
+      "answer": 1,
+      "explanation": "Under the PMLA, the ED's attachment must be confirmed by the Adjudicating Authority before it holds."
+    },
+    {
+      "id": "pmla-2002-q12",
+      "difficulty": "medium",
+      "q": "Which courts try money-laundering offences under the PMLA?",
+      "options": ["Special courts", "Debt Recovery Tribunals", "Consumer commissions", "Lok Adalats"],
+      "answer": 0,
+      "explanation": "Offences under the PMLA are tried by special courts designated under the Act, usually Sessions Courts."
+    },
+    {
+      "id": "pmla-2002-q13",
+      "difficulty": "medium",
+      "q": "Under the PMLA framework, banks file suspicious transaction reports with which body?",
+      "options": ["CERT-In", "CERSAI", "FIU-IND", "NPCI"],
+      "answer": 2,
+      "explanation": "The Financial Intelligence Unit–India receives and analyses suspicious and cash transaction reports from reporting entities."
+    },
+    {
+      "id": "pmla-2002-q14",
+      "difficulty": "medium",
+      "q": "In its 2022 PMLA ruling, the Supreme Court said the ED's ECIR is not the same as what?",
+      "options": ["A court summons", "A police FIR", "A search warrant", "A chargesheet"],
+      "answer": 1,
+      "explanation": "The court held that the Enforcement Case Information Report is an internal ED document and cannot be equated with an FIR."
+    },
+    {
+      "id": "pmla-2002-q15",
+      "difficulty": "medium",
+      "q": "Which 2018 law, also enforced by the ED, lets special PMLA courts confiscate the property of accused who flee India?",
+      "options": ["Benami Transactions Act", "Black Money Act", "BUDS Act", "Fugitive Economic Offenders Act"],
+      "answer": 3,
+      "explanation": "Under the Fugitive Economic Offenders Act 2018, special courts under the PMLA declare fugitives and order confiscation."
+    },
+    {
+      "id": "pmla-2002-q16",
+      "difficulty": "medium",
+      "q": "Which international body's standards does India's PMLA aim to meet, and which evaluated India in June 2024?",
+      "options": ["Interpol", "IOSCO", "Basel Committee", "FATF"],
+      "answer": 3,
+      "explanation": "The Financial Action Task Force sets global anti-money-laundering standards; its June 2024 evaluation placed India in regular follow-up."
+    },
+    {
+      "id": "pmla-2002-q17",
+      "difficulty": "medium",
+      "q": "What does the PMLA call banks, financial institutions and others that must keep records and report transactions?",
+      "options": ["Notified intermediaries", "Designated persons", "Scheduled entities", "Reporting entities"],
+      "answer": 3,
+      "explanation": "Reporting entities must verify clients, keep records and report to FIU-IND under the PMLA and its rules."
+    },
+    {
+      "id": "pmla-2002-q18",
+      "difficulty": "medium",
+      "q": "The 2022 PMLA ruling held that ED officers are not what, so statements they record can be used as evidence?",
+      "options": ["Civil servants", "Police officers", "Gazetted officers", "Public servants"],
+      "answer": 1,
+      "explanation": "Because ED officers are not police officers, the court held that statements recorded by them are not barred as police confessions are."
+    },
+    {
+      "id": "pmla-2002-q19",
+      "difficulty": "medium",
+      "q": "What happened in August 2026 to the review petitions against the 2022 PMLA ruling?",
+      "options": ["Their bench was reconstituted", "They were allowed", "They were withdrawn", "They were dismissed"],
+      "answer": 0,
+      "explanation": "The review of Vijay Madanlal Choudhary was pending in 2026, and the bench to hear it was reconstituted on 20 August 2026."
+    },
+    {
+      "id": "pmla-2002-q20",
+      "difficulty": "medium",
+      "q": "In January 2022 the ED arrested C. Parthasarathy, chairman of which broking firm, in a money-laundering case?",
+      "options": ["Karvy Stock Broking", "Motilal Oswal", "Sharekhan", "Zerodha"],
+      "answer": 0,
+      "explanation": "The ED arrested Parthasarathy in January 2022 and attached property in the Karvy case; he was later granted bail, and the money-laundering charges are allegations."
+    },
+    {
+      "id": "pmla-2002-q21",
+      "difficulty": "medium",
+      "q": "In July 2025, which tribunal upheld the ED's attachment of property in the ICICI-Videocon case?",
+      "options": ["The Appellate Tribunal under SAFEMA", "The National Company Law Appellate Tribunal", "The Debt Recovery Appellate Tribunal", "The Securities Appellate Tribunal"],
+      "answer": 0,
+      "explanation": "The Appellate Tribunal under SAFEMA, which hears PMLA appeals, upheld the attachment on 22 July 2025; that is not a criminal verdict, and the accused were on bail awaiting trial."
+    },
+    {
+      "id": "pmla-2002-q22",
+      "difficulty": "medium",
+      "q": "The Enforcement Directorate, which enforces the PMLA, began in 1956 to enforce which earlier law?",
+      "options": ["COFEPOSA 1974", "SAFEMA 1976", "FERA 1947", "FEMA 1999"],
+      "answer": 2,
+      "explanation": "The ED began on 1 May 1956 as an Enforcement Unit for the Foreign Exchange Regulation Act 1947, long before the PMLA."
+    },
+    {
+      "id": "pmla-2002-q23",
+      "difficulty": "hard",
+      "q": "Which section of the PMLA defines the offence of money laundering?",
+      "options": ["Section 45", "Section 50", "Section 5", "Section 3"],
+      "answer": 3,
+      "explanation": "Section 3 defines the offence; section 5 deals with attachment, section 45 with bail and section 50 with summons."
+    },
+    {
+      "id": "pmla-2002-q24",
+      "difficulty": "hard",
+      "q": "Which PMLA section holds the strict \"twin conditions\" for bail that the Supreme Court upheld in 2022?",
+      "options": ["Section 50", "Section 66", "Section 45", "Section 3"],
+      "answer": 2,
+      "explanation": "Section 45 lets a court grant bail only if it believes the accused is not guilty and unlikely to offend on bail; the 2022 ruling upheld it."
+    },
+    {
+      "id": "pmla-2002-q25",
+      "difficulty": "hard",
+      "q": "Under which PMLA section does the ED summon people and record statements, a power upheld in 2022?",
+      "options": ["Section 19", "Section 24", "Section 50", "Section 17"],
+      "answer": 2,
+      "explanation": "Section 50 lets ED officers summon people and record statements; sections 17, 19 and 24 cover search, arrest and burden of proof."
+    },
+    {
+      "id": "pmla-2002-q26",
+      "difficulty": "hard",
+      "q": "In which 2017 case did the Supreme Court strike down the PMLA's bail conditions, before Parliament restored them in 2018?",
+      "options": ["Lalita Kumari", "Nikesh Tarachand Shah", "Shreya Singhal", "Arnesh Kumar"],
+      "answer": 1,
+      "explanation": "Nikesh Tarachand Shah v Union of India struck down the old twin conditions; Parliament amended section 45 in 2018 and the 2022 ruling upheld it."
+    },
+    {
+      "id": "pmla-2002-q27",
+      "difficulty": "hard",
+      "q": "The ED arrested the promoters of which deposit scheme in December 2020, in a case under the PMLA?",
+      "options": ["PACL", "Agri Gold", "Saradha", "Rose Valley"],
+      "answer": 1,
+      "explanation": "The ED arrested the Agri Gold promoters in December 2020; the PMLA trial was pending, and courts released attached assets to victims in 2025."
+    },
+    {
+      "id": "pmla-2002-q28",
+      "difficulty": "hard",
+      "q": "The PMLA's preamble cites a 1998 special session of which body on drugs and money laundering?",
+      "options": ["The Commonwealth", "The G20", "The World Trade Organization", "The UN General Assembly"],
+      "answer": 3,
+      "explanation": "The Act says it gives effect to the political declaration of the UN General Assembly's special session of June 1998."
+    },
+    {
+      "id": "pmla-2002-q29",
+      "difficulty": "hard",
+      "q": "What does the ED file before a special court to start prosecution in a PMLA case?",
+      "options": ["A closure report", "A show-cause notice", "A charge memo", "A prosecution complaint"],
+      "answer": 3,
+      "explanation": "In PMLA cases the ED files a prosecution complaint, its counterpart to a police chargesheet, before the special court."
+    },
+    {
+      "id": "pmla-2002-q30",
+      "difficulty": "hard",
+      "q": "Which judge led the three-judge bench that decided Vijay Madanlal Choudhary in July 2022?",
+      "options": ["D. Y. Chandrachud", "N. V. Ramana", "A. M. Khanwilkar", "U. U. Lalit"],
+      "answer": 2,
+      "explanation": "Justice A. M. Khanwilkar wrote the judgment, delivered on 27 July 2022, two days before he retired."
+    }
+  ]
+}

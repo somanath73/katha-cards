@@ -1,0 +1,245 @@
+{
+  "cardId": "ap-election-2019",
+  "questions": [
+    {
+      "id": "ap-election-2019-q01",
+      "difficulty": "easy",
+      "q": "How many of Andhra Pradesh's 175 assembly seats did the YSR Congress win in 2019?",
+      "options": ["164", "102", "151", "135"],
+      "answer": 2,
+      "explanation": "The YSR Congress won 151 seats in 2019, leaving the TDP with 23 and Jana Sena with one."
+    },
+    {
+      "id": "ap-election-2019-q02",
+      "difficulty": "easy",
+      "q": "Who was sworn in as chief minister of Andhra Pradesh on 30 May 2019?",
+      "options": ["Y. S. Jagan Mohan Reddy", "N. Kiran Kumar Reddy", "Pawan Kalyan", "N. Chandrababu Naidu"],
+      "answer": 0,
+      "explanation": "Jagan Mohan Reddy, founder of the YSR Congress, took oath as chief minister a week after the results."
+    },
+    {
+      "id": "ap-election-2019-q03",
+      "difficulty": "easy",
+      "q": "On what date did Andhra Pradesh vote in the 2019 assembly and Lok Sabha elections?",
+      "options": ["7 May 2019", "23 May 2019", "13 May 2019", "11 April 2019"],
+      "answer": 3,
+      "explanation": "Andhra Pradesh voted in a single phase on 11 April 2019, the first phase of that year's general election."
+    },
+    {
+      "id": "ap-election-2019-q04",
+      "difficulty": "easy",
+      "q": "How many assembly seats did the TDP win in the 2019 Andhra Pradesh election?",
+      "options": ["11", "47", "23", "67"],
+      "answer": 2,
+      "explanation": "The TDP, in power since 2014, won 23 of the 175 seats in 2019."
+    },
+    {
+      "id": "ap-election-2019-q05",
+      "difficulty": "easy",
+      "q": "Whom did Y. S. Jagan Mohan Reddy succeed as chief minister in May 2019?",
+      "options": ["N. Chandrababu Naidu", "N. Kiran Kumar Reddy", "K. Rosaiah", "Pawan Kalyan"],
+      "answer": 0,
+      "explanation": "Naidu had been chief minister of the residuary state since 8 June 2014; his term ended on 29 May 2019."
+    },
+    {
+      "id": "ap-election-2019-q06",
+      "difficulty": "easy",
+      "q": "In which city was Y. S. Jagan Mohan Reddy sworn in as chief minister in May 2019?",
+      "options": ["Hyderabad", "Vijayawada", "Visakhapatnam", "Tirupati"],
+      "answer": 1,
+      "explanation": "The oath was taken at the IGMC Stadium in Vijayawada on 30 May 2019."
+    },
+    {
+      "id": "ap-election-2019-q07",
+      "difficulty": "easy",
+      "q": "On what date were the votes of the 2019 Andhra Pradesh election counted?",
+      "options": ["16 May 2019", "23 May 2019", "30 May 2019", "11 April 2019"],
+      "answer": 1,
+      "explanation": "The results came on 23 May 2019, six weeks after polling, along with the national Lok Sabha results."
+    },
+    {
+      "id": "ap-election-2019-q08",
+      "difficulty": "easy",
+      "q": "How many Lok Sabha seats from Andhra Pradesh did the YSR Congress win in 2019?",
+      "options": ["16", "20", "22", "25"],
+      "answer": 2,
+      "explanation": "The YSR Congress won 22 of the state's 25 Lok Sabha seats in 2019, and the TDP won 3."
+    },
+    {
+      "id": "ap-election-2019-q09",
+      "difficulty": "easy",
+      "q": "How many assembly seats did Jana Sena win in the 2019 Andhra Pradesh election?",
+      "options": ["Three", "Seven", "None", "One"],
+      "answer": 3,
+      "explanation": "Jana Sena, contesting its first election, won one seat; its founder Pawan Kalyan lost both seats he contested."
+    },
+    {
+      "id": "ap-election-2019-q10",
+      "difficulty": "easy",
+      "q": "How many assembly seats did Andhra Pradesh have in the 2019 election?",
+      "options": ["294", "119", "175", "234"],
+      "answer": 2,
+      "explanation": "After the 2014 bifurcation the residuary state kept 175 assembly seats; the united state had had 294."
+    },
+    {
+      "id": "ap-election-2019-q11",
+      "difficulty": "medium",
+      "q": "How many Lok Sabha seats did the TDP win in Andhra Pradesh in 2019?",
+      "options": ["1", "16", "3", "5"],
+      "answer": 2,
+      "explanation": "The TDP won three Lok Sabha seats in 2019: Srikakulam, Guntur and Vijayawada."
+    },
+    {
+      "id": "ap-election-2019-q12",
+      "difficulty": "medium",
+      "q": "Which assembly seat did Y. S. Jagan Mohan Reddy win in 2019?",
+      "options": ["Pulivendula", "Proddatur", "Kuppam", "Kadapa"],
+      "answer": 0,
+      "explanation": "Jagan Mohan Reddy won Pulivendula in Kadapa district in 2014, 2019 and 2024."
+    },
+    {
+      "id": "ap-election-2019-q13",
+      "difficulty": "medium",
+      "q": "Which assembly seat did N. Chandrababu Naidu win in 2019?",
+      "options": ["Hindupur", "Mangalagiri", "Chandragiri", "Kuppam"],
+      "answer": 3,
+      "explanation": "Naidu won Kuppam in Chittoor district at every assembly election from 1989 to 2024."
+    },
+    {
+      "id": "ap-election-2019-q14",
+      "difficulty": "medium",
+      "q": "Which two assembly seats did Pawan Kalyan contest and lose in 2019?",
+      "options": ["Pithapuram and Kakinada", "Tenali and Guntur", "Nagari and Kuppam", "Bhimavaram and Gajuwaka"],
+      "answer": 3,
+      "explanation": "Pawan Kalyan stood from Bhimavaram in West Godavari and Gajuwaka in Visakhapatnam and lost both."
+    },
+    {
+      "id": "ap-election-2019-q15",
+      "difficulty": "medium",
+      "q": "Which assembly seat did TDP minister Nara Lokesh lose in 2019?",
+      "options": ["Gudivada", "Mangalagiri", "Kuppam", "Tenali"],
+      "answer": 1,
+      "explanation": "Lokesh lost Mangalagiri to Alla Ramakrishna Reddy of the YSR Congress by 5,337 votes, and won it in 2024."
+    },
+    {
+      "id": "ap-election-2019-q16",
+      "difficulty": "medium",
+      "q": "What was the name of Y. S. Jagan Mohan Reddy's padayatra before the 2019 election?",
+      "options": ["Praja Sankalpa Yatra", "Vastunna Meekosam", "Yuva Galam", "Praja Prasthanam"],
+      "answer": 0,
+      "explanation": "The Praja Sankalpa Yatra covered about 3,648 km; Yuva Galam was Nara Lokesh's walk of 2023."
+    },
+    {
+      "id": "ap-election-2019-q17",
+      "difficulty": "medium",
+      "q": "Which set of nine welfare promises was the YSR Congress's main 2019 manifesto plank?",
+      "options": ["Janmabhoomi", "Praja Galam", "Super Six", "Navaratnalu"],
+      "answer": 3,
+      "explanation": "Navaratnalu means nine gems; the Super Six was the TDP-led alliance's set of promises in 2024."
+    },
+    {
+      "id": "ap-election-2019-q18",
+      "difficulty": "medium",
+      "q": "How many assembly seats did the Congress win in Andhra Pradesh in 2019?",
+      "options": ["3", "5", "None", "1"],
+      "answer": 2,
+      "explanation": "As in 2014 and 2024, the Congress won no assembly seat in the residuary state in 2019."
+    },
+    {
+      "id": "ap-election-2019-q19",
+      "difficulty": "medium",
+      "q": "With which parties did Jana Sena contest the 2019 Andhra Pradesh election?",
+      "options": ["BSP, CPI and CPI(M)", "BJP and AIMIM", "Congress and CPI", "TDP and BJP"],
+      "answer": 0,
+      "explanation": "Jana Sena fought 2019 alongside the Bahujan Samaj Party and the two Communist parties."
+    },
+    {
+      "id": "ap-election-2019-q20",
+      "difficulty": "medium",
+      "q": "How many assembly seats did the BJP win in Andhra Pradesh in 2019?",
+      "options": ["4", "None", "2", "8"],
+      "answer": 1,
+      "explanation": "The BJP, which had won 4 seats with the TDP in 2014, contested alone in 2019 and won none."
+    },
+    {
+      "id": "ap-election-2019-q21",
+      "difficulty": "medium",
+      "q": "Which TDP MP won Srikakulam in 2019, one of the party's three Lok Sabha wins?",
+      "options": ["K. Ram Mohan Naidu", "Galla Jayadev", "Kesineni Nani", "Nara Lokesh"],
+      "answer": 0,
+      "explanation": "K. Ram Mohan Naidu held Srikakulam in 2019; Galla Jayadev won Guntur and Kesineni Nani Vijayawada."
+    },
+    {
+      "id": "ap-election-2019-q22",
+      "difficulty": "medium",
+      "q": "In which year did the TDP leave the NDA, a year before the 2019 election?",
+      "options": ["2019", "2017", "2018", "2016"],
+      "answer": 2,
+      "explanation": "TDP ministers quit the Union cabinet on 8 March 2018 and the party left the NDA on 16 March 2018."
+    },
+    {
+      "id": "ap-election-2019-q23",
+      "difficulty": "hard",
+      "q": "Which YSR Congress leader was elected Speaker of the assembly formed after the 2019 election?",
+      "options": ["Kodela Siva Prasada Rao", "Tammineni Sitaram", "Nadendla Manohar", "Ayyanna Patrudu"],
+      "answer": 1,
+      "explanation": "Tammineni Sitaram, MLA for Amadalavalasa, became Speaker in June 2019, succeeding Kodela Siva Prasada Rao."
+    },
+    {
+      "id": "ap-election-2019-q24",
+      "difficulty": "hard",
+      "q": "Which Governor administered the oath to Y. S. Jagan Mohan Reddy on 30 May 2019?",
+      "options": ["E. S. L. Narasimhan", "Tamilisai Soundararajan", "S. Abdul Nazeer", "Biswabhusan Harichandan"],
+      "answer": 0,
+      "explanation": "E. S. L. Narasimhan was then Governor of both Andhra Pradesh and Telangana; Biswabhusan Harichandan took over in Andhra Pradesh in July 2019."
+    },
+    {
+      "id": "ap-election-2019-q25",
+      "difficulty": "hard",
+      "q": "Where did Y. S. Jagan Mohan Reddy's Praja Sankalpa Yatra end in January 2019?",
+      "options": ["Tirupati", "Ichchapuram", "Kuppam", "Visakhapatnam"],
+      "answer": 1,
+      "explanation": "The walk began at Idupulapaya in Kadapa district in November 2017 and ended at Ichchapuram in Srikakulam district."
+    },
+    {
+      "id": "ap-election-2019-q26",
+      "difficulty": "hard",
+      "q": "From which village did Y. S. Jagan Mohan Reddy begin his Praja Sankalpa Yatra in November 2017?",
+      "options": ["Chevella", "Idupulapaya", "Pulivendula", "Ichchapuram"],
+      "answer": 1,
+      "explanation": "Idupulapaya in Kadapa district, site of the memorial to Y. S. Rajasekhara Reddy, was the starting point of the 14-month walk."
+    },
+    {
+      "id": "ap-election-2019-q27",
+      "difficulty": "hard",
+      "q": "Which YSR Congress candidate defeated Nara Lokesh in Mangalagiri in 2019?",
+      "options": ["Alla Ramakrishna Reddy", "Alla Nani", "Ambati Rambabu", "Kodali Nani"],
+      "answer": 0,
+      "explanation": "Alla Ramakrishna Reddy won Mangalagiri by 5,337 votes, 1,08,464 to 1,03,127."
+    },
+    {
+      "id": "ap-election-2019-q28",
+      "difficulty": "hard",
+      "q": "How many deputy chief ministers did Y. S. Jagan Mohan Reddy name in his first cabinet of June 2019?",
+      "options": ["One", "Two", "Three", "Five"],
+      "answer": 3,
+      "explanation": "The cabinet sworn in on 8 June 2019 had 25 ministers, five of whom were named deputy chief ministers."
+    },
+    {
+      "id": "ap-election-2019-q29",
+      "difficulty": "hard",
+      "q": "Who became Leader of the Opposition in the Andhra Pradesh assembly elected in 2019?",
+      "options": ["K. Atchannaidu", "Kodela Siva Prasada Rao", "Nara Lokesh", "N. Chandrababu Naidu"],
+      "answer": 3,
+      "explanation": "With 23 seats the TDP was the largest opposition party, and Naidu led it in the assembly until 2024."
+    },
+    {
+      "id": "ap-election-2019-q30",
+      "difficulty": "hard",
+      "q": "Which village and ward secretariat system did Jagan Mohan Reddy's government launch on 2 October 2019?",
+      "options": ["Anna Canteens", "Grama and ward sachivalayams", "Janmabhoomi committees", "Praja Vedika"],
+      "answer": 1,
+      "explanation": "The village and ward secretariats began on Gandhi Jayanti 2019, months after the YSR Congress took office."
+    }
+  ]
+}

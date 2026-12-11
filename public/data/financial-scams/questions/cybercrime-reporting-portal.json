@@ -1,0 +1,245 @@
+{
+  "cardId": "cybercrime-reporting-portal",
+  "questions": [
+    {
+      "id": "cybercrime-reporting-portal-q01",
+      "difficulty": "easy",
+      "q": "What is the web address of India's National Cyber Crime Reporting Portal?",
+      "options": ["scores.sebi.gov.in", "cybercrime.gov.in", "cms.rbi.org.in", "sancharsaathi.gov.in"],
+      "answer": 1,
+      "explanation": "cybercrime.gov.in takes complaints about all kinds of cyber crime, including financial fraud; the others are telecom, RBI and SEBI portals."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q02",
+      "difficulty": "easy",
+      "q": "Which helpline number is promoted with cybercrime.gov.in for reporting financial fraud quickly by phone?",
+      "options": ["1098", "112", "1909", "1930"],
+      "answer": 3,
+      "explanation": "1930 and cybercrime.gov.in are both run by the Home Ministry's cyber-crime centre; a phone call is fastest when money has just been lost."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q03",
+      "difficulty": "easy",
+      "q": "In which year was cybercrime.gov.in launched?",
+      "options": ["2019", "2022", "2016", "2014"],
+      "answer": 0,
+      "explanation": "The National Cyber Crime Reporting Portal was launched as a pilot on 30 August 2019 by the Ministry of Home Affairs."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q04",
+      "difficulty": "easy",
+      "q": "Which ministry runs cybercrime.gov.in through its Indian Cyber Crime Coordination Centre?",
+      "options": ["Ministry of Electronics and IT", "Ministry of Finance", "Ministry of Communications", "Ministry of Home Affairs"],
+      "answer": 3,
+      "explanation": "The portal is one of the seven parts of I4C, an attached office of the Ministry of Home Affairs."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q05",
+      "difficulty": "easy",
+      "q": "After filing a complaint on cybercrime.gov.in, what can the complainant do on the portal?",
+      "options": ["Get an instant refund", "Track the complaint's progress", "Download a court order", "Freeze the fraudster's account"],
+      "answer": 1,
+      "explanation": "The portal lets people file a complaint online and then track it; freezing money is done by banks and police acting on the report."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q06",
+      "difficulty": "easy",
+      "q": "Which evidence is most useful to attach to a cybercrime.gov.in complaint about a UPI fraud?",
+      "options": ["Screenshots and the transaction ID", "Your UPI PIN and card CVV", "Nothing, as police gather it later", "Your net-banking password"],
+      "answer": 0,
+      "explanation": "Screenshots, transaction IDs, phone numbers and links help police act; PINs and passwords should never be shared with anyone."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q07",
+      "difficulty": "easy",
+      "q": "Who can file a complaint on cybercrime.gov.in?",
+      "options": ["Any member of the public", "Only registered companies", "Only police officers", "Only bank officials"],
+      "answer": 0,
+      "explanation": "The portal was built so that anyone in India can report a cyber crime online without first visiting a police station."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q08",
+      "difficulty": "easy",
+      "q": "Which of these problems belongs on cybercrime.gov.in?",
+      "options": ["Money lost in an online investment scam", "A bank's slow reply about a fee", "A broker's delay in sending shares", "A lost mobile phone to be blocked"],
+      "answer": 0,
+      "explanation": "Financial cyber fraud goes to the portal; a bank's service lapse goes to the RBI Ombudsman, a broker to SEBI SCORES and a lost phone to Sanchar Saathi."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q09",
+      "difficulty": "easy",
+      "q": "On cybercrime.gov.in, how may complaints about crimes against women and children be filed?",
+      "options": ["Only through a lawyer", "Only in person at a police station", "Anonymously, if the complainant wishes", "Only after a court's permission"],
+      "answer": 2,
+      "explanation": "The portal allows anonymous reports of crimes against women and children, so people can report without fear."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q10",
+      "difficulty": "easy",
+      "q": "A link in an SMS about \"updating KYC\" led you to a fake page and money was taken. Which website can you report it on?",
+      "options": ["cybercrime.gov.in", "sebi.gov.in", "dicgc.org.in", "trai.gov.in"],
+      "answer": 0,
+      "explanation": "The RBI's February 2024 caution on KYC frauds tells victims to report on cybercrime.gov.in or by calling 1930."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q11",
+      "difficulty": "medium",
+      "q": "The 2018 portal that came before cybercrime.gov.in dealt only with which complaints?",
+      "options": ["Bank and card frauds", "Stock-market manipulation", "Crimes against women and children", "Lost and stolen phones"],
+      "answer": 2,
+      "explanation": "The 2018 version was limited to crimes against women and children; the 2019 portal opened reporting to all cyber crimes, including financial fraud."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q12",
+      "difficulty": "medium",
+      "q": "cybercrime.gov.in is one of the seven components of which centre?",
+      "options": ["CERT-In", "NIC", "I4C", "NCIIPC"],
+      "answer": 2,
+      "explanation": "The Indian Cyber Crime Coordination Centre's components include the National Cyber Crime Reporting Portal and a threat analytics unit."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q13",
+      "difficulty": "medium",
+      "q": "According to official figures released in July 2025, how did reported cyber-fraud losses in 2024 compare with 2023?",
+      "options": ["They roughly halved", "They stayed about the same", "They rose about tenfold", "They roughly tripled"],
+      "answer": 3,
+      "explanation": "The government reported about Rs 22,845 crore lost in 2024 against about Rs 7,465 crore in 2023."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q14",
+      "difficulty": "medium",
+      "q": "In February 2024 the RBI cautioned the public and pointed victims to cybercrime.gov.in for which kind of fraud?",
+      "options": ["Fake stock-tip groups", "Fake KYC-update requests", "Card skimming at ATMs", "Ponzi deposit schemes"],
+      "answer": 1,
+      "explanation": "The RBI warned that calls, SMS and emails asking customers to \"update KYC\" through links or apps are frauds."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q15",
+      "difficulty": "medium",
+      "q": "Where should a suspected fraud call be reported when no money has been lost, rather than on cybercrime.gov.in?",
+      "options": ["The CEIR handset register", "Chakshu on Sanchar Saathi", "The TAFCOP connection check", "The TRAI DND app"],
+      "answer": 1,
+      "explanation": "Chakshu, a telecom department facility, takes reports of suspected fraud calls and messages; CEIR and TAFCOP are other Sanchar Saathi services."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q16",
+      "difficulty": "medium",
+      "q": "A broker you trade with has not resolved your complaint about a wrong debit. Which channel suits it better than the cyber-crime portal?",
+      "options": ["TRAI", "SEBI SCORES", "The DICGC", "CERT-In"],
+      "answer": 1,
+      "explanation": "Complaints against SEBI-registered firms such as brokers go to SCORES; the cyber-crime portal is for crimes like fraud."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q17",
+      "difficulty": "medium",
+      "q": "Your bank ignores your complaint about wrong charges for 30 days. Which forum suits it better than cybercrime.gov.in?",
+      "options": ["I4C", "SEBI SCORES", "Chakshu", "The RBI Ombudsman"],
+      "answer": 3,
+      "explanation": "Service complaints against banks go to the free RBI Ombudsman after 30 days; the cyber-crime portal is for crimes."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q18",
+      "difficulty": "medium",
+      "q": "Which I4C unit, besides the portal, studies cyber-crime trends and identifies fraud websites?",
+      "options": ["National Cyber Crime Training Centre", "National Cyber Crime Forensic Laboratory", "National Cyber Research and Innovation Centre", "National Cyber Crime Threat Analytics Unit"],
+      "answer": 3,
+      "explanation": "The threat analytics unit studies patterns in cyber crime and flags fraud websites and apps for action by other agencies."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q19",
+      "difficulty": "medium",
+      "q": "What should you do with a fraudster's messages, numbers and links before filing on cybercrime.gov.in?",
+      "options": ["Reply to ask for a refund", "Forward them to friends", "Keep them as evidence", "Delete them for safety"],
+      "answer": 2,
+      "explanation": "Screenshots, numbers and links help police trace the fraud, so save them rather than deleting them."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q20",
+      "difficulty": "medium",
+      "q": "Which agency issued the October 2024 advisory \"Preventing Online Scams\", which describes common scams reported on the portal?",
+      "options": ["NPCI", "SEBI", "CERT-In", "TRAI"],
+      "answer": 2,
+      "explanation": "CERT-In's advisory covers phishing, digital-arrest, parcel, job, loan and investment scams among others."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q21",
+      "difficulty": "medium",
+      "q": "Do you have to pay a fee to file a complaint on cybercrime.gov.in?",
+      "options": ["Yes, Rs 100 per complaint", "Only for losses above Rs 1 lakh", "Yes, 1% of the amount lost", "No, filing is free"],
+      "answer": 3,
+      "explanation": "The government portal charges nothing; anyone who demands a fee to \"register\" or \"recover\" your complaint is a warning sign."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q22",
+      "difficulty": "medium",
+      "q": "Who inaugurated the Indian Cyber Crime Coordination Centre, which runs cybercrime.gov.in, in January 2020?",
+      "options": ["Piyush Goyal", "Rajnath Singh", "Amit Shah", "Ravi Shankar Prasad"],
+      "answer": 2,
+      "explanation": "Home Minister Amit Shah inaugurated I4C on 10 January 2020, a few months after the portal's pilot launch."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q23",
+      "difficulty": "hard",
+      "q": "On which date in 2019 was cybercrime.gov.in launched as a pilot?",
+      "options": ["14 November", "15 August", "2 October", "30 August"],
+      "answer": 3,
+      "explanation": "The Home Ministry launched the pilot of the national portal on 30 August 2019, widening an earlier portal for crimes against women and children."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q24",
+      "difficulty": "hard",
+      "q": "Where did the government give the figure of about Rs 22,845 crore lost to cyber fraud in 2024?",
+      "options": ["In a Supreme Court affidavit", "In a Lok Sabha reply", "In the Union Budget speech", "In the RBI Annual Report"],
+      "answer": 1,
+      "explanation": "The figure was given in a Lok Sabha reply of 22 July 2025, built from complaints on the portal and the fraud reporting system."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q25",
+      "difficulty": "hard",
+      "q": "In December 2023 the government blocked over 100 websites after I4C analysis. Which frauds were they running?",
+      "options": ["Fake parcel delivery frauds", "Task-based part-time job frauds", "Card skimming frauds", "Fake lottery prize frauds"],
+      "answer": 1,
+      "explanation": "The sites, operated by overseas actors, ran task-based job and illegal investment frauds and were blocked by the IT Ministry."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q26",
+      "difficulty": "hard",
+      "q": "Under which law did the IT Ministry block those task-scam websites in December 2023?",
+      "options": ["Prevention of Money Laundering Act", "Telecommunications Act", "Information Technology Act", "BUDS Act"],
+      "answer": 2,
+      "explanation": "Section 69A of the IT Act 2000 lets the government block websites and apps, and was used against the task-scam sites."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q27",
+      "difficulty": "hard",
+      "q": "Which domain did the RBI require banks to move their websites to by 31 October 2025, so customers can spot fake bank sites?",
+      "options": [".bank.in", ".org.in", ".co.in", ".gov.in"],
+      "answer": 0,
+      "explanation": "The RBI's April 2025 circular named IDRBT as registrar for .bank.in, a domain only real banks can hold."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q28",
+      "difficulty": "hard",
+      "q": "In December 2025 the Supreme Court made the CBI the lead agency for a pan-India probe into which fraud?",
+      "options": ["Digital arrest scams", "Fake loan apps", "Ponzi deposit schemes", "SIM-swap frauds"],
+      "answer": 0,
+      "explanation": "A bench of CJI Surya Kant and Justice Joymalya Bagchi gave the CBI the probe on 1 December 2025, including the role of bank officials."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q29",
+      "difficulty": "hard",
+      "q": "Which registry, launched by I4C in September 2024, draws on complaints to share fraudsters' bank account details with banks?",
+      "options": ["CRILC database", "Suspect Registry", "Central Fraud Registry", "CERSAI register"],
+      "answer": 1,
+      "explanation": "The Suspect Registry shares mule-account data with banks; the Central Fraud Registry and CRILC are RBI databases and CERSAI a security-interest register."
+    },
+    {
+      "id": "cybercrime-reporting-portal-q30",
+      "difficulty": "hard",
+      "q": "What is the name of the Home Ministry's cyber-safety awareness handle, which promotes cybercrime.gov.in?",
+      "options": ["Cyber Dost", "Jaago Grahak Jaago", "RBI Kehta Hai", "Cyber Swachhta"],
+      "answer": 0,
+      "explanation": "Cyber Dost is I4C's awareness handle on social media; RBI Kehta Hai is the Reserve Bank's campaign and Jaago Grahak Jaago a consumer-rights slogan."
+    }
+  ]
+}

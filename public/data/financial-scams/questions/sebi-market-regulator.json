@@ -1,0 +1,245 @@
+{
+  "cardId": "sebi-market-regulator",
+  "questions": [
+    {
+      "id": "sebi-market-regulator-q01",
+      "difficulty": "easy",
+      "q": "What does the abbreviation SEBI stand for?",
+      "options": ["State Exchange Board of Investors", "Stock Exchange Bureau of India", "Securities and Exchange Board of India", "Securities and Equity Bank of India"],
+      "answer": 2,
+      "explanation": "The Securities and Exchange Board of India is the regulator of the country's securities markets."
+    },
+    {
+      "id": "sebi-market-regulator-q02",
+      "difficulty": "easy",
+      "q": "Which of these does SEBI regulate?",
+      "options": ["Pension funds", "Stock markets and mutual funds", "Insurance companies", "Banks and payment apps"],
+      "answer": 1,
+      "explanation": "SEBI oversees stock exchanges, brokers and mutual funds; banks fall under the RBI, insurers under IRDAI and pensions under PFRDA."
+    },
+    {
+      "id": "sebi-market-regulator-q03",
+      "difficulty": "easy",
+      "q": "Who became chairman of SEBI in March 2025?",
+      "options": ["U. K. Sinha", "Ajay Tyagi", "Madhabi Puri Buch", "Tuhin Kanta Pandey"],
+      "answer": 3,
+      "explanation": "Tuhin Kanta Pandey took charge on 1 March 2025, succeeding Madhabi Puri Buch."
+    },
+    {
+      "id": "sebi-market-regulator-q04",
+      "difficulty": "easy",
+      "q": "In which city is SEBI's headquarters?",
+      "options": ["New Delhi", "Chennai", "Mumbai", "Kolkata"],
+      "answer": 2,
+      "explanation": "SEBI works from SEBI Bhavan in the Bandra-Kurla Complex, Mumbai, the city that is home to the BSE and NSE."
+    },
+    {
+      "id": "sebi-market-regulator-q05",
+      "difficulty": "easy",
+      "q": "Which Act of 1992 gave SEBI its statutory powers?",
+      "options": ["The RBI Act", "The SEBI Act", "The Banking Regulation Act", "The Companies Act"],
+      "answer": 1,
+      "explanation": "SEBI was set up in 1988 and became a statutory body under the SEBI Act, which took effect on 30 January 1992."
+    },
+    {
+      "id": "sebi-market-regulator-q06",
+      "difficulty": "easy",
+      "q": "In which year was SEBI first set up, before it gained statutory powers?",
+      "options": ["1988", "1969", "1975", "1999"],
+      "answer": 0,
+      "explanation": "SEBI was created in 1988 as a non-statutory body and gained its legal powers in 1992."
+    },
+    {
+      "id": "sebi-market-regulator-q07",
+      "difficulty": "easy",
+      "q": "Which of these can SEBI order against someone who manipulates the market?",
+      "options": ["Disgorgement of unlawful gains", "Cancellation of a passport", "Cancellation of a banking licence", "A prison sentence"],
+      "answer": 0,
+      "explanation": "SEBI can bar people from the market and make them give up unlawful gains; prison terms can be given only by a court."
+    },
+    {
+      "id": "sebi-market-regulator-q08",
+      "difficulty": "easy",
+      "q": "Where do appeals against SEBI's orders go first?",
+      "options": ["Income Tax Appellate Tribunal", "Securities Appellate Tribunal", "National Green Tribunal", "Debt Recovery Tribunal"],
+      "answer": 1,
+      "explanation": "Appeals go to the Securities Appellate Tribunal, and from there to the Supreme Court."
+    },
+    {
+      "id": "sebi-market-regulator-q09",
+      "difficulty": "easy",
+      "q": "What is the name of SEBI's online system for investor complaints?",
+      "options": ["Sachet", "Chakshu", "CPGRAMS", "SCORES"],
+      "answer": 3,
+      "explanation": "The SEBI Complaints Redress System routes complaints to the market entity concerned and tracks its response."
+    },
+    {
+      "id": "sebi-market-regulator-q10",
+      "difficulty": "easy",
+      "q": "Which of these does SEBI NOT regulate?",
+      "options": ["Commercial banks", "Stock brokers", "Mutual funds", "Stock exchanges"],
+      "answer": 0,
+      "explanation": "Commercial banks are regulated by the Reserve Bank of India; the other three come under SEBI."
+    },
+    {
+      "id": "sebi-market-regulator-q11",
+      "difficulty": "medium",
+      "q": "SEBI took over the regulation of public share issues from which office, abolished in 1992?",
+      "options": ["Comptroller and Auditor General", "Registrar of Companies", "Controller of Capital Issues", "Company Law Board"],
+      "answer": 2,
+      "explanation": "The Capital Issues (Control) Act was repealed in 1992, ending the Controller of Capital Issues and leaving SEBI to regulate share issues."
+    },
+    {
+      "id": "sebi-market-regulator-q12",
+      "difficulty": "medium",
+      "q": "In 2015, which commodity-market regulator was merged into SEBI?",
+      "options": ["Tariff Commission", "Commodities Board of India", "Competition Commission of India", "Forward Markets Commission"],
+      "answer": 3,
+      "explanation": "The Forward Markets Commission, which oversaw commodity futures, merged with SEBI in September 2015."
+    },
+    {
+      "id": "sebi-market-regulator-q13",
+      "difficulty": "medium",
+      "q": "Who became the first woman to chair SEBI, serving from 2022 to February 2025?",
+      "options": ["Shikha Sharma", "Arundhati Bhattacharya", "Madhabi Puri Buch", "Usha Thorat"],
+      "answer": 2,
+      "explanation": "Madhabi Puri Buch led SEBI from 2022 to February 2025, the first woman and the first private-sector professional in the post."
+    },
+    {
+      "id": "sebi-market-regulator-q14",
+      "difficulty": "medium",
+      "q": "When did SEBI launch SCORES 2.0, its upgraded complaints system?",
+      "options": ["October 2026", "August 2015", "January 2020", "April 2024"],
+      "answer": 3,
+      "explanation": "SCORES 2.0 went live on 1 April 2024, routing complaints automatically to the entity concerned."
+    },
+    {
+      "id": "sebi-market-regulator-q15",
+      "difficulty": "medium",
+      "q": "What are SEBI's '@valid' UPI handles, launched in October 2025, meant to do?",
+      "options": ["Mark payments to registered market entities", "Cap daily trading by small investors", "Collect taxes on share profits", "Let investors borrow money instantly"],
+      "answer": 0,
+      "explanation": "The handles let investors check that they are paying a SEBI-registered broker or fund, shown by a green triangle with a thumbs-up."
+    },
+    {
+      "id": "sebi-market-regulator-q16",
+      "difficulty": "medium",
+      "q": "SEBI's interim order of July 2025 against Jane Street alleged manipulation of which index, chiefly on expiry days?",
+      "options": ["Bank Nifty", "Nifty IT", "Nifty Midcap 150", "Sensex"],
+      "answer": 0,
+      "explanation": "The ex-parte interim order of 3 July 2025 alleged manipulation chiefly on Bank Nifty expiry days; no final finding had been made by December 2026."
+    },
+    {
+      "id": "sebi-market-regulator-q17",
+      "difficulty": "medium",
+      "q": "In November 2019, SEBI barred which broker from taking new clients over the alleged misuse of client securities?",
+      "options": ["Angel One", "Karvy Stock Broking", "Zerodha", "Motilal Oswal"],
+      "answer": 1,
+      "explanation": "The interim order of 22 November 2019 followed an NSE report; a final order in April 2023 barred the firm and its promoter for seven years."
+    },
+    {
+      "id": "sebi-market-regulator-q18",
+      "difficulty": "medium",
+      "q": "In April 2025, SEBI's interim order barred the promoters of which company from the market over what it found to be diversion of loans?",
+      "options": ["Tata Power", "Gensol Engineering", "Adani Green Energy", "Suzlon Energy"],
+      "answer": 1,
+      "explanation": "SEBI found loan diversion and forged lender letters, barred Anmol and Puneet Singh Jaggi, and confirmed the order on 30 July 2025."
+    },
+    {
+      "id": "sebi-market-regulator-q19",
+      "difficulty": "medium",
+      "q": "From August 2024, SEBI barred regulated entities from tying up with which kind of social-media figures?",
+      "options": ["Mutual fund distributors", "Unregistered finfluencers", "Registered research analysts", "Stock exchange officials"],
+      "answer": 1,
+      "explanation": "The rules took effect on 29 August 2024 to stop brokers and others from using unregistered influencers to promote them."
+    },
+    {
+      "id": "sebi-market-regulator-q20",
+      "difficulty": "medium",
+      "q": "In 2014, SEBI barred B. Ramalinga Raju from the market for 14 years over the accounts of which company?",
+      "options": ["Wipro", "Satyam Computer Services", "Infosys", "HCL Technologies"],
+      "answer": 1,
+      "explanation": "SEBI also ordered disgorgement in the Satyam case; its later order of 30 November 2023 set the amount at about Rs 624 crore plus interest."
+    },
+    {
+      "id": "sebi-market-regulator-q21",
+      "difficulty": "medium",
+      "q": "In 2019, SEBI ordered which stock exchange to disgorge gains in the co-location case?",
+      "options": ["National Stock Exchange", "Multi Commodity Exchange", "Calcutta Stock Exchange", "Bombay Stock Exchange"],
+      "answer": 0,
+      "explanation": "The order of 30 April 2019 was set aside by the SAT in 2023, and the NSE settled the matter in 2026."
+    },
+    {
+      "id": "sebi-market-regulator-q22",
+      "difficulty": "medium",
+      "q": "What is 'SEBI Check', launched in October 2025, used for?",
+      "options": ["Checking your income tax refund", "Verifying an intermediary's payment details", "Applying for a demat account", "Checking a share's live price"],
+      "answer": 1,
+      "explanation": "SEBI Check lets investors confirm that a UPI ID or bank account belongs to a registered intermediary before paying."
+    },
+    {
+      "id": "sebi-market-regulator-q23",
+      "difficulty": "hard",
+      "q": "Who was SEBI's first chairman, when it was set up in 1988?",
+      "options": ["M. Damodaran", "D. R. Mehta", "G. V. Ramakrishna", "S. A. Dave"],
+      "answer": 3,
+      "explanation": "S. A. Dave led SEBI in its non-statutory years; G. V. Ramakrishna, D. R. Mehta and M. Damodaran were later chairmen."
+    },
+    {
+      "id": "sebi-market-regulator-q24",
+      "difficulty": "hard",
+      "q": "In which Mumbai business district does SEBI Bhavan stand?",
+      "options": ["Fort", "Lower Parel", "Nariman Point", "Bandra-Kurla Complex"],
+      "answer": 3,
+      "explanation": "SEBI Bhavan is in the Bandra-Kurla Complex, which is also home to the National Stock Exchange."
+    },
+    {
+      "id": "sebi-market-regulator-q25",
+      "difficulty": "hard",
+      "q": "SEBI gained statutory powers in January 1992, a few months before which scandal broke?",
+      "options": ["The Harshad Mehta securities scam", "The Ketan Parekh K-10 scam", "The CRB mutual fund scam", "The Satyam accounts scandal"],
+      "answer": 0,
+      "explanation": "Sucheta Dalal broke the securities scam in The Times of India on 23 April 1992, testing the new regulator at once."
+    },
+    {
+      "id": "sebi-market-regulator-q26",
+      "difficulty": "hard",
+      "q": "In 2012, the Supreme Court ordered two Sahara companies to refund money raised through which instruments, via SEBI?",
+      "options": ["Non-convertible preference shares", "Sovereign gold bonds", "Optionally fully convertible debentures", "Fixed deposit receipts"],
+      "answer": 2,
+      "explanation": "The judgment of 31 August 2012 ordered SIRECL and SHICL to refund OFCD money with 15% interest through SEBI."
+    },
+    {
+      "id": "sebi-market-regulator-q27",
+      "difficulty": "hard",
+      "q": "Refunds to investors after SEBI's 2014 order against PACL were handled by a committee headed by which former Chief Justice?",
+      "options": ["P. Sathasivam", "H. L. Dattu", "R. M. Lodha", "T. S. Thakur"],
+      "answer": 2,
+      "explanation": "The Supreme Court set up the Justice Lodha Committee on 2 February 2016 to sell PACL's assets and refund investors."
+    },
+    {
+      "id": "sebi-market-regulator-q28",
+      "difficulty": "hard",
+      "q": "What is the SMART ODR portal, linked to SEBI's complaints process?",
+      "options": ["A tax filing service for traders", "A share trading app for beginners", "A register of listed companies", "An online dispute resolution portal"],
+      "answer": 3,
+      "explanation": "Disputes not settled through SCORES can go to SMART ODR for online conciliation and then arbitration."
+    },
+    {
+      "id": "sebi-market-regulator-q29",
+      "difficulty": "hard",
+      "q": "How did Jane Street get SEBI's July 2025 trading curbs lifted later that month?",
+      "options": ["It deposited the impounded sum in escrow", "It closed its Indian business", "It won a Supreme Court appeal", "It paid a settlement fee to the NSE"],
+      "answer": 0,
+      "explanation": "The firm deposited about Rs 4,843.57 crore in escrow around 14 July 2025; no final SEBI finding had been made by December 2026."
+    },
+    {
+      "id": "sebi-market-regulator-q30",
+      "difficulty": "hard",
+      "q": "Under SCORES 2.0, within how many calendar days must a market entity file its action-taken report on a complaint?",
+      "options": ["90 days", "7 days", "21 days", "45 days"],
+      "answer": 2,
+      "explanation": "SCORES 2.0 cut the deadline from 30 to 21 calendar days, with two levels of review if the investor is unhappy."
+    }
+  ]
+}

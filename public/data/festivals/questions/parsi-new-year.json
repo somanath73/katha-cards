@@ -1,0 +1,245 @@
+{
+  "cardId": "parsi-new-year",
+  "questions": [
+    {
+      "id": "parsi-new-year-q01",
+      "difficulty": "easy",
+      "q": "The Parsi New Year opens the year of which faith's calendar?",
+      "options": ["Buddhism", "Zoroastrianism", "The Baha'i Faith", "Jainism"],
+      "answer": 1,
+      "explanation": "India's Parsis are Zoroastrians, and their New Year is the first day of the Zoroastrian year in the Shahenshahi calendar most of them follow."
+    },
+    {
+      "id": "parsi-new-year-q02",
+      "difficulty": "easy",
+      "q": "Which sweet vermicelli dish is a Parsi New Year breakfast favourite, often served with ravo?",
+      "options": ["Sev", "Basundi", "Mysore pak", "Shrikhand"],
+      "answer": 0,
+      "explanation": "Parsi sev is fine vermicelli fried in ghee and sweetened, often finished with nuts and raisins, and it begins many festive mornings."
+    },
+    {
+      "id": "parsi-new-year-q03",
+      "difficulty": "easy",
+      "q": "Which place of worship do many Parsi families visit on the New Year?",
+      "options": ["The gurdwara", "The derasar", "The agiary", "The vihara"],
+      "answer": 2,
+      "explanation": "An agiary is a Zoroastrian fire temple, and families go there on the New Year in new clothes to pray before the sacred fire."
+    },
+    {
+      "id": "parsi-new-year-q04",
+      "difficulty": "easy",
+      "q": "In which month has the Parsi New Year of the Shahenshahi calendar fallen in recent decades?",
+      "options": ["April", "December", "August", "March"],
+      "answer": 2,
+      "explanation": "In recent decades the Shahenshahi New Year has fallen in August; the spring Navroz in March, called Jamshedi Navroz, is a separate day."
+    },
+    {
+      "id": "parsi-new-year-q05",
+      "difficulty": "easy",
+      "q": "What does the word Navroz mean?",
+      "options": ["New fire", "New day", "New harvest", "New moon"],
+      "answer": 1,
+      "explanation": "Navroz comes from Persian nav, new, and roz, day, a name shared with the spring Nowruz of Iran and Central Asia."
+    },
+    {
+      "id": "parsi-new-year-q06",
+      "difficulty": "easy",
+      "q": "Which city is home to India's largest Parsi community, where the New Year is most widely celebrated?",
+      "options": ["Mumbai", "Kolkata", "Chennai", "Hyderabad"],
+      "answer": 0,
+      "explanation": "Mumbai has by far the largest Parsi population in India, with many agiaries and the community's great fire temples."
+    },
+    {
+      "id": "parsi-new-year-q07",
+      "difficulty": "easy",
+      "q": "From which land did the ancestors of India's Parsis come?",
+      "options": ["Persia", "Egypt", "Arabia", "Armenia"],
+      "answer": 0,
+      "explanation": "The name Parsi means a person from Pars, or Persia, the homeland the community's ancestors left for western India."
+    },
+    {
+      "id": "parsi-new-year-q08",
+      "difficulty": "easy",
+      "q": "Parsis follow the teachings of which prophet?",
+      "options": ["Mahavira", "Mani", "Baha'u'llah", "Zarathushtra"],
+      "answer": 3,
+      "explanation": "Zarathushtra, known in Greek as Zoroaster, is the prophet of the faith, and his hymns, the Gathas, are its oldest texts."
+    },
+    {
+      "id": "parsi-new-year-q09",
+      "difficulty": "easy",
+      "q": "Which greeting do Parsis exchange on their New Year?",
+      "options": ["Shubho Noboborsho", "Vishu Ashamsakal", "Nuakhai Juhar", "Navroz Mubarak"],
+      "answer": 3,
+      "explanation": "Navroz Mubarak, a happy New Year, is the usual Parsi greeting; Nuakhai Juhar is said at Odisha's harvest festival, Shubho Noboborsho at the Bengali new year and Vishu Ashamsakal at Vishu in Keralam."
+    },
+    {
+      "id": "parsi-new-year-q10",
+      "difficulty": "easy",
+      "q": "Because the Shahenshahi calendar has no leap day, how does the Gregorian date of the Parsi New Year shift over time?",
+      "options": ["A day earlier every four years", "A day later every four years", "A month later every ten years", "About eleven days earlier each year"],
+      "answer": 0,
+      "explanation": "The Shahenshahi year has exactly 365 days, so it slips a day against the Gregorian calendar about every four years."
+    },
+    {
+      "id": "parsi-new-year-q11",
+      "difficulty": "medium",
+      "q": "The eve of the Parsi New Year is often called Pateti, a name linked with what?",
+      "options": ["Feasting", "Repentance", "Pilgrimage", "Harvest"],
+      "answer": 1,
+      "explanation": "Pateti comes from patet, a prayer of repentance, and the last day of the year has traditionally been a day of reflection."
+    },
+    {
+      "id": "parsi-new-year-q12",
+      "difficulty": "medium",
+      "q": "The Kadmi calendar, followed by some Parsis, keeps its New Year at what time compared with the Shahenshahi?",
+      "options": ["About a week later", "About a month earlier", "About six months later", "On the same day"],
+      "answer": 1,
+      "explanation": "The Kadmi and Shahenshahi calendars differ by about a month, so Kadmi Parsis greet their New Year about a month before the others."
+    },
+    {
+      "id": "parsi-new-year-q13",
+      "difficulty": "medium",
+      "q": "Besides the August New Year, Parsis also keep Jamshedi Navroz at which time of year?",
+      "options": ["The monsoon in July", "The autumn equinox in September", "The spring equinox in March", "The winter solstice in December"],
+      "answer": 2,
+      "explanation": "Jamshedi Navroz is kept at the spring equinox, usually 21 March, and is named after the legendary Persian king Jamshed."
+    },
+    {
+      "id": "parsi-new-year-q14",
+      "difficulty": "medium",
+      "q": "By Parsi tradition, at which Gujarat port did the community's ancestors first settle in India?",
+      "options": ["Navsari", "Surat", "Sanjan", "Udvada"],
+      "answer": 2,
+      "explanation": "Parsi tradition places the first settlement at Sanjan on the Gujarat coast; Navsari, Surat and Udvada became centres later."
+    },
+    {
+      "id": "parsi-new-year-q15",
+      "difficulty": "medium",
+      "q": "What is the sprinkler from which rose water is shaken over guests in Parsi homes called?",
+      "options": ["Itardan", "Pandan", "Surahi", "Gulabdan"],
+      "answer": 3,
+      "explanation": "A gulabdan sprinkles rose water on arriving guests, a Parsi welcome on festive days such as the New Year."
+    },
+    {
+      "id": "parsi-new-year-q16",
+      "difficulty": "medium",
+      "q": "Which embroidered silk sari, with motifs of Chinese origin, do many Parsi women wear on festive days?",
+      "options": ["The patola", "The paithani", "The gara", "The kanjeevaram"],
+      "answer": 2,
+      "explanation": "The gara carries fine embroidery of birds, flowers and pagodas, a craft that came to Parsi families through the China trade."
+    },
+    {
+      "id": "parsi-new-year-q17",
+      "difficulty": "medium",
+      "q": "Which Parsi festive dish is fish coated in green chutney and steamed in a banana leaf?",
+      "options": ["Lagan nu custard", "Sali boti", "Patra ni machhi", "Dhansak"],
+      "answer": 2,
+      "explanation": "Patra ni machhi, fish in a banana-leaf parcel with coconut and coriander chutney, is a favourite at Parsi feasts and celebrations."
+    },
+    {
+      "id": "parsi-new-year-q18",
+      "difficulty": "medium",
+      "q": "Ravo, served on the Parsi New Year, is a sweet made mainly from what?",
+      "options": ["Semolina and milk", "Gram flour and ghee", "Rice and jaggery", "Dates and coconut"],
+      "answer": 0,
+      "explanation": "Ravo is semolina cooked in milk with sugar and often flavoured with nutmeg and cardamom, topped with nuts and raisins."
+    },
+    {
+      "id": "parsi-new-year-q19",
+      "difficulty": "medium",
+      "q": "The Parsi New Year is the first day of which month of the Zoroastrian calendar?",
+      "options": ["Farvardin", "Ardibehesht", "Khordad", "Spendarmad"],
+      "answer": 0,
+      "explanation": "Farvardin is the first month of the year, and its first day is the Parsi New Year; Spendarmad is the last month."
+    },
+    {
+      "id": "parsi-new-year-q20",
+      "difficulty": "medium",
+      "q": "The Shahenshahi year has twelve months of thirty days and how many extra days at its end?",
+      "options": ["Six", "Four", "Ten", "Five"],
+      "answer": 3,
+      "explanation": "Twelve months of thirty days and five Gatha days make the 365-day year, which has no leap day."
+    },
+    {
+      "id": "parsi-new-year-q21",
+      "difficulty": "medium",
+      "q": "Besides English, which language do most Indian Parsis speak at home?",
+      "options": ["Persian", "Konkani", "Gujarati", "Marathi"],
+      "answer": 2,
+      "explanation": "Parsis adopted Gujarati after settling in Gujarat, and Parsi Gujarati is the community's home language in Mumbai too."
+    },
+    {
+      "id": "parsi-new-year-q22",
+      "difficulty": "medium",
+      "q": "For Zoroastrians, who is the supreme God honoured in New Year prayers?",
+      "options": ["Mithra", "Ahura Mazda", "Angra Mainyu", "Anahita"],
+      "answer": 1,
+      "explanation": "Zoroastrians worship Ahura Mazda, the Wise Lord; Angra Mainyu is the destructive spirit in their teaching."
+    },
+    {
+      "id": "parsi-new-year-q23",
+      "difficulty": "hard",
+      "q": "What is the highest grade of Zoroastrian fire temple, such as the one at Udvada?",
+      "options": ["Atash Adaran", "Atash Behram", "Atash Dadgah", "Dar-e-Mihr"],
+      "answer": 1,
+      "explanation": "An Atash Behram houses a fire consecrated from many sources, the highest grade; Atash Adaran and Dadgah fires are lower grades."
+    },
+    {
+      "id": "parsi-new-year-q24",
+      "difficulty": "hard",
+      "q": "What is the name of the revered sacred fire enthroned at Udvada in Gujarat?",
+      "options": ["Iranshah", "Anjuman", "Banaji", "Wadiaji"],
+      "answer": 0,
+      "explanation": "The Iranshah, by Parsi tradition the fire consecrated by the first settlers in India, has burned at Udvada since the eighteenth century."
+    },
+    {
+      "id": "parsi-new-year-q25",
+      "difficulty": "hard",
+      "q": "What are the days honouring departed souls at the very end of the Parsi year called?",
+      "options": ["Gahambar", "Muktad", "Jashan", "Navjote"],
+      "answer": 1,
+      "explanation": "The Muktad days close the year, as families remember their dead with prayers, flowers and lamps before the New Year arrives."
+    },
+    {
+      "id": "parsi-new-year-q26",
+      "difficulty": "hard",
+      "q": "The Parsi calendar counts its years from the reign of which Persian king?",
+      "options": ["Darius I", "Cyrus the Great", "Shapur I", "Yazdegerd III"],
+      "answer": 3,
+      "explanation": "Zoroastrian years are counted from the accession of Yazdegerd III, the last Sasanian king, in 632 CE."
+    },
+    {
+      "id": "parsi-new-year-q27",
+      "difficulty": "hard",
+      "q": "What does Shahenshahi, the name of the calendar most Indian Parsis follow, mean?",
+      "options": ["Ancient", "Lunar", "Seasonal", "Imperial"],
+      "answer": 3,
+      "explanation": "Shahenshahi means imperial or royal; Kadmi means ancient, and Fasli means seasonal."
+    },
+    {
+      "id": "parsi-new-year-q28",
+      "difficulty": "hard",
+      "q": "Which Zoroastrian calendar adds a leap day and so keeps its New Year at the March equinox?",
+      "options": ["Shahenshahi", "Fasli", "Kadmi", "Hijri"],
+      "answer": 1,
+      "explanation": "The Fasli or Bastani calendar adds a leap day, so its New Year stays at the equinox instead of drifting."
+    },
+    {
+      "id": "parsi-new-year-q29",
+      "difficulty": "hard",
+      "q": "In the Parsi legend of their welcome in Gujarat, what did the priest stir into a full bowl of milk sent by the king Jadi Rana?",
+      "options": ["Saffron", "Salt", "Honey", "Sugar"],
+      "answer": 3,
+      "explanation": "By tradition the bowl meant the land was full, and the sugar, dissolving without overflowing, showed the newcomers would sweeten it."
+    },
+    {
+      "id": "parsi-new-year-q30",
+      "difficulty": "hard",
+      "q": "What is the Zoroastrian thanksgiving ceremony, held on happy occasions, in which priests bless fruit, flowers and fire?",
+      "options": ["Jashan", "Nahan", "Muktad", "Navjote"],
+      "answer": 0,
+      "explanation": "A jashan is a ceremony of thanksgiving held for festivals, anniversaries and openings; the navjote is the initiation of a child."
+    }
+  ]
+}

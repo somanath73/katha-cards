@@ -1,0 +1,245 @@
+{
+  "cardId": "onam-festival",
+  "questions": [
+    {
+      "id": "onam-festival-q01",
+      "difficulty": "easy",
+      "q": "By tradition, Onam welcomes the yearly visit of which legendary king?",
+      "options": ["Parashurama", "Mahabali", "Cheraman Perumal", "Marthanda Varma"],
+      "answer": 1,
+      "explanation": "In the Keralam tradition, the beloved asura king Mahabali, often called Maveli, returns each Onam to see his people."
+    },
+    {
+      "id": "onam-festival-q02",
+      "difficulty": "easy",
+      "q": "What is the flower carpet laid in front of homes during Onam called?",
+      "options": ["Alpana", "Mandana", "Kolam", "Pookkalam"],
+      "answer": 3,
+      "explanation": "A pookkalam is made of flower petals and grows larger day by day from Atham to Thiruvonam."
+    },
+    {
+      "id": "onam-festival-q03",
+      "difficulty": "easy",
+      "q": "On what is the Onasadya feast traditionally served?",
+      "options": ["A banana leaf", "A silver tray", "A brass thali", "A sal-leaf plate"],
+      "answer": 0,
+      "explanation": "The Onasadya, with many vegetarian dishes, rice and payasam, is laid out on a banana leaf."
+    },
+    {
+      "id": "onam-festival-q04",
+      "difficulty": "easy",
+      "q": "According to the Puranic story behind Onam, which avatar of Vishnu sent Mahabali to the netherworld?",
+      "options": ["Varaha", "Vamana", "Narasimha", "Parashurama"],
+      "answer": 1,
+      "explanation": "Vamana, the dwarf avatar, came to Mahabali as a young brahmin, and by tradition the king was granted a yearly visit to his people."
+    },
+    {
+      "id": "onam-festival-q05",
+      "difficulty": "easy",
+      "q": "Onam culminates on which day?",
+      "options": ["Vishu", "Thiruvonam", "Atham", "Pooram"],
+      "answer": 1,
+      "explanation": "Thiruvonam, the day of the Onam star in Chingam, is the main day of the festival."
+    },
+    {
+      "id": "onam-festival-q06",
+      "difficulty": "easy",
+      "q": "The Pulikali folk art of Onam has performers painted as which animals?",
+      "options": ["Peacocks", "Snakes", "Tigers", "Elephants"],
+      "answer": 2,
+      "explanation": "Pulikali, the tiger play, sends troupes painted in tiger and leopard stripes dancing through the streets, most famously in Thrissur."
+    },
+    {
+      "id": "onam-festival-q07",
+      "difficulty": "easy",
+      "q": "What kind of boat races are a highlight of the Onam season?",
+      "options": ["Snake-boat races", "Sailing-ship regattas", "Canoe slaloms", "Dragon-boat races"],
+      "answer": 0,
+      "explanation": "The long snake boats of Keralam, rowed by large crews to songs, race on the rivers and backwaters in the Onam season."
+    },
+    {
+      "id": "onam-festival-q08",
+      "difficulty": "easy",
+      "q": "Over how many days does Onam run, from Atham to Thiruvonam?",
+      "options": ["Ten", "Seven", "Fifteen", "Five"],
+      "answer": 0,
+      "explanation": "The celebration counts ten days from the Atham star to Thiruvonam, and the pookkalam grows each day."
+    },
+    {
+      "id": "onam-festival-q09",
+      "difficulty": "easy",
+      "q": "In which months does Onam usually fall?",
+      "options": ["December or January", "August or September", "April or May", "October or November"],
+      "answer": 1,
+      "explanation": "Onam falls in the Malayalam month of Chingam, which overlaps August and September."
+    },
+    {
+      "id": "onam-festival-q10",
+      "difficulty": "easy",
+      "q": "What do families hang from trees for children and young people to enjoy during Onam?",
+      "options": ["Lanterns", "Bells", "Kites", "Swings"],
+      "answer": 3,
+      "explanation": "The Onam oonjal, a swing hung from a tree branch, is a familiar part of the festival, with songs sung on it."
+    },
+    {
+      "id": "onam-festival-q11",
+      "difficulty": "medium",
+      "q": "Which temple near Kochi, dedicated to Vamana, is closely linked with Onam?",
+      "options": ["Thrikkakara Temple", "Padmanabhaswamy Temple", "Guruvayur Temple", "Sabarimala Temple"],
+      "answer": 0,
+      "explanation": "The Thrikkakara Vamana temple is held by tradition to be linked with Mahabali's land, and Onam there is a great temple festival."
+    },
+    {
+      "id": "onam-festival-q12",
+      "difficulty": "medium",
+      "q": "In which town does the Athachamayam procession open the Onam festivities?",
+      "options": ["Alappuzha", "Thrissur", "Kottayam", "Thripunithura"],
+      "answer": 3,
+      "explanation": "On Atham day Thripunithura, once the seat of the Kochi royal family, holds the Athachamayam procession of floats and folk arts."
+    },
+    {
+      "id": "onam-festival-q13",
+      "difficulty": "medium",
+      "q": "On which river is the Aranmula boat race held in the Onam season?",
+      "options": ["The Pampa", "The Chaliyar", "The Bharathappuzha", "The Periyar"],
+      "answer": 0,
+      "explanation": "The Aranmula snake boats gather on the Pampa beside the Parthasarathy Temple, in a race held more as a ritual offering than a contest."
+    },
+    {
+      "id": "onam-festival-q14",
+      "difficulty": "medium",
+      "q": "What are the new clothes given to family members at Onam called?",
+      "options": ["Pavada", "Kaineettam", "Kasavu", "Onakkodi"],
+      "answer": 3,
+      "explanation": "Onakkodi, the new clothes of Onam, are given by elders to the family; kaineettam is the Vishu gift of money, and kasavu a gold border."
+    },
+    {
+      "id": "onam-festival-q15",
+      "difficulty": "medium",
+      "q": "What are the pyramid-shaped clay figures placed in the courtyard for Thiruvonam called?",
+      "options": ["Nettipattam", "Kathakali vesham", "Onathappan", "Theyyam"],
+      "answer": 2,
+      "explanation": "The Onathappan, also called Thrikkakarappan, is a clay figure set out on Thiruvonam and decorated with flowers."
+    },
+    {
+      "id": "onam-festival-q16",
+      "difficulty": "medium",
+      "q": "Ada pradhaman, a favourite Onasadya payasam, is made with rice flakes, coconut milk and what?",
+      "options": ["Jaggery", "Condensed milk", "Honey", "Saffron syrup"],
+      "answer": 0,
+      "explanation": "Ada pradhaman cooks rice ada in coconut milk sweetened with jaggery, and is a highlight at the end of the sadya."
+    },
+    {
+      "id": "onam-festival-q17",
+      "difficulty": "medium",
+      "q": "Which Onasadya dish is a mix of vegetables cooked in coconut and curd?",
+      "options": ["Pachadi", "Olan", "Avial", "Thoran"],
+      "answer": 2,
+      "explanation": "Avial mixes many vegetables with ground coconut and curd; olan is ash gourd in coconut milk, and thoran is a dry stir-fry."
+    },
+    {
+      "id": "onam-festival-q18",
+      "difficulty": "medium",
+      "q": "What is the day before Thiruvonam, often called the first Onam, named after its star?",
+      "options": ["Atham", "Avittam", "Uthradam", "Chithira"],
+      "answer": 2,
+      "explanation": "Uthradam is the eve of Thiruvonam, when families do much of the shopping and cooking for the main day."
+    },
+    {
+      "id": "onam-festival-q19",
+      "difficulty": "medium",
+      "q": "According to the Puranic story, how much land did Vamana ask Mahabali to give him?",
+      "options": ["Three paces", "The land under a cowhide", "As far as an arrow flies", "One village"],
+      "answer": 0,
+      "explanation": "Vamana asked for three paces; growing vast, he covered earth and sky in two, and Mahabali offered his own head for the third."
+    },
+    {
+      "id": "onam-festival-q20",
+      "difficulty": "medium",
+      "q": "On which day of the Onam season do the Pulikali troupes parade in Thrissur?",
+      "options": ["Atham", "Nalaam Onam", "Thiruvonam", "Uthradam"],
+      "answer": 1,
+      "explanation": "Pulikali is held on Nalaam Onam, the fourth Onam, two days after Thiruvonam, round the Swaraj Round in Thrissur."
+    },
+    {
+      "id": "onam-festival-q21",
+      "difficulty": "medium",
+      "q": "What is the long racing snake boat of Keralam called?",
+      "options": ["Shikara", "Chundan vallam", "Kettuvallam", "Uru"],
+      "answer": 1,
+      "explanation": "The chundan vallam is the racing snake boat; a kettuvallam is a houseboat, a shikara is from Kashmir and an uru is a wooden trading ship."
+    },
+    {
+      "id": "onam-festival-q22",
+      "difficulty": "medium",
+      "q": "As told in Onam songs, what was Mahabali's reign remembered for?",
+      "options": ["Building many temples", "All people living as equals", "Opening sea trade with Rome", "Great wars of conquest"],
+      "answer": 1,
+      "explanation": "The folk song Maveli nadu vaneedum kalam remembers his rule as a golden age when all were equal and there was no deceit."
+    },
+    {
+      "id": "onam-festival-q23",
+      "difficulty": "hard",
+      "q": "According to the Puranas, Mahabali was the grandson of which devotee of Vishnu?",
+      "options": ["Markandeya", "Dhruva", "Prahlada", "Ambarisha"],
+      "answer": 2,
+      "explanation": "Mahabali was the grandson of Prahlada, the devotee saved by Narasimha."
+    },
+    {
+      "id": "onam-festival-q24",
+      "difficulty": "hard",
+      "q": "In the Onam story, which guru warned Mahabali not to grant the young Vamana's wish?",
+      "options": ["Vasishtha", "Shukracharya", "Durvasa", "Brihaspati"],
+      "answer": 1,
+      "explanation": "Shukracharya, guru of the asuras, saw through Vamana, but Mahabali kept his word and gave the gift."
+    },
+    {
+      "id": "onam-festival-q25",
+      "difficulty": "hard",
+      "q": "Which small white flower is traditionally prized in Onam pookkalams?",
+      "options": ["Thamara", "Chembarathi", "Thumba", "Konna"],
+      "answer": 2,
+      "explanation": "The tiny white thumba flower, by tradition dear to Mahabali, is a favourite in the pookkalam, especially on Atham."
+    },
+    {
+      "id": "onam-festival-q26",
+      "difficulty": "hard",
+      "q": "Thiruvonam is the Malayalam name for which nakshatra?",
+      "options": ["Ashwini", "Rohini", "Revati", "Shravana"],
+      "answer": 3,
+      "explanation": "Thiruvonam is the star known in Sanskrit as Shravana, and Onam is kept when the moon is in it during Chingam."
+    },
+    {
+      "id": "onam-festival-q27",
+      "difficulty": "hard",
+      "q": "Chingam, the month of Onam, is the first month of which calendar?",
+      "options": ["Kollavarsham", "Bangabda", "Vikram Samvat", "Shaka Samvat"],
+      "answer": 0,
+      "explanation": "Kollavarsham, the Malayalam era, begins its year in Chingam in most of Keralam, so Onam comes early in the new year."
+    },
+    {
+      "id": "onam-festival-q28",
+      "difficulty": "hard",
+      "q": "Which masked folk dance is performed in the Thrissur and Palakkad region during Onam?",
+      "options": ["Mohiniyattam", "Theyyam", "Kathakali", "Kummattikali"],
+      "answer": 3,
+      "explanation": "Kummattikali troupes in painted wooden masks and grass skirts go from house to house during Onam."
+    },
+    {
+      "id": "onam-festival-q29",
+      "difficulty": "hard",
+      "q": "Which traditional ball game of Keralam is played as one of the Onam games?",
+      "options": ["Uriyadi", "Kalaripayattu", "Thalappanthukali", "Kabaddi"],
+      "answer": 2,
+      "explanation": "Thalappanthukali is an old ball game of Keralam played during Onam; uriyadi is the game of breaking a hanging pot."
+    },
+    {
+      "id": "onam-festival-q30",
+      "difficulty": "hard",
+      "q": "Which Aranmula boat race of the Onam season is named after the star on which it is held?",
+      "options": ["Nehru Trophy Boat Race", "Champakulam Moolam", "Payippad Jalotsavam", "Uthrattathi Vallamkali"],
+      "answer": 3,
+      "explanation": "The Aranmula race is held on the Uthrattathi star, a few days after Thiruvonam; Champakulam's Moolam race comes earlier, in Mithunam."
+    }
+  ]
+}

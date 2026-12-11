@@ -1,0 +1,245 @@
+{
+  "cardId": "courier-parcel-scam",
+  "questions": [
+    {
+      "id": "courier-parcel-scam-q01",
+      "difficulty": "easy",
+      "q": "In the courier parcel scam, what does the caller claim about a parcel in your name?",
+      "options": ["It contains a prize you have won", "It holds drugs or fake passports", "It is a free gift from your bank", "It needs a small tip for delivery"],
+      "answer": 1,
+      "explanation": "The caller says a parcel sent in the target's name was found with illegal items, to frighten them into obeying."
+    },
+    {
+      "id": "courier-parcel-scam-q02",
+      "difficulty": "easy",
+      "q": "In the parcel scam, the call is usually passed on to whom?",
+      "options": ["A supposed police officer", "A travel agent", "A bank manager", "An insurance agent"],
+      "answer": 0,
+      "explanation": "The \"courier\" hands the call to a fake officer, who claims a case has been registered and demands money or bank details."
+    },
+    {
+      "id": "courier-parcel-scam-q03",
+      "difficulty": "easy",
+      "q": "What should you do when a caller says a parcel in your name holds illegal items?",
+      "options": ["Stay on the line until the officer arrives", "Share your bank details to prove innocence", "Cut the call and check via official numbers", "Pay the fine to close the case"],
+      "answer": 2,
+      "explanation": "Courier firms and police do not settle cases by phone; end the call and check through official channels you find yourself."
+    },
+    {
+      "id": "courier-parcel-scam-q04",
+      "difficulty": "easy",
+      "q": "Do courier companies or police settle criminal cases over a phone call?",
+      "options": ["No, never", "Only for international parcels", "Yes, for small parcels", "Yes, if you pay online"],
+      "answer": 0,
+      "explanation": "No courier firm or police force closes a case on a phone call in exchange for money; such a demand marks a scam."
+    },
+    {
+      "id": "courier-parcel-scam-q05",
+      "difficulty": "easy",
+      "q": "What does the fake officer in the parcel scam finally demand?",
+      "options": ["Your parcel's tracking number", "Money or bank details", "A visit to the courier office", "A signed confession"],
+      "answer": 1,
+      "explanation": "Whatever the story, the call ends with a demand for money or bank details to \"settle\" the case."
+    },
+    {
+      "id": "courier-parcel-scam-q06",
+      "difficulty": "easy",
+      "q": "The parcel scam often turns into which other scam once the fake officers take over?",
+      "options": ["A lottery scam", "Digital arrest", "A Ponzi scheme", "A fake loan app"],
+      "answer": 1,
+      "explanation": "The fake customs or police officers often keep the target on a video call under so-called digital arrest."
+    },
+    {
+      "id": "courier-parcel-scam-q07",
+      "difficulty": "easy",
+      "q": "Which helpline should you call if you lose money to a parcel scam?",
+      "options": ["1930", "1963", "1915", "1909"],
+      "answer": 0,
+      "explanation": "1930 is the national cyber-fraud helpline; reporting quickly gives banks a chance to hold the money."
+    },
+    {
+      "id": "courier-parcel-scam-q08",
+      "difficulty": "easy",
+      "q": "Why should you never \"verify\" a parcel claim using a number the caller gives you?",
+      "options": ["It may be a toll-free number", "It may be engaged for a long time", "It may lead straight back to the fraudsters", "It works only during office hours"],
+      "answer": 2,
+      "explanation": "CERT-In advises checking with the courier directly, never through a number supplied by the caller."
+    },
+    {
+      "id": "courier-parcel-scam-q09",
+      "difficulty": "easy",
+      "q": "Why do parcel scammers say the parcel held drugs or fake passports?",
+      "options": ["Because such parcels are common", "To help the police find the sender", "Because the law requires them to say so", "To frighten the target into paying fast"],
+      "answer": 3,
+      "explanation": "The threat of a serious crime creates panic, and a panicked person is less likely to stop and check."
+    },
+    {
+      "id": "courier-parcel-scam-q10",
+      "difficulty": "easy",
+      "q": "Once a parcel-scam call passes to fake officers, on what kind of call do they often keep the target?",
+      "options": ["A video call", "A text chat", "A conference at a police station", "A landline call"],
+      "answer": 0,
+      "explanation": "The fake officers often move the target onto a video call and keep them on camera, the pattern known as digital arrest."
+    },
+    {
+      "id": "courier-parcel-scam-q11",
+      "difficulty": "medium",
+      "q": "CERT-In's 2024 advisory names the parcel scam after which courier brands?",
+      "options": ["Blue Dart and DTDC", "Amazon and Flipkart", "India Post and Speed Post", "FedEx and DHL"],
+      "answer": 3,
+      "explanation": "CERT-In calls it the \"Parcel (FedEx/DHL)\" scam, after the international couriers whose names fraudsters often use."
+    },
+    {
+      "id": "courier-parcel-scam-q12",
+      "difficulty": "medium",
+      "q": "What does FedEx India's fraud page ask people to do before paying anything to such a caller?",
+      "options": ["Pay a small deposit to verify", "Call the number the caller gave", "Visit the nearest customs office", "Report the call to FedEx by email"],
+      "answer": 3,
+      "explanation": "FedEx India asks people to report such calls to its India email address first, and to use 1930 or cybercrime.gov.in if money was lost."
+    },
+    {
+      "id": "courier-parcel-scam-q13",
+      "difficulty": "medium",
+      "q": "On which national portal can a parcel scam be reported online?",
+      "options": ["indiapost.gov.in", "cbic.gov.in", "pgportal.gov.in", "cybercrime.gov.in"],
+      "answer": 3,
+      "explanation": "The National Cyber Crime Reporting Portal takes complaints of cyber fraud and lets them be tracked."
+    },
+    {
+      "id": "courier-parcel-scam-q14",
+      "difficulty": "medium",
+      "q": "Where can you report a suspected parcel-scam call even if you lost no money?",
+      "options": ["The eMigrate portal", "SEBI's SCORES portal", "The RBI Ombudsman", "Chakshu on Sanchar Saathi"],
+      "answer": 3,
+      "explanation": "Chakshu, on the Department of Telecommunications' Sanchar Saathi platform, takes reports of suspected fraud calls and messages."
+    },
+    {
+      "id": "courier-parcel-scam-q15",
+      "difficulty": "medium",
+      "q": "What did the Prime Minister say about \"digital arrest\" in Mann Ki Baat in October 2024?",
+      "options": ["No such system exists in law", "Only the CBI may use it", "It is allowed for drug cases", "It needs a magistrate's order"],
+      "answer": 0,
+      "explanation": "PM Modi said there is no system like digital arrest in law and urged people to \"Stop, Think, Take Action\"."
+    },
+    {
+      "id": "courier-parcel-scam-q16",
+      "difficulty": "medium",
+      "q": "In May 2024, which body said CBI, ED and police do not arrest people through video calls?",
+      "options": ["I4C", "NPCI", "TRAI", "CERT-In"],
+      "answer": 0,
+      "explanation": "The Indian Cyber Crime Coordination Centre issued the advisory as parcel and digital-arrest frauds spread."
+    },
+    {
+      "id": "courier-parcel-scam-q17",
+      "difficulty": "medium",
+      "q": "Why do parcel-scam callers tell the target not to disconnect or tell anyone?",
+      "options": ["To stop them checking with others", "To protect the courier company", "Because the case is legally secret", "To avoid a phone bill"],
+      "answer": 0,
+      "explanation": "Isolating the target keeps the fear high and prevents family or police from exposing the trick."
+    },
+    {
+      "id": "courier-parcel-scam-q18",
+      "difficulty": "medium",
+      "q": "You have already paid a parcel-scam caller. Why must you report on 1930 at once?",
+      "options": ["The courier will cancel the parcel", "The callers may refund it", "Banks may freeze the money in time", "Late complaints are thrown out"],
+      "answer": 2,
+      "explanation": "1930 alerts banks to hold defrauded money, and acting within the \"golden hour\" improves the chance of stopping it."
+    },
+    {
+      "id": "courier-parcel-scam-q19",
+      "difficulty": "medium",
+      "q": "Given the claim about drugs, parcel-scam callers often pose as officers of which kind of agency?",
+      "options": ["Railway", "Narcotics", "Forest", "Election"],
+      "answer": 1,
+      "explanation": "Fraudsters claim to be from narcotics, customs, police or the CBI, choosing the agency that fits the made-up crime."
+    },
+    {
+      "id": "courier-parcel-scam-q20",
+      "difficulty": "medium",
+      "q": "What kind of body is CERT-In, which described the parcel scam in its 2024 advisory?",
+      "options": ["India's national cyber emergency response team", "India's customs department", "A courier industry association", "A police unit in Delhi"],
+      "answer": 0,
+      "explanation": "CERT-In, the Indian Computer Emergency Response Team, issues security advisories for the public and organisations."
+    },
+    {
+      "id": "courier-parcel-scam-q21",
+      "difficulty": "medium",
+      "q": "Where should you look up a courier company's helpline to check a parcel call?",
+      "options": ["The first internet search result", "Its official website or app", "A number the caller texts you", "A social media comment"],
+      "answer": 1,
+      "explanation": "Fake helpline numbers appear in search and map listings, so take contact details only from the company's own website or app."
+    },
+    {
+      "id": "courier-parcel-scam-q22",
+      "difficulty": "medium",
+      "q": "A parcel-scam \"officer\" demands an immediate transfer to avoid arrest. What does CERT-In say genuine agencies never do?",
+      "options": ["Issue written notices", "Ask you to visit an office", "Investigate parcel smuggling", "Pressure you to send money at once"],
+      "answer": 3,
+      "explanation": "CERT-In's 2024 advisory says real agencies never pressure people to send money immediately."
+    },
+    {
+      "id": "courier-parcel-scam-q23",
+      "difficulty": "hard",
+      "q": "CERT-In functions under which central ministry?",
+      "options": ["Finance", "Communications", "Electronics and Information Technology", "Home Affairs"],
+      "answer": 2,
+      "explanation": "CERT-In is part of the Ministry of Electronics and Information Technology and is India's nodal agency for cyber security incidents."
+    },
+    {
+      "id": "courier-parcel-scam-q24",
+      "difficulty": "hard",
+      "q": "What was the title of CERT-In's October 2024 advisory that described the parcel scam?",
+      "options": ["Cyber Hygiene for Citizens", "Preventing Online Scams", "Safe Use of Payment Apps", "Deepfakes: Threats and Countermeasures"],
+      "answer": 1,
+      "explanation": "The advisory of 24 October 2024 covered parcel, digital-arrest, phishing and other scams; the deepfake advisory came a month later."
+    },
+    {
+      "id": "courier-parcel-scam-q25",
+      "difficulty": "hard",
+      "q": "The 1930 helpline replaced which earlier cyber-fraud number in April 2022?",
+      "options": ["1091", "155260", "112", "1098"],
+      "answer": 1,
+      "explanation": "The helpline began on 155260, soft-launched in April 2021, and moved to the shorter 1930 number in April 2022."
+    },
+    {
+      "id": "courier-parcel-scam-q26",
+      "difficulty": "hard",
+      "q": "In which year was cybercrime.gov.in launched as a portal for reporting all kinds of cyber crime?",
+      "options": ["2022", "2015", "2019", "2012"],
+      "answer": 2,
+      "explanation": "The portal was launched as a pilot on 30 August 2019 to take complaints of all kinds of cyber crime."
+    },
+    {
+      "id": "courier-parcel-scam-q27",
+      "difficulty": "hard",
+      "q": "A parcel-scam caller transfers you to a \"police officer\" who wants your statement over Skype. What does CERT-In's 2024 advisory say?",
+      "options": ["The call is genuine if he shows an ID card", "Only a magistrate can stop the Skype call", "Real agencies do not use Skype for official work", "Skype statements are normal in customs cases"],
+      "answer": 2,
+      "explanation": "CERT-In's 2024 advisory says genuine agencies do not use WhatsApp or Skype for official communication, so such a call marks the scam."
+    },
+    {
+      "id": "courier-parcel-scam-q28",
+      "difficulty": "hard",
+      "q": "In October 2025, which court took up digital-arrest scams, into which parcel calls often lead, on its own motion?",
+      "options": ["The Karnataka High Court", "The Delhi High Court", "The Supreme Court", "The Bombay High Court"],
+      "answer": 2,
+      "explanation": "The Supreme Court opened a suo motu case on victims of digital arrest, later issuing directions on prevention and compensation."
+    },
+    {
+      "id": "courier-parcel-scam-q29",
+      "difficulty": "hard",
+      "q": "What are \"mule accounts\", which the Supreme Court addressed in its August 2026 directions on these scams?",
+      "options": ["Accounts held jointly by spouses", "Accounts frozen for unpaid tax", "Accounts of farmers' co-operatives", "Accounts others let fraudsters use"],
+      "answer": 3,
+      "explanation": "Mule accounts receive and pass on defrauded money; RBI warns that people who lend their accounts face legal action."
+    },
+    {
+      "id": "courier-parcel-scam-q30",
+      "difficulty": "hard",
+      "q": "Which agency did the Supreme Court make the lead investigator of digital-arrest scams in December 2025?",
+      "options": ["The NIA", "The CBI", "The ED", "The SFIO"],
+      "answer": 1,
+      "explanation": "On 1 December 2025 the court made the CBI the main agency for a pan-India probe, including the role of bank officials."
+    }
+  ]
+}

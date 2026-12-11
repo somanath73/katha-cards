@@ -12,7 +12,7 @@ id = "REPLACE_WITH_KV_NAMESPACE_ID"
 [vars]
 # Your deployed site origin (used for CORS + checkout redirects).
 ALLOWED_ORIGIN = "https://somanath73.github.io"
-# The Stripe recurring Price for the $0.99/year plan (price_...).
+# The Stripe recurring Price for the $1/month plan (price_...).
 STRIPE_PRICE_ID = "price_REPLACE_ME"
 
 # Secrets — set these with `wrangler secret put NAME` (never commit them):

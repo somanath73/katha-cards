@@ -1,0 +1,245 @@
+{
+  "cardId": "i4c-cyber-crime-centre",
+  "questions": [
+    {
+      "id": "i4c-cyber-crime-centre-q01",
+      "difficulty": "easy",
+      "q": "What does the abbreviation I4C stand for?",
+      "options": ["Indian Cyber Crime Coordination Centre", "Indian Internet Intelligence Command Centre", "Integrated Information Crime Control Cell", "Indian Institute of Internet Crime Control"],
+      "answer": 0,
+      "explanation": "The Indian Cyber Crime Coordination Centre coordinates action by police forces and other agencies against cybercrime."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q02",
+      "difficulty": "easy",
+      "q": "Which national helpline for reporting financial cyber fraud is run under the I4C?",
+      "options": ["1098", "1077", "1930", "1091"],
+      "answer": 2,
+      "explanation": "Calling 1930 quickly after a fraud lets banks and police try to hold the money before it moves on."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q03",
+      "difficulty": "easy",
+      "q": "Which website, run by the I4C, takes online complaints of cybercrime?",
+      "options": ["rbi.org.in", "mygov.in", "incometax.gov.in", "cybercrime.gov.in"],
+      "answer": 3,
+      "explanation": "The National Cyber Crime Reporting Portal lets citizens file and track complaints, with evidence such as screenshots and transaction IDs."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q04",
+      "difficulty": "easy",
+      "q": "Under which Union ministry does the I4C work?",
+      "options": ["Ministry of Communications", "Ministry of Home Affairs", "Ministry of Electronics and IT", "Ministry of Finance"],
+      "answer": 1,
+      "explanation": "The Home Ministry set up the I4C to coordinate the work of police forces across states against cybercrime."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q05",
+      "difficulty": "easy",
+      "q": "In which year was the I4C inaugurated?",
+      "options": ["2017", "2023", "2014", "2020"],
+      "answer": 3,
+      "explanation": "The centre was inaugurated on 10 January 2020 and marked its first Foundation Day in September 2024."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q06",
+      "difficulty": "easy",
+      "q": "Who inaugurated the I4C in January 2020?",
+      "options": ["Rajnath Singh", "Nirmala Sitharaman", "Ashwini Vaishnaw", "Amit Shah"],
+      "answer": 3,
+      "explanation": "Amit Shah, as Union Home Minister, inaugurated the I4C on 10 January 2020."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q07",
+      "difficulty": "easy",
+      "q": "In September 2024, the I4C launched a registry of what?",
+      "options": ["Suspected fraudsters", "Licensed money lenders", "Registered stockbrokers", "Approved mobile apps"],
+      "answer": 0,
+      "explanation": "The Suspect Registry, launched on 10 September 2024, helps banks and agencies spot people and accounts linked to cyber fraud."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q08",
+      "difficulty": "easy",
+      "q": "What is 'Cyber Dost'?",
+      "options": ["A police training college", "The I4C's awareness handle on social media", "A bank's chatbot", "A free antivirus app"],
+      "answer": 1,
+      "explanation": "Cyber Dost posts tips on staying safe online and warnings about new frauds."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q09",
+      "difficulty": "easy",
+      "q": "Minutes after a fake UPI payment request empties your account, what should you do first?",
+      "options": ["Call the number that cheated you", "Post about it on social media", "Call 1930 and report it", "Wait a day for a refund"],
+      "answer": 2,
+      "explanation": "Quick reporting on 1930 gives banks and police the best chance of putting a hold on the money before it is moved."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q10",
+      "difficulty": "easy",
+      "q": "In May 2024 the I4C warned that the CBI, ED and police never do what?",
+      "options": ["Arrest people over video calls", "Ask people to come to a police station", "Visit homes with a warrant", "Send written summons"],
+      "answer": 0,
+      "explanation": "The advisory came as 'digital arrest' frauds spread, in which callers pose as officers on video calls and demand money."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q11",
+      "difficulty": "medium",
+      "q": "Which of these is one of the I4C's seven components?",
+      "options": ["Indian Computer Emergency Response Team", "National Intelligence Grid", "National Investigation Agency", "National Cyber Crime Forensic Laboratory Ecosystem"],
+      "answer": 3,
+      "explanation": "The I4C's seven components include a threat analytics unit, the reporting portal, a forensic laboratory ecosystem and a training centre."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q12",
+      "difficulty": "medium",
+      "q": "What is the I4C's Cyber Commandos programme, launched in September 2024?",
+      "options": ["A cyber unit of the Indian Army", "A school quiz on internet safety", "Training a corps of cyber-security specialists", "A group of hackers hired abroad"],
+      "answer": 2,
+      "explanation": "The programme aims to train about 5,000 cyber commandos over five years to help states and central agencies."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q13",
+      "difficulty": "medium",
+      "q": "Which centre, launched by the I4C in September 2024, puts banks, telecom firms and police side by side to act on fraud?",
+      "options": ["Cyber Swachhta Kendra", "National Cyber Research Centre", "Central Fraud Registry", "Cyber Fraud Mitigation Centre"],
+      "answer": 3,
+      "explanation": "The Cyber Fraud Mitigation Centre seats representatives of banks, payment firms, telecom companies and police for quick joint action."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q14",
+      "difficulty": "medium",
+      "q": "What system, launched in 2021, links 1930 complaints with banks so that defrauded money can be held?",
+      "options": ["Central Repository of Information on Large Credits", "Centralised Know Your Customer Registry", "Credit Information Bureau India Limited", "Citizen Financial Cyber Fraud Reporting and Management System"],
+      "answer": 3,
+      "explanation": "The CFCFRMS passes 1930 complaints to banks and payment firms at once, so they can freeze the money while it is still traceable."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q15",
+      "difficulty": "medium",
+      "q": "One of the I4C's seven Joint Cyber Coordination Teams covers which Jharkhand district?",
+      "options": ["Jamtara", "Dhanbad", "Dumka", "Hazaribagh"],
+      "answer": 0,
+      "explanation": "The teams cover Mewat, Jamtara, Ahmedabad, Hyderabad, Chandigarh, Visakhapatnam and Guwahati, according to the Home Ministry."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q16",
+      "difficulty": "medium",
+      "q": "Which earlier helpline number did 1930 replace in April 2022?",
+      "options": ["1800 11 4000", "181", "112", "155260"],
+      "answer": 3,
+      "explanation": "The 155260 helpline was soft-launched on 1 April 2021 and replaced by the easier 1930 in April 2022."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q17",
+      "difficulty": "medium",
+      "q": "How does the Home Ministry describe the I4C's place in its structure?",
+      "options": ["As a public sector company", "As an attached office", "As a state police wing", "As a statutory tribunal"],
+      "answer": 1,
+      "explanation": "The I4C is an attached office of the Ministry of Home Affairs, coordinating rather than replacing state police forces."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q18",
+      "difficulty": "medium",
+      "q": "Why is reporting a cyber fraud within the 'golden hour' so important?",
+      "options": ["The money can still be held before it moves", "Police close complaints after an hour", "The portal accepts complaints only then", "Banks charge fees after an hour"],
+      "answer": 0,
+      "explanation": "Stolen money is passed quickly through many accounts, so the sooner 1930 is called, the better the chance of a hold."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q19",
+      "difficulty": "medium",
+      "q": "In December 2023, which ministry blocked over 100 task-scam and illegal investment websites flagged by the I4C?",
+      "options": ["Ministry of Corporate Affairs", "Ministry of External Affairs", "Ministry of Electronics and IT", "Ministry of Labour and Employment"],
+      "answer": 2,
+      "explanation": "The I4C's threat analytics unit identified the sites, run by overseas actors, and MeitY blocked them under the IT Act."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q20",
+      "difficulty": "medium",
+      "q": "The Home Ministry said in March 2025 that the I4C had blocked thousands of IDs on which two platforms used for digital arrest scams?",
+      "options": ["Gmail and Outlook", "YouTube and Telegram", "Skype and WhatsApp", "Facebook and Instagram"],
+      "answer": 2,
+      "explanation": "It reported more than 3,962 Skype IDs and 83,668 WhatsApp accounts blocked, as fraudsters posed as officers on video calls."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q21",
+      "difficulty": "medium",
+      "q": "In June 2026, Amit Shah ordered a revamp of which I4C service, with AI routing and support for more languages?",
+      "options": ["The Suspect Registry", "The 1930 helpline", "The Samanvaya platform", "The Cyber Dost handle"],
+      "answer": 1,
+      "explanation": "The revamp aimed to make the national cyber-fraud helpline faster and easier to use across languages."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q22",
+      "difficulty": "medium",
+      "q": "A suspicious call has not cost you any money yet. Which Department of Telecommunications facility takes such reports, rather than 1930?",
+      "options": ["The RBI Ombudsman", "The eMigrate portal", "Chakshu on Sanchar Saathi", "SEBI's SCORES"],
+      "answer": 2,
+      "explanation": "Chakshu takes reports of suspected fraud calls and messages; 1930 is for financial fraud where money has been lost."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q23",
+      "difficulty": "hard",
+      "q": "In which year did the government approve the scheme to set up the I4C?",
+      "options": ["2020", "2018", "2022", "2015"],
+      "answer": 1,
+      "explanation": "The scheme was approved in October 2018 with an outlay of about Rs 415.86 crore, and the centre was inaugurated in January 2020."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q24",
+      "difficulty": "hard",
+      "q": "The National Cyber Crime Reporting Portal began as a pilot in August of which year?",
+      "options": ["2023", "2019", "2021", "2016"],
+      "answer": 1,
+      "explanation": "The portal began on 30 August 2019, replacing a 2018 portal limited to child sexual abuse material and crimes against women."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q25",
+      "difficulty": "hard",
+      "q": "Besides Jamtara, which region spanning parts of Haryana and Rajasthan has its own I4C Joint Cyber Coordination Team?",
+      "options": ["Mewat", "Marwar", "Shekhawati", "Bundelkhand"],
+      "answer": 0,
+      "explanation": "Mewat is one of the seven areas covered by the Joint Cyber Coordination Teams set up by the I4C."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q26",
+      "difficulty": "hard",
+      "q": "Which I4C Joint Cyber Coordination Team is based in the North-East?",
+      "options": ["Guwahati", "Agartala", "Shillong", "Imphal"],
+      "answer": 0,
+      "explanation": "Guwahati is one of the seven team locations, alongside Mewat, Jamtara, Ahmedabad, Hyderabad, Chandigarh and Visakhapatnam."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q27",
+      "difficulty": "hard",
+      "q": "What is Samanvaya, launched by the I4C in September 2024?",
+      "options": ["A helpline for elderly fraud victims", "A tax portal for online sellers", "A platform for sharing cybercrime data among police", "A cyber-security school for children"],
+      "answer": 2,
+      "explanation": "Samanvaya, a joint cybercrime investigation facility, helps police forces link cases and suspects across states."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q28",
+      "difficulty": "hard",
+      "q": "What is CyTrain, linked to the I4C's National Cyber Crime Training Centre?",
+      "options": ["An online training portal for police", "A fraud-reporting phone app", "A railway cyber-security unit", "A cybercrime court in Delhi"],
+      "answer": 0,
+      "explanation": "CyTrain offers online courses on cybercrime investigation and forensics to police, prosecutors and judicial officers."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q29",
+      "difficulty": "hard",
+      "q": "Which I4C unit identified over 100 task-scam websites in December 2023?",
+      "options": ["National Cyber Crime Training Centre", "National Cybercrime Threat Analytics Unit", "National Cyber Research and Innovation Centre", "Cyber Crime Ecosystem Management Unit"],
+      "answer": 1,
+      "explanation": "The threat analytics unit studies fraud trends and flags sites and apps for blocking, such as the task-scam sites run by overseas actors."
+    },
+    {
+      "id": "i4c-cyber-crime-centre-q30",
+      "difficulty": "hard",
+      "q": "When a complaint reaches banks through the I4C's fraud-reporting system, what do they try to do first?",
+      "options": ["Charge the victim a processing fee", "Put a hold on the defrauded money", "Close the victim's account", "Refund the victim from their own funds"],
+      "answer": 1,
+      "explanation": "Banks and police use the system to place holds on money still in the chain of accounts, which is why fast reporting matters."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "nse-colocation-case",
+  "questions": [
+    {
+      "id": "nse-colocation-case-q01",
+      "difficulty": "easy",
+      "q": "Which stock exchange was at the centre of the co-location case?",
+      "options": ["The Calcutta Stock Exchange", "The Multi Commodity Exchange", "The Bombay Stock Exchange", "The National Stock Exchange"],
+      "answer": 3,
+      "explanation": "SEBI found that some brokers had got earlier access to the NSE's price feed through servers placed in its premises."
+    },
+    {
+      "id": "nse-colocation-case-q02",
+      "difficulty": "easy",
+      "q": "What did SEBI find some brokers got earlier access to through NSE's co-location servers?",
+      "options": ["Banks' interest rate decisions", "Other brokers' client lists", "The exchange's price feed", "Companies' unpublished results"],
+      "answer": 2,
+      "explanation": "A faster look at the stream of prices and orders can give a trader a head start of fractions of a second."
+    },
+    {
+      "id": "nse-colocation-case-q03",
+      "difficulty": "easy",
+      "q": "Which former NSE chief was arrested by the CBI in the co-location case?",
+      "options": ["Chitra Ramkrishna", "Chanda Kochhar", "Rana Kapoor", "Jignesh Shah"],
+      "answer": 0,
+      "explanation": "The CBI arrested Chitra Ramkrishna on 6 March 2022; she was accused, and the criminal case had not been decided in 2026."
+    },
+    {
+      "id": "nse-colocation-case-q04",
+      "difficulty": "easy",
+      "q": "In which city is the National Stock Exchange headquartered?",
+      "options": ["Chennai", "New Delhi", "Kolkata", "Mumbai"],
+      "answer": 3,
+      "explanation": "The NSE's headquarters, Exchange Plaza, stands in the Bandra-Kurla Complex in Mumbai."
+    },
+    {
+      "id": "nse-colocation-case-q05",
+      "difficulty": "easy",
+      "q": "At a stock exchange, what does \"co-location\" mean?",
+      "options": ["One company listed on two exchanges", "Two exchanges sharing one building", "Brokers' servers placed at the exchange", "A broker with offices in two cities"],
+      "answer": 2,
+      "explanation": "Placing trading servers next to the exchange's own systems cuts the time it takes for data and orders to travel."
+    },
+    {
+      "id": "nse-colocation-case-q06",
+      "difficulty": "easy",
+      "q": "Which regulator acted against the NSE in the co-location case?",
+      "options": ["The CBI", "The RBI", "The Competition Commission", "SEBI"],
+      "answer": 3,
+      "explanation": "SEBI's 2019 order against the exchange was fought before the appellate tribunal and the Supreme Court until the NSE settled in 2026."
+    },
+    {
+      "id": "nse-colocation-case-q07",
+      "difficulty": "easy",
+      "q": "In which year did the NSE settle the co-location case with SEBI?",
+      "options": ["2026", "2019", "2022", "2023"],
+      "answer": 0,
+      "explanation": "The NSE paid about Rs 1,491 crore under a settlement in July 2026, ending SEBI's proceedings."
+    },
+    {
+      "id": "nse-colocation-case-q08",
+      "difficulty": "easy",
+      "q": "Why does earlier access to an exchange's price feed matter to a trader?",
+      "options": ["It lowers their taxes", "It gives them voting rights", "It lets them act before others", "It cancels their losing trades"],
+      "answer": 2,
+      "explanation": "In fast electronic markets, seeing prices even a little earlier lets a trader place orders ahead of slower rivals."
+    },
+    {
+      "id": "nse-colocation-case-q09",
+      "difficulty": "easy",
+      "q": "What kind of traders gain most from co-location at an exchange?",
+      "options": ["Long-term retail investors", "Pension funds", "High-frequency traders", "Mutual fund distributors"],
+      "answer": 2,
+      "explanation": "High-frequency traders use computer programs that act in fractions of a second, so speed of access matters most to them."
+    },
+    {
+      "id": "nse-colocation-case-q10",
+      "difficulty": "easy",
+      "q": "What did a tribunal do to SEBI's co-location penalty on the NSE in 2023?",
+      "options": ["It upheld it in full", "It reduced it", "It doubled it", "It turned it into a jail term"],
+      "answer": 1,
+      "explanation": "In January 2023 the tribunal set aside the disgorgement and ordered the NSE to pay Rs 100 crore instead."
+    },
+    {
+      "id": "nse-colocation-case-q11",
+      "difficulty": "medium",
+      "q": "Which tribunal heard the NSE's appeal against SEBI's co-location order?",
+      "options": ["NCLAT", "Securities Appellate Tribunal", "Debts Recovery Tribunal", "National Company Law Tribunal"],
+      "answer": 1,
+      "explanation": "SAT set aside SEBI's order of about Rs 625 crore plus interest and directed a payment of Rs 100 crore."
+    },
+    {
+      "id": "nse-colocation-case-q12",
+      "difficulty": "medium",
+      "q": "Into which fund was the NSE ordered in 2023 to pay Rs 100 crore in the co-location case?",
+      "options": ["Contingency Fund of India", "PM's National Relief Fund", "Consolidated Fund of India", "Investor Protection Fund"],
+      "answer": 3,
+      "explanation": "Exchanges keep an Investor Protection Fund for investor awareness and claims, and the tribunal directed the sum there."
+    },
+    {
+      "id": "nse-colocation-case-q13",
+      "difficulty": "medium",
+      "q": "Which court granted Chitra Ramkrishna bail in September 2022?",
+      "options": ["Delhi High Court", "Madras High Court", "Supreme Court", "Bombay High Court"],
+      "answer": 0,
+      "explanation": "The High Court's order of 28 September 2022 came about seven months after the CBI arrested her."
+    },
+    {
+      "id": "nse-colocation-case-q14",
+      "difficulty": "medium",
+      "q": "What kind of bail did Chitra Ramkrishna get in September 2022?",
+      "options": ["Interim medical bail", "Transit bail", "Anticipatory bail", "Default bail"],
+      "answer": 3,
+      "explanation": "Default, or statutory, bail is due when the investigators do not file a charge sheet within the time the law allows."
+    },
+    {
+      "id": "nse-colocation-case-q15",
+      "difficulty": "medium",
+      "q": "Under which law did the Supreme Court refuse in September 2026 to quash Chitra Ramkrishna's prosecution?",
+      "options": ["Prevention of Corruption Act", "Foreign Exchange Management Act", "Information Technology Act", "Prevention of Money Laundering Act"],
+      "answer": 0,
+      "explanation": "The Supreme Court declined to interfere with her prosecution under the Prevention of Corruption Act on 15 September 2026."
+    },
+    {
+      "id": "nse-colocation-case-q16",
+      "difficulty": "medium",
+      "q": "What did the CBI file in the co-location case in September 2025?",
+      "options": ["A Red Notice request", "An extradition request", "A closure report", "A supplementary chargesheet"],
+      "answer": 3,
+      "explanation": "The supplementary chargesheet of 17 September 2025 named 44 accused."
+    },
+    {
+      "id": "nse-colocation-case-q17",
+      "difficulty": "medium",
+      "q": "What did the Supreme Court do with SEBI's co-location appeals in September 2026, after the NSE settled?",
+      "options": ["Sent them to a larger bench", "Allowed them in full", "Disposed of them", "Returned them to SAT"],
+      "answer": 2,
+      "explanation": "With the NSE's settlement paid in July 2026, the Supreme Court disposed of SEBI's appeals."
+    },
+    {
+      "id": "nse-colocation-case-q18",
+      "difficulty": "medium",
+      "q": "What did SEBI's main co-location order tell the NSE to do with about Rs 625 crore plus interest?",
+      "options": ["Disgorge it", "Invest it in bonds", "Pay it as tax", "Refund it to brokers"],
+      "answer": 0,
+      "explanation": "Disgorgement means giving up gains; SAT later set this aside in 2023 and ordered a payment of Rs 100 crore."
+    },
+    {
+      "id": "nse-colocation-case-q19",
+      "difficulty": "medium",
+      "q": "The co-location case concerned the NSE's \"tick-by-tick\" feed; what is it?",
+      "options": ["A newsletter of market tips", "A stream of every price and order update", "A record of brokers' phone calls", "A list of daily closing prices"],
+      "answer": 1,
+      "explanation": "The tick-by-tick feed sends each change in orders and prices as it happens, which is why seconds and fractions of seconds mattered."
+    },
+    {
+      "id": "nse-colocation-case-q20",
+      "difficulty": "medium",
+      "q": "In which year did the National Stock Exchange begin trading?",
+      "options": ["1988", "2000", "1994", "1975"],
+      "answer": 2,
+      "explanation": "The NSE was set up in 1992 and began trading in 1994, bringing screen-based trading across India."
+    },
+    {
+      "id": "nse-colocation-case-q21",
+      "difficulty": "medium",
+      "q": "What is the NSE's benchmark share index?",
+      "options": ["Bank Nifty", "Nifty 50", "Nifty IT", "Sensex"],
+      "answer": 1,
+      "explanation": "The Nifty 50 tracks fifty large companies listed on the NSE; the Sensex belongs to the BSE."
+    },
+    {
+      "id": "nse-colocation-case-q22",
+      "difficulty": "medium",
+      "q": "Which former NSE official was granted bail together with Chitra Ramkrishna in September 2022?",
+      "options": ["Ketan Parekh", "Anand Subramanian", "C. Parthasarathy", "Ramalinga Raju"],
+      "answer": 1,
+      "explanation": "Anand Subramanian, a former senior NSE official, was co-accused with her in the CBI's case."
+    },
+    {
+      "id": "nse-colocation-case-q23",
+      "difficulty": "hard",
+      "q": "In which month of 2026 did the NSE pay its co-location settlement?",
+      "options": ["July", "April", "January", "November"],
+      "answer": 0,
+      "explanation": "SEBI approved the settlement in principle on 30 July 2026 and the NSE paid about Rs 1,491 crore the next day."
+    },
+    {
+      "id": "nse-colocation-case-q24",
+      "difficulty": "hard",
+      "q": "Under which SEBI regulations of 2018 can a party such as the NSE settle proceedings by paying an amount?",
+      "options": ["Listing Obligations Regulations", "Settlement Proceedings Regulations", "Delisting Regulations", "Takeover Regulations"],
+      "answer": 1,
+      "explanation": "SEBI's settlement regulations let a party close proceedings by paying an agreed sum without admitting or denying the findings."
+    },
+    {
+      "id": "nse-colocation-case-q25",
+      "difficulty": "hard",
+      "q": "In which year did SEBI pass its main order against the NSE in the co-location case?",
+      "options": ["2017", "2021", "2019", "2015"],
+      "answer": 2,
+      "explanation": "SEBI's order came on 30 April 2019, years after questions about the feed were first raised."
+    },
+    {
+      "id": "nse-colocation-case-q26",
+      "difficulty": "hard",
+      "q": "In which month of 2026 did the NSE make its revised settlement offer of about Rs 1,491 crore?",
+      "options": ["March", "June", "October", "January"],
+      "answer": 0,
+      "explanation": "The revised offer of 13 March 2026 was approved in principle at the end of July and paid the next day."
+    },
+    {
+      "id": "nse-colocation-case-q27",
+      "difficulty": "hard",
+      "q": "How did the co-location matter first reach SEBI?",
+      "options": ["Through a court petition", "Through a parliamentary question", "Through a newspaper investigation", "Through a whistleblower's complaint"],
+      "answer": 3,
+      "explanation": "An anonymous whistleblower's complaint in 2015 alleged that some brokers were getting earlier access, and SEBI began its inquiries."
+    },
+    {
+      "id": "nse-colocation-case-q28",
+      "difficulty": "hard",
+      "q": "After SAT, where do appeals in SEBI cases such as the co-location case go?",
+      "options": ["The Supreme Court", "The Bombay High Court", "The President of India", "The NCLAT"],
+      "answer": 0,
+      "explanation": "An appeal from the Securities Appellate Tribunal lies directly to the Supreme Court, which is where SEBI took the co-location case."
+    },
+    {
+      "id": "nse-colocation-case-q29",
+      "difficulty": "hard",
+      "q": "In which year did Chitra Ramkrishna step down as head of the NSE?",
+      "options": ["2019", "2016", "2013", "2010"],
+      "answer": 1,
+      "explanation": "She led the exchange as managing director and chief executive from 2013 until she stepped down in December 2016."
+    },
+    {
+      "id": "nse-colocation-case-q30",
+      "difficulty": "hard",
+      "q": "Co-location is meant to cut which thing in trading, the delay in sending and receiving data?",
+      "options": ["Volatility", "Latency", "Leverage", "Liquidity"],
+      "answer": 1,
+      "explanation": "Latency is the time data takes to travel; at an exchange it is measured in microseconds, so being close to the servers matters."
+    }
+  ]
+}

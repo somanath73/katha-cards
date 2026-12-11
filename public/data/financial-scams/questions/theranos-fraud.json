@@ -1,0 +1,245 @@
+{
+  "cardId": "theranos-fraud",
+  "questions": [
+    {
+      "id": "theranos-fraud-q01",
+      "difficulty": "easy",
+      "q": "What did Theranos claim its devices could do?",
+      "options": ["Detect cancer from a single hair", "Read a person's DNA from their voice", "Run many tests on a few drops of blood", "Measure blood sugar through the skin"],
+      "answer": 2,
+      "explanation": "Theranos said a finger-prick sample could replace the vials of blood a normal lab draws, a claim its technology could not live up to."
+    },
+    {
+      "id": "theranos-fraud-q02",
+      "difficulty": "easy",
+      "q": "Who founded Theranos?",
+      "options": ["Elizabeth Holmes", "Susan Wojcicki", "Sheryl Sandberg", "Marissa Mayer"],
+      "answer": 0,
+      "explanation": "Elizabeth Holmes founded Theranos as a teenager and became one of Silicon Valley's most celebrated young founders."
+    },
+    {
+      "id": "theranos-fraud-q03",
+      "difficulty": "easy",
+      "q": "Which Wall Street Journal reporter exposed the problems at Theranos in 2015?",
+      "options": ["Bethany McLean", "John Carreyrou", "Diana Henriques", "Dan McCrum"],
+      "answer": 1,
+      "explanation": "John Carreyrou's October 2015 report showed that Theranos ran most of its tests on commercially available machines rather than its own device."
+    },
+    {
+      "id": "theranos-fraud-q04",
+      "difficulty": "easy",
+      "q": "Whom was Elizabeth Holmes convicted in January 2022 of defrauding?",
+      "options": ["Her company's patients", "The US tax authorities", "Her company's employees", "Investors in Theranos"],
+      "answer": 3,
+      "explanation": "A jury convicted Holmes on four counts of defrauding investors and acquitted her on the counts concerning patients."
+    },
+    {
+      "id": "theranos-fraud-q05",
+      "difficulty": "easy",
+      "q": "To what prison term was Elizabeth Holmes sentenced in November 2022?",
+      "options": ["2 years", "25 years", "11 years and 3 months", "150 years"],
+      "answer": 2,
+      "explanation": "Holmes was sentenced on 18 November 2022 to 135 months, ten months after her conviction."
+    },
+    {
+      "id": "theranos-fraud-q06",
+      "difficulty": "easy",
+      "q": "What is the title of John Carreyrou's 2018 book about Theranos?",
+      "options": ["The Dropout", "Blood Money", "Bad Blood", "The Inventor"],
+      "answer": 2,
+      "explanation": "Bad Blood: Secrets and Lies in a Silicon Valley Startup traced Theranos from its rise to the exposure of its testing failures."
+    },
+    {
+      "id": "theranos-fraud-q07",
+      "difficulty": "easy",
+      "q": "In which region of the United States was Theranos based?",
+      "options": ["Silicon Valley", "Wall Street", "The Las Vegas Strip", "The Research Triangle"],
+      "answer": 0,
+      "explanation": "Theranos was a Palo Alto start-up, and its story became a lesson for Silicon Valley's culture of hype."
+    },
+    {
+      "id": "theranos-fraud-q08",
+      "difficulty": "easy",
+      "q": "Which university did Elizabeth Holmes leave to start Theranos?",
+      "options": ["Yale University", "Stanford University", "Harvard University", "MIT"],
+      "answer": 1,
+      "explanation": "Holmes dropped out of Stanford at 19, to build the company full time."
+    },
+    {
+      "id": "theranos-fraud-q09",
+      "difficulty": "easy",
+      "q": "In which year was Theranos dissolved?",
+      "options": ["2023", "2010", "2018", "2003"],
+      "answer": 2,
+      "explanation": "Theranos dissolved in 2018, three years after the Wall Street Journal's reporting began to unravel its claims."
+    },
+    {
+      "id": "theranos-fraud-q10",
+      "difficulty": "easy",
+      "q": "Elizabeth Holmes was often compared with which tech founder, whose black turtleneck she adopted?",
+      "options": ["Mark Zuckerberg", "Jeff Bezos", "Bill Gates", "Steve Jobs"],
+      "answer": 3,
+      "explanation": "Holmes's black turtlenecks and talk of changing the world invited comparisons with the Apple founder."
+    },
+    {
+      "id": "theranos-fraud-q11",
+      "difficulty": "medium",
+      "q": "What was the name of Theranos's blood-testing device?",
+      "options": ["Darwin", "Newton", "Edison", "Tesla"],
+      "answer": 2,
+      "explanation": "The Edison, named after the inventor, was meant to run many tests on tiny samples, but it was unreliable and used for only a few tests."
+    },
+    {
+      "id": "theranos-fraud-q12",
+      "difficulty": "medium",
+      "q": "Which US pharmacy chain offered Theranos blood tests in its stores from 2013?",
+      "options": ["Walmart", "CVS", "Rite Aid", "Walgreens"],
+      "answer": 3,
+      "explanation": "Walgreens put Theranos wellness centres in its stores, starting in Arizona, and ended the partnership in 2016."
+    },
+    {
+      "id": "theranos-fraud-q13",
+      "difficulty": "medium",
+      "q": "Which actress played Elizabeth Holmes in the 2022 series The Dropout?",
+      "options": ["Amanda Seyfried", "Emma Stone", "Jennifer Lawrence", "Anne Hathaway"],
+      "answer": 0,
+      "explanation": "Amanda Seyfried won an Emmy for playing Holmes in The Dropout, which was based on an ABC podcast."
+    },
+    {
+      "id": "theranos-fraud-q14",
+      "difficulty": "medium",
+      "q": "Which 2019 HBO documentary by Alex Gibney told the Theranos story?",
+      "options": ["Madoff: The Monster of Wall Street", "The Inventor: Out for Blood in Silicon Valley", "Bad Blood: The Final Chapter", "Enron: The Smartest Guys in the Room"],
+      "answer": 1,
+      "explanation": "Alex Gibney, who also made the 2005 Enron documentary, examined how Theranos won investors' trust."
+    },
+    {
+      "id": "theranos-fraud-q15",
+      "difficulty": "medium",
+      "q": "The name Theranos joins which two words?",
+      "options": ["Theory and analysis", "Therapy and diagnosis", "Therapy and nanotech", "Thermal and nanoscale"],
+      "answer": 1,
+      "explanation": "Holmes combined therapy and diagnosis, reflecting her promise of fast, cheap tests that would guide treatment."
+    },
+    {
+      "id": "theranos-fraud-q16",
+      "difficulty": "medium",
+      "q": "What did Theranos call the tiny tube in which it collected a few drops of blood?",
+      "options": ["Bloodpod", "Microvial", "Dropcell", "Nanotainer"],
+      "answer": 3,
+      "explanation": "The nanotainer became a symbol of Theranos's promise to replace the larger vials used in normal blood draws."
+    },
+    {
+      "id": "theranos-fraud-q17",
+      "difficulty": "medium",
+      "q": "In which month and year did Elizabeth Holmes enter prison?",
+      "options": ["March 2018", "May 2023", "January 2022", "November 2022"],
+      "answer": 1,
+      "explanation": "Holmes reported to prison on 30 May 2023, about six months after she was sentenced."
+    },
+    {
+      "id": "theranos-fraud-q18",
+      "difficulty": "medium",
+      "q": "What did a US federal appeals court do in 2025 with Elizabeth Holmes's conviction?",
+      "options": ["It upheld it", "It quashed it", "It ordered a retrial", "It reduced it to a fine"],
+      "answer": 0,
+      "explanation": "The Ninth Circuit Court of Appeals upheld her conviction and sentence in 2025."
+    },
+    {
+      "id": "theranos-fraud-q19",
+      "difficulty": "medium",
+      "q": "In which California city was Elizabeth Holmes tried in federal court?",
+      "options": ["San Francisco", "San Jose", "Sacramento", "Los Angeles"],
+      "answer": 1,
+      "explanation": "The trial took place in San Jose, in the heart of Silicon Valley, and ended with her conviction in January 2022."
+    },
+    {
+      "id": "theranos-fraud-q20",
+      "difficulty": "medium",
+      "q": "Which supermarket chain also planned to offer Theranos tests in its stores before pulling back?",
+      "options": ["Target", "Kroger", "Costco", "Safeway"],
+      "answer": 3,
+      "explanation": "Safeway built clinics for Theranos testing in many stores, but the service never launched widely."
+    },
+    {
+      "id": "theranos-fraud-q21",
+      "difficulty": "medium",
+      "q": "Which US regulator charged Elizabeth Holmes and Theranos with massive fraud in March 2018?",
+      "options": ["The Securities and Exchange Commission", "The Federal Trade Commission", "The Food and Drug Administration", "The Federal Reserve"],
+      "answer": 0,
+      "explanation": "Holmes settled the SEC's civil charges without admitting or denying them, accepting a fine and a ten-year bar from running a public company."
+    },
+    {
+      "id": "theranos-fraud-q22",
+      "difficulty": "medium",
+      "q": "In which year did Elizabeth Holmes found Theranos?",
+      "options": ["2003", "2013", "1998", "2009"],
+      "answer": 0,
+      "explanation": "Holmes founded the company in 2003, and it grew into one of Silicon Valley's most valued private start-ups before its fall."
+    },
+    {
+      "id": "theranos-fraud-q23",
+      "difficulty": "hard",
+      "q": "Which US agency's inspectors found serious problems at Theranos's California laboratory in 2016?",
+      "options": ["Centers for Medicare and Medicaid Services", "Environmental Protection Agency", "National Institutes of Health", "Centers for Disease Control and Prevention"],
+      "answer": 0,
+      "explanation": "CMS, which oversees US clinical laboratories, found deficiencies that posed a danger to patients and barred Holmes from running a lab for two years."
+    },
+    {
+      "id": "theranos-fraud-q24",
+      "difficulty": "hard",
+      "q": "Which retired US Marine general, later Defense Secretary, sat on the Theranos board?",
+      "options": ["Stanley McChrystal", "James Mattis", "David Petraeus", "Colin Powell"],
+      "answer": 1,
+      "explanation": "Mattis was one of several famous names on a board that included former secretaries of state but few medical experts."
+    },
+    {
+      "id": "theranos-fraud-q25",
+      "difficulty": "hard",
+      "q": "Which media tycoon was among the large investors who lost money in Theranos?",
+      "options": ["Michael Bloomberg", "Ted Turner", "Sumner Redstone", "Rupert Murdoch"],
+      "answer": 3,
+      "explanation": "Rupert Murdoch was one of Theranos's biggest individual investors, one of several wealthy backers whose money lent the company credibility."
+    },
+    {
+      "id": "theranos-fraud-q26",
+      "difficulty": "hard",
+      "q": "Which US law sets the standards that clinical laboratories such as Theranos's must meet?",
+      "options": ["The Health Insurance Portability Act", "The Sarbanes-Oxley Act", "The Food Safety Modernization Act", "The Clinical Laboratory Improvement Amendments"],
+      "answer": 3,
+      "explanation": "CLIA, passed in 1988, governs the quality of lab testing, and inspectors cited Theranos under it in 2016."
+    },
+    {
+      "id": "theranos-fraud-q27",
+      "difficulty": "hard",
+      "q": "Which magazine cut its estimate of Elizabeth Holmes's net worth to nothing in 2016?",
+      "options": ["Forbes", "The Economist", "Time", "Fortune"],
+      "answer": 0,
+      "explanation": "Forbes had once listed Holmes as the youngest self-made woman billionaire, before revising her fortune to zero as Theranos's value collapsed."
+    },
+    {
+      "id": "theranos-fraud-q28",
+      "difficulty": "hard",
+      "q": "What name did Theranos give to the compact testing device it showed off in 2016?",
+      "options": ["microEdison", "Labcube", "miniLab", "NanoLab"],
+      "answer": 2,
+      "explanation": "Theranos showed off the miniLab in 2016, but by then its lab practices were under regulatory sanction."
+    },
+    {
+      "id": "theranos-fraud-q29",
+      "difficulty": "hard",
+      "q": "Under which kind of federal charge was Elizabeth Holmes convicted in January 2022?",
+      "options": ["Mail fraud and perjury", "Wire fraud and conspiracy to commit it", "Money laundering and tax evasion", "Securities fraud and insider trading"],
+      "answer": 1,
+      "explanation": "Prosecutors brought wire fraud counts that covered both Theranos's investors and its patients."
+    },
+    {
+      "id": "theranos-fraud-q30",
+      "difficulty": "hard",
+      "q": "What did Theranos do in 2016 with two years of results from its own testing devices?",
+      "options": ["It published them in a journal", "It sold them to insurers", "It voided them", "It sent them to the FDA for approval"],
+      "answer": 2,
+      "explanation": "Theranos voided all results from its own devices for 2014 and 2015, telling patients and doctors that earlier reports could not be relied on."
+    }
+  ]
+}

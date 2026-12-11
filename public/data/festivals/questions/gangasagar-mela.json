@@ -1,0 +1,245 @@
+{
+  "cardId": "gangasagar-mela",
+  "questions": [
+    {
+      "id": "gangasagar-mela-q01",
+      "difficulty": "easy",
+      "q": "On which island is the Gangasagar Mela held?",
+      "options": ["Rameswaram", "Diu", "Sagar Island", "Majuli"],
+      "answer": 2,
+      "explanation": "The fair is held on Sagar Island at the mouth of the Hooghly, where the Ganga meets the sea."
+    },
+    {
+      "id": "gangasagar-mela-q02",
+      "difficulty": "easy",
+      "q": "On which festival do pilgrims bathe at the Gangasagar Mela?",
+      "options": ["Makar Sankranti", "Maha Shivaratri", "Kartika Purnima", "Ganga Dussehra"],
+      "answer": 0,
+      "explanation": "The great bath at Gangasagar falls on Makar Sankranti in mid-January, when the sun enters Capricorn."
+    },
+    {
+      "id": "gangasagar-mela-q03",
+      "difficulty": "easy",
+      "q": "Which sage's temple do pilgrims visit at the Gangasagar Mela?",
+      "options": ["Durvasa", "Kapil Muni", "Agastya", "Vashishtha"],
+      "answer": 1,
+      "explanation": "The Kapil Muni temple on Sagar Island honours the sage linked by legend with the sons of King Sagara."
+    },
+    {
+      "id": "gangasagar-mela-q04",
+      "difficulty": "easy",
+      "q": "At Gangasagar, the Ganga meets which body of water?",
+      "options": ["The Andaman Sea", "The Bay of Bengal", "The Arabian Sea", "The Gulf of Mannar"],
+      "answer": 1,
+      "explanation": "Gangasagar is where the Ganga, as the Hooghly, flows into the Bay of Bengal."
+    },
+    {
+      "id": "gangasagar-mela-q05",
+      "difficulty": "easy",
+      "q": "In which month is the Gangasagar Mela held?",
+      "options": ["November", "April", "August", "January"],
+      "answer": 3,
+      "explanation": "The fair is held around Makar Sankranti, which falls in mid-January."
+    },
+    {
+      "id": "gangasagar-mela-q06",
+      "difficulty": "easy",
+      "q": "Pilgrims bound for the Gangasagar Mela mostly pass through which city?",
+      "options": ["Kolkata", "Guwahati", "Patna", "Bhubaneswar"],
+      "answer": 0,
+      "explanation": "Kolkata is the gateway to Sagar Island, and pilgrims travel south from there by road and ferry."
+    },
+    {
+      "id": "gangasagar-mela-q07",
+      "difficulty": "easy",
+      "q": "A popular saying contrasts other pilgrimages, made many times, with Gangasagar, made how often?",
+      "options": ["Every year", "Every twelve years", "Once", "Twice"],
+      "answer": 2,
+      "explanation": "The saying runs that all other pilgrimages are made again and again, but Gangasagar once, because the journey was so hard."
+    },
+    {
+      "id": "gangasagar-mela-q08",
+      "difficulty": "easy",
+      "q": "What is the central act of pilgrims at the Gangasagar Mela?",
+      "options": ["Pulling a temple chariot", "Flying kites on the beach", "A holy dip at the confluence", "Climbing a sacred hill"],
+      "answer": 2,
+      "explanation": "Pilgrims bathe where the river meets the sea at Makar Sankranti, then pray at the Kapil Muni temple."
+    },
+    {
+      "id": "gangasagar-mela-q09",
+      "difficulty": "easy",
+      "q": "According to legend, which king brought the Ganga down from heaven, leading her to the sea at Gangasagar?",
+      "options": ["Bhagiratha", "Janaka", "Dasharatha", "Harishchandra"],
+      "answer": 0,
+      "explanation": "By legend Bhagiratha's penance brought the Ganga to earth, and he led her to the sea to free the souls of his ancestors."
+    },
+    {
+      "id": "gangasagar-mela-q10",
+      "difficulty": "easy",
+      "q": "According to legend, who caught the Ganga in his matted hair as she fell from heaven?",
+      "options": ["Shiva", "Indra", "Brahma", "Vishnu"],
+      "answer": 0,
+      "explanation": "By the legend Shiva caught the falling Ganga in his locks to soften her descent, before she followed Bhagiratha to the sea."
+    },
+    {
+      "id": "gangasagar-mela-q11",
+      "difficulty": "medium",
+      "q": "In which district is Sagar Island, scene of the Gangasagar Mela?",
+      "options": ["North 24 Parganas", "South 24 Parganas", "Nadia", "Purba Medinipur"],
+      "answer": 1,
+      "explanation": "Sagar Island belongs to South 24 Parganas district, at the south-western edge of the Sundarbans."
+    },
+    {
+      "id": "gangasagar-mela-q12",
+      "difficulty": "medium",
+      "q": "According to the legend behind the Gangasagar Mela, what were King Sagara's sons searching for?",
+      "options": ["A stolen cow", "A lost brother", "A sacrificial horse", "A golden deer"],
+      "answer": 2,
+      "explanation": "Sagara's sons were searching for the horse of his Ashvamedha sacrifice when they came upon the sage's hermitage."
+    },
+    {
+      "id": "gangasagar-mela-q13",
+      "difficulty": "medium",
+      "q": "According to legend, who hid King Sagara's horse near Kapila's hermitage?",
+      "options": ["Indra", "Varuna", "Vayu", "Agni"],
+      "answer": 0,
+      "explanation": "By the legend Indra, fearing Sagara's power, stole the horse and left it near Kapila, who was deep in meditation."
+    },
+    {
+      "id": "gangasagar-mela-q14",
+      "difficulty": "medium",
+      "q": "Kapila, the sage of the Gangasagar temple, is traditionally regarded as the founder of which school of philosophy?",
+      "options": ["Nyaya", "Vaisheshika", "Mimamsa", "Samkhya"],
+      "answer": 3,
+      "explanation": "Tradition credits the sage Kapila with founding Samkhya, one of the six classical schools of Indian philosophy."
+    },
+    {
+      "id": "gangasagar-mela-q15",
+      "difficulty": "medium",
+      "q": "King Sagara of the Gangasagar legend belonged to which royal line, the line of Rama?",
+      "options": ["Yadu", "Kuru", "Puru", "Ikshvaku"],
+      "answer": 3,
+      "explanation": "Sagara was a king of the Ikshvaku, or Solar, dynasty of Ayodhya, from which Bhagiratha and later Rama descended."
+    },
+    {
+      "id": "gangasagar-mela-q16",
+      "difficulty": "medium",
+      "q": "According to legend, how many sons of King Sagara were burnt to ashes by the sage Kapila?",
+      "options": ["Sixty thousand", "One hundred", "Seven", "One thousand"],
+      "answer": 0,
+      "explanation": "By the legend the sixty thousand sons disturbed Kapila's meditation and were reduced to ashes by his gaze."
+    },
+    {
+      "id": "gangasagar-mela-q17",
+      "difficulty": "medium",
+      "q": "In Bengal, Makar Sankranti, the day of the Gangasagar Mela, is often called what?",
+      "options": ["Lohri", "Pongal", "Uttarayan", "Poush Sankranti"],
+      "answer": 3,
+      "explanation": "Bengal calls the day Poush Sankranti, as it closes the Bengali month of Poush; Pongal, Lohri and Uttarayan are other regions' names."
+    },
+    {
+      "id": "gangasagar-mela-q18",
+      "difficulty": "medium",
+      "q": "Which sweets are made in Bengali homes at Poush Sankranti, the season of the Gangasagar Mela?",
+      "options": ["Ariselu", "Modak", "Pinni", "Pithe"],
+      "answer": 3,
+      "explanation": "Bengali homes make pithe and puli, rice-flour sweets with date-palm jaggery and coconut, at this harvest season."
+    },
+    {
+      "id": "gangasagar-mela-q19",
+      "difficulty": "medium",
+      "q": "The Ganga distributary that meets the sea at Gangasagar is known as which river?",
+      "options": ["Padma", "Rupnarayan", "Hooghly", "Damodar"],
+      "answer": 2,
+      "explanation": "The Hooghly, or Bhagirathi-Hooghly, flows past Kolkata and meets the Bay of Bengal at Sagar Island."
+    },
+    {
+      "id": "gangasagar-mela-q20",
+      "difficulty": "medium",
+      "q": "Sagar Island, home of the Gangasagar Mela, lies at the western edge of which delta forest region?",
+      "options": ["Sundarbans", "Bhitarkanika", "Pichavaram", "Coringa"],
+      "answer": 0,
+      "explanation": "Sagar Island is part of the Sundarbans delta, the mangrove country of the Ganga and Brahmaputra mouths."
+    },
+    {
+      "id": "gangasagar-mela-q21",
+      "difficulty": "medium",
+      "q": "Makar Sankranti, the day of the Gangasagar Mela, marks the sun's entry into which sign?",
+      "options": ["Cancer", "Aries", "Capricorn", "Leo"],
+      "answer": 2,
+      "explanation": "Makara is Capricorn, and Makar Sankranti marks the sun's passage into it in mid-January."
+    },
+    {
+      "id": "gangasagar-mela-q22",
+      "difficulty": "medium",
+      "q": "According to legend, which grandson of King Sagara found the horse and won Kapila's blessing?",
+      "options": ["Aja", "Anshuman", "Dilipa", "Raghu"],
+      "answer": 1,
+      "explanation": "By the legend Anshuman found the horse and learned that only the Ganga could free his uncles' souls, a task Bhagiratha completed."
+    },
+    {
+      "id": "gangasagar-mela-q23",
+      "difficulty": "hard",
+      "q": "Many pilgrims to the Gangasagar Mela cross by ferry from Lot 8 to which point on Sagar Island?",
+      "options": ["Diamond Harbour", "Kachuberia", "Digha", "Haldia"],
+      "answer": 1,
+      "explanation": "The ferries run from Lot 8 near Kakdwip to Kachuberia, and buses carry pilgrims on across the island to the fair."
+    },
+    {
+      "id": "gangasagar-mela-q24",
+      "difficulty": "hard",
+      "q": "Which channel separates Sagar Island, home of the Gangasagar Mela, from the mainland?",
+      "options": ["Rupnarayan", "Muriganga", "Haldi", "Matla"],
+      "answer": 1,
+      "explanation": "The Muriganga separates Sagar Island from the mainland at Kakdwip, which is why most pilgrims must cross by ferry."
+    },
+    {
+      "id": "gangasagar-mela-q25",
+      "difficulty": "hard",
+      "q": "At which Kolkata ghat is a transit camp traditionally set up for Gangasagar pilgrims?",
+      "options": ["Prinsep Ghat", "Ahiritola Ghat", "Kalighat", "Babughat"],
+      "answer": 3,
+      "explanation": "A large transit camp at Babughat on the Hooghly shelters pilgrims on their way to and from Sagar Island."
+    },
+    {
+      "id": "gangasagar-mela-q26",
+      "difficulty": "hard",
+      "q": "Besides Kapil Muni, images of which two figures are worshipped in the Kapil Muni temple at Gangasagar?",
+      "options": ["Shiva and Parvati", "Ganga and King Sagara", "Rama and Sita", "Bhagiratha and Indra"],
+      "answer": 1,
+      "explanation": "The temple holds images of Kapil Muni with the goddess Ganga and King Sagara, recalling the legend of the place."
+    },
+    {
+      "id": "gangasagar-mela-q27",
+      "difficulty": "hard",
+      "q": "In the Ramayana, which sage tells Rama the story of the Ganga's descent, the legend behind Gangasagar?",
+      "options": ["Valmiki", "Vashishtha", "Vishvamitra", "Bharadvaja"],
+      "answer": 2,
+      "explanation": "In the Bala Kanda, Vishvamitra tells the young Rama how Bhagiratha brought the Ganga down for Sagara's sons."
+    },
+    {
+      "id": "gangasagar-mela-q28",
+      "difficulty": "hard",
+      "q": "In the Bhagavata Purana, Kapila, the sage of the Gangasagar temple, is counted as an avatar of which deity?",
+      "options": ["Brahma", "Shiva", "Surya", "Vishnu"],
+      "answer": 3,
+      "explanation": "The Bhagavata Purana counts Kapila among Vishnu's avatars, born to Kardama and Devahuti."
+    },
+    {
+      "id": "gangasagar-mela-q29",
+      "difficulty": "hard",
+      "q": "The Ganga, which ends its journey at Gangasagar, rises from which glacier?",
+      "options": ["Gangotri", "Siachen", "Pindari", "Zemu"],
+      "answer": 0,
+      "explanation": "The Ganga rises as the Bhagirathi at Gaumukh, the snout of the Gangotri glacier, and meets the sea at Sagar Island."
+    },
+    {
+      "id": "gangasagar-mela-q30",
+      "difficulty": "hard",
+      "q": "Why have earlier Kapil Muni temples at Gangasagar been lost over the centuries?",
+      "options": ["Invaders razed them", "The sea eroded their sites", "Earthquakes toppled them", "Fires burnt them down"],
+      "answer": 1,
+      "explanation": "The shore of Sagar Island keeps shifting, and older temples were swallowed by the sea, so the shrine has been rebuilt further inland."
+    }
+  ]
+}

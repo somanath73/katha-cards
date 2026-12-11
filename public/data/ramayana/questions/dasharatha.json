@@ -196,10 +196,10 @@
     {
       "id": "dasharatha-q25",
       "difficulty": "hard",
-      "q": "Who was the father of Kaushalya, Dasharatha's eldest queen, according to tradition?",
-      "options": ["The king of Kekaya", "The king of Kashi (Kosala/Magadha tradition)", "Janaka of Mithila", "Romapada of Anga"],
+      "q": "By later tradition, Kaushalya, Dasharatha's eldest queen, was the daughter of the king of which land?",
+      "options": ["Kekaya", "Dakshina Kosala", "Mithila", "Anga"],
       "answer": 1,
-      "explanation": "Kaushalya is traditionally said to be a princess of Kashi (often linked with the Kosala royal house by marriage)."
+      "explanation": "Her name marks her as a princess of Kosala, and later texts make her the daughter of the king of Dakshina (South) Kosala."
     },
     {
       "id": "dasharatha-q26",
@@ -212,7 +212,7 @@
     {
       "id": "dasharatha-q27",
       "difficulty": "hard",
-      "q": "Which adopted daughter of Dasharatha was married to the sage Rishyasringa?",
+      "q": "By a well-known tradition, which daughter of Dasharatha, raised by King Romapada, married the sage Rishyasringa?",
       "options": ["Shanta", "Urmila", "Mandavi", "Shrutakirti"],
       "answer": 0,
       "explanation": "Shanta, Dasharatha's daughter (given in adoption to King Romapada), was married to the sage Rishyasringa who later performed Dasharatha's sacrifice."

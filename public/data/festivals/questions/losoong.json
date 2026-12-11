@@ -1,0 +1,245 @@
+{
+  "cardId": "losoong",
+  "questions": [
+    {
+      "id": "losoong-q01",
+      "difficulty": "easy",
+      "q": "Losoong is the harvest and new-year festival of which state?",
+      "options": ["Sikkim", "Himachal Pradesh", "Mizoram", "Uttarakhand"],
+      "answer": 0,
+      "explanation": "Losoong is celebrated across Sikkim once the crops are in, as the farmers' new year."
+    },
+    {
+      "id": "losoong-q02",
+      "difficulty": "easy",
+      "q": "Losoong is chiefly the festival of which people of Sikkim?",
+      "options": ["The Monpa", "The Bhutia", "The Mizo", "The Garo"],
+      "answer": 1,
+      "explanation": "The Bhutia people of Sikkim keep Losoong, and the Lepchas celebrate the same season as Namsoong."
+    },
+    {
+      "id": "losoong-q03",
+      "difficulty": "easy",
+      "q": "What do monasteries perform at Losoong time?",
+      "options": ["Kite-flying contests", "Fire-walking rites", "Snake-boat races", "Masked cham dances"],
+      "answer": 3,
+      "explanation": "Monks in masks and brocade robes perform cham dances in the monastery courtyards, by tradition to drive away evil before the new year."
+    },
+    {
+      "id": "losoong-q04",
+      "difficulty": "easy",
+      "q": "In which month is Losoong usually kept?",
+      "options": ["December", "July", "April", "September"],
+      "answer": 0,
+      "explanation": "Losoong falls in December by the Tibetan calendar, after the harvest has been gathered in."
+    },
+    {
+      "id": "losoong-q05",
+      "difficulty": "easy",
+      "q": "By what name do the Lepchas call the same new-year festival?",
+      "options": ["Namsoong", "Tamu Lhosar", "Losar", "Sakewa"],
+      "answer": 0,
+      "explanation": "The Lepchas celebrate Namsoong at the same season; Tamu Lhosar is the Gurung new year and Sakewa a Kirati festival."
+    },
+    {
+      "id": "losoong-q06",
+      "difficulty": "easy",
+      "q": "Which sport draws crowds of contestants and onlookers during Losoong?",
+      "options": ["Polo", "Wrestling", "Kabaddi", "Archery"],
+      "answer": 3,
+      "explanation": "Archery contests, with plenty of friendly rivalry, are a favourite part of the Losoong celebrations."
+    },
+    {
+      "id": "losoong-q07",
+      "difficulty": "easy",
+      "q": "By which calendar is the date of Losoong set?",
+      "options": ["The Gregorian calendar", "The Tibetan calendar", "The Hijri calendar", "The Saka calendar"],
+      "answer": 1,
+      "explanation": "Losoong follows the Tibetan lunisolar calendar, which is why its Gregorian date moves a little each year."
+    },
+    {
+      "id": "losoong-q08",
+      "difficulty": "easy",
+      "q": "What does Losoong mark for the farmers of Sikkim?",
+      "options": ["The first monsoon rain", "The sowing of the seed", "The end of the harvest", "The spring blossom"],
+      "answer": 2,
+      "explanation": "Losoong is kept once the crops are in, as a thanksgiving for the harvest and the start of a new year."
+    },
+    {
+      "id": "losoong-q09",
+      "difficulty": "easy",
+      "q": "Which of these is a common Losoong custom in Bhutia homes?",
+      "options": ["Fasting for nine days", "Floating lamps on a river", "Cleaning the house and feasting", "Throwing coloured powder"],
+      "answer": 2,
+      "explanation": "Homes are cleaned to send off the old year, and families and friends gather for feasts and visits."
+    },
+    {
+      "id": "losoong-q10",
+      "difficulty": "easy",
+      "q": "Which Tibetan greeting, meaning good fortune, is heard among Bhutias at Losoong?",
+      "options": ["Khublei", "Tashi Delek", "Namaskar", "Julley"],
+      "answer": 1,
+      "explanation": "Tashi Delek is the Tibetan greeting of good wishes; Julley is from Ladakh and Khublei from the Khasi Hills."
+    },
+    {
+      "id": "losoong-q11",
+      "difficulty": "medium",
+      "q": "By what fuller name is Losoong known among the Bhutias?",
+      "options": ["Saga Dawa", "Gyalpo Losar", "Tamu Lhosar", "Sonam Losoong"],
+      "answer": 3,
+      "explanation": "The Bhutias call the festival Sonam Losoong, the farmers' new year; Gyalpo Losar is the Tibetan new year and Tamu Lhosar the Gurung one."
+    },
+    {
+      "id": "losoong-q12",
+      "difficulty": "medium",
+      "q": "Which masked dance at Sikkim's monasteries comes just before Losoong and ends with effigies being burnt?",
+      "options": ["Kagyed chaam", "Pang Toed", "Maruni", "Singhi chaam"],
+      "answer": 0,
+      "explanation": "The Kagyed chaam, held just before Losoong, ends with effigies of evil burnt to clear the way for the new year."
+    },
+    {
+      "id": "losoong-q13",
+      "difficulty": "medium",
+      "q": "Which monastery in Gangtok, the royal chapel of Sikkim's kings, is known for the Kagyed chaam before Losoong?",
+      "options": ["Tawang", "Tabo", "Tsuklakhang", "Hemis"],
+      "answer": 2,
+      "explanation": "Tsuklakhang, beside the old palace in Gangtok, hosts the Kagyed chaam; Hemis is in Ladakh, Tawang in Arunachal and Tabo in Spiti."
+    },
+    {
+      "id": "losoong-q14",
+      "difficulty": "medium",
+      "q": "What is the fermented millet drink served at Bhutia and Lepcha feasts called?",
+      "options": ["Handia", "Chhang", "Toddy", "Feni"],
+      "answer": 1,
+      "explanation": "Chhang, made from fermented millet and often sipped from a bamboo mug through a bamboo straw, is served at Losoong feasts."
+    },
+    {
+      "id": "losoong-q15",
+      "difficulty": "medium",
+      "q": "Which fried pastries are traditionally made in Tibetan Buddhist homes for the new-year festivals?",
+      "options": ["Khapse", "Gundruk", "Churpi", "Thukpa"],
+      "answer": 0,
+      "explanation": "Khapse, crisp fried pastries in many shapes, are made for the new year in Tibetan Buddhist homes."
+    },
+    {
+      "id": "losoong-q16",
+      "difficulty": "medium",
+      "q": "What is the traditional long robe worn by Bhutias at festivals such as Losoong?",
+      "options": ["Mekhela", "Bakhu", "Pheran", "Jainsem"],
+      "answer": 1,
+      "explanation": "The bakhu is the Bhutia robe; the pheran is Kashmiri, the mekhela Assamese and the jainsem Khasi."
+    },
+    {
+      "id": "losoong-q17",
+      "difficulty": "medium",
+      "q": "Which other Tibetan new year, in February or March, is also celebrated in Sikkim?",
+      "options": ["Saga Dawa", "Losar", "Pang Lhabsol", "Losoong"],
+      "answer": 1,
+      "explanation": "Losar, the Tibetan new year, falls in February or March, while Losoong is the farmers' new year in December."
+    },
+    {
+      "id": "losoong-q18",
+      "difficulty": "medium",
+      "q": "Which Sikkim festival, in August or September, honours the mountain Kanchenjunga?",
+      "options": ["Losoong", "Drukpa Tsheshi", "Pang Lhabsol", "Saga Dawa"],
+      "answer": 2,
+      "explanation": "Pang Lhabsol honours Kanchenjunga as Sikkim's guardian deity, with the warrior dance Pang Toed."
+    },
+    {
+      "id": "losoong-q19",
+      "difficulty": "medium",
+      "q": "By what name do the Lepchas, who keep Namsoong, call themselves?",
+      "options": ["Monpa", "Hynniewtrep", "A·chik", "Rongkup"],
+      "answer": 3,
+      "explanation": "The Lepchas call themselves Rongkup, children of the Rong, and are counted among Sikkim's earliest inhabitants."
+    },
+    {
+      "id": "losoong-q20",
+      "difficulty": "medium",
+      "q": "What are the effigies burnt at the end of the pre-Losoong cham meant to carry away?",
+      "options": ["The monks' old robes", "The year's surplus grain", "The evil of the old year", "The souls of ancestors"],
+      "answer": 2,
+      "explanation": "By tradition, the effigies gather up the misfortune of the past year, and their burning clears the way for the new one."
+    },
+    {
+      "id": "losoong-q21",
+      "difficulty": "medium",
+      "q": "What title did the kings of Sikkim, whose palace chapel hosted the Losoong dances, bear?",
+      "options": ["Syiem", "Swargadeo", "Chogyal", "Nawab"],
+      "answer": 2,
+      "explanation": "Sikkim's Namgyal dynasty ruled as Chogyals, dharma kings, and Tsuklakhang was their royal chapel."
+    },
+    {
+      "id": "losoong-q22",
+      "difficulty": "medium",
+      "q": "What are the ritual offering cakes of barley flour and butter, used in cham dances, called?",
+      "options": ["Momo", "Tsampa", "Khapse", "Torma"],
+      "answer": 3,
+      "explanation": "Torma are sculpted offerings of dough and butter, made for rites and dances in Tibetan Buddhist monasteries."
+    },
+    {
+      "id": "losoong-q23",
+      "difficulty": "hard",
+      "q": "Which Sikkim festival, at the Vaishakha full moon, marks the Buddha's birth, enlightenment and passing?",
+      "options": ["Saga Dawa", "Pang Lhabsol", "Drukpa Tsheshi", "Losoong"],
+      "answer": 0,
+      "explanation": "Saga Dawa is Sikkim's great Buddha festival in spring; Drukpa Tsheshi marks the first sermon and Pang Lhabsol honours Kanchenjunga."
+    },
+    {
+      "id": "losoong-q24",
+      "difficulty": "hard",
+      "q": "Besides Tsuklakhang, which North Sikkim monastery is known for its chaam before Losoong?",
+      "options": ["Hemis", "Thiksey", "Tawang", "Phodong"],
+      "answer": 3,
+      "explanation": "Phodong monastery in North Sikkim stages its chaam in the run-up to Losoong; Hemis and Thiksey are in Ladakh."
+    },
+    {
+      "id": "losoong-q25",
+      "difficulty": "hard",
+      "q": "What are the traditional Lepcha priests, who may lead community rites, called?",
+      "options": ["Bongthing", "Syiem Sad", "Lama Gyalpo", "Nokma"],
+      "answer": 0,
+      "explanation": "Lepcha tradition has the bongthing, a male priest, and the mun, a female priest, who lead its old rites."
+    },
+    {
+      "id": "losoong-q26",
+      "difficulty": "hard",
+      "q": "What does the lo in Losoong and Losar mean?",
+      "options": ["Year", "Fire", "Mountain", "Harvest"],
+      "answer": 0,
+      "explanation": "Lo means year in Tibetan, so both names speak of the new year."
+    },
+    {
+      "id": "losoong-q27",
+      "difficulty": "hard",
+      "q": "What is the script of the Lepchas, who celebrate Namsoong, called?",
+      "options": ["Ol Chiki", "Tirhuta", "Rong script", "Meitei Mayek"],
+      "answer": 2,
+      "explanation": "The Lepchas write their language in their own Rong script; Ol Chiki is Santali, Meitei Mayek Manipuri and Tirhuta Maithili."
+    },
+    {
+      "id": "losoong-q28",
+      "difficulty": "hard",
+      "q": "From what are the traditional bows of Sikkim's Losoong archery contests made?",
+      "options": ["Ivory", "Bamboo", "Steel", "Teak"],
+      "answer": 1,
+      "explanation": "Traditional bows and arrows in Sikkim are made of bamboo, though many archers also shoot with modern bows."
+    },
+    {
+      "id": "losoong-q29",
+      "difficulty": "hard",
+      "q": "Which Buddhist school does Rumtek Monastery, one of Sikkim's great monasteries, belong to?",
+      "options": ["Sakya", "Karma Kagyu", "Gelug", "Theravada"],
+      "answer": 1,
+      "explanation": "Rumtek near Gangtok is a seat of the Karma Kagyu school; Gelug is the school of Tawang and the Dalai Lamas."
+    },
+    {
+      "id": "losoong-q30",
+      "difficulty": "hard",
+      "q": "What is the Sikkimese dance in which performers dress as snow lions?",
+      "options": ["Pang Toed", "Maruni", "Kagyed chaam", "Singhi chaam"],
+      "answer": 3,
+      "explanation": "In the Singhi chaam dancers wear the furry costume of the snow lion, an emblem of Sikkim's Buddhist culture; Pang Toed is a warrior dance."
+    }
+  ]
+}

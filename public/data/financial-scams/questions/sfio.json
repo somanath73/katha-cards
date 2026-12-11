@@ -1,0 +1,245 @@
+{
+  "cardId": "sfio",
+  "questions": [
+    {
+      "id": "sfio-q01",
+      "difficulty": "easy",
+      "q": "What does the abbreviation SFIO stand for?",
+      "options": ["Special Finance Inspection Office", "Securities Fraud Inquiry Office", "State Fraud Intelligence Organisation", "Serious Fraud Investigation Office"],
+      "answer": 3,
+      "explanation": "The Serious Fraud Investigation Office investigates complex frauds in companies."
+    },
+    {
+      "id": "sfio-q02",
+      "difficulty": "easy",
+      "q": "Under which Union ministry does the SFIO work?",
+      "options": ["Ministry of Corporate Affairs", "Ministry of Finance", "Ministry of Home Affairs", "Ministry of Law and Justice"],
+      "answer": 0,
+      "explanation": "The SFIO is an office of the Ministry of Corporate Affairs, which also oversees company law and the Registrars of Companies."
+    },
+    {
+      "id": "sfio-q03",
+      "difficulty": "easy",
+      "q": "In which year was the SFIO set up?",
+      "options": ["2013", "2003", "1992", "2019"],
+      "answer": 1,
+      "explanation": "The SFIO was set up in 2003; the Companies Act 2013 later gave it statutory status."
+    },
+    {
+      "id": "sfio-q04",
+      "difficulty": "easy",
+      "q": "On which committee's advice was the SFIO set up?",
+      "options": ["Naresh Chandra Committee", "Janakiraman Committee", "Narasimham Committee", "Kotak Committee"],
+      "answer": 0,
+      "explanation": "The Naresh Chandra Committee on corporate audit and governance recommended a specialised office for serious corporate fraud."
+    },
+    {
+      "id": "sfio-q05",
+      "difficulty": "easy",
+      "q": "Which Act gave the SFIO statutory status?",
+      "options": ["PMLA 2002", "SEBI Act 1992", "Companies Act 2013", "Banking Regulation Act 1949"],
+      "answer": 2,
+      "explanation": "The Companies Act 2013 placed the SFIO on a statutory footing, a decade after it began work."
+    },
+    {
+      "id": "sfio-q06",
+      "difficulty": "easy",
+      "q": "What kind of cases does the SFIO investigate?",
+      "options": ["Traffic offences", "Border smuggling", "Complex corporate frauds", "Street crime and theft"],
+      "answer": 2,
+      "explanation": "The SFIO takes on large, complicated frauds in companies, where accounting, law and finance are tangled together."
+    },
+    {
+      "id": "sfio-q07",
+      "difficulty": "easy",
+      "q": "Which infrastructure-finance group, whose defaults shook markets in 2018, has the SFIO investigated?",
+      "options": ["L&T Finance", "HDFC", "Bajaj Finance", "IL&FS"],
+      "answer": 3,
+      "explanation": "The group's companies defaulted in September 2018, and the SFIO went on to investigate its affairs."
+    },
+    {
+      "id": "sfio-q08",
+      "difficulty": "easy",
+      "q": "In 2009, the SFIO was asked to investigate which IT company after its chairman confessed to falsifying its accounts?",
+      "options": ["Infosys", "Wipro", "Satyam Computer Services", "Tech Mahindra"],
+      "answer": 2,
+      "explanation": "B. Ramalinga Raju's confession letter of 7 January 2009 led to probes by the SFIO and other agencies; he was convicted and sentenced in April 2015."
+    },
+    {
+      "id": "sfio-q09",
+      "difficulty": "easy",
+      "q": "Which power did the Companies Act 2013 give SFIO officers investigating fraud?",
+      "options": ["The power to convict and sentence", "The power to arrest", "The power to cancel bank licences", "The power to suspend share trading"],
+      "answer": 1,
+      "explanation": "The Act lets authorised SFIO officers arrest people they believe guilty of certain fraud offences; only a court can convict."
+    },
+    {
+      "id": "sfio-q10",
+      "difficulty": "easy",
+      "q": "What sets the SFIO apart from an ordinary police unit?",
+      "options": ["It is a wing of each state's police", "It brings together accounting, law and tax experts", "It works directly under the Supreme Court", "It audits only government accounts"],
+      "answer": 1,
+      "explanation": "The SFIO is multidisciplinary, drawing experts in accounting, law, taxation and capital markets to untangle company frauds."
+    },
+    {
+      "id": "sfio-q11",
+      "difficulty": "medium",
+      "q": "Which section of the Companies Act 2013 establishes the SFIO?",
+      "options": ["Section 66A", "Section 135", "Section 211", "Section 447"],
+      "answer": 2,
+      "explanation": "Section 211 establishes the office, which had worked without a statute of its own from 2003."
+    },
+    {
+      "id": "sfio-q12",
+      "difficulty": "medium",
+      "q": "Which section of the Companies Act 2013 sets out how the SFIO investigates the cases assigned to it?",
+      "options": ["Section 7", "Section 149", "Section 241", "Section 212"],
+      "answer": 3,
+      "explanation": "Section 212 covers how cases are assigned to the SFIO, how it investigates them and how it reports to the government."
+    },
+    {
+      "id": "sfio-q13",
+      "difficulty": "medium",
+      "q": "In April 2019, whom did the SFIO arrest in the IL&FS case?",
+      "options": ["Nandan Nilekani", "Deepak Parekh", "Hari Sankaran", "K. V. Kamath"],
+      "answer": 2,
+      "explanation": "The SFIO arrested former IL&FS executive Hari Sankaran in April 2019, months after the group's defaults."
+    },
+    {
+      "id": "sfio-q14",
+      "difficulty": "medium",
+      "q": "Who assigns cases to the SFIO for investigation?",
+      "options": ["The Central Government", "The company's own board", "The stock exchanges", "Any member of the public"],
+      "answer": 0,
+      "explanation": "The SFIO investigates only cases that the Central Government, through the Ministry of Corporate Affairs, assigns to it."
+    },
+    {
+      "id": "sfio-q15",
+      "difficulty": "medium",
+      "q": "Once a case is assigned to the SFIO, what happens to other agencies' probes into Companies Act offences in it?",
+      "options": ["They stop and hand over records", "They move to a foreign court", "They carry on side by side", "They take charge over the SFIO"],
+      "answer": 0,
+      "explanation": "Under the Act, no other agency proceeds with Companies Act offences in that case, and records pass to the SFIO."
+    },
+    {
+      "id": "sfio-q16",
+      "difficulty": "medium",
+      "q": "The Naresh Chandra Committee of 2002, which recommended the SFIO, studied what?",
+      "options": ["Corporate audit and governance", "Railway safety", "Telecom spectrum pricing", "Farm loan waivers"],
+      "answer": 0,
+      "explanation": "The committee examined auditing and corporate governance, and proposed a specialised body for corporate fraud."
+    },
+    {
+      "id": "sfio-q17",
+      "difficulty": "medium",
+      "q": "In which city is the SFIO's head office?",
+      "options": ["Bengaluru", "Kolkata", "Mumbai", "New Delhi"],
+      "answer": 3,
+      "explanation": "The SFIO is headquartered in New Delhi, with regional offices in major business cities."
+    },
+    {
+      "id": "sfio-q18",
+      "difficulty": "medium",
+      "q": "Under RBI rules, frauds at private and foreign banks of Rs 1 crore and above are also reported to which office?",
+      "options": ["The ED", "The CVC", "The NIA", "The SFIO"],
+      "answer": 3,
+      "explanation": "The RBI's 2024 fraud directions require such frauds to be reported to the SFIO as well as the police."
+    },
+    {
+      "id": "sfio-q19",
+      "difficulty": "medium",
+      "q": "To whom does the SFIO submit its investigation report?",
+      "options": ["The Central Government", "The Speaker of the Lok Sabha", "The company's shareholders", "The Chief Justice of India"],
+      "answer": 0,
+      "explanation": "The SFIO reports to the Central Government, which can then direct prosecution."
+    },
+    {
+      "id": "sfio-q20",
+      "difficulty": "medium",
+      "q": "What does IL&FS, the group investigated by the SFIO after its 2018 defaults, stand for?",
+      "options": ["Infrastructure Loans & Funding Services", "Infrastructure Leasing & Financial Services", "Indian Lending & Finance Syndicate", "Industrial Loans & Fixed Securities"],
+      "answer": 1,
+      "explanation": "IL&FS financed roads, power and other infrastructure projects before its defaults and the takeover of its board in 2018."
+    },
+    {
+      "id": "sfio-q21",
+      "difficulty": "medium",
+      "q": "Which body, created under the Companies Act 2013 and set up in 2018, oversees auditors of large companies?",
+      "options": ["National Financial Reporting Authority", "Comptroller and Auditor General", "Institute of Chartered Accountants of India", "Central Board of Direct Taxes"],
+      "answer": 0,
+      "explanation": "The NFRA regulates auditors and accounting standards, working alongside the SFIO in the wider fight against corporate fraud."
+    },
+    {
+      "id": "sfio-q22",
+      "difficulty": "medium",
+      "q": "Which section of the Companies Act 2013 defines and punishes fraud?",
+      "options": ["Section 248", "Section 447", "Section 135", "Section 211"],
+      "answer": 1,
+      "explanation": "Section 447 sets out the punishment for fraud; SFIO officers can arrest for offences under it."
+    },
+    {
+      "id": "sfio-q23",
+      "difficulty": "hard",
+      "q": "Who headed the new IL&FS board appointed by the government in October 2018?",
+      "options": ["K. V. Kamath", "Naresh Chandra", "Uday Kotak", "Deepak Parekh"],
+      "answer": 2,
+      "explanation": "The banker Uday Kotak led the new board after the government superseded the old one."
+    },
+    {
+      "id": "sfio-q24",
+      "difficulty": "hard",
+      "q": "Which tribunal allowed the government to supersede the IL&FS board in October 2018?",
+      "options": ["Securities Appellate Tribunal", "National Company Law Tribunal", "Income Tax Appellate Tribunal", "Debt Recovery Tribunal"],
+      "answer": 1,
+      "explanation": "The NCLT in Mumbai allowed the Ministry of Corporate Affairs to replace the board on 1 October 2018."
+    },
+    {
+      "id": "sfio-q25",
+      "difficulty": "hard",
+      "q": "Before the Companies Act 2013, under which law did the SFIO carry out its investigations?",
+      "options": ["Societies Registration Act 1860", "Companies Act 1956", "Partnership Act 1932", "Indian Companies Act 1913"],
+      "answer": 1,
+      "explanation": "Until 2013 the SFIO had no statute of its own and investigated under the powers of the Companies Act 1956."
+    },
+    {
+      "id": "sfio-q26",
+      "difficulty": "hard",
+      "q": "Naresh Chandra, whose committee recommended the SFIO, had earlier held which top civil-service post?",
+      "options": ["Cabinet Secretary", "Comptroller and Auditor General", "Chief Election Commissioner", "RBI Governor"],
+      "answer": 0,
+      "explanation": "Naresh Chandra was Cabinet Secretary and later India's ambassador to the United States."
+    },
+    {
+      "id": "sfio-q27",
+      "difficulty": "hard",
+      "q": "What step in the SFIO's history came on 9 January 2003?",
+      "options": ["It moved under the Finance Ministry", "It made its first arrest", "The government approved setting it up", "It was given statutory status"],
+      "answer": 2,
+      "explanation": "The approval came on 9 January 2003 and the office began work in July 2003; statutory status followed under the Companies Act 2013."
+    },
+    {
+      "id": "sfio-q28",
+      "difficulty": "hard",
+      "q": "Which agency, under the Finance Ministry, investigates money laundering in frauds where the SFIO probes company law offences?",
+      "options": ["National Investigation Agency", "Intelligence Bureau", "Narcotics Control Bureau", "Enforcement Directorate"],
+      "answer": 3,
+      "explanation": "The ED works under the PMLA in the Department of Revenue, while the SFIO, under the Corporate Affairs Ministry, investigates under the Companies Act."
+    },
+    {
+      "id": "sfio-q29",
+      "difficulty": "hard",
+      "q": "Which agency, other than the SFIO, arrested IL&FS's former chairman Ravi Parthasarathy in June 2021?",
+      "options": ["The Enforcement Directorate", "Chennai police's Economic Offences Wing", "The Central Bureau of Investigation", "The National Investigation Agency"],
+      "answer": 1,
+      "explanation": "The Chennai EOW arrested him in June 2021; he died in April 2022, and no conviction was recorded in the IL&FS cases."
+    },
+    {
+      "id": "sfio-q30",
+      "difficulty": "hard",
+      "q": "Prosecutions for serious Companies Act offences, such as those flowing from SFIO reports, are tried in which courts?",
+      "options": ["Family Courts", "Lok Adalats", "Consumer Commissions", "Special Courts"],
+      "answer": 3,
+      "explanation": "The Companies Act 2013 provides Special Courts for its more serious offences, those punishable with two years or more in prison."
+    }
+  ]
+}

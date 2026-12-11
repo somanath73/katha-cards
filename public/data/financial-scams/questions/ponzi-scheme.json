@@ -1,0 +1,245 @@
+{
+  "cardId": "ponzi-scheme",
+  "questions": [
+    {
+      "id": "ponzi-scheme-q01",
+      "difficulty": "easy",
+      "q": "In a Ponzi scheme, where do early investors' \"returns\" really come from?",
+      "options": ["Interest earned at a bank", "Profits from real trading", "Government subsidies", "Money paid in by later investors"],
+      "answer": 3,
+      "explanation": "A Ponzi scheme pays old investors out of new investors' deposits, so it needs an ever-growing flow of fresh money."
+    },
+    {
+      "id": "ponzi-scheme-q02",
+      "difficulty": "easy",
+      "q": "The Ponzi scheme takes its name from which man, who ran one in the United States around 1920?",
+      "options": ["Allen Stanford", "Charles Ponzi", "Ivar Kreuger", "Bernie Madoff"],
+      "answer": 1,
+      "explanation": "Charles Ponzi's 1920 scheme became so well known that his surname became the name for every fraud of this kind."
+    },
+    {
+      "id": "ponzi-scheme-q03",
+      "difficulty": "easy",
+      "q": "Which Indian law of 2019 bans unregulated deposit schemes?",
+      "options": ["The PMLA", "The SARFAESI Act", "The BUDS Act", "FEMA"],
+      "answer": 2,
+      "explanation": "The Banning of Unregulated Deposit Schemes Act 2019 makes it an offence to run, promote or advertise an unregulated deposit scheme."
+    },
+    {
+      "id": "ponzi-scheme-q04",
+      "difficulty": "easy",
+      "q": "Why does every Ponzi scheme eventually collapse?",
+      "options": ["New deposits stop covering the payouts", "Its shares get delisted", "Interest rates rise too high", "Its taxes are raised"],
+      "answer": 0,
+      "explanation": "When fresh money slows, there is nothing left to pay earlier investors, and the scheme falls apart."
+    },
+    {
+      "id": "ponzi-scheme-q05",
+      "difficulty": "easy",
+      "q": "Which of these is a classic warning sign of a Ponzi scheme?",
+      "options": ["High returns promised with little risk", "Returns that rise and fall with markets", "A seller registered with SEBI", "Clear written disclosures"],
+      "answer": 0,
+      "explanation": "Regulators such as the US SEC list high returns with little or no risk as the first red flag of investment fraud."
+    },
+    {
+      "id": "ponzi-scheme-q06",
+      "difficulty": "easy",
+      "q": "What does a Ponzi scheme usually lack?",
+      "options": ["Any investors at all", "A website or office", "A real business earning the returns", "A bank account"],
+      "answer": 2,
+      "explanation": "A Ponzi scheme may have smart offices and websites, but no genuine business generates the returns it pays out."
+    },
+    {
+      "id": "ponzi-scheme-q07",
+      "difficulty": "easy",
+      "q": "Which American financier was sentenced to 150 years in 2009 for running a vast Ponzi scheme?",
+      "options": ["Bill Hwang", "Jordan Belfort", "Allen Stanford", "Bernie Madoff"],
+      "answer": 3,
+      "explanation": "Madoff pleaded guilty in March 2009 and was sentenced to 150 years that June; he died in prison in 2021."
+    },
+    {
+      "id": "ponzi-scheme-q08",
+      "difficulty": "easy",
+      "q": "A scheme keeps urging you to \"roll over\" your returns instead of withdrawing them. Why is this a warning sign?",
+      "options": ["SEBI rules require all funds to do it", "Payouts would drain cash it lacks", "It always lowers your tax bill", "It shows the profits are strong"],
+      "answer": 1,
+      "explanation": "Pressure to reinvest keeps money inside a scheme that cannot afford to pay it out, a common sign of a Ponzi."
+    },
+    {
+      "id": "ponzi-scheme-q09",
+      "difficulty": "easy",
+      "q": "Which English phrase sums up a Ponzi scheme, paying one person with money taken from another?",
+      "options": ["Killing two birds with one stone", "Robbing Peter to pay Paul", "Throwing good money after bad", "Burning the candle at both ends"],
+      "answer": 1,
+      "explanation": "Robbing Peter to pay Paul describes exactly how a Ponzi scheme settles old investors with new investors' cash."
+    },
+    {
+      "id": "ponzi-scheme-q10",
+      "difficulty": "easy",
+      "q": "Why are steady, unchanging high returns month after month a warning sign?",
+      "options": ["Real investments go up and down", "They mean the fund is too small", "They prove taxes are being avoided", "They break SEBI's reporting rules"],
+      "answer": 0,
+      "explanation": "The SEC lists overly consistent returns as a red flag, because genuine investments rise and fall with markets."
+    },
+    {
+      "id": "ponzi-scheme-q11",
+      "difficulty": "medium",
+      "q": "Charles Ponzi claimed his profits came from trading in what?",
+      "options": ["International postal reply coupons", "Railway bonds", "Gold mining shares", "Cotton futures"],
+      "answer": 0,
+      "explanation": "Ponzi said he bought postal reply coupons cheaply abroad and redeemed them in the US, but almost no such trading took place."
+    },
+    {
+      "id": "ponzi-scheme-q12",
+      "difficulty": "medium",
+      "q": "In which US city did Charles Ponzi run his 1920 scheme?",
+      "options": ["New York", "Philadelphia", "Boston", "Chicago"],
+      "answer": 2,
+      "explanation": "Ponzi's business operated from Boston, where thousands queued to hand over their savings in 1920."
+    },
+    {
+      "id": "ponzi-scheme-q13",
+      "difficulty": "medium",
+      "q": "What did Charles Ponzi promise his investors in 1920?",
+      "options": ["1% profit a month", "Double their money in 5 years", "10% profit in a year", "50% profit in 45 days"],
+      "answer": 3,
+      "explanation": "The promise of 50% in 45 days drew a flood of money until the scheme collapsed in August 1920."
+    },
+    {
+      "id": "ponzi-scheme-q14",
+      "difficulty": "medium",
+      "q": "To which crime did Charles Ponzi plead guilty in November 1920?",
+      "options": ["Bribery", "Forgery", "Tax evasion", "Mail fraud"],
+      "answer": 3,
+      "explanation": "Ponzi pleaded guilty to mail fraud on 1 November 1920 and was sentenced to five years in a federal prison."
+    },
+    {
+      "id": "ponzi-scheme-q15",
+      "difficulty": "medium",
+      "q": "Which fraud investigator repeatedly warned the US SEC about Bernie Madoff, years before his arrest?",
+      "options": ["Cynthia Cooper", "Irving Picard", "Harry Markopolos", "Sherron Watkins"],
+      "answer": 2,
+      "explanation": "Harry Markopolos sent the SEC detailed warnings in 2000, 2001 and 2005, but no one acted on them until Madoff confessed in 2008."
+    },
+    {
+      "id": "ponzi-scheme-q16",
+      "difficulty": "medium",
+      "q": "In which year was Bernie Madoff arrested?",
+      "options": ["2008", "2001", "2015", "1992"],
+      "answer": 0,
+      "explanation": "Madoff was arrested on 11 December 2008, during the global financial crisis, as investors tried to pull money out."
+    },
+    {
+      "id": "ponzi-scheme-q17",
+      "difficulty": "medium",
+      "q": "How does a Ponzi scheme typically differ from a pyramid scheme?",
+      "options": ["It never pays any returns", "Investors need not recruit anyone", "It is legal in India", "It sells real goods to customers"],
+      "answer": 1,
+      "explanation": "In a Ponzi the operator pays everyone from a central pool, while a pyramid pays members mainly for bringing in new members."
+    },
+    {
+      "id": "ponzi-scheme-q18",
+      "difficulty": "medium",
+      "q": "Under India's BUDS Act, a deposit scheme is lawful only if it is what?",
+      "options": ["Covered by a regulator in the Act's list", "Advertised in national newspapers", "Run for less than one year", "Registered as a charitable trust"],
+      "answer": 0,
+      "explanation": "The Act's First Schedule lists regulated schemes under bodies such as SEBI, RBI and IRDAI; anything outside it is banned."
+    },
+    {
+      "id": "ponzi-scheme-q19",
+      "difficulty": "medium",
+      "q": "Before investing through an adviser in India, how can you check they are genuine?",
+      "options": ["Visit their office", "Ask for investor testimonials", "Look them up in SEBI's register", "Count their social media followers"],
+      "answer": 2,
+      "explanation": "Unregistered sellers are a classic red flag; SEBI publishes lists of registered intermediaries that anyone can search."
+    },
+    {
+      "id": "ponzi-scheme-q20",
+      "difficulty": "medium",
+      "q": "Which RBI portal takes complaints about entities illegally collecting deposits?",
+      "options": ["eMigrate", "SCORES", "Sachet", "Chakshu"],
+      "answer": 2,
+      "explanation": "Sachet, at sachet.rbi.org.in, lets people report unregulated deposit-taking and lending; SCORES is SEBI's grievance system."
+    },
+    {
+      "id": "ponzi-scheme-q21",
+      "difficulty": "medium",
+      "q": "The Supreme Court sent the probe into which West Bengal deposit group, which collapsed in 2013, to the CBI in 2014?",
+      "options": ["PACL", "Saradha", "Rose Valley", "Sahara"],
+      "answer": 1,
+      "explanation": "The Saradha group collapsed in April 2013; the Supreme Court transferred the investigation to the CBI on 9 May 2014."
+    },
+    {
+      "id": "ponzi-scheme-q22",
+      "difficulty": "medium",
+      "q": "The Supreme Court set up the Justice Lodha Committee in 2016 to refund investors of which company?",
+      "options": ["Agri Gold", "Sahara", "Saradha", "PACL"],
+      "answer": 3,
+      "explanation": "The committee was formed on 2 February 2016 to sell PACL's assets and repay investors after SEBI's 2014 order against the company."
+    },
+    {
+      "id": "ponzi-scheme-q23",
+      "difficulty": "hard",
+      "q": "To which country was Charles Ponzi deported in 1934?",
+      "options": ["Italy", "Canada", "Portugal", "Brazil"],
+      "answer": 0,
+      "explanation": "Ponzi, an Italian immigrant, was deported to Italy in 1934 after serving his prison terms in the US."
+    },
+    {
+      "id": "ponzi-scheme-q24",
+      "difficulty": "hard",
+      "q": "In which city did Charles Ponzi die in 1949?",
+      "options": ["Lisbon", "Buenos Aires", "Rome", "Rio de Janeiro"],
+      "answer": 3,
+      "explanation": "Ponzi spent his last years in Brazil and died in Rio de Janeiro on 18 January 1949, far from the fortune he had once boasted of."
+    },
+    {
+      "id": "ponzi-scheme-q25",
+      "difficulty": "hard",
+      "q": "Under the BUDS Act, which state-appointed official can attach a banned scheme's deposits and property?",
+      "options": ["The Lokayukta", "The Competent Authority", "The Registrar of Companies", "The RBI Governor"],
+      "answer": 1,
+      "explanation": "Each state appoints a Competent Authority of at least Secretary rank, with power to attach money and property for depositors."
+    },
+    {
+      "id": "ponzi-scheme-q26",
+      "difficulty": "hard",
+      "q": "CERT-In's 2024 advisory on online scams groups Ponzi and pyramid schemes under which label?",
+      "options": ["Systematic investment plans", "High-yield investment programs", "Collective investment schemes", "Fixed maturity plans"],
+      "answer": 1,
+      "explanation": "CERT-In's October 2024 advisory \"Preventing Online Scams\" treats both as high-yield investment programs."
+    },
+    {
+      "id": "ponzi-scheme-q27",
+      "difficulty": "hard",
+      "q": "Allen Stanford's Ponzi scheme sold certificates of deposit from a bank in which country?",
+      "options": ["Antigua and Barbuda", "The Bahamas", "Cayman Islands", "Bermuda"],
+      "answer": 0,
+      "explanation": "Stanford International Bank in Antigua sold the CDs; Stanford was convicted in 2012 and sentenced to 110 years."
+    },
+    {
+      "id": "ponzi-scheme-q28",
+      "difficulty": "hard",
+      "q": "Which body maintains the online database of deposit-takers required by the BUDS Act?",
+      "options": ["CIBIL", "CRISIL", "CERSAI", "NSDL"],
+      "answer": 2,
+      "explanation": "The Central Registry of Securitisation Asset Reconstruction and Security Interest of India hosts the Act's database of deposit-takers."
+    },
+    {
+      "id": "ponzi-scheme-q29",
+      "difficulty": "hard",
+      "q": "Offences under the BUDS Act are tried by which courts?",
+      "options": ["Lok Adalats", "Consumer commissions", "The NCLT", "Designated Courts"],
+      "answer": 3,
+      "explanation": "States set up Designated Courts, presided over by judges of at least District and Sessions Judge rank, to try these offences."
+    },
+    {
+      "id": "ponzi-scheme-q30",
+      "difficulty": "hard",
+      "q": "In which city was IMA, an investment group alleged to have run a Ponzi scheme, based before its 2019 collapse?",
+      "options": ["Kolkata", "Bengaluru", "Chennai", "Hyderabad"],
+      "answer": 1,
+      "explanation": "The Bengaluru-based IMA group collapsed in June 2019; the CBI took over the probe and chargesheeted its founder Mansoor Khan in September 2019."
+    }
+  ]
+}

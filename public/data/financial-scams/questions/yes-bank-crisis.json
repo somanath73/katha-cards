@@ -1,0 +1,245 @@
+{
+  "cardId": "yes-bank-crisis",
+  "questions": [
+    {
+      "id": "yes-bank-crisis-q01",
+      "difficulty": "easy",
+      "q": "In which month and year did the RBI place Yes Bank under a moratorium?",
+      "options": ["January 2018", "November 2020", "September 2019", "March 2020"],
+      "answer": 3,
+      "explanation": "The RBI imposed the moratorium on 5 March 2020, after the bank had failed for months to find new investors."
+    },
+    {
+      "id": "yes-bank-crisis-q02",
+      "difficulty": "easy",
+      "q": "How much could a Yes Bank depositor withdraw during the RBI's moratorium?",
+      "options": ["Rs 5 lakh", "Rs 50,000", "Rs 1,000", "Rs 10,000"],
+      "answer": 1,
+      "explanation": "Withdrawals were capped at Rs 50,000 per depositor, with exceptions for needs such as medical bills and weddings."
+    },
+    {
+      "id": "yes-bank-crisis-q03",
+      "difficulty": "easy",
+      "q": "Which bank led the 2020 rescue of Yes Bank?",
+      "options": ["State Bank of India", "ICICI Bank", "HDFC Bank", "Bank of Baroda"],
+      "answer": 0,
+      "explanation": "SBI put in the largest share of fresh capital under the reconstruction scheme, joined by several private banks."
+    },
+    {
+      "id": "yes-bank-crisis-q04",
+      "difficulty": "easy",
+      "q": "Which Yes Bank co-founder was arrested in 2020 on allegations of kickbacks for loans?",
+      "options": ["Rishi Agarwal", "Chanda Kochhar", "Kapil Wadhawan", "Rana Kapoor"],
+      "answer": 3,
+      "explanation": "Rana Kapoor was arrested in March 2020; he was accused, not convicted."
+    },
+    {
+      "id": "yes-bank-crisis-q05",
+      "difficulty": "easy",
+      "q": "Which agency arrested Rana Kapoor in March 2020?",
+      "options": ["National Investigation Agency", "Enforcement Directorate", "Serious Fraud Investigation Office", "Mumbai Police Crime Branch"],
+      "answer": 1,
+      "explanation": "The Enforcement Directorate arrested him under the money-laundering law after questioning him in Mumbai."
+    },
+    {
+      "id": "yes-bank-crisis-q06",
+      "difficulty": "easy",
+      "q": "Roughly how long did the RBI's moratorium on Yes Bank last?",
+      "options": ["About two days", "About six months", "About two weeks", "About two years"],
+      "answer": 2,
+      "explanation": "Imposed on 5 March 2020, the moratorium was lifted on 18 March 2020 once the rescue scheme was in force."
+    },
+    {
+      "id": "yes-bank-crisis-q07",
+      "difficulty": "easy",
+      "q": "In which year did Rana Kapoor get bail in his last pending case?",
+      "options": ["2022", "2026", "2024", "2020"],
+      "answer": 2,
+      "explanation": "In April 2024 he got bail in his last pending case and left jail after about four years."
+    },
+    {
+      "id": "yes-bank-crisis-q08",
+      "difficulty": "easy",
+      "q": "What kind of bank is Yes Bank?",
+      "options": ["A foreign bank", "A public sector bank", "A co-operative bank", "A private-sector bank"],
+      "answer": 3,
+      "explanation": "Yes Bank was a fast-growing new private-sector bank before bad loans and a shortage of capital brought it down."
+    },
+    {
+      "id": "yes-bank-crisis-q09",
+      "difficulty": "easy",
+      "q": "Which popular UPI app was disrupted when the Yes Bank moratorium began, because it relied on the bank?",
+      "options": ["Paytm", "Google Pay", "PhonePe", "BHIM"],
+      "answer": 2,
+      "explanation": "PhonePe processed UPI payments through Yes Bank, and its service went down when the moratorium was imposed."
+    },
+    {
+      "id": "yes-bank-crisis-q10",
+      "difficulty": "easy",
+      "q": "What did the RBI do to Yes Bank's board of directors when it imposed the moratorium?",
+      "options": ["Moved it abroad", "Merged it with SBI's", "Doubled its size", "Superseded it"],
+      "answer": 3,
+      "explanation": "The RBI superseded the board and put an administrator in charge until a new board took over."
+    },
+    {
+      "id": "yes-bank-crisis-q11",
+      "difficulty": "medium",
+      "q": "Whom did the RBI appoint as Yes Bank's administrator during the moratorium?",
+      "options": ["Sandeep Bakhshi", "Ravneet Gill", "Prashant Kumar", "Rajnish Kumar"],
+      "answer": 2,
+      "explanation": "Prashant Kumar ran the bank during the moratorium and then became its MD and CEO under the new board."
+    },
+    {
+      "id": "yes-bank-crisis-q12",
+      "difficulty": "medium",
+      "q": "Who succeeded Rana Kapoor as CEO of Yes Bank in 2019?",
+      "options": ["Ravneet Gill", "Romesh Sobti", "Aditya Puri", "Shikha Sharma"],
+      "answer": 0,
+      "explanation": "Ravneet Gill took over in March 2019 but could not raise enough fresh capital before the RBI stepped in."
+    },
+    {
+      "id": "yes-bank-crisis-q13",
+      "difficulty": "medium",
+      "q": "Rana Kapoor stepped down in January 2019 after which body declined to extend his term?",
+      "options": ["The RBI", "SEBI", "The bank's shareholders", "The Finance Ministry"],
+      "answer": 0,
+      "explanation": "In 2018 the RBI refused to approve a further term for Kapoor, so he left at the end of January 2019."
+    },
+    {
+      "id": "yes-bank-crisis-q14",
+      "difficulty": "medium",
+      "q": "Which Yes Bank bonds were written off in the 2020 rescue, angering many investors?",
+      "options": ["Additional Tier 1 bonds", "Sovereign gold bonds", "Tax-free infrastructure bonds", "Masala bonds"],
+      "answer": 0,
+      "explanation": "The AT1 bonds, which can absorb losses, were written off under the scheme, hitting many individual buyers."
+    },
+    {
+      "id": "yes-bank-crisis-q15",
+      "difficulty": "medium",
+      "q": "Who notified the Yes Bank Reconstruction Scheme of 2020?",
+      "options": ["SEBI", "The Supreme Court", "The NCLT", "The Union government"],
+      "answer": 3,
+      "explanation": "The scheme, drafted by the RBI, was notified by the government on 13 March 2020, and the moratorium ended five days later."
+    },
+    {
+      "id": "yes-bank-crisis-q16",
+      "difficulty": "medium",
+      "q": "Before the crisis, the RBI found that Yes Bank had under-reported what?",
+      "options": ["Staff salaries", "Bad loans", "Branch numbers", "Gold reserves"],
+      "answer": 1,
+      "explanation": "The RBI found large gaps between the bad loans Yes Bank reported and those its inspectors assessed."
+    },
+    {
+      "id": "yes-bank-crisis-q17",
+      "difficulty": "medium",
+      "q": "When Rana Kapoor got bail in his last pending case in April 2024, where did the trials against him stand?",
+      "options": ["They had ended in acquittal", "They had been withdrawn", "They were pending", "They had ended in conviction"],
+      "answer": 2,
+      "explanation": "He left jail with the cases undecided; he was accused, not convicted."
+    },
+    {
+      "id": "yes-bank-crisis-q18",
+      "difficulty": "medium",
+      "q": "Which co-operative bank came under RBI curbs in September 2019, months before Yes Bank?",
+      "options": ["Saraswat Bank", "Abhyudaya Bank", "PMC Bank", "Cosmos Bank"],
+      "answer": 2,
+      "explanation": "The curbs on Punjab & Maharashtra Co-operative Bank in 2019 and on Yes Bank in 2020 shook depositors' trust."
+    },
+    {
+      "id": "yes-bank-crisis-q19",
+      "difficulty": "medium",
+      "q": "Who was Governor of the RBI when Yes Bank was placed under a moratorium?",
+      "options": ["Shaktikanta Das", "Sanjay Malhotra", "Urjit Patel", "Raghuram Rajan"],
+      "answer": 0,
+      "explanation": "Shaktikanta Das was RBI Governor from December 2018 to December 2024, through the Yes Bank rescue."
+    },
+    {
+      "id": "yes-bank-crisis-q20",
+      "difficulty": "medium",
+      "q": "With whom did Rana Kapoor co-found Yes Bank?",
+      "options": ["Uday Kotak", "Ashok Kapur", "Deepak Parekh", "Aditya Puri"],
+      "answer": 1,
+      "explanation": "Rana Kapoor and Ashok Kapur founded Yes Bank, which opened in 2004; Kapur died in 2008."
+    },
+    {
+      "id": "yes-bank-crisis-q21",
+      "difficulty": "medium",
+      "q": "In which decade did Yes Bank begin operations?",
+      "options": ["1990s", "2010s", "1980s", "2000s"],
+      "answer": 3,
+      "explanation": "Yes Bank opened in 2004, one of the new private banks licensed after the RBI reopened entry in the early 2000s."
+    },
+    {
+      "id": "yes-bank-crisis-q22",
+      "difficulty": "medium",
+      "q": "Which failure did the RBI cite when it placed Yes Bank under a moratorium?",
+      "options": ["Failing to raise fresh capital", "Failing to open rural branches", "Failing to list on an exchange", "Failing to pay income tax"],
+      "answer": 0,
+      "explanation": "The RBI said the bank's finances had worsened steadily and its efforts to raise capital had not succeeded."
+    },
+    {
+      "id": "yes-bank-crisis-q23",
+      "difficulty": "hard",
+      "q": "Under which section of the Banking Regulation Act did the RBI place Yes Bank under a moratorium?",
+      "options": ["Section 5", "Section 45", "Section 35A", "Section 22"],
+      "answer": 1,
+      "explanation": "Section 45 lets the RBI seek a moratorium on a bank and prepare a scheme to reconstruct or amalgamate it."
+    },
+    {
+      "id": "yes-bank-crisis-q24",
+      "difficulty": "hard",
+      "q": "Before Yes Bank, which private bank was put under moratorium and merged into Oriental Bank of Commerce in 2004?",
+      "options": ["Bank of Madura", "Centurion Bank", "Global Trust Bank", "Times Bank"],
+      "answer": 2,
+      "explanation": "Global Trust Bank of Hyderabad was placed under moratorium and merged into OBC in 2004."
+    },
+    {
+      "id": "yes-bank-crisis-q25",
+      "difficulty": "hard",
+      "q": "Later in 2020, which private bank was placed under moratorium and merged into DBS Bank India?",
+      "options": ["City Union Bank", "Lakshmi Vilas Bank", "Karur Vysya Bank", "Dhanlaxmi Bank"],
+      "answer": 1,
+      "explanation": "Lakshmi Vilas Bank was put under moratorium in November 2020 and merged into DBS Bank India within weeks."
+    },
+    {
+      "id": "yes-bank-crisis-q26",
+      "difficulty": "hard",
+      "q": "According to the CBI, Yes Bank's investments in which housing lender were linked to payments to Kapoor's family firms?",
+      "options": ["DHFL", "HDIL", "Indiabulls Housing", "LIC Housing Finance"],
+      "answer": 0,
+      "explanation": "The CBI alleges Yes Bank put money into DHFL paper while DHFL's promoters paid firms linked to Kapoor; he was accused, not convicted, as of 2026."
+    },
+    {
+      "id": "yes-bank-crisis-q27",
+      "difficulty": "hard",
+      "q": "Rana Kapoor also faced a CBI case over Yes Bank loans to which group of Gautam Thapar?",
+      "options": ["Jaypee Group", "Videocon Group", "Essar Group", "Avantha Group"],
+      "answer": 3,
+      "explanation": "The CBI registered a separate case over loans to companies of Gautam Thapar's Avantha Group."
+    },
+    {
+      "id": "yes-bank-crisis-q28",
+      "difficulty": "hard",
+      "q": "Who was SBI's chairman when it led the Yes Bank rescue?",
+      "options": ["Rajnish Kumar", "Pratip Chaudhuri", "Arundhati Bhattacharya", "Dinesh Kumar Khara"],
+      "answer": 0,
+      "explanation": "Rajnish Kumar headed SBI from 2017 to 2020 and announced its investment in the Yes Bank rescue."
+    },
+    {
+      "id": "yes-bank-crisis-q29",
+      "difficulty": "hard",
+      "q": "How did Yes Bank raise fresh capital from the public in July 2020, after the rescue?",
+      "options": ["A sovereign bond issue", "A follow-on public offer", "A deposit lottery", "A crowdfunding drive"],
+      "answer": 1,
+      "explanation": "Months after the moratorium, Yes Bank sold new shares to the public in a follow-on public offer to rebuild its capital."
+    },
+    {
+      "id": "yes-bank-crisis-q30",
+      "difficulty": "hard",
+      "q": "In which city is Yes Bank headquartered?",
+      "options": ["Gurugram", "Mumbai", "Bengaluru", "New Delhi"],
+      "answer": 1,
+      "explanation": "Yes Bank is run from Mumbai, where the ED questioned Rana Kapoor before arresting him in 2020."
+    }
+  ]
+}

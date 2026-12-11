@@ -1,0 +1,245 @@
+{
+  "cardId": "telugu-ganga",
+  "questions": [
+    {
+      "id": "telugu-ganga-q01",
+      "difficulty": "easy",
+      "q": "The Telugu Ganga Project carries water from which river?",
+      "options": ["Tungabhadra", "Krishna", "Godavari", "Penna"],
+      "answer": 1,
+      "explanation": "Telugu Ganga draws Krishna water from the Srisailam reservoir and carries it south through Rayalaseema and Nellore."
+    },
+    {
+      "id": "telugu-ganga-q02",
+      "difficulty": "easy",
+      "q": "Which city does the Telugu Ganga Project supply with drinking water?",
+      "options": ["Chennai", "Bengaluru", "Hyderabad", "Tirupati"],
+      "answer": 0,
+      "explanation": "The project was built to carry Krishna water to Chennai, then called Madras, while also irrigating land on the way."
+    },
+    {
+      "id": "telugu-ganga-q03",
+      "difficulty": "easy",
+      "q": "Which Tamil Nadu chief minister took up the Telugu Ganga Project with Andhra Pradesh in 1983?",
+      "options": ["J. Jayalalithaa", "C. N. Annadurai", "M. Karunanidhi", "M. G. Ramachandran"],
+      "answer": 3,
+      "explanation": "M. G. Ramachandran was Tamil Nadu's chief minister from 1977 to 1987 and took up the project with N. T. Rama Rao."
+    },
+    {
+      "id": "telugu-ganga-q04",
+      "difficulty": "easy",
+      "q": "The name Telugu Ganga joins the word Telugu with the name of which river?",
+      "options": ["Ganga", "Yamuna", "Kaveri", "Godavari"],
+      "answer": 0,
+      "explanation": "The name likens the Krishna water carried to Chennai to the Ganga; the project itself draws on the Krishna."
+    },
+    {
+      "id": "telugu-ganga-q05",
+      "difficulty": "easy",
+      "q": "Through which region of Andhra Pradesh does the Telugu Ganga canal run before reaching Nellore?",
+      "options": ["Rayalaseema", "Uttarandhra", "Telangana", "Konaseema"],
+      "answer": 0,
+      "explanation": "From Srisailam the canal runs south through Rayalaseema, then through Nellore district towards Tamil Nadu."
+    },
+    {
+      "id": "telugu-ganga-q06",
+      "difficulty": "easy",
+      "q": "Which Prime Minister inaugurated the Telugu Ganga Project in 1983?",
+      "options": ["Charan Singh", "Indira Gandhi", "Morarji Desai", "Rajiv Gandhi"],
+      "answer": 1,
+      "explanation": "Indira Gandhi inaugurated the project on 25 May 1983, a few months after N. T. Rama Rao first became chief minister."
+    },
+    {
+      "id": "telugu-ganga-q07",
+      "difficulty": "easy",
+      "q": "Besides supplying Chennai, what else was the Telugu Ganga Project meant to do?",
+      "options": ["Generate power for Chennai", "Irrigate land along its route", "Carry cargo boats to the sea", "Supply water to Bengaluru"],
+      "answer": 1,
+      "explanation": "The canal system irrigates land in Rayalaseema and Nellore district as well as carrying drinking water to Chennai."
+    },
+    {
+      "id": "telugu-ganga-q08",
+      "difficulty": "easy",
+      "q": "In 1983, when Telugu Ganga was launched, what was Chennai officially called?",
+      "options": ["Madras", "Mylapore", "Kanchipuram", "Fort St George"],
+      "answer": 0,
+      "explanation": "The city was renamed Chennai in 1996; when the project began it was Madras."
+    },
+    {
+      "id": "telugu-ganga-q09",
+      "difficulty": "easy",
+      "q": "Telugu Ganga is a joint project of Andhra Pradesh and which other state?",
+      "options": ["Odisha", "Kerala", "Karnataka", "Tamil Nadu"],
+      "answer": 3,
+      "explanation": "Andhra Pradesh carries the water through its territory, and Tamil Nadu receives it for Chennai."
+    },
+    {
+      "id": "telugu-ganga-q10",
+      "difficulty": "easy",
+      "q": "Which Andhra Pradesh chief minister took up the Telugu Ganga Project in 1983?",
+      "options": ["Kotla Vijaya Bhaskara Reddy", "Marri Chenna Reddy", "N. Chandrababu Naidu", "N. T. Rama Rao"],
+      "answer": 3,
+      "explanation": "N. T. Rama Rao, chief minister from January 1983, took up the project with Tamil Nadu's M. G. Ramachandran."
+    },
+    {
+      "id": "telugu-ganga-q11",
+      "difficulty": "medium",
+      "q": "In which year did the Krishna basin states agree to spare water for Chennai, the agreement Telugu Ganga rests on?",
+      "options": ["1983", "1956", "1977", "1969"],
+      "answer": 2,
+      "explanation": "The 1977 agreement had Maharashtra, Karnataka and Andhra Pradesh each spare Krishna water for the city."
+    },
+    {
+      "id": "telugu-ganga-q12",
+      "difficulty": "medium",
+      "q": "Under the 1977 agreement, how much Krishna water in all were the three states to spare for Chennai?",
+      "options": ["50 tmcft", "30 tmcft", "5 tmcft", "15 tmcft"],
+      "answer": 3,
+      "explanation": "Each of the three states was to give 5 tmcft, 15 tmcft in all; in 1983 the quantity was reduced to 12 tmcft."
+    },
+    {
+      "id": "telugu-ganga-q13",
+      "difficulty": "medium",
+      "q": "Which three states agreed in 1977 to spare Krishna water for Chennai?",
+      "options": ["Maharashtra, Karnataka and Andhra Pradesh", "Odisha, Karnataka and Andhra Pradesh", "Karnataka, Kerala and Andhra Pradesh", "Maharashtra, Goa and Karnataka"],
+      "answer": 0,
+      "explanation": "These were the three Krishna basin states of the time, through which the river flows from the Western Ghats to the Bay of Bengal."
+    },
+    {
+      "id": "telugu-ganga-q14",
+      "difficulty": "medium",
+      "q": "From which reservoir on the Krishna does Telugu Ganga draw its water?",
+      "options": ["Nagarjuna Sagar", "Prakasam Barrage", "Jurala", "Srisailam"],
+      "answer": 3,
+      "explanation": "The water is drawn from the Srisailam reservoir and carried south to Somasila and Kandaleru."
+    },
+    {
+      "id": "telugu-ganga-q15",
+      "difficulty": "medium",
+      "q": "Telugu Ganga water passes through the Somasila reservoir on which river?",
+      "options": ["Godavari", "Penna", "Krishna", "Tungabhadra"],
+      "answer": 1,
+      "explanation": "Somasila dam stands on the Penna in Nellore district; from there water goes on to Kandaleru and then Poondi."
+    },
+    {
+      "id": "telugu-ganga-q16",
+      "difficulty": "medium",
+      "q": "In which district is the Kandaleru reservoir, from which the canal to Chennai starts?",
+      "options": ["Kadapa", "Nellore", "Prakasam", "Chittoor"],
+      "answer": 1,
+      "explanation": "Kandaleru, like Somasila, is in Nellore district; the Kandaleru–Poondi canal runs about 158 km to Tamil Nadu."
+    },
+    {
+      "id": "telugu-ganga-q17",
+      "difficulty": "medium",
+      "q": "The Kandaleru–Poondi canal of Telugu Ganga ends at which reservoir in Tamil Nadu?",
+      "options": ["Vaigai", "Poondi", "Veeranam", "Mettur"],
+      "answer": 1,
+      "explanation": "Poondi reservoir, west of Chennai, receives the Krishna water, which is then sent on to the city's other lakes."
+    },
+    {
+      "id": "telugu-ganga-q18",
+      "difficulty": "medium",
+      "q": "Which party was in power in Andhra Pradesh when the Telugu Ganga Project was taken up?",
+      "options": ["Communist Party of India", "Janata Party", "Telugu Desam Party", "Congress"],
+      "answer": 2,
+      "explanation": "The TDP had won the January 1983 election, and N. T. Rama Rao took up the project months later."
+    },
+    {
+      "id": "telugu-ganga-q19",
+      "difficulty": "medium",
+      "q": "Which party led the Tamil Nadu government that took up Telugu Ganga in 1983?",
+      "options": ["AIADMK", "DMK", "Congress", "PMK"],
+      "answer": 0,
+      "explanation": "M. G. Ramachandran's AIADMK governed Tamil Nadu from 1977 to 1987."
+    },
+    {
+      "id": "telugu-ganga-q20",
+      "difficulty": "medium",
+      "q": "The Tamil Nadu stretch of the Telugu Ganga canal, rebuilt with a trust's help, was renamed what?",
+      "options": ["Sai Ganga", "Kaveri Ganga", "Tamil Ganga", "Krishna Sagar"],
+      "answer": 0,
+      "explanation": "After the Sathya Sai Trust helped rebuild it after 2002, the canal in Tamil Nadu was named Sai Ganga."
+    },
+    {
+      "id": "telugu-ganga-q21",
+      "difficulty": "medium",
+      "q": "Near which town in Maharashtra does the Krishna, the source of Telugu Ganga's water, rise?",
+      "options": ["Trimbakeshwar", "Lonavala", "Mahabaleshwar", "Nashik"],
+      "answer": 2,
+      "explanation": "The Krishna rises near Mahabaleshwar in the Western Ghats; the Godavari rises at Trimbakeshwar near Nashik."
+    },
+    {
+      "id": "telugu-ganga-q22",
+      "difficulty": "medium",
+      "q": "N. T. Rama Rao, who took up Telugu Ganga, had first been sworn in as chief minister in which month of 1983?",
+      "options": ["March", "May", "January", "August"],
+      "answer": 2,
+      "explanation": "NTR was sworn in on 9 January 1983, and Indira Gandhi inaugurated Telugu Ganga that May."
+    },
+    {
+      "id": "telugu-ganga-q23",
+      "difficulty": "hard",
+      "q": "Through which head regulator is Krishna water taken from the Srisailam reservoir into the Telugu Ganga system?",
+      "options": ["Prakasam Barrage", "Sunkesula", "Dowleswaram", "Pothireddypadu"],
+      "answer": 3,
+      "explanation": "The Pothireddypadu head regulator in Kurnool district releases Srisailam water towards the Telugu Ganga canals."
+    },
+    {
+      "id": "telugu-ganga-q24",
+      "difficulty": "hard",
+      "q": "The first Krishna Water Disputes Tribunal, whose award preceded the 1977 agreement, was headed by whom?",
+      "options": ["Brijesh Kumar", "R. S. Bachawat", "V. S. Malimath", "N. P. Singh"],
+      "answer": 1,
+      "explanation": "Justice R. S. Bachawat headed the first Krishna tribunal; Justice Brijesh Kumar headed the second, set up in 2004."
+    },
+    {
+      "id": "telugu-ganga-q25",
+      "difficulty": "hard",
+      "q": "Poondi reservoir, which receives Telugu Ganga water, is also called what?",
+      "options": ["Sathyamoorthy Sagar", "Nizam Sagar", "Gandhi Sagar", "Krishnaraja Sagar"],
+      "answer": 0,
+      "explanation": "Poondi is named Sathyamoorthy Sagar after the Congress leader S. Satyamurti of Madras."
+    },
+    {
+      "id": "telugu-ganga-q26",
+      "difficulty": "hard",
+      "q": "On which date did Indira Gandhi inaugurate the Telugu Ganga Project?",
+      "options": ["15 August 1983", "9 January 1983", "26 January 1984", "25 May 1983"],
+      "answer": 3,
+      "explanation": "The project was inaugurated on 25 May 1983, the date of the second inter-state agreement of that year."
+    },
+    {
+      "id": "telugu-ganga-q27",
+      "difficulty": "hard",
+      "q": "The trust that helped rebuild the canal in Tamil Nadu is based at which town in Andhra Pradesh?",
+      "options": ["Tirupati", "Srisailam", "Puttaparthi", "Mantralayam"],
+      "answer": 2,
+      "explanation": "The Sri Sathya Sai Central Trust is based at Puttaparthi, the home of Sathya Sai Baba, in Rayalaseema."
+    },
+    {
+      "id": "telugu-ganga-q28",
+      "difficulty": "hard",
+      "q": "Who was chief minister of Andhra Pradesh in 1977, when the state agreed to spare Krishna water for Madras?",
+      "options": ["P. V. Narasimha Rao", "Jalagam Vengala Rao", "Kasu Brahmananda Reddy", "Marri Chenna Reddy"],
+      "answer": 1,
+      "explanation": "Jalagam Vengala Rao was chief minister from December 1973 to March 1978, when Marri Chenna Reddy took over."
+    },
+    {
+      "id": "telugu-ganga-q29",
+      "difficulty": "hard",
+      "q": "In 1983 the quantity of Krishna water to be delivered to Chennai was reduced to how much?",
+      "options": ["20 tmcft", "15 tmcft", "12 tmcft", "10 tmcft"],
+      "answer": 2,
+      "explanation": "The 15 tmcft set aside under the 1977 agreement was reduced to 12 tmcft in 1983, the year the project was taken up."
+    },
+    {
+      "id": "telugu-ganga-q30",
+      "difficulty": "hard",
+      "q": "On which river is the Poondi reservoir, the Tamil Nadu end of the Telugu Ganga canal, built?",
+      "options": ["Palar", "Cooum", "Kosasthalaiyar", "Adyar"],
+      "answer": 2,
+      "explanation": "Poondi reservoir was built across the Kosasthalaiyar in Tiruvallur district, west of Chennai."
+    }
+  ]
+}

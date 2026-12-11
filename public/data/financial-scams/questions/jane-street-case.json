@@ -1,0 +1,245 @@
+{
+  "cardId": "jane-street-case",
+  "questions": [
+    {
+      "id": "jane-street-case-q01",
+      "difficulty": "easy",
+      "q": "Which index did SEBI's 2025 interim order chiefly accuse Jane Street of manipulating?",
+      "options": ["Nifty IT", "Bank Nifty", "Nifty Auto", "Nifty Pharma"],
+      "answer": 1,
+      "explanation": "SEBI's allegations centred on the Bank Nifty, an index of large banking shares on which options are heavily traded."
+    },
+    {
+      "id": "jane-street-case-q02",
+      "difficulty": "easy",
+      "q": "In which country is the trading firm Jane Street based?",
+      "options": ["United Kingdom", "Singapore", "Netherlands", "United States"],
+      "answer": 3,
+      "explanation": "Jane Street is a US trading firm, and SEBI's order named four of its group entities."
+    },
+    {
+      "id": "jane-street-case-q03",
+      "difficulty": "easy",
+      "q": "On which days did SEBI allege Jane Street's index manipulation mainly took place?",
+      "options": ["Union Budget days", "Company results days", "Options expiry days", "IPO listing days"],
+      "answer": 2,
+      "explanation": "Expiry day is when options contracts settle, so moving the index on that day can change what the contracts pay."
+    },
+    {
+      "id": "jane-street-case-q04",
+      "difficulty": "easy",
+      "q": "Which regulator issued the 2025 interim order against Jane Street?",
+      "options": ["The RBI", "SEBI", "The NSE", "The ED"],
+      "answer": 1,
+      "explanation": "The Securities and Exchange Board of India acted against four Jane Street entities and impounded about Rs 4,844 crore."
+    },
+    {
+      "id": "jane-street-case-q05",
+      "difficulty": "easy",
+      "q": "What did SEBI's 2025 interim order do with about Rs 4,844 crore of Jane Street's money?",
+      "options": ["Returned it", "Impounded it", "Fined it", "Taxed it"],
+      "answer": 1,
+      "explanation": "Impounding holds money that SEBI alleges was gained unlawfully, so that it cannot be moved while the case goes on."
+    },
+    {
+      "id": "jane-street-case-q06",
+      "difficulty": "easy",
+      "q": "Whose money does Jane Street trade with?",
+      "options": ["The government's", "Its own", "Retail clients'", "Pension savers'"],
+      "answer": 1,
+      "explanation": "Jane Street is a proprietary trading firm: it trades for its own account rather than managing money for the public."
+    },
+    {
+      "id": "jane-street-case-q07",
+      "difficulty": "easy",
+      "q": "Where did Jane Street place the amount SEBI impounded?",
+      "options": ["With the stock exchange", "In Indian government bonds", "With the Supreme Court", "In an escrow account"],
+      "answer": 3,
+      "explanation": "Reports in mid-July 2025 said the firm had deposited the amount in escrow, as SEBI's order required."
+    },
+    {
+      "id": "jane-street-case-q08",
+      "difficulty": "easy",
+      "q": "What kind of derivatives were at the centre of the Jane Street case?",
+      "options": ["Interest rate swaps", "Index options", "Currency futures", "Commodity swaps"],
+      "answer": 1,
+      "explanation": "SEBI alleged that trades in the index's shares and futures were used to move the index while Jane Street held larger options positions."
+    },
+    {
+      "id": "jane-street-case-q09",
+      "difficulty": "easy",
+      "q": "What did SEBI do after Jane Street deposited the impounded amount?",
+      "options": ["Ordered a second deposit", "Doubled the curbs", "Closed the case", "Lifted the trading curbs"],
+      "answer": 3,
+      "explanation": "The curbs were lifted within weeks of the order, while the allegations themselves remained to be decided."
+    },
+    {
+      "id": "jane-street-case-q10",
+      "difficulty": "easy",
+      "q": "In which month of 2025 did SEBI pass its interim order against Jane Street?",
+      "options": ["March", "July", "January", "October"],
+      "answer": 1,
+      "explanation": "The order came on 3 July 2025; the firm deposited the impounded sum in escrow within about two weeks."
+    },
+    {
+      "id": "jane-street-case-q11",
+      "difficulty": "medium",
+      "q": "Which tribunal gave Jane Street partial relief in December 2026?",
+      "options": ["NCLAT", "National Company Law Tribunal", "Debts Recovery Tribunal", "Securities Appellate Tribunal"],
+      "answer": 3,
+      "explanation": "On 9 December 2026 the tribunal directed SEBI to share additional documents with the firm."
+    },
+    {
+      "id": "jane-street-case-q12",
+      "difficulty": "medium",
+      "q": "What was the partial relief Jane Street won from the appellate tribunal in December 2026 about?",
+      "options": ["Access to documents", "Return of its money", "Closing of the case", "Lifting of a ban"],
+      "answer": 0,
+      "explanation": "The tribunal directed SEBI to share more documents, and the main allegations remained to be decided."
+    },
+    {
+      "id": "jane-street-case-q13",
+      "difficulty": "medium",
+      "q": "Who was SEBI's chairman when the interim order against Jane Street was passed in mid-2025?",
+      "options": ["Tuhin Kanta Pandey", "Ajay Tyagi", "U. K. Sinha", "Madhabi Puri Buch"],
+      "answer": 0,
+      "explanation": "Tuhin Kanta Pandey took charge as SEBI's eleventh chairman on 1 March 2025, a few months before the order."
+    },
+    {
+      "id": "jane-street-case-q14",
+      "difficulty": "medium",
+      "q": "What kind of SEBI order, passed before hearing the firm, was issued against Jane Street in 2025?",
+      "options": ["A consent order", "A settlement order", "An ex-parte interim order", "A final order"],
+      "answer": 2,
+      "explanation": "An ex-parte interim order lets SEBI act quickly on what it alleges; it is not a final finding, and the party is heard afterwards."
+    },
+    {
+      "id": "jane-street-case-q15",
+      "difficulty": "medium",
+      "q": "What does F&O, the market segment at issue in the Jane Street case, stand for?",
+      "options": ["Futures and options", "Foreign and overseas", "Fixed and open", "Funds and obligations"],
+      "answer": 0,
+      "explanation": "Index options are traded in the F&O segment, which grew hugely in India in the early 2020s."
+    },
+    {
+      "id": "jane-street-case-q16",
+      "difficulty": "medium",
+      "q": "What is the Bank Nifty, the index at the centre of the Jane Street case?",
+      "options": ["An index of interest rates", "An index of bank bonds", "An index of large banking shares", "An index of all listed firms"],
+      "answer": 2,
+      "explanation": "The Bank Nifty tracks a basket of large banking shares and is one of the most traded bases for options in India."
+    },
+    {
+      "id": "jane-street-case-q17",
+      "difficulty": "medium",
+      "q": "What does an options contract, such as a Bank Nifty option, give its buyer?",
+      "options": ["A duty to buy at the market price", "A share of the exchange's profits", "A right, not a duty, to trade at a set price", "A fixed rate of interest each month"],
+      "answer": 2,
+      "explanation": "The buyer pays a premium for the right; on expiry an index option pays out only if the index has moved past the agreed level."
+    },
+    {
+      "id": "jane-street-case-q18",
+      "difficulty": "medium",
+      "q": "In options trading, what is the expiry day?",
+      "options": ["The day dividends are paid", "The day an index is created", "The day a contract settles", "The day a contract is first sold"],
+      "answer": 2,
+      "explanation": "On expiry day each options contract is settled against the index level, so the closing level decides who gains and who loses."
+    },
+    {
+      "id": "jane-street-case-q19",
+      "difficulty": "medium",
+      "q": "By December 2026, how far had SEBI's case against Jane Street gone?",
+      "options": ["No final finding had been made", "A final order upheld every charge", "The firm was convicted in court", "The case was settled and closed"],
+      "answer": 0,
+      "explanation": "The July 2025 order was interim; in December 2026 the appellate tribunal directed SEBI to share more documents with the firm."
+    },
+    {
+      "id": "jane-street-case-q20",
+      "difficulty": "medium",
+      "q": "In which US city is Jane Street headquartered?",
+      "options": ["Chicago", "San Francisco", "Boston", "New York"],
+      "answer": 3,
+      "explanation": "Jane Street's main office is in New York, and it trades on exchanges around the world."
+    },
+    {
+      "id": "jane-street-case-q21",
+      "difficulty": "medium",
+      "q": "In broad terms, what did SEBI allege Jane Street did?",
+      "options": ["Ran a Ponzi scheme", "Moved an index to profit on options", "Sold shares it did not own", "Traded on stolen client data"],
+      "answer": 1,
+      "explanation": "SEBI alleged that trades in the index's shares and futures pushed it in a direction that helped larger options positions; no final finding had been made by December 2026."
+    },
+    {
+      "id": "jane-street-case-q22",
+      "difficulty": "medium",
+      "q": "Besides impounding money, what did SEBI's 2025 interim order do to Jane Street?",
+      "options": ["Seized its offices", "Revoked its US licence", "Barred it from the market", "Ordered its arrest"],
+      "answer": 2,
+      "explanation": "The interim order barred the four Jane Street entities from the Indian securities market until the deposit was made."
+    },
+    {
+      "id": "jane-street-case-q23",
+      "difficulty": "hard",
+      "q": "From which Act does SEBI draw its power to pass interim orders and impound money, as in the Jane Street case?",
+      "options": ["SEBI Act 1992", "RBI Act 1934", "FEMA 1999", "Companies Act 2013"],
+      "answer": 0,
+      "explanation": "The SEBI Act 1992 lets the regulator pass interim directions, including impounding alleged unlawful gains, while it investigates."
+    },
+    {
+      "id": "jane-street-case-q24",
+      "difficulty": "hard",
+      "q": "How are Bank Nifty options settled on expiry day?",
+      "options": ["In cash", "By delivery of bonds", "By delivery of bank shares", "In gold"],
+      "answer": 0,
+      "explanation": "Index options cannot be settled by handing over an index, so the difference in value is paid in cash."
+    },
+    {
+      "id": "jane-street-case-q25",
+      "difficulty": "hard",
+      "q": "Unlike American-style options, when can Indian index options such as Bank Nifty's be exercised?",
+      "options": ["Only on expiry day", "On any trading day", "Only at month end", "Only on the first day"],
+      "answer": 0,
+      "explanation": "Indian index options are European-style, exercisable only at expiry, which is why the index level at expiry matters so much."
+    },
+    {
+      "id": "jane-street-case-q26",
+      "difficulty": "hard",
+      "q": "On which exchange are the Bank Nifty options at the centre of the Jane Street case traded?",
+      "options": ["Multi Commodity Exchange", "Bombay Stock Exchange", "Metropolitan Stock Exchange", "National Stock Exchange"],
+      "answer": 3,
+      "explanation": "Bank Nifty options trade on the NSE, whose index arm maintains the Nifty family of indices."
+    },
+    {
+      "id": "jane-street-case-q27",
+      "difficulty": "hard",
+      "q": "Which other SEBI case on the NSE, settled in 2026, concerned some traders' faster access to market data?",
+      "options": ["The NSEL crisis", "The Satyam scandal", "The Karvy case", "The NSE co-location case"],
+      "answer": 3,
+      "explanation": "The co-location case ended with the NSE's settlement of about Rs 1,491 crore in July 2026, a year after the Jane Street order."
+    },
+    {
+      "id": "jane-street-case-q28",
+      "difficulty": "hard",
+      "q": "In which city does the Securities Appellate Tribunal, which heard Jane Street's appeal, sit?",
+      "options": ["New Delhi", "Chennai", "Mumbai", "Kolkata"],
+      "answer": 2,
+      "explanation": "SAT sits in Mumbai, close to SEBI and the exchanges, and hears appeals against SEBI's orders."
+    },
+    {
+      "id": "jane-street-case-q29",
+      "difficulty": "hard",
+      "q": "What kind of trading firm is Jane Street, using mathematical models rather than tips?",
+      "options": ["A retail stockbroker", "A quantitative trading firm", "A sovereign wealth fund", "A mutual fund house"],
+      "answer": 1,
+      "explanation": "Quantitative firms use data and computer models to decide trades, often in large volumes and at high speed."
+    },
+    {
+      "id": "jane-street-case-q30",
+      "difficulty": "hard",
+      "q": "Which NSE company maintains indices such as the Bank Nifty?",
+      "options": ["NSE Indices Ltd", "NSE Academy Ltd", "NSE Clearing Ltd", "NSE IFSC Ltd"],
+      "answer": 0,
+      "explanation": "NSE Indices, formerly India Index Services and Products, builds and maintains the Nifty family of indices."
+    }
+  ]
+}

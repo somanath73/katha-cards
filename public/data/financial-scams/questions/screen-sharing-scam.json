@@ -1,0 +1,245 @@
+{
+  "cardId": "screen-sharing-scam",
+  "questions": [
+    {
+      "id": "screen-sharing-scam-q01",
+      "difficulty": "easy",
+      "q": "A caller from \"bank support\" asks you to install an app so they can fix a problem on your phone remotely. What should you do?",
+      "options": ["Install it but watch the screen", "Install it if they know your name", "Refuse and hang up", "Install it and remove it afterwards"],
+      "answer": 2,
+      "explanation": "Banks say they never ask customers to install screen-sharing or remote-access apps, so any such request is a mark of fraud."
+    },
+    {
+      "id": "screen-sharing-scam-q02",
+      "difficulty": "easy",
+      "q": "Why is a screen-sharing app dangerous when installed at a stranger's request?",
+      "options": ["It deletes saved photos and contacts", "It slows down the mobile network", "It drains the phone's battery quickly", "It lets them watch or control the device"],
+      "answer": 3,
+      "explanation": "Once connected, the fake agent can see OTPs and passwords as they appear, and a remote-access app can even operate the phone."
+    },
+    {
+      "id": "screen-sharing-scam-q03",
+      "difficulty": "easy",
+      "q": "According to bank advisories, how often will a genuine bank ask a customer to install a screen-sharing app?",
+      "options": ["Only for KYC updates", "Never", "Only during branch hours", "Only to block a lost card"],
+      "answer": 1,
+      "explanation": "Banks and the RBI's BE(A)WARE booklet warn that no bank asks customers to install screen-sharing or remote-access apps."
+    },
+    {
+      "id": "screen-sharing-scam-q04",
+      "difficulty": "easy",
+      "q": "In a screen-sharing scam, whom does the fraudster usually pretend to be?",
+      "options": ["A delivery rider", "A customer support agent", "A buyer for your sofa", "A lottery official"],
+      "answer": 1,
+      "explanation": "The trick works by posing as support staff who need to \"fix\" a problem, which makes installing an app sound reasonable."
+    },
+    {
+      "id": "screen-sharing-scam-q05",
+      "difficulty": "easy",
+      "q": "CERT-In says the tech-support version of this scam begins with cold calls claiming what?",
+      "options": ["Your gas connection will be cut", "A parcel in your name is seized", "You have won a lottery prize", "Your computer has a virus"],
+      "answer": 3,
+      "explanation": "CERT-In's 2024 advisory describes callers claiming a virus on the computer, then asking for remote access to \"remove\" it."
+    },
+    {
+      "id": "screen-sharing-scam-q06",
+      "difficulty": "easy",
+      "q": "Which bank code do screen-sharing fraudsters most want to see on the victim's screen?",
+      "options": ["The OTP", "The IFSC", "The MICR code", "The SWIFT code"],
+      "answer": 0,
+      "explanation": "IFSC, MICR and SWIFT codes are public bank identifiers; an OTP is the secret that approves a payment, and it can be read off a shared screen."
+    },
+    {
+      "id": "screen-sharing-scam-q07",
+      "difficulty": "easy",
+      "q": "Which national helpline should you call if money is taken after a fake agent used a screen-sharing app?",
+      "options": ["1909", "1915", "1930", "14448"],
+      "answer": 2,
+      "explanation": "1930 is the national cyber-fraud helpline; 1915 is the consumer helpline and 1909 is for spam calls."
+    },
+    {
+      "id": "screen-sharing-scam-q08",
+      "difficulty": "easy",
+      "q": "What is CERT-In's advice about installing remote-access software at someone's request?",
+      "options": ["Only after an OTP check", "Only do it for bank staff", "Never do it, for anyone", "Only on a computer, not a phone"],
+      "answer": 2,
+      "explanation": "CERT-In's 2024 advisory says never to install remote-access software for anyone, because it gives complete control of the device."
+    },
+    {
+      "id": "screen-sharing-scam-q09",
+      "difficulty": "easy",
+      "q": "You have already installed an app at a caller's request and shared your screen. What should you do next?",
+      "options": ["Restart the phone and carry on", "Remove it and alert your bank", "Keep it in case they call back", "Share the next OTP to cancel it"],
+      "answer": 1,
+      "explanation": "Uninstalling the app cuts the connection, and the bank can block cards and transactions; any loss should then go to 1930."
+    },
+    {
+      "id": "screen-sharing-scam-q10",
+      "difficulty": "easy",
+      "q": "On which national website can a screen-sharing fraud be reported online?",
+      "options": ["uidai.gov.in", "cybercrime.gov.in", "sebi.gov.in", "epfindia.gov.in"],
+      "answer": 1,
+      "explanation": "The National Cyber Crime Reporting Portal, cybercrime.gov.in, takes complaints about online financial fraud alongside the 1930 helpline."
+    },
+    {
+      "id": "screen-sharing-scam-q11",
+      "difficulty": "medium",
+      "q": "Which agency's October 2024 advisory warns that remote-access software gives \"complete control\" of a device?",
+      "options": ["CERT-In", "TRAI", "SEBI", "NPCI"],
+      "answer": 0,
+      "explanation": "CERT-In's \"Preventing Online Scams\" advisory covers tech-support, phishing, job and other scams."
+    },
+    {
+      "id": "screen-sharing-scam-q12",
+      "difficulty": "medium",
+      "q": "What can a remote-access app let a fraudster do that a simple screen-sharing app cannot?",
+      "options": ["Read on-screen OTPs", "Watch you type", "Operate the device", "See the screen"],
+      "answer": 2,
+      "explanation": "Screen-sharing shows the fraudster your screen; remote access goes further and lets them work the phone or computer themselves."
+    },
+    {
+      "id": "screen-sharing-scam-q13",
+      "difficulty": "medium",
+      "q": "Screen-sharing scams often begin when a person rings a \"helpline\" number found where?",
+      "options": ["In the bank's official app", "On the back of their bank card", "On their bank statement", "In online search results"],
+      "answer": 3,
+      "explanation": "Fake customer-care numbers are planted in search results and social media; genuine numbers come from the bank's app, website, card or statement."
+    },
+    {
+      "id": "screen-sharing-scam-q14",
+      "difficulty": "medium",
+      "q": "A caller says your UPI app has a fault, asks you to install an app and then read out a code. What is the safe step?",
+      "options": ["Hang up and call the bank's official number", "Install the app but keep the code secret", "Read the code but skip the app install", "Ask the caller for an employee ID first"],
+      "answer": 0,
+      "explanation": "Calling back on a number from the bank's own app or website puts you in touch with real staff; an employee ID given by a caller proves nothing."
+    },
+    {
+      "id": "screen-sharing-scam-q15",
+      "difficulty": "medium",
+      "q": "Which RBI booklet of 2022 warns against installing screen-sharing apps at a caller's request?",
+      "options": ["BE(A)WARE", "MuleHunter", "Sachet", "Daksh"],
+      "answer": 0,
+      "explanation": "BE(A)WARE describes common fraud methods; Daksh is RBI's supervisory system and Sachet its portal for unregulated deposit-taking."
+    },
+    {
+      "id": "screen-sharing-scam-q16",
+      "difficulty": "medium",
+      "q": "Besides the OTP, which card detail should never be shown or read out to a support caller?",
+      "options": ["The CVV", "The card network's name", "The bank's website address", "The bank's customer-care number"],
+      "answer": 0,
+      "explanation": "Official advice is never to share an OTP, card number, CVV or expiry date with anyone, whatever reason they give."
+    },
+    {
+      "id": "screen-sharing-scam-q17",
+      "difficulty": "medium",
+      "q": "Which of these gives away a fake support agent?",
+      "options": ["They ask you to install an app", "They give a complaint number", "They speak in your language", "They call in office hours"],
+      "answer": 0,
+      "explanation": "Real support staff do not ask customers to install remote-access tools; a polite manner or a \"ticket number\" proves nothing."
+    },
+    {
+      "id": "screen-sharing-scam-q18",
+      "difficulty": "medium",
+      "q": "In RBI's 2024 caution on KYC frauds, what do the fraudsters ask customers to install through links?",
+      "options": ["Unverified apps", "Bank passbooks", "SIM cards", "Card readers"],
+      "answer": 0,
+      "explanation": "The RBI's February 2024 caution says KYC fraudsters send links to unverified apps, the same route used in screen-sharing scams."
+    },
+    {
+      "id": "screen-sharing-scam-q19",
+      "difficulty": "medium",
+      "q": "If a customer gives away an OTP to a fake agent, how does RBI's 2017 liability rule treat the loss until it is reported?",
+      "options": ["The app maker bears it", "It is split equally", "The customer bears it", "The bank bears it all"],
+      "answer": 2,
+      "explanation": "Where a loss follows the customer's own negligence, such as sharing credentials, the customer bears it until reporting it to the bank."
+    },
+    {
+      "id": "screen-sharing-scam-q20",
+      "difficulty": "medium",
+      "q": "You received a suspicious \"tech support\" call but lost no money. Where can you report it?",
+      "options": ["The Income Tax e-filing site", "SEBI's SCORES portal", "Chakshu on Sanchar Saathi", "RBI's Sachet portal"],
+      "answer": 2,
+      "explanation": "Chakshu, on the telecom department's Sanchar Saathi platform, takes reports of suspected fraud calls and messages where no money was lost."
+    },
+    {
+      "id": "screen-sharing-scam-q21",
+      "difficulty": "medium",
+      "q": "Where should you take your bank's helpline number from, to avoid reaching a fake support agent?",
+      "options": ["The first search result online", "A comment on social media", "A number the caller gives you", "The bank's official app or website"],
+      "answer": 3,
+      "explanation": "Official advice is to use only numbers from the bank's own app, website, card or statement; fake numbers circulate online."
+    },
+    {
+      "id": "screen-sharing-scam-q22",
+      "difficulty": "medium",
+      "q": "What is the \"golden hour\" that police stress after a screen-sharing fraud?",
+      "options": ["The hour each day when banks process refunds", "The early window when a report can freeze money", "The time a remote session stays connected", "The period before an app can be uninstalled"],
+      "answer": 1,
+      "explanation": "Quick reports on 1930 reach banks while the money may yet be traced and held, so the first hour after a fraud matters most."
+    },
+    {
+      "id": "screen-sharing-scam-q23",
+      "difficulty": "hard",
+      "q": "CERT-In's 2024 advisory groups the \"your computer has a virus\" cold call under which kind of scam?",
+      "options": ["Parcel scam", "Tech-support scam", "Loan scam", "Lottery scam"],
+      "answer": 1,
+      "explanation": "The advisory lists tech-support scams alongside phishing, lottery, parcel and loan scams, each with its own warning signs."
+    },
+    {
+      "id": "screen-sharing-scam-q24",
+      "difficulty": "hard",
+      "q": "What does RBI call fraud by phone calls that impersonate bank, e-wallet or telecom staff?",
+      "options": ["Smishing", "Skimming", "Phishing", "Vishing"],
+      "answer": 3,
+      "explanation": "Vishing, or voice phishing, is the phone version; smishing uses SMS and phishing uses spoofed emails or messages."
+    },
+    {
+      "id": "screen-sharing-scam-q25",
+      "difficulty": "hard",
+      "q": "What does CERT stand for in CERT-In?",
+      "options": ["Cyber Enforcement and Response Team", "Central Electronic Records Team", "Computer Emergency Response Team", "Computer Emergency Reporting Taskforce"],
+      "answer": 2,
+      "explanation": "CERT-In is the Indian Computer Emergency Response Team, the national agency for cyber-security incidents under MeitY."
+    },
+    {
+      "id": "screen-sharing-scam-q26",
+      "difficulty": "hard",
+      "q": "Under a TRAI direction of November 2025, banks' service and transaction calls must come from which number series?",
+      "options": ["1909", "1600", "1930", "140"],
+      "answer": 1,
+      "explanation": "Calls from RBI-, SEBI- and PFRDA-regulated entities move to the 1600 series; 140 is for promotional calls and 1909 for spam complaints."
+    },
+    {
+      "id": "screen-sharing-scam-q27",
+      "difficulty": "hard",
+      "q": "RBI required banks' websites to move to which domain by 31 October 2025, to help customers spot real bank sites?",
+      "options": [".bank.com", ".rbi.in", ".gov.in", ".bank.in"],
+      "answer": 3,
+      "explanation": "The .bank.in domain, registered through IDRBT, lets customers check that a bank site, and the helpline number on it, is genuine."
+    },
+    {
+      "id": "screen-sharing-scam-q28",
+      "difficulty": "hard",
+      "q": "CERT-In, which warns against installing remote-access software, comes under which Union ministry?",
+      "options": ["Home Affairs", "Communications", "Finance", "Electronics and Information Technology"],
+      "answer": 3,
+      "explanation": "CERT-In is part of MeitY, while the 1930 helpline and cybercrime portal are run by I4C under the Home Ministry."
+    },
+    {
+      "id": "screen-sharing-scam-q29",
+      "difficulty": "hard",
+      "q": "Calls to 1930 about money lost in such frauds feed which system, set up in 2021, linking police and banks?",
+      "options": ["CERSAI", "CFCFRMS", "CEIR", "CRILC"],
+      "answer": 1,
+      "explanation": "The Citizen Financial Cyber Fraud Reporting and Management System lets banks and police put quick holds on defrauded money."
+    },
+    {
+      "id": "screen-sharing-scam-q30",
+      "difficulty": "hard",
+      "q": "Which other scam on this deck often leads victims to a fake agent who then asks them to install an app?",
+      "options": ["Fake helpline numbers", "Pyramid schemes", "Card skimming", "Pump and dump"],
+      "answer": 0,
+      "explanation": "People searching online for a customer-care number can reach a planted fake one, whose \"agent\" asks for card details or an app install."
+    }
+  ]
+}

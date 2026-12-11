@@ -6,14 +6,21 @@
 #   iOS:
 #     - Add an App Store Connect API key integration and name it "KathaCards_ASC".
 #     - Register the bundle id com.kathacards.app in your Apple account.
-#     - Set APP_STORE_APPLE_ID below to your app's numeric Apple ID.
+#     - Add a distribution certificate and an App Store provisioning profile for
+#       that bundle id under Code signing identities.
 #   Android:
 #     - Upload your upload keystore and name the reference "KathaCardsKeystore".
-#     - Wire it into android/app/build.gradle (signingConfigs) using the
+#       android/app/build.gradle already signs the release with it, through the
 #       CM_KEYSTORE_PATH / CM_KEYSTORE_PASSWORD / CM_KEY_ALIAS / CM_KEY_PASSWORD
-#       variables Codemagic injects — see the snippet at the bottom of this file.
+#       variables Codemagic injects.
 #     - Add a Google Play service-account JSON to a variable group "google_play"
-#       as GCLOUD_SERVICE_ACCOUNT_CREDENTIALS.
+#       as GCLOUD_SERVICE_ACCOUNT_CREDENTIALS. Google Play takes the very first
+#       upload of an app only by hand, in the Play Console: download that build's
+#       .aab from Codemagic and upload it there once.
+#
+# Build numbers: both stores refuse an upload whose number is not higher than the
+# last one. Each workflow stamps the build with Codemagic's own counter
+# ($PROJECT_BUILD_NUMBER, which rises with every build of this app).
 
 workflows:
   # ---------------------------------------------------------------------------
@@ -29,8 +36,7 @@ workflows:
         bundle_identifier: com.kathacards.app
       vars:
         BUNDLE_ID: "com.kathacards.app"
-        APP_STORE_APPLE_ID: 0000000000 # <-- replace with your app's numeric Apple ID
-      node: 20
+      node: 22 # the Capacitor 8 command-line tool needs Node 22 or newer
       xcode: latest
     scripts:
       - name: Install dependencies
@@ -41,6 +47,10 @@ workflows:
           npx cap sync ios
       - name: Set up code signing
         script: xcode-project use-profiles
+      - name: Set the build number
+        script: |
+          cd ios/App
+          agvtool new-version -all $PROJECT_BUILD_NUMBER
       - name: Build IPA
         script: |
           xcode-project build-ipa \
@@ -69,8 +79,8 @@ workflows:
         - google_play # provides GCLOUD_SERVICE_ACCOUNT_CREDENTIALS
       vars:
         PACKAGE_NAME: "com.kathacards.app"
-      node: 20
-      java: 17
+      node: 22 # the Capacitor 8 command-line tool needs Node 22 or newer
+      java: 21 # Capacitor 8 and the purchase library compile for Java 21
     scripts:
       - name: Install dependencies
         script: npm ci
@@ -81,7 +91,7 @@ workflows:
       - name: Build signed release bundle
         script: |
           cd android
-          ./gradlew bundleRelease
+          ./gradlew bundleRelease -PversionCode=$PROJECT_BUILD_NUMBER
     artifacts:
       - android/app/build/outputs/**/*.aab
     publishing:
@@ -92,26 +102,3 @@ workflows:
       email:
         recipients:
           - somanath73@gmail.com
-# -----------------------------------------------------------------------------
-# Android signing snippet — add inside android/app/build.gradle so gradle picks
-# up the keystore Codemagic injects. (Capacitor's default project is unsigned.)
-#
-#   android {
-#       ...
-#       signingConfigs {
-#           release {
-#               if (System.getenv("CM_KEYSTORE_PATH")) {
-#                   storeFile file(System.getenv("CM_KEYSTORE_PATH"))
-#                   storePassword System.getenv("CM_KEYSTORE_PASSWORD")
-#                   keyAlias System.getenv("CM_KEY_ALIAS")
-#                   keyPassword System.getenv("CM_KEY_PASSWORD")
-#               }
-#           }
-#       }
-#       buildTypes {
-#           release {
-#               signingConfig signingConfigs.release
-#               ...
-#           }
-#       }
-#   }

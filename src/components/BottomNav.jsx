@@ -1,4 +1,5 @@
 import { sfx } from '../lib/sound'
+import { useI18n } from '../i18n'
 
 // Mobile-only bottom tab bar (the app-style nav from the design mockup).
 // Tabs: Home · Decks · Daily Challenge (coming soon) · Premium. No leaderboard,
@@ -28,14 +29,15 @@ function Tab({ id, label, on, soon, onClick }) {
 }
 
 export default function BottomNav({ active, premium, dailyLoading, onHome, onDecks, onDaily, onPremium }) {
+  const { t } = useI18n()
   return (
-    <nav className="bnav" aria-label="Primary">
-      <Tab id="home" label="Home" on={active === 'home'} onClick={() => { sfx('nav'); onHome() }} />
-      <Tab id="decks" label="Decks" on={active === 'decks'} onClick={() => { sfx('nav'); onDecks() }} />
-      <Tab id="daily" label="Daily Challenge" on={dailyLoading} onClick={() => { sfx('open'); onDaily() }} />
+    <nav className="bnav" aria-label={t('nav.primary')}>
+      <Tab id="home" label={t('nav.home')} on={active === 'home'} onClick={() => { sfx('nav'); onHome() }} />
+      <Tab id="decks" label={t('nav.decks')} on={active === 'decks'} onClick={() => { sfx('nav'); onDecks() }} />
+      <Tab id="daily" label={t('nav.daily')} on={dailyLoading} onClick={() => { sfx('open'); onDaily() }} />
       <Tab
         id="premium"
-        label="Premium"
+        label={t('nav.premium')}
         on={premium}
         onClick={() => { sfx('open'); onPremium() }}
       />

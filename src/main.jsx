@@ -3,8 +3,11 @@ import ReactDOM from 'react-dom/client'
 import { Capacitor } from '@capacitor/core'
 import App from './App'
 import { configureIAP } from './lib/iap'
+import { I18nProvider, bootLang } from './i18n'
 import './styles/global.css'
 import './styles/dashboard.css'
+import './styles/i18n.css'
+import './styles/account.css'
 
 // Native-only setup (no-ops on the web build). Plugins are dynamically imported
 // so the web bundle never pulls in native code.
@@ -48,8 +51,14 @@ if (
   })
 }
 
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>,
-)
+// The saved language's text is fetched before the first paint (English is in the
+// main bundle, so the default costs nothing).
+bootLang().then((lang) => {
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    <React.StrictMode>
+      <I18nProvider initial={lang}>
+        <App />
+      </I18nProvider>
+    </React.StrictMode>,
+  )
+})

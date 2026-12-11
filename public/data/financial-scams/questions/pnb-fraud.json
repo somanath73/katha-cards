@@ -1,0 +1,245 @@
+{
+  "cardId": "pnb-fraud",
+  "questions": [
+    {
+      "id": "pnb-fraud-q01",
+      "difficulty": "easy",
+      "q": "Which diamond jeweller is accused, with Mehul Choksi, in the PNB fraud case?",
+      "options": ["Vijay Mallya", "Subrata Roy", "Nirav Modi", "Rana Kapoor"],
+      "answer": 2,
+      "explanation": "PNB said in 2018 that about Rs 13,000 crore had been raised for firms of Nirav Modi and Mehul Choksi; the CBI named both as accused."
+    },
+    {
+      "id": "pnb-fraud-q02",
+      "difficulty": "easy",
+      "q": "What kind of bank documents were misused in the PNB fraud?",
+      "options": ["Bankers' receipts", "Letters of undertaking", "Fixed deposit receipts", "Demand drafts"],
+      "answer": 1,
+      "explanation": "PNB found that letters of undertaking had been issued without being entered in its own systems."
+    },
+    {
+      "id": "pnb-fraud-q03",
+      "difficulty": "easy",
+      "q": "Which country ordered Nirav Modi's extradition to India in 2021?",
+      "options": ["Belgium", "Antigua and Barbuda", "United Arab Emirates", "United Kingdom"],
+      "answer": 3,
+      "explanation": "Britain ordered his extradition in 2021 after he had been held in London since March 2019."
+    },
+    {
+      "id": "pnb-fraud-q04",
+      "difficulty": "easy",
+      "q": "In which country was Mehul Choksi arrested in 2025?",
+      "options": ["Switzerland", "Belgium", "Dominica", "United Kingdom"],
+      "answer": 1,
+      "explanation": "Choksi was arrested in Antwerp in April 2025 on India's extradition request."
+    },
+    {
+      "id": "pnb-fraud-q05",
+      "difficulty": "easy",
+      "q": "In which city was the PNB branch at the centre of the fraud?",
+      "options": ["New Delhi", "Mumbai", "Kolkata", "Surat"],
+      "answer": 1,
+      "explanation": "The letters of undertaking were issued at a Mumbai branch of Punjab National Bank."
+    },
+    {
+      "id": "pnb-fraud-q06",
+      "difficulty": "easy",
+      "q": "In which year did Punjab National Bank disclose the fraud?",
+      "options": ["2012", "2021", "2018", "2015"],
+      "answer": 2,
+      "explanation": "PNB disclosed the fraud early in 2018, and it was soon put at about Rs 13,000 crore."
+    },
+    {
+      "id": "pnb-fraud-q07",
+      "difficulty": "easy",
+      "q": "What business were Nirav Modi and Mehul Choksi in?",
+      "options": ["Diamonds and jewellery", "Real estate", "Airlines", "Steel"],
+      "answer": 0,
+      "explanation": "Both ran large groups dealing in diamonds and jewellery, and their firms imported gems on credit backed by PNB's letters."
+    },
+    {
+      "id": "pnb-fraud-q08",
+      "difficulty": "easy",
+      "q": "Which central agency registered the criminal case on PNB's complaint?",
+      "options": ["The NIA", "The SFIO", "The NCB", "The CBI"],
+      "answer": 3,
+      "explanation": "The CBI took up the criminal case and the ED a money-laundering case."
+    },
+    {
+      "id": "pnb-fraud-q09",
+      "difficulty": "easy",
+      "q": "Which law, passed in 2018, targets accused people who leave India to escape trial for big economic offences?",
+      "options": ["Fugitive Economic Offenders Act", "Benami Transactions Act", "Prevention of Money Laundering Act", "Black Money Act"],
+      "answer": 0,
+      "explanation": "The Act, which followed an ordinance in April 2018, lets courts declare such people fugitives and confiscate their property."
+    },
+    {
+      "id": "pnb-fraud-q10",
+      "difficulty": "easy",
+      "q": "In which city was Nirav Modi held from March 2019?",
+      "options": ["Geneva", "London", "Antwerp", "Dubai"],
+      "answer": 1,
+      "explanation": "He was arrested in London in March 2019 and fought extradition through the British courts."
+    },
+    {
+      "id": "pnb-fraud-q11",
+      "difficulty": "medium",
+      "q": "Which PNB branch issued the letters of undertaking at the centre of the fraud?",
+      "options": ["Nariman Point", "Brady House", "Andheri East", "Worli"],
+      "answer": 1,
+      "explanation": "The Brady House branch in south Mumbai issued the letters, which were not entered in the bank's core banking system."
+    },
+    {
+      "id": "pnb-fraud-q12",
+      "difficulty": "medium",
+      "q": "Through which messaging network were the PNB letters of undertaking sent to other banks abroad?",
+      "options": ["UPI", "RTGS", "NEFT", "SWIFT"],
+      "answer": 3,
+      "explanation": "The letters went out over the SWIFT network, which at the time was not linked to the bank's core banking records."
+    },
+    {
+      "id": "pnb-fraud-q13",
+      "difficulty": "medium",
+      "q": "What did the RBI do in March 2018 about letters of undertaking for import credit?",
+      "options": ["Handed them to SEBI", "Discontinued them", "Made them compulsory", "Doubled their limit"],
+      "answer": 1,
+      "explanation": "After the PNB fraud the RBI stopped banks issuing letters of undertaking and letters of comfort for trade credit for imports."
+    },
+    {
+      "id": "pnb-fraud-q14",
+      "difficulty": "medium",
+      "q": "Which jewellery group was headed by Mehul Choksi?",
+      "options": ["Shrenuj", "Winsome", "Firestar", "Gitanjali"],
+      "answer": 3,
+      "explanation": "Gitanjali Gems was Choksi's flagship listed company."
+    },
+    {
+      "id": "pnb-fraud-q15",
+      "difficulty": "medium",
+      "q": "Nirav Modi was declared a fugitive economic offender in December 2019, the second person after whom?",
+      "options": ["Lalit Modi", "Sanjay Bhandari", "Vijay Mallya", "Mehul Choksi"],
+      "answer": 2,
+      "explanation": "Vijay Mallya was declared the first fugitive economic offender in January 2019, and Nirav Modi the second in December 2019."
+    },
+    {
+      "id": "pnb-fraud-q16",
+      "difficulty": "medium",
+      "q": "Which Caribbean country's citizenship had Mehul Choksi taken before the PNB fraud came out?",
+      "options": ["Saint Lucia", "Dominica", "Antigua and Barbuda", "Grenada"],
+      "answer": 2,
+      "explanation": "Choksi took Antiguan citizenship in 2017 through its investment programme, shortly before the fraud was disclosed."
+    },
+    {
+      "id": "pnb-fraud-q17",
+      "difficulty": "medium",
+      "q": "Which European court refused Nirav Modi's application in July 2026?",
+      "options": ["International Criminal Court", "International Court of Justice", "European Court of Justice", "European Court of Human Rights"],
+      "answer": 3,
+      "explanation": "The court in Strasbourg turned down his application around 6 July 2026."
+    },
+    {
+      "id": "pnb-fraud-q18",
+      "difficulty": "medium",
+      "q": "In which Belgian city were the arrest warrants against Mehul Choksi upheld by an appeal court in October 2025?",
+      "options": ["Antwerp", "Ghent", "Liege", "Brussels"],
+      "answer": 0,
+      "explanation": "The Antwerp Court of Appeal upheld the warrants on 17 October 2025."
+    },
+    {
+      "id": "pnb-fraud-q19",
+      "difficulty": "medium",
+      "q": "What is a letter of undertaking, the instrument misused in the PNB fraud?",
+      "options": ["A bank's guarantee for a client's loan abroad", "A cheque that cannot be cancelled", "A licence to import diamonds", "A certificate of a fixed deposit"],
+      "answer": 0,
+      "explanation": "A letter of undertaking lets a client borrow from another bank's overseas branch, with the issuing bank promising to pay if the client does not."
+    },
+    {
+      "id": "pnb-fraud-q20",
+      "difficulty": "medium",
+      "q": "After the PNB fraud, the RBI told banks to link the SWIFT network with what?",
+      "options": ["The income tax database", "The stock exchanges", "Their core banking systems", "The Aadhaar database"],
+      "answer": 2,
+      "explanation": "Letters sent over SWIFT without entry in the core banking system were the gap at the heart of the fraud."
+    },
+    {
+      "id": "pnb-fraud-q21",
+      "difficulty": "medium",
+      "q": "Which central agency took up the money-laundering side of the PNB fraud?",
+      "options": ["The Enforcement Directorate", "The National Investigation Agency", "The Intelligence Bureau", "The Narcotics Control Bureau"],
+      "answer": 0,
+      "explanation": "The ED pursues money laundering under the PMLA and sought to have both men declared fugitive economic offenders."
+    },
+    {
+      "id": "pnb-fraud-q22",
+      "difficulty": "medium",
+      "q": "In April 2026, what did a court in Antwerp advise the Belgian government on Mehul Choksi?",
+      "options": ["Release him without conditions", "Grant him asylum", "Allow extradition on most charges", "Try him in Belgium"],
+      "answer": 2,
+      "explanation": "On 3 April 2026 the court advised extradition on six of the seven charges, leaving the decision to the Belgian government."
+    },
+    {
+      "id": "pnb-fraud-q23",
+      "difficulty": "hard",
+      "q": "Which UK Home Secretary signed Nirav Modi's extradition order in April 2021?",
+      "options": ["Priti Patel", "Suella Braverman", "Theresa May", "Sajid Javid"],
+      "answer": 0,
+      "explanation": "The order was signed on 15 April 2021, about two months after a London court ruled in favour of extradition."
+    },
+    {
+      "id": "pnb-fraud-q24",
+      "difficulty": "hard",
+      "q": "Which Belgian court rejected Mehul Choksi's appeal against his arrest in December 2025?",
+      "options": ["Council of State", "Court of Cassation", "Court of Appeal", "Constitutional Court"],
+      "answer": 1,
+      "explanation": "The Court of Cassation, Belgium's highest ordinary court, rejected his appeal on 9 December 2025."
+    },
+    {
+      "id": "pnb-fraud-q25",
+      "difficulty": "hard",
+      "q": "In which year did the High Court in London dismiss Nirav Modi's appeal against extradition?",
+      "options": ["2022", "2024", "2019", "2020"],
+      "answer": 0,
+      "explanation": "His appeal failed in 2022, and in March 2026 the High Court refused to reopen it."
+    },
+    {
+      "id": "pnb-fraud-q26",
+      "difficulty": "hard",
+      "q": "In which month of 2026 did the High Court in London refuse to reopen Nirav Modi's extradition appeal?",
+      "options": ["March", "June", "October", "January"],
+      "answer": 0,
+      "explanation": "The refusal of 25 March 2026 was followed by the European Court of Human Rights turning down his application in July."
+    },
+    {
+      "id": "pnb-fraud-q27",
+      "difficulty": "hard",
+      "q": "Which company was Nirav Modi's main diamond firm, named in the PNB fraud?",
+      "options": ["Shrenuj and Company", "Firestar Diamond", "Gitanjali Gems", "Winsome Diamonds"],
+      "answer": 1,
+      "explanation": "Firestar Diamond and its group firms imported gems on credit backed by the PNB letters of undertaking."
+    },
+    {
+      "id": "pnb-fraud-q28",
+      "difficulty": "hard",
+      "q": "The PNB letters of undertaking backed what kind of credit for the jewellers' firms?",
+      "options": ["Farm loans", "Long-term home loans", "Credit card limits", "Short-term credit for imports"],
+      "answer": 3,
+      "explanation": "Overseas branches of Indian banks lent against the letters to pay for imports, expecting PNB to pay if the firms did not."
+    },
+    {
+      "id": "pnb-fraud-q29",
+      "difficulty": "hard",
+      "q": "In which city is Punjab National Bank headquartered?",
+      "options": ["Chandigarh", "Mumbai", "Lahore", "New Delhi"],
+      "answer": 3,
+      "explanation": "PNB, founded in Lahore in 1894, is headquartered in New Delhi."
+    },
+    {
+      "id": "pnb-fraud-q30",
+      "difficulty": "hard",
+      "q": "In which month of 2025 was Mehul Choksi arrested?",
+      "options": ["July", "October", "April", "January"],
+      "answer": 2,
+      "explanation": "He was arrested around 11-12 April 2025, and Belgian courts then examined India's extradition request."
+    }
+  ]
+}

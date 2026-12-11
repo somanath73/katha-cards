@@ -1,0 +1,245 @@
+{
+  "cardId": "upi-collect-request-scam",
+  "questions": [
+    {
+      "id": "upi-collect-request-scam-q01",
+      "difficulty": "easy",
+      "q": "When do you need to enter your UPI PIN?",
+      "options": ["Only when sending money", "Both to send and to receive", "Only when receiving money", "Whenever you open the app"],
+      "answer": 0,
+      "explanation": "NPCI's rule is simple: a UPI PIN is needed only to send money, never to receive it."
+    },
+    {
+      "id": "upi-collect-request-scam-q02",
+      "difficulty": "easy",
+      "q": "A \"buyer\" sends a UPI request and says entering your PIN will credit his payment to you. What really happens?",
+      "options": ["Your account gets verified", "Money leaves your account", "Nothing happens at all", "Money arrives in your account"],
+      "answer": 1,
+      "explanation": "Entering the PIN approves a payment from you, so the \"buyer\" receives your money instead of paying you."
+    },
+    {
+      "id": "upi-collect-request-scam-q03",
+      "difficulty": "easy",
+      "q": "From which month did NPCI stop person-to-person UPI collect requests?",
+      "options": ["April 2016", "March 2024", "October 2025", "January 2020"],
+      "answer": 2,
+      "explanation": "NPCI announced that person-to-person collect requests would not be processed in UPI from 1 October 2025."
+    },
+    {
+      "id": "upi-collect-request-scam-q04",
+      "difficulty": "easy",
+      "q": "Which organisation runs UPI in India?",
+      "options": ["SIDBI", "NABARD", "SEBI", "NPCI"],
+      "answer": 3,
+      "explanation": "The National Payments Corporation of India built and runs UPI, the system behind most of India's mobile payments."
+    },
+    {
+      "id": "upi-collect-request-scam-q05",
+      "difficulty": "easy",
+      "q": "Whom does the UPI request trickster usually pretend to be?",
+      "options": ["A tax inspector", "A buyer or a refund agent", "A census officer", "A job recruiter"],
+      "answer": 1,
+      "explanation": "The fake buyer or refund agent claims to be sending money, then sends a request that actually takes money."
+    },
+    {
+      "id": "upi-collect-request-scam-q06",
+      "difficulty": "easy",
+      "q": "Which helpline should you call if a UPI request trick takes your money?",
+      "options": ["1930", "14448", "1915", "1909"],
+      "answer": 0,
+      "explanation": "1930 is the national cyber-fraud helpline; a quick call helps banks hold the money before it moves on."
+    },
+    {
+      "id": "upi-collect-request-scam-q07",
+      "difficulty": "easy",
+      "q": "Your UPI app shows \"Enter PIN to pay Rs 5,000\" after someone promised you a refund. What should you do?",
+      "options": ["Ask them to resend it", "Enter the PIN to get the refund", "Enter a wrong PIN to test it", "Decline the request"],
+      "answer": 3,
+      "explanation": "The screen itself says \"pay\"; a genuine refund never needs your PIN, so decline and report the sender."
+    },
+    {
+      "id": "upi-collect-request-scam-q08",
+      "difficulty": "easy",
+      "q": "Do you need to scan a QR code to receive money?",
+      "options": ["Only from strangers", "Yes, always", "No, scanning is only for paying", "Only for large amounts"],
+      "answer": 2,
+      "explanation": "RBI's BE(A)WARE booklet warns never to scan a QR code to receive money, because scanning and entering a PIN pays."
+    },
+    {
+      "id": "upi-collect-request-scam-q09",
+      "difficulty": "easy",
+      "q": "A caller says he sent you money \"by mistake\" and sends a request to return it. What should you check first?",
+      "options": ["The caller's tone of voice", "The caller's screenshot", "Your own bank balance or statement", "The caller's ID card"],
+      "answer": 2,
+      "explanation": "CERT-In lists mistaken-transfer tricks among common scams; check your own account, because the \"transfer\" may never have happened."
+    },
+    {
+      "id": "upi-collect-request-scam-q10",
+      "difficulty": "easy",
+      "q": "What does UPI stand for?",
+      "options": ["Unique Payer Identity", "Unified Payments Interface", "United Payments Initiative", "Universal Payment Index"],
+      "answer": 1,
+      "explanation": "The Unified Payments Interface links bank accounts to mobile apps so money can move instantly with a phone."
+    },
+    {
+      "id": "upi-collect-request-scam-q11",
+      "difficulty": "medium",
+      "q": "After NPCI's October 2025 change, which kind of UPI collect request continued?",
+      "options": ["Requests from abroad only", "No collect requests at all", "Merchant collect requests", "Person-to-person requests"],
+      "answer": 2,
+      "explanation": "NPCI stopped only person-to-person collect requests; merchant collect requests to customers continued."
+    },
+    {
+      "id": "upi-collect-request-scam-q12",
+      "difficulty": "medium",
+      "q": "What is the name of NPCI's safety campaign reminding users that a PIN is never needed to receive money?",
+      "options": ["Jago Grahak Jago", "UPI Safety Shield", "Mutual Funds Sahi Hai", "RBI Kehta Hai"],
+      "answer": 1,
+      "explanation": "NPCI's UPI Safety Shield explains that the PIN is entered only to send money."
+    },
+    {
+      "id": "upi-collect-request-scam-q13",
+      "difficulty": "medium",
+      "q": "In which year was UPI launched?",
+      "options": ["2019", "2013", "2010", "2016"],
+      "answer": 3,
+      "explanation": "UPI was launched in 2016 and soon became the most used way of making digital payments in India."
+    },
+    {
+      "id": "upi-collect-request-scam-q14",
+      "difficulty": "medium",
+      "q": "What is the name of NPCI's own UPI app?",
+      "options": ["Google Pay", "Paytm", "BHIM", "PhonePe"],
+      "answer": 2,
+      "explanation": "BHIM was launched by NPCI in December 2016; the other apps are run by private companies on the same UPI system."
+    },
+    {
+      "id": "upi-collect-request-scam-q15",
+      "difficulty": "medium",
+      "q": "How many digits can a UPI PIN have?",
+      "options": ["Eight", "Three", "Ten", "Four or six"],
+      "answer": 3,
+      "explanation": "Users set a four- or six-digit UPI PIN, a secret that should never be shared with anyone, bank staff included."
+    },
+    {
+      "id": "upi-collect-request-scam-q16",
+      "difficulty": "medium",
+      "q": "A caller from \"your bank\" asks for your UPI PIN to fix a problem. What should you do?",
+      "options": ["Refuse, as banks never ask for it", "Share only the first two digits", "Share it, since it is the bank", "Share it, then change it later"],
+      "answer": 0,
+      "explanation": "Banks never ask for a UPI PIN, password or OTP; whoever asks for one is a fraudster."
+    },
+    {
+      "id": "upi-collect-request-scam-q17",
+      "difficulty": "medium",
+      "q": "You entered your PIN on a fake buyer's request. Why must you report it at once?",
+      "options": ["Your PIN stops working after a day", "NPCI refunds only same-day cases", "The request expires in an hour", "Banks may freeze the money in time"],
+      "answer": 3,
+      "explanation": "Reporting on 1930 quickly alerts banks to hold the money, and the \"golden hour\" gives the best chance of stopping it."
+    },
+    {
+      "id": "upi-collect-request-scam-q18",
+      "difficulty": "medium",
+      "q": "Who are frequent targets of the fake-buyer UPI request trick?",
+      "options": ["Sellers on online marketplaces", "Shopkeepers using card machines", "Students paying school fees", "Pensioners at bank counters"],
+      "answer": 0,
+      "explanation": "People selling goods online are told the buyer is paying by UPI, then sent a request that takes money instead."
+    },
+    {
+      "id": "upi-collect-request-scam-q19",
+      "difficulty": "medium",
+      "q": "You need a refund from an online shop. Where should you look up its customer care number?",
+      "options": ["Its official website or app", "The first internet search result", "A number someone texts you", "A social media comment"],
+      "answer": 0,
+      "explanation": "Fake customer care numbers in search listings often lead to a \"refund agent\" who sends a UPI request."
+    },
+    {
+      "id": "upi-collect-request-scam-q20",
+      "difficulty": "medium",
+      "q": "On which national portal can a UPI fraud be reported online?",
+      "options": ["sancharsaathi.gov.in", "scores.sebi.gov.in", "cybercrime.gov.in", "npci.org.in"],
+      "answer": 2,
+      "explanation": "The National Cyber Crime Reporting Portal takes complaints of financial cyber fraud, alongside the 1930 helpline."
+    },
+    {
+      "id": "upi-collect-request-scam-q21",
+      "difficulty": "medium",
+      "q": "What does CERT-In advise before paying by scanning a QR code?",
+      "options": ["Enter your PIN before scanning", "Scan it twice to be sure", "Ask for a printed copy of it", "Check the payee's name shown"],
+      "answer": 3,
+      "explanation": "Checking that the name shown matches the person or shop you mean to pay catches a swapped or fake QR code."
+    },
+    {
+      "id": "upi-collect-request-scam-q22",
+      "difficulty": "medium",
+      "q": "What is a UPI \"collect request\"?",
+      "options": ["A refund already credited", "A request asking you to pay", "A notice that money arrived", "A bank balance alert"],
+      "answer": 1,
+      "explanation": "A collect request asks the receiver to approve a payment with their PIN; approving it sends money out."
+    },
+    {
+      "id": "upi-collect-request-scam-q23",
+      "difficulty": "hard",
+      "q": "A collect request is a \"pull\" payment. What is a payment you start yourself called?",
+      "options": ["A push payment", "A deferred payment", "A batch payment", "A mandate payment"],
+      "answer": 0,
+      "explanation": "In a push payment you send money yourself; in a pull payment someone else asks you to approve a debit."
+    },
+    {
+      "id": "upi-collect-request-scam-q24",
+      "difficulty": "hard",
+      "q": "A \"refund agent\" asks you to install a screen-sharing app so he can guide your UPI refund. What does CERT-In's 2024 advisory say?",
+      "options": ["Install it only on a spare phone", "Install it, then remove it after the refund", "Install it only if he says he is from a bank", "Never install remote-access apps for anyone"],
+      "answer": 3,
+      "explanation": "CERT-In warns never to install remote access software at anyone's request, because it hands over complete control of the device."
+    },
+    {
+      "id": "upi-collect-request-scam-q25",
+      "difficulty": "hard",
+      "q": "NPCI was set up as an initiative of RBI and which banking body?",
+      "options": ["NABARD", "Indian Banks' Association", "Institute of Banking Personnel Selection", "State Bank of India"],
+      "answer": 1,
+      "explanation": "NPCI was promoted by RBI and the Indian Banks' Association to run retail payment systems such as UPI and RuPay."
+    },
+    {
+      "id": "upi-collect-request-scam-q26",
+      "difficulty": "hard",
+      "q": "Which RBI booklet says that if an app asks for a PIN to complete a transaction, you are sending money?",
+      "options": ["Jago Grahak Jago", "RBI Kehta Hai", "BE(A)WARE", "Mutual Funds Sahi Hai"],
+      "answer": 2,
+      "explanation": "RBI's BE(A)WARE booklet of 2022 describes common frauds and how to spot them, including PIN requests."
+    },
+    {
+      "id": "upi-collect-request-scam-q27",
+      "difficulty": "hard",
+      "q": "In which month of 2025 did NPCI issue the circular ending person-to-person collect requests?",
+      "options": ["December", "July", "January", "March"],
+      "answer": 1,
+      "explanation": "NPCI's circular of 29 July 2025 said person-to-person collect requests would not be processed from 1 October 2025."
+    },
+    {
+      "id": "upi-collect-request-scam-q28",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 rules, an unauthorised electronic debit caused by a third party carries zero liability if reported within how many working days?",
+      "options": ["Three", "Thirty", "Ten", "Seven"],
+      "answer": 0,
+      "explanation": "Zero liability applies when a third-party breach without customer fault is reported within three working days."
+    },
+    {
+      "id": "upi-collect-request-scam-q29",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 rules on unauthorised electronic transactions, who bears the burden of proving customer liability?",
+      "options": ["The bank", "The police", "The customer", "NPCI"],
+      "answer": 0,
+      "explanation": "The bank must prove a customer's liability, and must give a shadow credit within ten working days of a report."
+    },
+    {
+      "id": "upi-collect-request-scam-q30",
+      "difficulty": "hard",
+      "q": "NPCI warns users about strangers who send links or QR codes promising what?",
+      "options": ["Delivery updates", "Rewards or cashback", "Bank statements", "Tax forms"],
+      "answer": 1,
+      "explanation": "NPCI's fraud-awareness advice is that a link or QR code promising a reward usually leads to a payment, not a credit."
+    }
+  ]
+}

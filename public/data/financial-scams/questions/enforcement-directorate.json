@@ -1,0 +1,245 @@
+{
+  "cardId": "enforcement-directorate",
+  "questions": [
+    {
+      "id": "enforcement-directorate-q01",
+      "difficulty": "easy",
+      "q": "Which crime is the Enforcement Directorate best known for investigating?",
+      "options": ["Drug smuggling at sea", "Murder", "Money laundering", "Election fraud"],
+      "answer": 2,
+      "explanation": "The ED investigates money laundering under the PMLA and breaches of foreign-exchange law under FEMA."
+    },
+    {
+      "id": "enforcement-directorate-q02",
+      "difficulty": "easy",
+      "q": "Under which law does the Enforcement Directorate investigate money laundering?",
+      "options": ["Indian Penal Code 1860", "Companies Act 2013", "Right to Information Act 2005", "Prevention of Money Laundering Act 2002"],
+      "answer": 3,
+      "explanation": "The PMLA, in force since 1 July 2005, makes money laundering an offence and lets the ED attach property linked to crime."
+    },
+    {
+      "id": "enforcement-directorate-q03",
+      "difficulty": "easy",
+      "q": "The Enforcement Directorate is part of which Union ministry?",
+      "options": ["Ministry of Home Affairs", "Ministry of Finance", "Ministry of Law and Justice", "Ministry of External Affairs"],
+      "answer": 1,
+      "explanation": "The ED sits in the Department of Revenue of the Finance Ministry, unlike the CBI, which comes under the Personnel Ministry."
+    },
+    {
+      "id": "enforcement-directorate-q04",
+      "difficulty": "easy",
+      "q": "Which law on foreign exchange does the Enforcement Directorate enforce?",
+      "options": ["SEBI Act 1992", "Banking Regulation Act 1949", "FEMA 1999", "Customs Act 1962"],
+      "answer": 2,
+      "explanation": "The Foreign Exchange Management Act 1999 governs dealings in foreign currency, and the ED investigates its breaches."
+    },
+    {
+      "id": "enforcement-directorate-q05",
+      "difficulty": "easy",
+      "q": "In which year did the Enforcement Directorate begin, as an enforcement unit?",
+      "options": ["1971", "1956", "1947", "1991"],
+      "answer": 1,
+      "explanation": "It began on 1 May 1956 as an 'Enforcement Unit' for foreign-exchange law, and turned 70 on 1 May 2026."
+    },
+    {
+      "id": "enforcement-directorate-q06",
+      "difficulty": "easy",
+      "q": "What can the Enforcement Directorate do to property it believes is linked to crime?",
+      "options": ["Tax it at a special rate", "Hand it to the complainant", "Auction it on the same day", "Attach it"],
+      "answer": 3,
+      "explanation": "The ED can provisionally attach property it believes to be the proceeds of crime; an Adjudicating Authority then rules on it."
+    },
+    {
+      "id": "enforcement-directorate-q07",
+      "difficulty": "easy",
+      "q": "Where are the headquarters of the Enforcement Directorate?",
+      "options": ["Kolkata", "New Delhi", "Chennai", "Mumbai"],
+      "answer": 1,
+      "explanation": "The ED is headquartered in New Delhi, with zonal offices across the country."
+    },
+    {
+      "id": "enforcement-directorate-q08",
+      "difficulty": "easy",
+      "q": "Which businessman was the first person declared a fugitive economic offender, in January 2019, on the ED's application?",
+      "options": ["Vijay Mallya", "Nirav Modi", "Mehul Choksi", "Lalit Modi"],
+      "answer": 0,
+      "explanation": "A special PMLA court in Mumbai declared Vijay Mallya a fugitive economic offender on 5 January 2019."
+    },
+    {
+      "id": "enforcement-directorate-q09",
+      "difficulty": "easy",
+      "q": "What does PMLA stand for?",
+      "options": ["Public Money Lending Act", "Protection of Monetary Loans Act", "Prohibition of Market Losses Act", "Prevention of Money Laundering Act"],
+      "answer": 3,
+      "explanation": "The Prevention of Money Laundering Act was passed in 2002 and took effect in 2005."
+    },
+    {
+      "id": "enforcement-directorate-q10",
+      "difficulty": "easy",
+      "q": "In November 2026, the ED arrested Saurabh Chandrakar, accused in which case, after his extradition?",
+      "options": ["The Sahara refund case", "The Mahadev betting app case", "The Satyam accounts case", "The PNB loan fraud case"],
+      "answer": 1,
+      "explanation": "The CBI brought him back from Oman on 1 November 2026, and the ED arrested him on 13 November 2026."
+    },
+    {
+      "id": "enforcement-directorate-q11",
+      "difficulty": "medium",
+      "q": "Which foreign-exchange law did the ED's forerunner, set up in 1956, first enforce?",
+      "options": ["FERA 1947", "Customs Act 1962", "PMLA 2002", "FEMA 1999"],
+      "answer": 0,
+      "explanation": "The Enforcement Unit was formed to enforce the Foreign Exchange Regulation Act 1947, long before FEMA replaced FERA."
+    },
+    {
+      "id": "enforcement-directorate-q12",
+      "difficulty": "medium",
+      "q": "Which Act did FEMA 1999 replace?",
+      "options": ["MRTP Act", "SEBI Act", "COFEPOSA", "FERA"],
+      "answer": 3,
+      "explanation": "FEMA replaced the Foreign Exchange Regulation Act, making most foreign-exchange breaches civil matters rather than crimes."
+    },
+    {
+      "id": "enforcement-directorate-q13",
+      "difficulty": "medium",
+      "q": "From which date did the PMLA come into force?",
+      "options": ["1 July 2005", "26 January 2000", "1 April 2002", "1 July 2024"],
+      "answer": 0,
+      "explanation": "Passed in 2002, the Prevention of Money Laundering Act took effect on 1 July 2005."
+    },
+    {
+      "id": "enforcement-directorate-q14",
+      "difficulty": "medium",
+      "q": "In which 2022 case did the Supreme Court uphold the main provisions of the PMLA?",
+      "options": ["Maneka Gandhi v Union of India", "SBI v Rajesh Agarwal", "Vijay Madanlal Choudhary v Union of India", "Bikram Chatterji v Union of India"],
+      "answer": 2,
+      "explanation": "The ruling of 27 July 2022 upheld the ED's key powers under the PMLA; review petitions were pending in 2026."
+    },
+    {
+      "id": "enforcement-directorate-q15",
+      "difficulty": "medium",
+      "q": "What is the ED's internal case record, roughly its equivalent of a police FIR, called?",
+      "options": ["STR", "MLAT", "CDR", "ECIR"],
+      "answer": 3,
+      "explanation": "An Enforcement Case Information Report is recorded when the ED opens a money-laundering case."
+    },
+    {
+      "id": "enforcement-directorate-q16",
+      "difficulty": "medium",
+      "q": "Under the PMLA, which body rules on whether the ED's provisional attachment of property should stand?",
+      "options": ["The Adjudicating Authority", "The Central Vigilance Commission", "The Lok Pal", "The Election Commission"],
+      "answer": 0,
+      "explanation": "The Adjudicating Authority confirms or rejects attachments, while special courts try the money-laundering cases."
+    },
+    {
+      "id": "enforcement-directorate-q17",
+      "difficulty": "medium",
+      "q": "Which courts try cases of money laundering under the PMLA?",
+      "options": ["Special courts", "Consumer commissions", "Lok Adalats", "Family courts"],
+      "answer": 0,
+      "explanation": "Sessions courts designated as special courts under the PMLA try money-laundering offences."
+    },
+    {
+      "id": "enforcement-directorate-q18",
+      "difficulty": "medium",
+      "q": "Who was the second person declared a fugitive economic offender, in December 2019?",
+      "options": ["Nirav Modi", "Mehul Choksi", "Vijay Mallya", "Sanjay Bhandari"],
+      "answer": 0,
+      "explanation": "Nirav Modi, accused in the PNB fraud, was declared a fugitive economic offender on 5 December 2019."
+    },
+    {
+      "id": "enforcement-directorate-q19",
+      "difficulty": "medium",
+      "q": "In March 2020, the ED arrested the co-founder of which bank, days after the RBI placed the bank under a moratorium?",
+      "options": ["Lakshmi Vilas Bank", "ICICI Bank", "Yes Bank", "Punjab National Bank"],
+      "answer": 2,
+      "explanation": "The ED arrested Rana Kapoor in March 2020; he got bail in his last pending case in April 2024, and the trials were pending."
+    },
+    {
+      "id": "enforcement-directorate-q20",
+      "difficulty": "medium",
+      "q": "In January 2022, the ED arrested C. Parthasarathy, chairman of which stockbroking group?",
+      "options": ["Motilal Oswal", "Sharekhan", "Karvy", "Zerodha"],
+      "answer": 2,
+      "explanation": "The ED attached about Rs 1,984.84 crore in the Karvy case; the accused were later granted bail."
+    },
+    {
+      "id": "enforcement-directorate-q21",
+      "difficulty": "medium",
+      "q": "Which official became the ED's full director in August 2024?",
+      "options": ["Praveen Sood", "Sanjay Kumar Mishra", "Rahul Navin", "Karnal Singh"],
+      "answer": 2,
+      "explanation": "Rahul Navin had been director-in-charge since September 2023 and became director on 14 August 2024; Praveen Sood headed the CBI."
+    },
+    {
+      "id": "enforcement-directorate-q22",
+      "difficulty": "medium",
+      "q": "In April 2025, the ED searched the premises of which company's promoters under FEMA?",
+      "options": ["Maruti Suzuki", "Hindustan Unilever", "Infosys", "Gensol Engineering"],
+      "answer": 3,
+      "explanation": "The searches on 24 April 2025 followed SEBI's interim order of 15 April 2025 against Gensol and its promoters."
+    },
+    {
+      "id": "enforcement-directorate-q23",
+      "difficulty": "hard",
+      "q": "In which department was the ED's forerunner, the Enforcement Unit, first placed in 1956?",
+      "options": ["Department of Revenue", "Department of Economic Affairs", "Department of Commerce", "Department of Personnel"],
+      "answer": 1,
+      "explanation": "The unit began in the Department of Economic Affairs and moved to the Department of Revenue in 1960."
+    },
+    {
+      "id": "enforcement-directorate-q24",
+      "difficulty": "hard",
+      "q": "In which year was the Enforcement Unit renamed the Enforcement Directorate?",
+      "options": ["1957", "1973", "1999", "1960"],
+      "answer": 0,
+      "explanation": "The unit set up in May 1956 took the name Enforcement Directorate in 1957, three years before its move to the Revenue Department."
+    },
+    {
+      "id": "enforcement-directorate-q25",
+      "difficulty": "hard",
+      "q": "Under the Fugitive Economic Offenders Act 2018, the offences covered must involve at least how much money?",
+      "options": ["Rs 10 lakh", "Rs 10,000 crore", "Rs 100 crore", "Rs 1 crore"],
+      "answer": 2,
+      "explanation": "The Act applies to a person with a warrant for a scheduled offence of Rs 100 crore or more who has left India or refuses to return."
+    },
+    {
+      "id": "enforcement-directorate-q26",
+      "difficulty": "hard",
+      "q": "In July 2025, which tribunal upheld the ED's attachment in the ICICI–Videocon loan case, finding a quid pro quo?",
+      "options": ["The appellate tribunal under SAFEMA", "The National Green Tribunal", "The Armed Forces Tribunal", "The Securities Appellate Tribunal"],
+      "answer": 0,
+      "explanation": "The ruling of 22 July 2025 upheld the attachment; the accused were on bail and no trial verdict had been given."
+    },
+    {
+      "id": "enforcement-directorate-q27",
+      "difficulty": "hard",
+      "q": "In which deposit-scheme case did the ED arrest the group's chairman Gautam Kundu in March 2015?",
+      "options": ["Agri Gold", "Rose Valley", "PACL", "Saradha"],
+      "answer": 1,
+      "explanation": "The ED says Rose Valley raised about Rs 17,520 crore; Gautam Kundu is accused, and no conviction had been recorded by 2026."
+    },
+    {
+      "id": "enforcement-directorate-q28",
+      "difficulty": "hard",
+      "q": "In 2025, courts released assets attached by the ED to the victims of which Andhra Pradesh-based deposit scheme?",
+      "options": ["Speak Asia", "Sahara", "Saradha", "Agri Gold"],
+      "answer": 3,
+      "explanation": "Orders of February and June 2025 released attached Agri Gold assets for restitution, while the PMLA trial was pending."
+    },
+    {
+      "id": "enforcement-directorate-q29",
+      "difficulty": "hard",
+      "q": "How does a breach of FEMA mainly differ from money laundering under the PMLA?",
+      "options": ["FEMA breaches need a state's consent", "FEMA breaches are mainly civil", "FEMA breaches go to Lok Adalats", "FEMA breaches are tried by SEBI"],
+      "answer": 1,
+      "explanation": "FEMA mostly provides for penalties rather than prosecution, whereas money laundering under the PMLA is a criminal offence."
+    },
+    {
+      "id": "enforcement-directorate-q30",
+      "difficulty": "hard",
+      "q": "Under which law can a special PMLA court declare someone a fugitive and confiscate property, on the ED's application?",
+      "options": ["Extradition Act 1962", "Fugitive Economic Offenders Act 2018", "Passports Act 1967", "Benami Transactions Act 1988"],
+      "answer": 1,
+      "explanation": "The Act, preceded by an ordinance in April 2018, lets courts confiscate a fugitive's property and bar civil claims."
+    }
+  ]
+}

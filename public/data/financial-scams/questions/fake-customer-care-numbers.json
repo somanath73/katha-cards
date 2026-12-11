@@ -1,0 +1,245 @@
+{
+  "cardId": "fake-customer-care-numbers",
+  "questions": [
+    {
+      "id": "fake-customer-care-numbers-q01",
+      "difficulty": "easy",
+      "q": "Where do fraudsters typically plant fake customer-care numbers for banks, airlines and delivery firms?",
+      "options": ["Printed bank passbooks", "Companies' official apps", "Search results and social media", "The back of debit cards"],
+      "answer": 2,
+      "explanation": "Fraudsters post fake numbers where hurried people look, so a search for \"customer care\" can lead straight to them."
+    },
+    {
+      "id": "fake-customer-care-numbers-q02",
+      "difficulty": "easy",
+      "q": "From where should you take a company's helpline number?",
+      "options": ["Its official app, website or statement", "A comment under a social media post", "A number shared in a chat group", "The top result in a web search"],
+      "answer": 0,
+      "explanation": "Official advice is to use only numbers from the company's own app, website or statement, because numbers found online may be fake."
+    },
+    {
+      "id": "fake-customer-care-numbers-q03",
+      "difficulty": "easy",
+      "q": "When someone rings a fake helpline, what is the \"agent\" likely to ask for?",
+      "options": ["A written letter of complaint", "The original purchase receipt", "A visit to the nearest branch", "Card details or an app install"],
+      "answer": 3,
+      "explanation": "The fake agent asks for card details, OTPs or PINs, or asks the caller to install an app that hands over control of the phone."
+    },
+    {
+      "id": "fake-customer-care-numbers-q04",
+      "difficulty": "easy",
+      "q": "Your flight is cancelled; you search online for the airline's number, and the \"agent\" asks for your card PIN to process a refund. What should you do?",
+      "options": ["Give the PIN, then change it later", "Give only the first two digits", "Hang up; refunds never need a PIN", "Give the PIN so the refund is fast"],
+      "answer": 2,
+      "explanation": "A PIN is never needed to receive a refund; hang up and contact the airline through its official app or website."
+    },
+    {
+      "id": "fake-customer-care-numbers-q05",
+      "difficulty": "easy",
+      "q": "Which national helpline should you call if money is taken after you rang a fake customer-care number?",
+      "options": ["1915", "1909", "1930", "14448"],
+      "answer": 2,
+      "explanation": "1930 is the national cyber-fraud helpline; 1915 is the consumer helpline, where genuine service complaints go."
+    },
+    {
+      "id": "fake-customer-care-numbers-q06",
+      "difficulty": "easy",
+      "q": "Besides search results and social media, where do official warnings say fake helpline numbers may appear?",
+      "options": ["Map listings", "Bank passbooks", "Official apps", "Card statements"],
+      "answer": 0,
+      "explanation": "Business listings on maps can be edited, so a fake number can sit beside a real company's name."
+    },
+    {
+      "id": "fake-customer-care-numbers-q07",
+      "difficulty": "easy",
+      "q": "A \"customer-care agent\" asks you to install an app so they can sort out your complaint. What does RBI's BE(A)WARE booklet say?",
+      "options": ["Never install apps at a caller's request", "Install it only on a second phone", "Install it but keep the call short", "Install it if the agent sounds polite"],
+      "answer": 0,
+      "explanation": "Remote-access and screen-sharing apps let fraudsters watch OTPs and passwords, so no caller should ever be allowed to have you install one."
+    },
+    {
+      "id": "fake-customer-care-numbers-q08",
+      "difficulty": "easy",
+      "q": "Where on your own debit card can you usually find your bank's genuine helpline number?",
+      "options": ["On the magnetic stripe", "On the back of the card", "In the hologram", "Inside the chip"],
+      "answer": 1,
+      "explanation": "Banks print their customer-care number on the card itself, a far safer source than any number found through a web search."
+    },
+    {
+      "id": "fake-customer-care-numbers-q09",
+      "difficulty": "easy",
+      "q": "Which kinds of businesses do official warnings say have fake helpline numbers posted online?",
+      "options": ["Only government departments", "Only small local shops", "Only foreign companies", "Banks, airlines and delivery firms"],
+      "answer": 3,
+      "explanation": "Fraudsters copy the helplines of any business people urgently need to reach, from banks to airlines to courier firms."
+    },
+    {
+      "id": "fake-customer-care-numbers-q10",
+      "difficulty": "easy",
+      "q": "On which national website can a fake-helpline fraud be reported online?",
+      "options": ["sancharsaathi.gov.in", "incometax.gov.in", "cybercrime.gov.in", "consumerhelpline.gov.in"],
+      "answer": 2,
+      "explanation": "Financial cyber fraud goes to cybercrime.gov.in or 1930; the consumer helpline handles genuine service complaints, and Sanchar Saathi suspected fraud calls."
+    },
+    {
+      "id": "fake-customer-care-numbers-q11",
+      "difficulty": "medium",
+      "q": "Which central bodies have cautioned that numbers found through internet search may be fraudulent?",
+      "options": ["RBI and I4C", "CBI and ED", "SEBI and IRDAI", "TRAI and NPCI"],
+      "answer": 0,
+      "explanation": "The RBI and the Indian Cyber Crime Coordination Centre advise taking helpline numbers only from official websites or apps."
+    },
+    {
+      "id": "fake-customer-care-numbers-q12",
+      "difficulty": "medium",
+      "q": "Under a TRAI direction of November 2025, service and transaction calls from banks must come from which number series?",
+      "options": ["140", "1600", "1800", "1930"],
+      "answer": 1,
+      "explanation": "Banks and other RBI-, SEBI- and PFRDA-regulated entities must use 1600-series numbers, so customers can recognise genuine service calls."
+    },
+    {
+      "id": "fake-customer-care-numbers-q13",
+      "difficulty": "medium",
+      "q": "Which number series is reserved for promotional calls in India?",
+      "options": ["1098", "140", "1930", "1600"],
+      "answer": 1,
+      "explanation": "Promotional calls use the 140 series and can be blocked through Do-Not-Disturb; 1600-series service calls cannot be blocked that way."
+    },
+    {
+      "id": "fake-customer-care-numbers-q14",
+      "difficulty": "medium",
+      "q": "RBI required banks to move their websites to which domain by 31 October 2025, so customers can tell real sites from copies?",
+      "options": [".bank.com", ".gov.in", ".rbi.in", ".bank.in"],
+      "answer": 3,
+      "explanation": "A helpline number taken from a site ending in .bank.in comes from the bank's verified website rather than a copy."
+    },
+    {
+      "id": "fake-customer-care-numbers-q15",
+      "difficulty": "medium",
+      "q": "You suspect a number listed online as a bank helpline is fake, but you have lost no money. Where can you report it?",
+      "options": ["RBI's Sachet portal", "SEBI's SCORES portal", "Chakshu on Sanchar Saathi", "The RBI Ombudsman"],
+      "answer": 2,
+      "explanation": "Chakshu, on the telecom department's Sanchar Saathi platform, takes reports of suspected fraud calls and messages."
+    },
+    {
+      "id": "fake-customer-care-numbers-q16",
+      "difficulty": "medium",
+      "q": "Where can you complain about unwanted spam calls and messages, or set Do-Not-Disturb preferences?",
+      "options": ["1098", "1930", "1915", "1909"],
+      "answer": 3,
+      "explanation": "Calling or texting 1909, or using the TRAI DND app, handles spam complaints; 1930 is for money lost to cyber fraud."
+    },
+    {
+      "id": "fake-customer-care-numbers-q17",
+      "difficulty": "medium",
+      "q": "Which other scam on this deck often follows a call to a fake helpline, when the \"agent\" asks you to install an app?",
+      "options": ["Screen-sharing app scam", "Pump and dump", "Pyramid scheme", "Card skimming"],
+      "answer": 0,
+      "explanation": "Once a screen-sharing or remote-access app is installed, the fake agent can watch OTPs and passwords or even operate the phone."
+    },
+    {
+      "id": "fake-customer-care-numbers-q18",
+      "difficulty": "medium",
+      "q": "Which official RBI public-awareness campaign warns customers about frauds such as fake helplines?",
+      "options": ["Cyber Dost", "RBI Kehta Hai", "Sanchar Saathi", "Jago Grahak Jago"],
+      "answer": 1,
+      "explanation": "RBI Kehta Hai is the Reserve Bank's awareness campaign; Jago Grahak Jago is a consumer-affairs campaign and Cyber Dost an I4C handle."
+    },
+    {
+      "id": "fake-customer-care-numbers-q19",
+      "difficulty": "medium",
+      "q": "Which details most help a complaint on cybercrime.gov.in after a fake-helpline fraud?",
+      "options": ["None, if the agent seemed genuine", "Only the first name the agent gave", "Only the date on which you called", "The number called and transaction IDs"],
+      "answer": 3,
+      "explanation": "The portal asks for transaction IDs, screenshots, phone numbers and links, which help police trace the accounts the money went to."
+    },
+    {
+      "id": "fake-customer-care-numbers-q20",
+      "difficulty": "medium",
+      "q": "Under RBI's 2017 rule, a customer has zero liability for an unauthorised transaction from a third-party breach reported within how many working days?",
+      "options": ["Three", "Thirty", "Ten", "Seven"],
+      "answer": 0,
+      "explanation": "Zero liability applies if the customer was not negligent; sharing a PIN or OTP with a fake agent can count as negligence."
+    },
+    {
+      "id": "fake-customer-care-numbers-q21",
+      "difficulty": "medium",
+      "q": "Why are fake helpline numbers effective for fraudsters?",
+      "options": ["Victims call them, so they trust them", "They always use toll-free numbers", "They are listed in banks' own apps", "They are printed on real bank cards"],
+      "answer": 0,
+      "explanation": "Because the victim makes the call, they believe they have reached the real company and lower their guard."
+    },
+    {
+      "id": "fake-customer-care-numbers-q22",
+      "difficulty": "medium",
+      "q": "Which RBI booklet, released in March 2022, explains common fraud methods including requests for card details and app installs?",
+      "options": ["MuleHunter", "BE(A)WARE", "Sachet", "Daksh"],
+      "answer": 1,
+      "explanation": "BE(A)WARE explains frauds in plain language; Daksh is RBI's supervisory system and MuleHunter its mule-account detection tool."
+    },
+    {
+      "id": "fake-customer-care-numbers-q23",
+      "difficulty": "hard",
+      "q": "Which police forces were among those that issued advisories against googling customer-care numbers?",
+      "options": ["Goa and Puducherry", "Kerala and Hyderabad", "Delhi and Kolkata", "Assam and Sikkim"],
+      "answer": 1,
+      "explanation": "Police in Kerala and Hyderabad, as well as SBI, warned people that customer-care numbers found through searches can be fake."
+    },
+    {
+      "id": "fake-customer-care-numbers-q24",
+      "difficulty": "hard",
+      "q": "Which bank was among those that warned customers against using customer-care numbers found through internet searches?",
+      "options": ["SIDBI", "State Bank of India", "NABARD", "Reserve Bank of India"],
+      "answer": 1,
+      "explanation": "SBI, the country's largest bank, joined police in warning customers to take helpline numbers only from official sources."
+    },
+    {
+      "id": "fake-customer-care-numbers-q25",
+      "difficulty": "hard",
+      "q": "By what date did TRAI's direction require commercial banks to move service and transaction calls to the 1600 series?",
+      "options": ["1 January 2026", "1 July 2027", "1 October 2024", "1 April 2025"],
+      "answer": 0,
+      "explanation": "Commercial banks had until 1 January 2026; other regulated entities such as NBFCs, mutual funds and brokers followed by March 2026."
+    },
+    {
+      "id": "fake-customer-care-numbers-q26",
+      "difficulty": "hard",
+      "q": "Which institution is the registrar for the .bank.in domain that RBI asked banks to adopt?",
+      "options": ["NIXI", "IDRBT", "NPCI", "CERT-In"],
+      "answer": 1,
+      "explanation": "The Institute for Development and Research in Banking Technology registers .bank.in names, so only real banks can hold them."
+    },
+    {
+      "id": "fake-customer-care-numbers-q27",
+      "difficulty": "hard",
+      "q": "A \"refund agent\" reached through a searched number sends a UPI request and says entering your PIN will credit the refund. What is true?",
+      "options": ["The PIN only verifies your identity", "The PIN confirms the refund amount", "Entering the PIN sends money out", "The PIN releases money held by the bank"],
+      "answer": 2,
+      "explanation": "NPCI's advice is that a UPI PIN is needed only to send money, never to receive it, so a \"refund\" that needs your PIN is a fraud."
+    },
+    {
+      "id": "fake-customer-care-numbers-q28",
+      "difficulty": "hard",
+      "q": "Why can a 1600-series bank call not be blocked by Do-Not-Disturb settings, unlike a 140-series call?",
+      "options": ["It is routed through the 1930 helpline", "It is an emergency services number", "It is a service, not promotional, call", "It is a call from the police"],
+      "answer": 2,
+      "explanation": "DND blocks promotional 140-series calls, while 1600 is kept for service and transaction calls customers need to receive."
+    },
+    {
+      "id": "fake-customer-care-numbers-q29",
+      "difficulty": "hard",
+      "q": "Under the RBI Integrated Ombudsman Scheme 2026, how long must a customer wait after complaining to the bank before going to the Ombudsman?",
+      "options": ["6 months", "1 year", "7 days", "30 days"],
+      "answer": 3,
+      "explanation": "The customer must first complain to the bank and wait 30 days for a reply; the scheme is free of charge."
+    },
+    {
+      "id": "fake-customer-care-numbers-q30",
+      "difficulty": "hard",
+      "q": "You realise you gave your card details to a \"customer-care agent\" found through a web search. What should you do first?",
+      "options": ["Wait to see if any money is taken", "Search online for another helpline", "Call the same agent back to cancel it", "Block the card via the bank's own app"],
+      "answer": 3,
+      "explanation": "Blocking the card through the bank's own app or official number stops further use; any money lost should then be reported on 1930."
+    }
+  ]
+}

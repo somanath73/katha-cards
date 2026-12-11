@@ -1,0 +1,245 @@
+{
+  "cardId": "card-skimming",
+  "questions": [
+    {
+      "id": "card-skimming-q01",
+      "difficulty": "easy",
+      "q": "What is a card skimmer?",
+      "options": ["A bank tool to scan for damage", "A device that copies card data", "A reader that checks card expiry", "A machine that prints new cards"],
+      "answer": 1,
+      "explanation": "A skimmer is fitted over or inside a card slot and secretly copies the data of every card passed through it."
+    },
+    {
+      "id": "card-skimming-q02",
+      "difficulty": "easy",
+      "q": "Where are card skimmers usually fitted?",
+      "options": ["On ATM or shop card slots", "Inside customers' phones", "On mobile network towers", "Inside bank head offices"],
+      "answer": 0,
+      "explanation": "Skimmers sit where cards are inserted or swiped, at ATMs and at shop payment terminals."
+    },
+    {
+      "id": "card-skimming-q03",
+      "difficulty": "easy",
+      "q": "Besides copying the card, how do skimming criminals typically capture the PIN?",
+      "options": ["A call to the bank's helpline", "A guess from the card number", "A message to the cardholder", "A hidden camera or false keypad"],
+      "answer": 3,
+      "explanation": "A tiny camera or an overlay keypad records the PIN as it is typed, which is why covering the keypad matters."
+    },
+    {
+      "id": "card-skimming-q04",
+      "difficulty": "easy",
+      "q": "What simple habit at an ATM defeats a hidden camera recording your PIN?",
+      "options": ["Using the ATM only at night", "Wiping the keypad afterwards", "Covering the keypad while typing", "Typing the PIN very quickly"],
+      "answer": 2,
+      "explanation": "Shielding the keypad with your other hand keeps the PIN out of view of any hidden camera or onlooker."
+    },
+    {
+      "id": "card-skimming-q05",
+      "difficulty": "easy",
+      "q": "Before using an ATM, what should you check the card slot and keypad for?",
+      "options": ["Loose or added parts", "A brand logo", "Fresh fingerprints", "A dust cover"],
+      "answer": 0,
+      "explanation": "Skimmers and false keypads are attachments; a slot or keypad that is loose, bulky or looks different is a warning sign."
+    },
+    {
+      "id": "card-skimming-q06",
+      "difficulty": "easy",
+      "q": "Which ways of paying are safer than swiping when it comes to skimming?",
+      "options": ["Swiping the stripe twice", "Writing the PIN on the card", "Chip or tap payments", "Letting a cashier swipe it"],
+      "answer": 2,
+      "explanation": "Chip and contactless payments are much harder to copy than the old magnetic stripe, so banks advise preferring them."
+    },
+    {
+      "id": "card-skimming-q07",
+      "difficulty": "easy",
+      "q": "You get an SMS about an ATM withdrawal you never made. What should you do first?",
+      "options": ["Reply to the SMS to cancel it", "Withdraw your remaining cash", "Wait for next month's statement", "Block the card and tell the bank"],
+      "answer": 3,
+      "explanation": "Reporting at once stops further use of the copied card and protects your claim under RBI's liability rules."
+    },
+    {
+      "id": "card-skimming-q08",
+      "difficulty": "easy",
+      "q": "Which part of a bank card do skimmers mainly copy?",
+      "options": ["The printed logo", "The signature panel", "The hologram", "The magnetic stripe"],
+      "answer": 3,
+      "explanation": "The stripe holds card data that can be copied and written onto a blank card, which is why chip cards are safer."
+    },
+    {
+      "id": "card-skimming-q09",
+      "difficulty": "easy",
+      "q": "An ATM's card slot looks bulky and wobbles when touched. What is the safe step?",
+      "options": ["Push the slot back and use it", "Insert the card more firmly", "Use another ATM and inform the bank", "Use it but keep the receipt"],
+      "answer": 2,
+      "explanation": "A loose or bulky slot may hide a skimmer; walking away and telling the bank protects you and the next customer."
+    },
+    {
+      "id": "card-skimming-q10",
+      "difficulty": "easy",
+      "q": "To whom should unknown card transactions be reported first?",
+      "options": ["Your bank", "The card network", "The shop's manager", "The ATM's guard"],
+      "answer": 0,
+      "explanation": "The bank can block the card at once, and the time of your report decides your liability under RBI's rules."
+    },
+    {
+      "id": "card-skimming-q11",
+      "difficulty": "medium",
+      "q": "Under RBI's 2017 rule, a customer has zero liability for a third-party fraud such as skimming if it is reported within how many working days?",
+      "options": ["Five", "Fifteen", "Three", "Seven"],
+      "answer": 2,
+      "explanation": "Zero liability applies to third-party breaches reported within three working days, where the customer was not negligent."
+    },
+    {
+      "id": "card-skimming-q12",
+      "difficulty": "medium",
+      "q": "In which year did RBI issue its circular limiting customers' liability for unauthorised electronic banking transactions?",
+      "options": ["2017", "2023", "2020", "2012"],
+      "answer": 0,
+      "explanation": "The circular of 6 July 2017 set out zero and limited liability depending on how quickly the customer reports a fraud."
+    },
+    {
+      "id": "card-skimming-q13",
+      "difficulty": "medium",
+      "q": "Under RBI's 2017 liability rule, on whom is the burden of proving customer liability?",
+      "options": ["The police", "The card network", "The bank", "The customer"],
+      "answer": 2,
+      "explanation": "The bank must prove that the customer was liable, and must also give a shadow credit while it investigates."
+    },
+    {
+      "id": "card-skimming-q14",
+      "difficulty": "medium",
+      "q": "Under RBI's 2017 rule, what happens when a third-party fraud is reported after more than seven working days?",
+      "options": ["The customer is always fully liable", "Liability follows the bank's board policy", "The bank always refunds in full", "The claim goes to the police alone"],
+      "answer": 1,
+      "explanation": "Within three days it is zero, within four to seven it is capped, and beyond seven it depends on the bank's board-approved policy."
+    },
+    {
+      "id": "card-skimming-q15",
+      "difficulty": "medium",
+      "q": "Which RBI booklet released in March 2022 has a section on ATM card skimming?",
+      "options": ["Sachet", "BE(A)WARE", "MuleHunter", "Daksh"],
+      "answer": 1,
+      "explanation": "BE(A)WARE explains common fraud methods; Daksh is RBI's supervisory system and Sachet a portal for complaints about unregulated deposit-taking."
+    },
+    {
+      "id": "card-skimming-q16",
+      "difficulty": "medium",
+      "q": "The 2016 breach of about 32 lakh Indian debit cards was caused by what, rather than skimming?",
+      "options": ["Skimmers at petrol pumps", "A stolen card printer", "Phishing emails to customers", "Malware in an ATM network"],
+      "answer": 3,
+      "explanation": "A forensic audit found malware in a payment-services firm's systems serving an ATM network, active from about May to July 2016."
+    },
+    {
+      "id": "card-skimming-q17",
+      "difficulty": "medium",
+      "q": "In the 2018 Cosmos Bank heist, how was most of the money withdrawn?",
+      "options": ["Cloned cards at ATMs in many countries", "Loans taken in customers' names", "Cheques cashed at branches in Pune", "Gold bought with stolen cards"],
+      "answer": 0,
+      "explanation": "About Rs 80.5 crore was withdrawn with cloned cards at ATMs in 28 countries and India after malware hit the bank's ATM switch."
+    },
+    {
+      "id": "card-skimming-q18",
+      "difficulty": "medium",
+      "q": "Which card details should never be shared with anyone, according to standard bank advice?",
+      "options": ["The bank's helpline number", "The bank's name and logo", "CVV, expiry date and OTP", "The card network's name"],
+      "answer": 2,
+      "explanation": "Banks never ask for the card number, CVV, expiry or OTP; anyone who does may be trying to use the card."
+    },
+    {
+      "id": "card-skimming-q19",
+      "difficulty": "medium",
+      "q": "What technology do \"tap\" card payments use?",
+      "options": ["Infrared signalling", "Contactless near-field communication", "Magnetic stripe swiping", "Barcode scanning"],
+      "answer": 1,
+      "explanation": "Tap payments use NFC, which, like the chip, sends one-time data that is much harder to reuse than stripe data."
+    },
+    {
+      "id": "card-skimming-q20",
+      "difficulty": "medium",
+      "q": "What is the safest habit when paying by card at a shop or restaurant?",
+      "options": ["Let staff take it to the back", "Hand it over with the PIN", "Write the PIN on a slip", "Keep the card in sight"],
+      "answer": 3,
+      "explanation": "A card that leaves your sight can be passed through a hidden skimmer; paying at the counter by chip or tap avoids that."
+    },
+    {
+      "id": "card-skimming-q21",
+      "difficulty": "medium",
+      "q": "Under RBI's 2017 rule, a customer who shares the PIN and then loses money bears the loss until when?",
+      "options": ["Until the end of the month", "Until the card expires", "Until reporting it to the bank", "Until the police file a case"],
+      "answer": 2,
+      "explanation": "Where the loss follows the customer's negligence, the customer bears it until reporting, after which the bank bears further losses."
+    },
+    {
+      "id": "card-skimming-q22",
+      "difficulty": "medium",
+      "q": "Which national helpline can a card-skimming victim call to report money lost to fraud?",
+      "options": ["1930", "139", "1909", "1098"],
+      "answer": 0,
+      "explanation": "1930 is the national cyber-fraud helpline; telling the bank first blocks the card, and 1930 helps trace the money."
+    },
+    {
+      "id": "card-skimming-q23",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 rule, within how many working days must a bank give a shadow credit after a customer reports an unauthorised transaction?",
+      "options": ["Ten", "Ninety", "Three", "Thirty"],
+      "answer": 0,
+      "explanation": "The bank must credit the disputed amount within 10 working days and resolve the complaint within 90 days."
+    },
+    {
+      "id": "card-skimming-q24",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 rule, within how many days must a bank resolve a customer's complaint about an unauthorised electronic transaction?",
+      "options": ["180", "30", "10", "90"],
+      "answer": 3,
+      "explanation": "The complaint must be resolved within 90 days, and the shadow credit given within 10 working days of the report."
+    },
+    {
+      "id": "card-skimming-q25",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 rule, in which case does a customer have zero liability for an unauthorised transaction, whenever it is reported?",
+      "options": ["When the amount is below Rs 5,000", "When the bank itself is at fault", "When the card is a credit card", "When the fraud happened abroad"],
+      "answer": 1,
+      "explanation": "Zero liability applies whenever the fraud stems from the bank's own fault; for third-party breaches it depends on how quickly the customer reports."
+    },
+    {
+      "id": "card-skimming-q26",
+      "difficulty": "hard",
+      "q": "What do the letters EMV, the standard behind chip cards, stand for?",
+      "options": ["Europay, Mastercard and Visa", "Euro Money Validation", "Electronic Money Verification", "Encrypted Magnetic Value"],
+      "answer": 0,
+      "explanation": "The chip standard is named after the three companies that created it, Europay, Mastercard and Visa."
+    },
+    {
+      "id": "card-skimming-q27",
+      "difficulty": "hard",
+      "q": "In the 2018 Cosmos Bank heist, where was the malware placed that let cloned cards withdraw cash?",
+      "options": ["On customers' phones", "On the bank's ATM switch", "On shop card terminals", "On the RBI's servers"],
+      "answer": 1,
+      "explanation": "The cloned-card withdrawals followed malware on the bank's ATM switch; in April 2023 a Pune court convicted 11 accused who drew the cash."
+    },
+    {
+      "id": "card-skimming-q28",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 rule, which kind of account has the lowest liability cap, Rs 5,000, for a fraud reported in four to seven working days?",
+      "options": ["Credit cards above Rs 5 lakh limit", "Basic savings bank deposit accounts", "Ordinary savings accounts", "Current accounts of businesses"],
+      "answer": 1,
+      "explanation": "The cap is Rs 5,000 for basic savings (BSBD) accounts, Rs 10,000 for other savings accounts and Rs 25,000 for current accounts and higher-limit cards."
+    },
+    {
+      "id": "card-skimming-q29",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 rule, what is the customer's liability for a third-party fraud reported in four to seven working days?",
+      "options": ["Half the amount", "Capped, by account type", "The full amount", "Always zero"],
+      "answer": 1,
+      "explanation": "The customer bears the lower of the transaction value or a cap that depends on the type of account or card."
+    },
+    {
+      "id": "card-skimming-q30",
+      "difficulty": "hard",
+      "q": "Why does RBI's 2017 liability circular want customers registered for SMS alerts on card and electronic transactions?",
+      "options": ["So banks can send marketing offers", "So the card's PIN can be reset by text", "So customers can approve each ATM visit", "So frauds are spotted and reported fast"],
+      "answer": 3,
+      "explanation": "Instant alerts let a customer see a skimmed card being used and report it within the three working days that bring zero liability."
+    }
+  ]
+}

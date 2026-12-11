@@ -1,0 +1,245 @@
+{
+  "cardId": "hitec-city",
+  "questions": [
+    {
+      "id": "hitec-city-q01",
+      "difficulty": "easy",
+      "q": "In which city is HITEC City?",
+      "options": ["Visakhapatnam", "Chennai", "Bengaluru", "Hyderabad"],
+      "answer": 3,
+      "explanation": "HITEC City is the IT district of western Hyderabad, built while Hyderabad was the capital of united Andhra Pradesh."
+    },
+    {
+      "id": "hitec-city-q02",
+      "difficulty": "easy",
+      "q": "Which Prime Minister opened HITEC City's Cyber Towers?",
+      "options": ["I. K. Gujral", "H. D. Deve Gowda", "Atal Bihari Vajpayee", "P. V. Narasimha Rao"],
+      "answer": 2,
+      "explanation": "Atal Bihari Vajpayee inaugurated the Cyber Towers on 22 November 1998."
+    },
+    {
+      "id": "hitec-city-q03",
+      "difficulty": "easy",
+      "q": "Under which chief minister of Andhra Pradesh was HITEC City built?",
+      "options": ["N. Chandrababu Naidu", "Y. S. Rajasekhara Reddy", "N. T. Rama Rao", "N. Kiran Kumar Reddy"],
+      "answer": 0,
+      "explanation": "HITEC City was built during N. Chandrababu Naidu's first spell as chief minister, from 1995 to 2004."
+    },
+    {
+      "id": "hitec-city-q04",
+      "difficulty": "easy",
+      "q": "In which year were HITEC City's Cyber Towers opened?",
+      "options": ["2001", "1998", "1995", "1992"],
+      "answer": 1,
+      "explanation": "Construction began in September 1997, and the building was opened on 22 November 1998."
+    },
+    {
+      "id": "hitec-city-q05",
+      "difficulty": "easy",
+      "q": "What was the first building of HITEC City?",
+      "options": ["Mindspace", "Cyber Pearl", "Cyber Towers", "Cyber Gateway"],
+      "answer": 2,
+      "explanation": "Cyber Towers was the first building of HITEC City; Cyber Gateway, Cyber Pearl and Mindspace were among the later IT buildings around it."
+    },
+    {
+      "id": "hitec-city-q06",
+      "difficulty": "easy",
+      "q": "Which engineering company built HITEC City with the state government?",
+      "options": ["Larsen & Toubro", "Tata Projects", "GMR Group", "Gammon India"],
+      "answer": 0,
+      "explanation": "The state developed HITEC City together with Larsen & Toubro, which also built the Cyber Towers."
+    },
+    {
+      "id": "hitec-city-q07",
+      "difficulty": "easy",
+      "q": "In the name HITEC, what does the letter C stand for?",
+      "options": ["Consultancy", "Corporation", "Complex", "Centre"],
+      "answer": 0,
+      "explanation": "HITEC stands for Hyderabad Information Technology and Engineering Consultancy."
+    },
+    {
+      "id": "hitec-city-q08",
+      "difficulty": "easy",
+      "q": "HITEC City became the hub of which IT area of Hyderabad?",
+      "options": ["Old City", "Banjara Hills", "Secunderabad", "Cyberabad"],
+      "answer": 3,
+      "explanation": "The IT area that grew up around HITEC City, Madhapur and Gachibowli came to be called Cyberabad."
+    },
+    {
+      "id": "hitec-city-q09",
+      "difficulty": "easy",
+      "q": "Since 2 June 2014, HITEC City has been in which state?",
+      "options": ["Telangana", "Andhra Pradesh", "Karnataka", "Maharashtra"],
+      "answer": 0,
+      "explanation": "Hyderabad went to Telangana at bifurcation on 2 June 2014, though it served as common capital for both states until 2024."
+    },
+    {
+      "id": "hitec-city-q10",
+      "difficulty": "easy",
+      "q": "Which US software company was an early tenant of HITEC City?",
+      "options": ["Amazon", "Microsoft", "Facebook", "Google"],
+      "answer": 1,
+      "explanation": "Microsoft set up its India development centre in Hyderabad in 1998, the year HITEC City opened."
+    },
+    {
+      "id": "hitec-city-q11",
+      "difficulty": "medium",
+      "q": "In which year did construction of HITEC City's Cyber Towers begin?",
+      "options": ["1997", "1995", "1993", "1999"],
+      "answer": 0,
+      "explanation": "Work began in September 1997, and the building was ready for Vajpayee to open in November 1998."
+    },
+    {
+      "id": "hitec-city-q12",
+      "difficulty": "medium",
+      "q": "In which month of 1998 was HITEC City's Cyber Towers opened?",
+      "options": ["August", "November", "January", "March"],
+      "answer": 1,
+      "explanation": "The Prime Minister opened the Cyber Towers on 22 November 1998."
+    },
+    {
+      "id": "hitec-city-q13",
+      "difficulty": "medium",
+      "q": "In which Hyderabad locality was HITEC City built?",
+      "options": ["Begumpet", "Madhapur", "Uppal", "Secunderabad"],
+      "answer": 1,
+      "explanation": "HITEC City stands at Madhapur in western Hyderabad, next to Gachibowli and Kondapur."
+    },
+    {
+      "id": "hitec-city-q14",
+      "difficulty": "medium",
+      "q": "Which arts and crafts village lies beside HITEC City in Madhapur?",
+      "options": ["Kalakshetra", "Shilparamam", "Dilli Haat", "Chokhi Dhani"],
+      "answer": 1,
+      "explanation": "Shilparamam, a crafts village and open-air bazaar, stands next to HITEC City; Dilli Haat is in Delhi and Chokhi Dhani near Jaipur."
+    },
+    {
+      "id": "hitec-city-q15",
+      "difficulty": "medium",
+      "q": "Which lake near HITEC City is crossed by a cable-stayed bridge opened in 2020?",
+      "options": ["Osman Sagar", "Hussain Sagar", "Himayat Sagar", "Durgam Cheruvu"],
+      "answer": 3,
+      "explanation": "The Durgam Cheruvu cable bridge links Jubilee Hills with Madhapur and the HITEC City area."
+    },
+    {
+      "id": "hitec-city-q16",
+      "difficulty": "medium",
+      "q": "When HITEC City opened in 1998, Hyderabad was the capital of which state?",
+      "options": ["Andhra State", "Hyderabad State", "Andhra Pradesh", "Telangana"],
+      "answer": 2,
+      "explanation": "Hyderabad was the capital of united Andhra Pradesh from 1956 to 2014; Telangana was formed only in 2014."
+    },
+    {
+      "id": "hitec-city-q17",
+      "difficulty": "medium",
+      "q": "On which line of the Hyderabad Metro is the HITEC City station?",
+      "options": ["Green Line", "Red Line", "Blue Line", "Orange Line"],
+      "answer": 2,
+      "explanation": "The Blue Line runs from Nagole to Raidurg, passing HITEC City on its way west."
+    },
+    {
+      "id": "hitec-city-q18",
+      "difficulty": "medium",
+      "q": "Which of these Hyderabad localities is part of the Cyberabad IT area with HITEC City?",
+      "options": ["Abids", "Charminar", "Secunderabad", "Gachibowli"],
+      "answer": 3,
+      "explanation": "Gachibowli, next to Madhapur, grew into one of the main IT neighbourhoods of Cyberabad."
+    },
+    {
+      "id": "hitec-city-q19",
+      "difficulty": "medium",
+      "q": "Which party was in power in Andhra Pradesh when HITEC City opened in 1998?",
+      "options": ["Bharatiya Janata Party", "Janata Dal", "Telugu Desam Party", "Congress"],
+      "answer": 2,
+      "explanation": "The TDP governed the state from December 1994 to May 2004, first under N. T. Rama Rao and then N. Chandrababu Naidu."
+    },
+    {
+      "id": "hitec-city-q20",
+      "difficulty": "medium",
+      "q": "In which year had N. Chandrababu Naidu first become chief minister, before HITEC City was built?",
+      "options": ["1989", "1995", "1994", "1999"],
+      "answer": 1,
+      "explanation": "Naidu was first sworn in on 1 September 1995; HITEC City opened three years later."
+    },
+    {
+      "id": "hitec-city-q21",
+      "difficulty": "medium",
+      "q": "Which state body joined Larsen & Toubro in developing HITEC City?",
+      "options": ["APTRANSCO", "APSRTC", "APSFC", "APIIC"],
+      "answer": 3,
+      "explanation": "The Andhra Pradesh Industrial Infrastructure Corporation, the state's industrial land agency, was the government partner."
+    },
+    {
+      "id": "hitec-city-q22",
+      "difficulty": "medium",
+      "q": "Which public-private institute of information technology was set up in 1998 at Gachibowli, near HITEC City?",
+      "options": ["NIT Warangal", "BITS Pilani Hyderabad", "IIT Hyderabad", "IIIT Hyderabad"],
+      "answer": 3,
+      "explanation": "IIIT Hyderabad was founded in 1998; IIT Hyderabad and the BITS Hyderabad campus came in 2008, and NIT Warangal is much older."
+    },
+    {
+      "id": "hitec-city-q23",
+      "difficulty": "hard",
+      "q": "Which business school opened its Hyderabad campus at Gachibowli, near HITEC City, in 2001?",
+      "options": ["Indian School of Business", "ASCI", "XLRI", "IIM Bangalore"],
+      "answer": 0,
+      "explanation": "The Indian School of Business opened its Gachibowli campus in 2001; the Administrative Staff College of India is in Hyderabad but far older."
+    },
+    {
+      "id": "hitec-city-q24",
+      "difficulty": "hard",
+      "q": "Roughly how long did it take to build HITEC City's Cyber Towers?",
+      "options": ["About 14 months", "About 3 years", "About 6 months", "About 4 years"],
+      "answer": 0,
+      "explanation": "Construction began in September 1997 and the building opened on 22 November 1998."
+    },
+    {
+      "id": "hitec-city-q25",
+      "difficulty": "hard",
+      "q": "Which station just beyond HITEC City is the western end of the Hyderabad Metro's Blue Line?",
+      "options": ["Miyapur", "Nagole", "LB Nagar", "Raidurg"],
+      "answer": 3,
+      "explanation": "The Blue Line ends at Raidurg near HITEC City; Nagole is its eastern end, and Miyapur and LB Nagar end the Red Line."
+    },
+    {
+      "id": "hitec-city-q26",
+      "difficulty": "hard",
+      "q": "In which district of Telangana do HITEC City and the Serilingampally area lie?",
+      "options": ["Hyderabad", "Ranga Reddy", "Medchal–Malkajgiri", "Sangareddy"],
+      "answer": 1,
+      "explanation": "HITEC City is in Serilingampally mandal of Ranga Reddy district, outside the smaller Hyderabad district of the old city."
+    },
+    {
+      "id": "hitec-city-q27",
+      "difficulty": "hard",
+      "q": "Which area west of HITEC City, at Nanakramguda, was developed as Hyderabad's next IT and office zone?",
+      "options": ["Financial District", "Hardware Park", "Mindspace", "Genome Valley"],
+      "answer": 0,
+      "explanation": "The Financial District at Nanakramguda grew beside Gachibowli after HITEC City; Genome Valley is a life-sciences cluster to the north."
+    },
+    {
+      "id": "hitec-city-q28",
+      "difficulty": "hard",
+      "q": "The lake near HITEC City, Durgam Cheruvu, is also known by which popular name?",
+      "options": ["Silent Lake", "Lotus Lake", "Secret Lake", "Blue Lake"],
+      "answer": 2,
+      "explanation": "Durgam Cheruvu was long called the Secret Lake because it lay hidden among the rocks of Madhapur and Jubilee Hills."
+    },
+    {
+      "id": "hitec-city-q29",
+      "difficulty": "hard",
+      "q": "Which international multi-sport event did Hyderabad host in 2003, using the stadium at Gachibowli near HITEC City?",
+      "options": ["South Asian Games", "Asian Games", "Afro-Asian Games", "Commonwealth Games"],
+      "answer": 2,
+      "explanation": "Hyderabad hosted the first Afro-Asian Games in October 2003, centred on the Gachibowli stadium."
+    },
+    {
+      "id": "hitec-city-q30",
+      "difficulty": "hard",
+      "q": "Besides the Metro, HITEC City has a station on which suburban rail service of Hyderabad?",
+      "options": ["Monorail", "MMTS", "RRTS", "BRTS"],
+      "answer": 1,
+      "explanation": "The Multi-Modal Transport System's suburban trains towards Lingampally stop at the Hitech City station."
+    }
+  ]
+}

@@ -1458,6 +1458,7 @@ button {
 .paywall-cta {
   width: 100%;
   max-width: 330px;
+  justify-content: center; /* .btn-gold is a flex row: keep the label in the middle */
 }
 .paywall-note {
   color: var(--gold);
@@ -1533,6 +1534,30 @@ button {
   100% {
     opacity: 0;
     transform: translate(-50%, 8px);
+  }
+}
+/* Where the bottom tab bar shows (see dashboard.css), sit above it — and let a
+   long line use the width of the screen instead of wrapping inside half of it. */
+@media (max-width: 960px) {
+  .toast {
+    bottom: calc(78px + env(safe-area-inset-bottom, 0px));
+    width: max-content;
+    max-width: calc(100vw - 26px);
+    text-align: center;
+  }
+}
+/* A status that stays up until it is settled (a payment being confirmed). */
+.toast.toast-stay {
+  animation: toastStay 0.35s ease forwards;
+}
+@keyframes toastStay {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
   }
 }
 

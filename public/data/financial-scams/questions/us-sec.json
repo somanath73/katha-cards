@@ -1,0 +1,245 @@
+{
+  "cardId": "us-sec",
+  "questions": [
+    {
+      "id": "us-sec-q01",
+      "difficulty": "easy",
+      "q": "Which law created the US Securities and Exchange Commission?",
+      "options": ["Securities Exchange Act of 1934", "Dodd-Frank Act of 2010", "Securities Act of 1933", "Sarbanes-Oxley Act of 2002"],
+      "answer": 0,
+      "explanation": "The Securities Exchange Act of 1934 set up the SEC to enforce federal securities laws."
+    },
+    {
+      "id": "us-sec-q02",
+      "difficulty": "easy",
+      "q": "The US SEC was created in response to which market event?",
+      "options": ["The 2008 financial crisis", "Black Monday of 1987", "The dot-com bust of 2000", "The 1929 stock market crash"],
+      "answer": 3,
+      "explanation": "After the 1929 crash and the Depression, Congress created the SEC in 1934 to police the markets."
+    },
+    {
+      "id": "us-sec-q03",
+      "difficulty": "easy",
+      "q": "The US SEC was criticised for missing repeated warnings about whose Ponzi scheme?",
+      "options": ["Kenneth Lay's", "Jordan Belfort's", "Bernie Madoff's", "Charles Ponzi's"],
+      "answer": 2,
+      "explanation": "Madoff was arrested in December 2008 after outside warnings to the SEC over several years had gone unheeded."
+    },
+    {
+      "id": "us-sec-q04",
+      "difficulty": "easy",
+      "q": "In which city is the US SEC headquartered?",
+      "options": ["Washington, DC", "Boston", "New York", "Chicago"],
+      "answer": 0,
+      "explanation": "The SEC's head office is in Washington, DC, with regional offices in New York and other cities."
+    },
+    {
+      "id": "us-sec-q05",
+      "difficulty": "easy",
+      "q": "How many commissioners lead the US SEC?",
+      "options": ["Nine", "Five", "Seven", "Three"],
+      "answer": 1,
+      "explanation": "The SEC is led by five commissioners appointed by the US President, one of whom is chair."
+    },
+    {
+      "id": "us-sec-q06",
+      "difficulty": "easy",
+      "q": "What is EDGAR, run by the US SEC?",
+      "options": ["A US stock index", "An SEC enforcement unit", "Its public filings database", "A share trading platform"],
+      "answer": 2,
+      "explanation": "EDGAR holds the reports US-listed companies file with the SEC, open to anyone to search."
+    },
+    {
+      "id": "us-sec-q07",
+      "difficulty": "easy",
+      "q": "Which Texas financier did the US SEC charge in February 2009 over a scheme of about $7 billion?",
+      "options": ["Bernie Madoff", "Kenneth Lay", "Bernard Ebbers", "Allen Stanford"],
+      "answer": 3,
+      "explanation": "The SEC charged Stanford in February 2009, and a US jury convicted him in March 2012."
+    },
+    {
+      "id": "us-sec-q08",
+      "difficulty": "easy",
+      "q": "Who was the first chairman of the US SEC?",
+      "options": ["Joseph P. Kennedy", "Franklin D. Roosevelt", "Paul Volcker", "William O. Douglas"],
+      "answer": 0,
+      "explanation": "Joseph P. Kennedy, father of President John F. Kennedy, chaired the SEC from 1934; William O. Douglas chaired it later."
+    },
+    {
+      "id": "us-sec-q09",
+      "difficulty": "easy",
+      "q": "Which Indian body is the counterpart of the US SEC?",
+      "options": ["RBI", "PFRDA", "SEBI", "IRDAI"],
+      "answer": 2,
+      "explanation": "The Securities and Exchange Board of India regulates India's securities markets, as the SEC does in the US."
+    },
+    {
+      "id": "us-sec-q10",
+      "difficulty": "easy",
+      "q": "Which 2010 US law created the SEC's whistleblower programme?",
+      "options": ["Patriot Act", "Glass-Steagall Act", "Dodd-Frank Act", "Sarbanes-Oxley Act"],
+      "answer": 2,
+      "explanation": "The Dodd-Frank Act of 2010 lets the SEC reward people whose tips lead to successful enforcement actions."
+    },
+    {
+      "id": "us-sec-q11",
+      "difficulty": "medium",
+      "q": "Who warned the US SEC in 2000, 2001 and 2005 that Madoff's returns could not be genuine?",
+      "options": ["Sherron Watkins", "Harry Markopolos", "Cynthia Cooper", "Irving Picard"],
+      "answer": 1,
+      "explanation": "Markopolos, a Boston fraud investigator, titled his 2005 memo \"The World's Largest Hedge Fund is a Fraud\"."
+    },
+    {
+      "id": "us-sec-q12",
+      "difficulty": "medium",
+      "q": "Which 2002 US law, passed after Enron and WorldCom, created an audit oversight board supervised by the SEC?",
+      "options": ["Securities Act of 1933", "Gramm-Leach-Bliley Act", "Dodd-Frank Act", "Sarbanes-Oxley Act"],
+      "answer": 3,
+      "explanation": "Sarbanes-Oxley set up the Public Company Accounting Oversight Board, under SEC oversight, to police auditors."
+    },
+    {
+      "id": "us-sec-q13",
+      "difficulty": "medium",
+      "q": "The US SEC brings civil cases; which body brings criminal prosecutions for securities fraud?",
+      "options": ["FINRA", "Federal Reserve", "Department of Justice", "Treasury Department"],
+      "answer": 2,
+      "explanation": "The SEC cannot jail anyone; criminal cases, such as Madoff's, are prosecuted by the Department of Justice."
+    },
+    {
+      "id": "us-sec-q14",
+      "difficulty": "medium",
+      "q": "What is a \"Wells notice\" from the US SEC?",
+      "options": ["Notice of a planned enforcement case", "A halt on trading in a share", "Approval of a share sale", "A court order freezing assets"],
+      "answer": 0,
+      "explanation": "A Wells notice tells a person or firm that SEC staff intend to recommend enforcement action, giving them a chance to respond."
+    },
+    {
+      "id": "us-sec-q15",
+      "difficulty": "medium",
+      "q": "Which SEC rule under the 1934 Act is the main anti-fraud rule in US securities cases?",
+      "options": ["Rule 506", "Regulation FD", "Rule 144", "Rule 10b-5"],
+      "answer": 3,
+      "explanation": "Rule 10b-5 bars fraud and misleading statements in connection with buying or selling securities."
+    },
+    {
+      "id": "us-sec-q16",
+      "difficulty": "medium",
+      "q": "In May 2026, the US SEC rescinded which long-standing settlement policy?",
+      "options": ["\"No admit, no deny\"", "\"Know your customer\"", "\"Comply or explain\"", "\"Name and shame\""],
+      "answer": 0,
+      "explanation": "On 19 May 2026 the SEC rescinded the policy under which it let defendants settle without admitting or denying its charges."
+    },
+    {
+      "id": "us-sec-q17",
+      "difficulty": "medium",
+      "q": "In its 2025 fiscal year, the US SEC said it received a record number of what?",
+      "options": ["Tips, complaints and referrals", "Broker registrations", "Share sale filings", "Crypto licence requests"],
+      "answer": 0,
+      "explanation": "The SEC's whistleblower report for FY2025 recorded a record 53,753 tips, complaints and referrals."
+    },
+    {
+      "id": "us-sec-q18",
+      "difficulty": "medium",
+      "q": "Which US SEC office reported in 2009 on the agency's failure to act on warnings about Madoff?",
+      "options": ["Office of Inspector General", "Office of the Whistleblower", "Division of Trading and Markets", "Division of Corporation Finance"],
+      "answer": 0,
+      "explanation": "The SEC's Inspector General examined how years of tips about Madoff were not properly investigated."
+    },
+    {
+      "id": "us-sec-q19",
+      "difficulty": "medium",
+      "q": "The Securities Act of 1933, enforced by the SEC, mainly requires what?",
+      "options": ["Insurance of bank deposits", "Registration of public share offers", "Licensing of bank branches", "Taxation of share gains"],
+      "answer": 1,
+      "explanation": "The 1933 Act requires companies to register securities and disclose key facts before selling them to the public."
+    },
+    {
+      "id": "us-sec-q20",
+      "difficulty": "medium",
+      "q": "The 1946 US Supreme Court case SEC v. W. J. Howey gave a test for what?",
+      "options": ["Whether trading is insider trading", "Whether an audit is complete", "Whether a deal is an investment contract", "Whether a bank is solvent"],
+      "answer": 2,
+      "explanation": "The Howey test decides whether an arrangement is an investment contract, and so a security the SEC can regulate."
+    },
+    {
+      "id": "us-sec-q21",
+      "difficulty": "medium",
+      "q": "Which annual report do US-listed companies file with the SEC?",
+      "options": ["Form 8-K", "Form 13F", "Form 10-K", "Form S-1"],
+      "answer": 2,
+      "explanation": "The 10-K is the audited annual report; an 8-K reports major events, an S-1 registers new shares and a 13F lists fund holdings."
+    },
+    {
+      "id": "us-sec-q22",
+      "difficulty": "medium",
+      "q": "Allen Stanford's fraud ran through certificates of deposit sold by his bank in which country?",
+      "options": ["Bermuda", "Antigua and Barbuda", "Cayman Islands", "Bahamas"],
+      "answer": 1,
+      "explanation": "Stanford International Bank, based in Antigua, sold the certificates of deposit at the heart of the case the SEC brought in 2009."
+    },
+    {
+      "id": "us-sec-q23",
+      "difficulty": "hard",
+      "q": "Which US agency administered the Securities Act of 1933 before the SEC was created?",
+      "options": ["Treasury Department", "Comptroller of the Currency", "Federal Reserve", "Federal Trade Commission"],
+      "answer": 3,
+      "explanation": "The FTC handled the 1933 Act for about a year until the new SEC took over in 1934."
+    },
+    {
+      "id": "us-sec-q24",
+      "difficulty": "hard",
+      "q": "To how many years in prison was Allen Stanford sentenced in June 2012?",
+      "options": ["25 years", "110 years", "150 years", "20 years"],
+      "answer": 1,
+      "explanation": "Stanford was sentenced on 14 June 2012 to 110 years; Madoff's 2009 sentence was 150 years."
+    },
+    {
+      "id": "us-sec-q25",
+      "difficulty": "hard",
+      "q": "Who chaired the US SEC when it rescinded its \"no admit, no deny\" policy in May 2026?",
+      "options": ["Jay Clayton", "Paul Atkins", "Mary Schapiro", "Gary Gensler"],
+      "answer": 1,
+      "explanation": "Paul Atkins was SEC chair in 2026, when the agency dropped the settlement policy on 19 May."
+    },
+    {
+      "id": "us-sec-q26",
+      "difficulty": "hard",
+      "q": "In March 2018 the US SEC charged which Silicon Valley start-up and its founder with \"massive fraud\"?",
+      "options": ["Uber", "FTX", "WeWork", "Theranos"],
+      "answer": 3,
+      "explanation": "The SEC charged Theranos and Elizabeth Holmes in 2018; Holmes was later convicted on four investor-fraud counts in January 2022."
+    },
+    {
+      "id": "us-sec-q27",
+      "difficulty": "hard",
+      "q": "Which US law of 1940, administered by the SEC, regulates mutual funds?",
+      "options": ["Investment Company Act", "Trust Indenture Act", "Bank Holding Company Act", "Commodity Exchange Act"],
+      "answer": 0,
+      "explanation": "The Investment Company Act of 1940 governs mutual funds; the Investment Advisers Act of the same year covers advisers."
+    },
+    {
+      "id": "us-sec-q28",
+      "difficulty": "hard",
+      "q": "Which SEC division reviews the disclosures companies file, such as prospectuses and annual reports?",
+      "options": ["Division of Trading and Markets", "Division of Examinations", "Division of Enforcement", "Division of Corporation Finance"],
+      "answer": 3,
+      "explanation": "Corporation Finance reviews company filings; Enforcement brings cases and Examinations inspects firms."
+    },
+    {
+      "id": "us-sec-q29",
+      "difficulty": "hard",
+      "q": "Who was the SEC Inspector General whose 2009 report examined the agency's handling of Madoff?",
+      "options": ["Harry Markopolos", "H. David Kotz", "Irving Picard", "Preet Bharara"],
+      "answer": 1,
+      "explanation": "Kotz's report found the SEC had received credible complaints about Madoff over many years without uncovering the fraud."
+    },
+    {
+      "id": "us-sec-q30",
+      "difficulty": "hard",
+      "q": "Who was appointed trustee under the SIPC programme to recover money for Madoff's customers?",
+      "options": ["H. David Kotz", "Irving Picard", "Preet Bharara", "Kenneth Feinberg"],
+      "answer": 1,
+      "explanation": "Irving Picard, the SIPC trustee, had recovered about $15.4 billion by January 2026, separately from the DOJ's victim fund."
+    }
+  ]
+}

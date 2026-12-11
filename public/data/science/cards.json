@@ -22,7 +22,8 @@
       "type": "character",
       "emblem": "scroll",
       "palette": "dusk",
-      "description": "The 7th-century mathematician who, in the Brahmasphutasiddhanta, first set out rules for arithmetic with zero and negative numbers."
+      "description": "The 7th-century mathematician who, in the Brahmasphutasiddhanta, first set out rules for arithmetic with zero and negative numbers.",
+      "image": "art/brahmagupta.webp"
     },
     {
       "id": "bhaskara-ii",
@@ -43,7 +44,8 @@
       "type": "character",
       "emblem": "scroll",
       "palette": "dusk",
-      "description": "The 7th-century astronomer, the first to write numbers in the Hindu place-value system with a circle for zero, famous for a remarkably accurate sine formula."
+      "description": "The 7th-century astronomer, the first to write numbers in the Hindu place-value system with a circle for zero, famous for a remarkably accurate sine formula.",
+      "image": "art/bhaskara-i.webp"
     },
     {
       "id": "varahamihira",
@@ -53,7 +55,8 @@
       "type": "character",
       "emblem": "sun",
       "palette": "dusk",
-      "description": "The 6th-century astronomer-polymath whose Pancha-Siddhantika and Brihat Samhita compiled astronomy, astrology and natural science."
+      "description": "The 6th-century astronomer-polymath whose Pancha-Siddhantika and Brihat Samhita compiled astronomy, astrology and natural science.",
+      "image": "art/varahamihira.webp"
     },
     {
       "id": "madhava-of-sangamagrama",
@@ -63,7 +66,8 @@
       "type": "character",
       "emblem": "star",
       "palette": "forest",
-      "description": "The 14th-century mathematician who discovered infinite series for pi and the trigonometric functions, anticipating calculus by some 250 years."
+      "description": "The 14th-century mathematician who discovered infinite series for pi and the trigonometric functions, anticipating calculus by some 250 years.",
+      "image": "art/madhava-of-sangamagrama.webp"
     },
     {
       "id": "sushruta",
@@ -106,7 +110,8 @@
       "type": "character",
       "emblem": "dice",
       "palette": "dusk",
-      "description": "The ancient scholar whose Chandahshastra used a binary system and arrays that prefigured Pascal's triangle and the Fibonacci sequence."
+      "description": "The ancient scholar whose Chandahshastra used a binary system and arrays that prefigured Pascal's triangle and the Fibonacci sequence.",
+      "image": "art/pingala.webp"
     },
     {
       "id": "baudhayana",
@@ -116,7 +121,8 @@
       "type": "character",
       "emblem": "scroll",
       "palette": "dusk",
-      "description": "The author of the Sulba Sutras, which stated a form of the Pythagorean theorem and an accurate approximation of the square root of two."
+      "description": "The author of the Sulba Sutras, which stated a form of the Pythagorean theorem and an accurate approximation of the square root of two.",
+      "image": "art/baudhayana.webp"
     },
     {
       "id": "panini",
@@ -126,7 +132,8 @@
       "type": "character",
       "emblem": "scroll",
       "palette": "dusk",
-      "description": "The ancient grammarian whose Ashtadhyayi described Sanskrit with nearly 4,000 formal rules, a system admired as a forerunner of computer science."
+      "description": "The ancient grammarian whose Ashtadhyayi described Sanskrit with nearly 4,000 formal rules, a system admired as a forerunner of computer science.",
+      "image": "art/panini.webp"
     },
     {
       "id": "jagadish-chandra-bose",
@@ -301,7 +308,8 @@
       "type": "character",
       "emblem": "sun",
       "palette": "ocean",
-      "description": "The physicist and meteorologist who designed instruments to measure solar radiation, ozone and wind, modernising Indian weather science."
+      "description": "The physicist and meteorologist who designed instruments to measure solar radiation, ozone and wind, modernising Indian weather science.",
+      "image": "art/anna-mani.webp"
     },
     {
       "id": "kamala-sohonie",
@@ -311,7 +319,8 @@
       "type": "character",
       "emblem": "lotus",
       "palette": "dawn",
-      "description": "The biochemist who, against great resistance, became the first Indian woman to earn a PhD in a scientific field, studying nutrition and the drink neera."
+      "description": "The biochemist who, against great resistance, became the first Indian woman to earn a PhD in a scientific field, studying nutrition and the drink neera.",
+      "image": "art/kamala-sohonie.webp"
     },
     {
       "id": "gn-ramachandran",
@@ -321,7 +330,8 @@
       "type": "character",
       "emblem": "eye",
       "palette": "ocean",
-      "description": "The biophysicist who proposed the triple-helix structure of collagen and devised the Ramachandran plot used to study protein structure."
+      "description": "The biophysicist who proposed the triple-helix structure of collagen and devised the Ramachandran plot used to study protein structure.",
+      "image": "art/gn-ramachandran.webp"
     },
     {
       "id": "yellapragada-subbarow",
@@ -452,7 +462,8 @@
       "type": "character",
       "emblem": "lotus",
       "palette": "forest",
-      "description": "The organic chemist renowned for work on alkaloids and anti-epileptic and anti-malarial drugs; the first Indian woman to earn a Doctor of Science."
+      "description": "The organic chemist renowned for work on alkaloids and anti-epileptic and anti-malarial drugs; the first Indian woman to earn a Doctor of Science.",
+      "image": "art/asima-chatterjee.webp"
     },
     {
       "id": "obaid-siddiqi",
@@ -484,7 +495,8 @@
       "type": "character",
       "emblem": "fire",
       "palette": "flame",
-      "description": "The nuclear physicist who led the team behind India's first nuclear test, the 1974 Smiling Buddha at Pokhran."
+      "description": "The nuclear physicist who led the team behind India's first nuclear test, the 1974 Smiling Buddha at Pokhran.",
+      "image": "art/raja-ramanna.webp"
     },
     {
       "id": "jayant-narlikar",
@@ -505,7 +517,8 @@
       "type": "character",
       "emblem": "eye",
       "palette": "ocean",
-      "description": "The physicist whose pioneering work on light transmission through glass fibres founded the field of fibre optics."
+      "description": "The physicist whose pioneering work on light transmission through glass fibres founded the field of fibre optics.",
+      "image": "art/narinder-singh-kapany.webp"
     },
     {
       "id": "kalpana-chawla",
@@ -537,7 +550,8 @@
       "type": "character",
       "emblem": "moon",
       "palette": "dusk",
-      "description": "The astronomer who revived modern observational astronomy in India and after whom a great optical telescope is named."
+      "description": "The astronomer who revived modern observational astronomy in India and after whom a great optical telescope is named.",
+      "image": "art/vainu-bappu.webp"
     },
     {
       "id": "isro",
@@ -723,7 +737,8 @@
       "type": "event",
       "emblem": "fire",
       "palette": "flame",
-      "description": "Code name of India's first nuclear test, conducted at Pokhran in 1974."
+      "description": "Code name of India's first nuclear test, conducted at Pokhran in 1974.",
+      "image": "art/smiling-buddha.webp"
     },
     {
       "id": "pokhran-ii",
@@ -733,7 +748,8 @@
       "type": "event",
       "emblem": "fire",
       "palette": "flame",
-      "description": "The series of nuclear tests at Pokhran in 1998 that established India as a declared nuclear power."
+      "description": "The series of nuclear tests at Pokhran in 1998 that established India as a declared nuclear power.",
+      "image": "art/pokhran-ii.webp"
     },
     {
       "id": "green-revolution",
@@ -765,7 +781,8 @@
       "type": "event",
       "emblem": "arrow",
       "palette": "ocean",
-      "description": "India's first satellite launch vehicle, which in 1980 placed the Rohini satellite in orbit under project director A. P. J. Abdul Kalam."
+      "description": "India's first satellite launch vehicle, which in 1980 placed the Rohini satellite in orbit under project director A. P. J. Abdul Kalam.",
+      "image": "art/slv-3.webp"
     },
     {
       "id": "record-104-satellites",
@@ -797,7 +814,8 @@
       "type": "event",
       "emblem": "fire",
       "palette": "flame",
-      "description": "Commissioned at Trombay in 1956, Apsara was the first nuclear research reactor in Asia."
+      "description": "Commissioned at Trombay in 1956, Apsara was the first nuclear research reactor in Asia.",
+      "image": "art/apsara-reactor.webp"
     },
     {
       "id": "the-zero",
@@ -807,7 +825,8 @@
       "type": "concept",
       "emblem": "chakra",
       "palette": "dusk",
-      "description": "The treatment of zero as a number in its own right, formalised in India, which made modern mathematics possible."
+      "description": "The treatment of zero as a number in its own right, formalised in India, which made modern mathematics possible.",
+      "image": "art/the-zero.webp"
     },
     {
       "id": "decimal-place-value",
@@ -839,7 +858,8 @@
       "type": "concept",
       "emblem": "star",
       "palette": "ocean",
-      "description": "The quantum statistics, founded on S. N. Bose's work, that govern particles called bosons and predict the Bose-Einstein condensate."
+      "description": "The quantum statistics, founded on S. N. Bose's work, that govern particles called bosons and predict the Bose-Einstein condensate.",
+      "image": "art/bose-einstein-statistics.webp"
     },
     {
       "id": "saha-equation",
@@ -849,7 +869,8 @@
       "type": "concept",
       "emblem": "sun",
       "palette": "ocean",
-      "description": "Meghnad Saha's equation linking the ionisation of a gas to its temperature and pressure, the foundation of stellar spectroscopy."
+      "description": "Meghnad Saha's equation linking the ionisation of a gas to its temperature and pressure, the foundation of stellar spectroscopy.",
+      "image": "art/saha-equation.webp"
     },
     {
       "id": "chandrasekhar-limit",
@@ -859,7 +880,8 @@
       "type": "concept",
       "emblem": "star",
       "palette": "dusk",
-      "description": "The maximum mass, about 1.4 times the Sun, that a white dwarf can have before collapsing into a neutron star or black hole."
+      "description": "The maximum mass, about 1.4 times the Sun, that a white dwarf can have before collapsing into a neutron star or black hole.",
+      "image": "art/chandrasekhar-limit.webp"
     },
     {
       "id": "ramanujan-1729",
@@ -869,7 +891,8 @@
       "type": "concept",
       "emblem": "dice",
       "palette": "flame",
-      "description": "The Hardy-Ramanujan number, the smallest expressible as a sum of two cubes in two different ways, made famous by Ramanujan."
+      "description": "The Hardy-Ramanujan number, the smallest expressible as a sum of two cubes in two different ways, made famous by Ramanujan.",
+      "image": "art/ramanujan-1729.webp"
     },
     {
       "id": "ramachandran-plot",
@@ -890,7 +913,8 @@
       "type": "concept",
       "emblem": "dice",
       "palette": "ocean",
-      "description": "A statistical measure of how far a point lies from a distribution, devised by P. C. Mahalanobis and widely used in data science."
+      "description": "A statistical measure of how far a point lies from a distribution, devised by P. C. Mahalanobis and widely used in data science.",
+      "image": "art/mahalanobis-distance.webp"
     },
     {
       "id": "ayurveda",
@@ -911,7 +935,8 @@
       "type": "concept",
       "emblem": "scroll",
       "palette": "forest",
-      "description": "The medieval school of mathematics, led by Madhava, that developed infinite series for pi and trigonometric functions."
+      "description": "The medieval school of mathematics, led by Madhava, that developed infinite series for pi and trigonometric functions.",
+      "image": "art/kerala-school.webp"
     },
     {
       "id": "indian-trigonometry",
@@ -921,7 +946,8 @@
       "type": "concept",
       "emblem": "star",
       "palette": "dusk",
-      "description": "The Indian functions jya and kojya, ancestors of the modern sine and cosine, passed through Arabic into world mathematics."
+      "description": "The Indian functions jya and kojya, ancestors of the modern sine and cosine, passed through Arabic into world mathematics.",
+      "image": "art/indian-trigonometry.webp"
     },
     {
       "id": "upi",
@@ -931,7 +957,8 @@
       "type": "concept",
       "emblem": "chakra",
       "palette": "royal",
-      "description": "The Unified Payments Interface, an Indian-built real-time system that turned the country into a world leader in digital payments."
+      "description": "The Unified Payments Interface, an Indian-built real-time system that turned the country into a world leader in digital payments.",
+      "image": "art/upi.webp"
     },
     {
       "id": "aadhaar",
@@ -941,7 +968,8 @@
       "type": "concept",
       "emblem": "eye",
       "palette": "royal",
-      "description": "India's biometric digital identity programme, the largest of its kind in the world."
+      "description": "India's biometric digital identity programme, the largest of its kind in the world.",
+      "image": "art/aadhaar.webp"
     },
     {
       "id": "pslv",
@@ -973,7 +1001,8 @@
       "type": "artifact",
       "emblem": "eye",
       "palette": "royal",
-      "description": "The indigenous supercomputer built by C-DAC in 1991 after India was denied imported machines, launching the PARAM series."
+      "description": "The indigenous supercomputer built by C-DAC in 1991 after India was denied imported machines, launching the PARAM series.",
+      "image": "art/param-8000.webp"
     },
     {
       "id": "jaipur-foot",
@@ -1049,7 +1078,8 @@
       "type": "artifact",
       "emblem": "moon",
       "palette": "dusk",
-      "description": "Hollow metal globes cast in one seamless piece by Mughal-era metalworkers in Kashmir and Sialkot, long thought impossible to make."
+      "description": "Hollow metal globes cast in one seamless piece by Mughal-era metalworkers in Kashmir and Sialkot, long thought impossible to make.",
+      "image": "art/seamless-celestial-globe.webp"
     },
     {
       "id": "aryabhatiya",

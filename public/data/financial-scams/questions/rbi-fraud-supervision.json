@@ -1,0 +1,245 @@
+{
+  "cardId": "rbi-fraud-supervision",
+  "questions": [
+    {
+      "id": "rbi-fraud-supervision-q01",
+      "difficulty": "easy",
+      "q": "What is the name of the RBI's public-awareness campaign on safe banking?",
+      "options": ["RBI Kehta Hai", "Jago Grahak Jago", "Digital India", "Mutual Funds Sahi Hai"],
+      "answer": 0,
+      "explanation": "RBI Kehta Hai carries the RBI's advice on fraud and safe banking; Jago Grahak Jago belongs to the consumer affairs ministry."
+    },
+    {
+      "id": "rbi-fraud-supervision-q02",
+      "difficulty": "easy",
+      "q": "In 2025, the RBI required banks to move their websites to which internet domain?",
+      "options": [".rbi.in", ".bank.in", ".fin.in", ".gov.in"],
+      "answer": 1,
+      "explanation": "The RBI set 31 October 2025 as the deadline for banks to shift to the .bank.in domain."
+    },
+    {
+      "id": "rbi-fraud-supervision-q03",
+      "difficulty": "easy",
+      "q": "Why did the RBI require banks to use the '.bank.in' web domain?",
+      "options": ["So banks pay lower internet charges", "So bank websites load faster", "So people can tell real bank sites from copies", "So banks can sell insurance online"],
+      "answer": 2,
+      "explanation": "Only verified banks can register a .bank.in address, so look-alike phishing sites become easier to spot."
+    },
+    {
+      "id": "rbi-fraud-supervision-q04",
+      "difficulty": "easy",
+      "q": "According to the RBI's fraud advice, which of these will a genuine bank never ask you for?",
+      "options": ["Your OTP or PIN", "Your address for statements", "Your preferred language", "Your branch name"],
+      "answer": 0,
+      "explanation": "The RBI's BE(A)WARE booklet says banks never ask for passwords, card details, CVV, PIN or OTP."
+    },
+    {
+      "id": "rbi-fraud-supervision-q05",
+      "difficulty": "easy",
+      "q": "The RBI's Master Directions of July 2024 set the rules banks follow on what?",
+      "options": ["Fraud risk management", "Opening hours of branches", "Gold loan interest rates", "Printing of currency notes"],
+      "answer": 0,
+      "explanation": "The Master Directions on Fraud Risk Management, issued on 15 July 2024, cover how banks detect, classify and report fraud."
+    },
+    {
+      "id": "rbi-fraud-supervision-q06",
+      "difficulty": "easy",
+      "q": "You report an unauthorised online debit to your bank within three working days and were not careless. What is your liability under RBI rules?",
+      "options": ["Rs 10,000 at most", "The full amount", "Zero", "Half the amount"],
+      "answer": 2,
+      "explanation": "The RBI's 2017 circular gives zero liability for third-party breaches reported within three working days without customer negligence."
+    },
+    {
+      "id": "rbi-fraud-supervision-q07",
+      "difficulty": "easy",
+      "q": "Which free RBI channel handles complaints against a bank that the bank itself has not resolved?",
+      "options": ["The eMigrate portal", "The Chakshu portal", "The RBI Ombudsman", "SEBI's SCORES"],
+      "answer": 2,
+      "explanation": "The Reserve Bank's Integrated Ombudsman Scheme handles complaints free of charge after the bank has had its chance to reply."
+    },
+    {
+      "id": "rbi-fraud-supervision-q08",
+      "difficulty": "easy",
+      "q": "Who became the RBI's 26th Governor in December 2024?",
+      "options": ["Shaktikanta Das", "Urjit Patel", "Raghuram Rajan", "Sanjay Malhotra"],
+      "answer": 3,
+      "explanation": "Sanjay Malhotra took over in December 2024; Shaktikanta Das, Urjit Patel and Raghuram Rajan were earlier governors."
+    },
+    {
+      "id": "rbi-fraud-supervision-q09",
+      "difficulty": "easy",
+      "q": "What is the RBI's booklet BE(A)WARE, released in March 2022?",
+      "options": ["A guide to new banknotes", "A guide to common fraud methods", "A report on inflation", "A list of bank holidays"],
+      "answer": 1,
+      "explanation": "BE(A)WARE describes common frauds such as phishing, vishing, SIM swaps and fake QR codes, with tips to stay safe."
+    },
+    {
+      "id": "rbi-fraud-supervision-q10",
+      "difficulty": "easy",
+      "q": "Which AI tool, announced by the RBI in December 2024, helps banks spot mule accounts?",
+      "options": ["MuleHunter.AI", "Chakshu", "SCORES", "CEIR"],
+      "answer": 0,
+      "explanation": "MuleHunter.AI was built by the Reserve Bank Innovation Hub to flag accounts used to move stolen money."
+    },
+    {
+      "id": "rbi-fraud-supervision-q11",
+      "difficulty": "medium",
+      "q": "By what date did the RBI require banks to complete their move to the '.bank.in' domain?",
+      "options": ["15 August 2023", "1 April 2024", "31 October 2025", "31 March 2027"],
+      "answer": 2,
+      "explanation": "The circular of 22 April 2025 set the 31 October 2025 deadline for banks' migration to .bank.in."
+    },
+    {
+      "id": "rbi-fraud-supervision-q12",
+      "difficulty": "medium",
+      "q": "What was the name of the RBI's earlier awareness campaign, begun in November 2017?",
+      "options": ["Jan Dhan Jagrukta", "Sachet RBI Abhiyan", "Suno RBI Kya Kehta Hai", "Surakshit Bank Mission"],
+      "answer": 2,
+      "explanation": "Suno RBI Kya Kehta Hai, using SMS, TV and radio, was later carried on as RBI Kehta Hai."
+    },
+    {
+      "id": "rbi-fraud-supervision-q13",
+      "difficulty": "medium",
+      "q": "Under the RBI's 2024 fraud directions, what must a bank give a borrower before classifying the account as fraud?",
+      "options": ["A waiver of all interest", "A show-cause notice and time to reply", "A seat on its board", "A free loan restructuring"],
+      "answer": 1,
+      "explanation": "The borrower gets at least 21 days to reply and a reasoned order, following a Supreme Court ruling of 2023 on natural justice."
+    },
+    {
+      "id": "rbi-fraud-supervision-q14",
+      "difficulty": "medium",
+      "q": "In which return do banks report frauds to the RBI?",
+      "options": ["Statutory Liquidity Return", "Annual Information Return", "Know Your Customer Return", "Fraud Monitoring Return"],
+      "answer": 3,
+      "explanation": "Under the 2024 directions, frauds go into the Fraud Monitoring Return within 14 days of classification, down from 21."
+    },
+    {
+      "id": "rbi-fraud-supervision-q15",
+      "difficulty": "medium",
+      "q": "Under the RBI's 2024 directions, public sector banks report frauds of Rs 6 crore and above to which agency?",
+      "options": ["National Investigation Agency", "Enforcement Directorate", "Intelligence Bureau", "Central Bureau of Investigation"],
+      "answer": 3,
+      "explanation": "Smaller frauds at public sector banks go to the state police; those of Rs 6 crore and above go to the CBI."
+    },
+    {
+      "id": "rbi-fraud-supervision-q16",
+      "difficulty": "medium",
+      "q": "What is the RBI's Central Fraud Registry?",
+      "options": ["A registry of bank branches", "A searchable database of reported frauds", "A list of defaulting countries", "A register of counterfeit notes"],
+      "answer": 1,
+      "explanation": "Banks can search the Central Fraud Registry to learn from frauds reported across the system."
+    },
+    {
+      "id": "rbi-fraud-supervision-q17",
+      "difficulty": "medium",
+      "q": "What is Daksh, launched by the RBI in October 2022?",
+      "options": ["Its supervisory monitoring system", "A coin vending machine", "A savings bond scheme", "A fraud helpline number"],
+      "answer": 0,
+      "explanation": "Daksh is a web application that helps the RBI track how supervised banks comply with its directions."
+    },
+    {
+      "id": "rbi-fraud-supervision-q18",
+      "difficulty": "medium",
+      "q": "Under the RBI's digital-fraud compensation directions of June 2026, how often can a person claim compensation?",
+      "options": ["Every time money is lost", "Once a month", "Once a year", "Once in a lifetime"],
+      "answer": 3,
+      "explanation": "The directions offer up to Rs 25,000 for losses of up to Rs 50,000, and a person can use the scheme only once."
+    },
+    {
+      "id": "rbi-fraud-supervision-q19",
+      "difficulty": "medium",
+      "q": "Before taking a complaint to the RBI Ombudsman, how long must you normally wait after complaining to your bank?",
+      "options": ["2 days", "2 years", "30 days", "6 months"],
+      "answer": 2,
+      "explanation": "The bank gets 30 days to resolve a complaint; after that, or after an unsatisfactory reply, you may go to the Ombudsman."
+    },
+    {
+      "id": "rbi-fraud-supervision-q20",
+      "difficulty": "medium",
+      "q": "Since July 2025, what has the RBI's website listed to help people spot fake loan apps?",
+      "options": ["A list of banned websites", "A directory of digital lending apps", "A map of bank branches", "A list of blocked phone numbers"],
+      "answer": 1,
+      "explanation": "The directory is built from lenders' own submissions; an app not linked to a regulated lender there is a warning sign."
+    },
+    {
+      "id": "rbi-fraud-supervision-q21",
+      "difficulty": "medium",
+      "q": "Which RBI portal takes complaints about unregulated deposit-taking and lending?",
+      "options": ["SCORES", "Sachet", "Chakshu", "Daksh"],
+      "answer": 1,
+      "explanation": "Sachet, at sachet.rbi.org.in, lets people report entities illegally collecting deposits or lending, and check whether an entity is regulated."
+    },
+    {
+      "id": "rbi-fraud-supervision-q22",
+      "difficulty": "medium",
+      "q": "Which wholly owned RBI subsidiary insures bank deposits up to Rs 5 lakh per depositor per bank?",
+      "options": ["NABARD", "NPCI", "SIDBI", "DICGC"],
+      "answer": 3,
+      "explanation": "The Deposit Insurance and Credit Guarantee Corporation raised its cover from Rs 1 lakh to Rs 5 lakh in February 2020."
+    },
+    {
+      "id": "rbi-fraud-supervision-q23",
+      "difficulty": "hard",
+      "q": "Which institution acts as the registrar for the '.bank.in' domain?",
+      "options": ["NPCI", "IDRBT", "NIXI", "CERT-In"],
+      "answer": 1,
+      "explanation": "The Institute for Development and Research in Banking Technology, set up by the RBI, registers .bank.in addresses for banks."
+    },
+    {
+      "id": "rbi-fraud-supervision-q24",
+      "difficulty": "hard",
+      "q": "Which Supreme Court case of March 2023 required that borrowers be heard before banks classify them as fraud?",
+      "options": ["Bikram Chatterji v Union of India", "Vijay Madanlal Choudhary v Union of India", "Kesavananda Bharati v State of Kerala", "SBI v Rajesh Agarwal"],
+      "answer": 3,
+      "explanation": "The ruling of 27 March 2023 applied natural justice to fraud classification, and the RBI's 2024 directions built it in."
+    },
+    {
+      "id": "rbi-fraud-supervision-q25",
+      "difficulty": "hard",
+      "q": "A borrower classified as fraud is barred from fresh credit from regulated lenders for five years counted from when?",
+      "options": ["Full repayment of the fraud amount", "The date of the police FIR", "The date of classification", "The date of a court conviction"],
+      "answer": 0,
+      "explanation": "The bar runs for five years after the borrower has fully repaid, under the RBI's fraud directions."
+    },
+    {
+      "id": "rbi-fraud-supervision-q26",
+      "difficulty": "hard",
+      "q": "Under the 2024 fraud directions, banks report red-flagged accounts within seven days to which RBI database?",
+      "options": ["CIBIL", "CKYCR", "CRILC", "CERSAI"],
+      "answer": 2,
+      "explanation": "The Central Repository of Information on Large Credits collects data on big loans, including accounts flagged as possible frauds."
+    },
+    {
+      "id": "rbi-fraud-supervision-q27",
+      "difficulty": "hard",
+      "q": "From which date do the RBI's digital-fraud compensation directions of June 2026 take effect?",
+      "options": ["1 January 2027", "31 October 2025", "1 July 2026", "1 April 2026"],
+      "answer": 0,
+      "explanation": "The directions were issued on 24 June 2026, with banks given time until 1 January 2027 to put them in place."
+    },
+    {
+      "id": "rbi-fraud-supervision-q28",
+      "difficulty": "hard",
+      "q": "In which year did the RBI issue its circular limiting customers' liability for unauthorised electronic transactions?",
+      "options": ["2017", "2012", "2021", "2009"],
+      "answer": 0,
+      "explanation": "The circular of 6 July 2017 set zero liability for prompt reporting of third-party breaches and capped losses for slower reports."
+    },
+    {
+      "id": "rbi-fraud-supervision-q29",
+      "difficulty": "hard",
+      "q": "Which scheme did the Reserve Bank – Integrated Ombudsman Scheme 2026 replace on 1 July 2026?",
+      "options": ["The Banking Ombudsman Scheme 1995", "The Integrated Ombudsman Scheme 2021", "The Consumer Protection Act 2019", "The Digital Lending Directions 2025"],
+      "answer": 1,
+      "explanation": "RB-IOS 2026 replaced the 2021 scheme, raising the award limit and cutting the filing window to 90 days."
+    },
+    {
+      "id": "rbi-fraud-supervision-q30",
+      "difficulty": "hard",
+      "q": "Under the RBI's 2024 fraud directions, frauds at private and foreign banks of Rs 1 crore and above are also reported to which office?",
+      "options": ["Comptroller and Auditor General", "Directorate of Revenue Intelligence", "Central Vigilance Commission", "Serious Fraud Investigation Office"],
+      "answer": 3,
+      "explanation": "Besides the police, such frauds at private and foreign banks are also reported to the SFIO under the Ministry of Corporate Affairs."
+    }
+  ]
+}

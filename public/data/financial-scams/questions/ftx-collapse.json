@@ -1,0 +1,245 @@
+{
+  "cardId": "ftx-collapse",
+  "questions": [
+    {
+      "id": "ftx-collapse-q01",
+      "difficulty": "easy",
+      "q": "Who founded FTX, the crypto exchange that filed for bankruptcy in November 2022?",
+      "options": ["Changpeng Zhao", "Sam Bankman-Fried", "Vitalik Buterin", "Brian Armstrong"],
+      "answer": 1,
+      "explanation": "Sam Bankman-Fried co-founded FTX in 2019 and ran it until its collapse; he was convicted in a New York federal court in November 2023."
+    },
+    {
+      "id": "ftx-collapse-q02",
+      "difficulty": "easy",
+      "q": "FTX customers' deposits were found to have been diverted to which trading firm linked to its founder?",
+      "options": ["Alameda Research", "Citadel Securities", "Jump Trading", "Galaxy Digital"],
+      "answer": 0,
+      "explanation": "Alameda Research was the trading firm Bankman-Fried had founded before FTX, and customer money flowed to it."
+    },
+    {
+      "id": "ftx-collapse-q03",
+      "difficulty": "easy",
+      "q": "To how many years in prison was Sam Bankman-Fried sentenced in March 2024?",
+      "options": ["10 years", "50 years", "150 years", "25 years"],
+      "answer": 3,
+      "explanation": "A New York federal judge sentenced him on 28 March 2024 to 25 years, after his conviction in November 2023."
+    },
+    {
+      "id": "ftx-collapse-q04",
+      "difficulty": "easy",
+      "q": "What kind of business was FTX?",
+      "options": ["A payments app", "A cryptocurrency exchange", "An online bank", "A hedge fund"],
+      "answer": 1,
+      "explanation": "FTX was an exchange where customers bought, sold and held crypto assets; its sister firm Alameda Research was the trading arm."
+    },
+    {
+      "id": "ftx-collapse-q05",
+      "difficulty": "easy",
+      "q": "In which country was FTX headquartered when it collapsed?",
+      "options": ["Switzerland", "Singapore", "Cayman Islands", "The Bahamas"],
+      "answer": 3,
+      "explanation": "FTX had moved its head office to the Bahamas, where Bankman-Fried was arrested in December 2022 before being sent to the United States."
+    },
+    {
+      "id": "ftx-collapse-q06",
+      "difficulty": "easy",
+      "q": "In which year did FTX file for bankruptcy?",
+      "options": ["2019", "2022", "2024", "2020"],
+      "answer": 1,
+      "explanation": "FTX filed for bankruptcy on 11 November 2022, days after customers rushed to withdraw their money."
+    },
+    {
+      "id": "ftx-collapse-q07",
+      "difficulty": "easy",
+      "q": "What did a US appeals court do with Sam Bankman-Fried's conviction in June 2026?",
+      "options": ["Upheld it", "Cut the sentence", "Ordered a retrial", "Overturned it"],
+      "answer": 0,
+      "explanation": "The appeals court affirmed the verdict on 12 June 2026, leaving his conviction and 25-year sentence in place."
+    },
+    {
+      "id": "ftx-collapse-q08",
+      "difficulty": "easy",
+      "q": "Of what was Sam Bankman-Fried convicted in November 2023?",
+      "options": ["Bribing officials", "Insider trading", "Tax evasion", "Fraud and conspiracy"],
+      "answer": 3,
+      "explanation": "A jury found him guilty on 2 November 2023 of fraud and conspiracy charges over the loss of FTX customers' money."
+    },
+    {
+      "id": "ftx-collapse-q09",
+      "difficulty": "easy",
+      "q": "In which US city was Sam Bankman-Fried tried in 2023?",
+      "options": ["San Francisco", "New York", "Miami", "Washington, DC"],
+      "answer": 1,
+      "explanation": "He was tried in the federal court in Manhattan, where US prosecutors in New York had brought the case."
+    },
+    {
+      "id": "ftx-collapse-q10",
+      "difficulty": "easy",
+      "q": "What set off FTX's collapse in November 2022?",
+      "options": ["A hack of its servers", "A rush of customer withdrawals", "A fall in interest rates", "A government ban on crypto"],
+      "answer": 1,
+      "explanation": "A run on the exchange exposed that FTX could not return customers' money, because much of it had gone to Alameda Research."
+    },
+    {
+      "id": "ftx-collapse-q11",
+      "difficulty": "medium",
+      "q": "Which rival exchange agreed to buy FTX in November 2022, then walked away within a day?",
+      "options": ["Kraken", "Coinbase", "Binance", "Gemini"],
+      "answer": 2,
+      "explanation": "Binance signed a non-binding deal to rescue FTX on 8 November 2022 and pulled out the next day after looking at its books."
+    },
+    {
+      "id": "ftx-collapse-q12",
+      "difficulty": "medium",
+      "q": "Which crypto news outlet's report on Alameda Research's balance sheet set off the run on FTX?",
+      "options": ["Reuters", "Financial Times", "Bloomberg", "CoinDesk"],
+      "answer": 3,
+      "explanation": "CoinDesk's report in early November 2022 raised doubts about Alameda's finances and started the rush of withdrawals."
+    },
+    {
+      "id": "ftx-collapse-q13",
+      "difficulty": "medium",
+      "q": "Who was appointed chief executive of FTX to take it through bankruptcy in November 2022?",
+      "options": ["Harry Markopolos", "John J. Ray III", "Irving Picard", "Kenneth Feinberg"],
+      "answer": 1,
+      "explanation": "John J. Ray III, a restructuring veteran who had earlier wound down Enron, took charge of FTX when it filed for bankruptcy."
+    },
+    {
+      "id": "ftx-collapse-q14",
+      "difficulty": "medium",
+      "q": "Which 2023 book by Michael Lewis tells the story of Sam Bankman-Fried?",
+      "options": ["Flash Boys", "Liar's Poker", "The Big Short", "Going Infinite"],
+      "answer": 3,
+      "explanation": "Going Infinite came out in October 2023, as the trial began; Lewis's other books cover the 2008 crisis and high-speed trading."
+    },
+    {
+      "id": "ftx-collapse-q15",
+      "difficulty": "medium",
+      "q": "Who was chief executive of Alameda Research when FTX collapsed?",
+      "options": ["Caroline Ellison", "Nishad Singh", "Brett Harrison", "Gary Wang"],
+      "answer": 0,
+      "explanation": "Caroline Ellison ran Alameda Research, testified at Bankman-Fried's trial and was later sentenced to two years in prison."
+    },
+    {
+      "id": "ftx-collapse-q16",
+      "difficulty": "medium",
+      "q": "Under which chapter of US bankruptcy law did FTX file in November 2022?",
+      "options": ["Chapter 11", "Chapter 9", "Chapter 13", "Chapter 7"],
+      "answer": 0,
+      "explanation": "Chapter 11 is the US reorganisation process, under which FTX's assets were gathered to repay creditors."
+    },
+    {
+      "id": "ftx-collapse-q17",
+      "difficulty": "medium",
+      "q": "In which year was FTX founded?",
+      "options": ["2014", "2016", "2021", "2019"],
+      "answer": 3,
+      "explanation": "FTX was set up in 2019 and grew into one of the largest crypto exchanges within about three years."
+    },
+    {
+      "id": "ftx-collapse-q18",
+      "difficulty": "medium",
+      "q": "Which philanthropic movement did Sam Bankman-Fried publicly champion?",
+      "options": ["Stoicism", "Effective altruism", "Objectivism", "Transhumanism"],
+      "answer": 1,
+      "explanation": "He presented himself as a follower of effective altruism, the idea of earning money in order to give much of it away."
+    },
+    {
+      "id": "ftx-collapse-q19",
+      "difficulty": "medium",
+      "q": "Which comedian starred in FTX's advertisement during the 2022 Super Bowl?",
+      "options": ["Ricky Gervais", "Jerry Seinfeld", "Larry David", "Steve Martin"],
+      "answer": 2,
+      "explanation": "The Larry David advert, in which he dismissed great inventions through history, was part of FTX's costly marketing push."
+    },
+    {
+      "id": "ftx-collapse-q20",
+      "difficulty": "medium",
+      "q": "FTX bought the naming rights to the basketball arena of which US city?",
+      "options": ["Los Angeles", "Chicago", "Miami", "Boston"],
+      "answer": 2,
+      "explanation": "The home of the Miami Heat was renamed FTX Arena in 2021; the name was dropped after the collapse."
+    },
+    {
+      "id": "ftx-collapse-q21",
+      "difficulty": "medium",
+      "q": "Which NFL quarterback was among the celebrity ambassadors who promoted FTX?",
+      "options": ["Tom Brady", "Patrick Mahomes", "Aaron Rodgers", "Peyton Manning"],
+      "answer": 0,
+      "explanation": "Tom Brady appeared in FTX's campaigns, one of many celebrity endorsements that lent the exchange an air of safety."
+    },
+    {
+      "id": "ftx-collapse-q22",
+      "difficulty": "medium",
+      "q": "At which university did Sam Bankman-Fried study physics?",
+      "options": ["MIT", "Caltech", "Harvard", "Stanford"],
+      "answer": 0,
+      "explanation": "Bankman-Fried studied physics at the Massachusetts Institute of Technology before becoming a trader."
+    },
+    {
+      "id": "ftx-collapse-q23",
+      "difficulty": "hard",
+      "q": "Which US judge presided over Sam Bankman-Fried's 2023 fraud trial?",
+      "options": ["Denny Chin", "Alvin Hellerstein", "Lewis Kaplan", "Jed Rakoff"],
+      "answer": 2,
+      "explanation": "Judge Lewis Kaplan of the federal court in Manhattan presided over the trial and passed the 25-year sentence in March 2024."
+    },
+    {
+      "id": "ftx-collapse-q24",
+      "difficulty": "hard",
+      "q": "Which US federal appeals court decided Sam Bankman-Fried's appeal in June 2026?",
+      "options": ["The Fifth Circuit", "The DC Circuit", "The Second Circuit", "The Ninth Circuit"],
+      "answer": 2,
+      "explanation": "The Second Circuit hears appeals from the federal courts of New York, where he was tried and sentenced, and gave its ruling on 12 June 2026."
+    },
+    {
+      "id": "ftx-collapse-q25",
+      "difficulty": "hard",
+      "q": "Besides the SEC, which US regulator of derivatives markets sued Sam Bankman-Fried in December 2022?",
+      "options": ["FINRA", "The CFTC", "The FDIC", "The OCC"],
+      "answer": 1,
+      "explanation": "The Commodity Futures Trading Commission filed its own civil case alongside the SEC's, as criminal charges were unsealed."
+    },
+    {
+      "id": "ftx-collapse-q26",
+      "difficulty": "hard",
+      "q": "FTX's bankruptcy repayments valued customers' crypto claims at prices from which date?",
+      "options": ["The 2023 verdict", "The 2021 market peak", "The November 2022 filing", "The day of repayment"],
+      "answer": 2,
+      "explanation": "Claims were fixed at November 2022 prices, so creditors repaid in cash did not share in later rises in crypto prices."
+    },
+    {
+      "id": "ftx-collapse-q27",
+      "difficulty": "hard",
+      "q": "Gary Wang, who testified at Sam Bankman-Fried's trial, co-founded FTX and served as its what?",
+      "options": ["Chief technology officer", "Head of marketing", "Chief financial officer", "General counsel"],
+      "answer": 0,
+      "explanation": "Gary Wang wrote much of FTX's software as its chief technology officer and gave evidence for the prosecution."
+    },
+    {
+      "id": "ftx-collapse-q28",
+      "difficulty": "hard",
+      "q": "In which US state's bankruptcy court was the FTX case filed?",
+      "options": ["Delaware", "Texas", "New York", "Florida"],
+      "answer": 0,
+      "explanation": "FTX filed in Delaware, where many large US corporate bankruptcies are heard."
+    },
+    {
+      "id": "ftx-collapse-q29",
+      "difficulty": "hard",
+      "q": "The November 2022 report that began the run on FTX said Alameda's assets were largely held in what?",
+      "options": ["Bitcoin mining rigs", "US Treasury bills", "FTX's own FTT tokens", "Bahamian property"],
+      "answer": 2,
+      "explanation": "Much of Alameda's balance sheet was FTT, a token FTX itself had created, so its value depended on FTX's own health."
+    },
+    {
+      "id": "ftx-collapse-q30",
+      "difficulty": "hard",
+      "q": "What was the FTX Future Fund?",
+      "options": ["An insurance reserve", "A crypto trading desk", "A customer refund pool", "A philanthropic grant fund"],
+      "answer": 3,
+      "explanation": "The Future Fund gave grants to causes linked with effective altruism; its advisers resigned when FTX collapsed."
+    }
+  ]
+}

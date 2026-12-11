@@ -1,0 +1,245 @@
+{
+  "cardId": "sucheta-dalal",
+  "questions": [
+    {
+      "id": "sucheta-dalal-q01",
+      "difficulty": "easy",
+      "q": "Which scandal did the journalist Sucheta Dalal expose in April 1992?",
+      "options": ["The Bofors deal", "The fodder scam", "The Telgi stamp-paper scam", "The 1992 securities scam"],
+      "answer": 3,
+      "explanation": "Her report in April 1992 showed how bank money had flowed into the share market, exposing the securities scam."
+    },
+    {
+      "id": "sucheta-dalal-q02",
+      "difficulty": "easy",
+      "q": "Which financial magazine did Sucheta Dalal co-found in 2006?",
+      "options": ["Business Today", "Moneylife", "Capital Market", "Outlook Money"],
+      "answer": 1,
+      "explanation": "Sucheta Dalal and Debashis Basu founded Moneylife in 2006, and she became its managing editor."
+    },
+    {
+      "id": "sucheta-dalal-q03",
+      "difficulty": "easy",
+      "q": "Which 2020 web series was based on the book by Sucheta Dalal and Debashis Basu?",
+      "options": ["Scam 1992", "Scam 2003", "Bad Boy Billionaires", "The Bull of Dalal Street"],
+      "answer": 0,
+      "explanation": "Scam 1992: The Harshad Mehta Story drew on their book \"The Scam: Who Won, Who Lost, Who Got Away\"."
+    },
+    {
+      "id": "sucheta-dalal-q04",
+      "difficulty": "easy",
+      "q": "In which newspaper did Sucheta Dalal break the 1992 securities scam story?",
+      "options": ["The Indian Express", "The Hindu", "The Economic Times", "The Times of India"],
+      "answer": 3,
+      "explanation": "Her report appeared in The Times of India on 23 April 1992 and set off investigations by the RBI and the CBI."
+    },
+    {
+      "id": "sucheta-dalal-q05",
+      "difficulty": "easy",
+      "q": "Which stockbroker was at the centre of the 1992 securities scam that Sucheta Dalal exposed?",
+      "options": ["Jignesh Shah", "Harshad Mehta", "Ketan Parekh", "C. R. Bhansali"],
+      "answer": 1,
+      "explanation": "Harshad Mehta was the Bombay broker whose dealings, her reports showed, drew bank funds into the share market."
+    },
+    {
+      "id": "sucheta-dalal-q06",
+      "difficulty": "easy",
+      "q": "Who co-wrote \"The Scam\" with Sucheta Dalal and co-founded Moneylife with her?",
+      "options": ["Prannoy Roy", "Debashis Basu", "Shekhar Gupta", "Hansal Mehta"],
+      "answer": 1,
+      "explanation": "Debashis Basu, a financial journalist and her husband, co-wrote the book and co-founded Moneylife in 2006."
+    },
+    {
+      "id": "sucheta-dalal-q07",
+      "difficulty": "easy",
+      "q": "Which national honour did Sucheta Dalal receive in 2006?",
+      "options": ["Padma Shri", "Bharat Ratna", "Padma Bhushan", "Padma Vibhushan"],
+      "answer": 0,
+      "explanation": "She was awarded the Padma Shri in 2006 for her work in journalism."
+    },
+    {
+      "id": "sucheta-dalal-q08",
+      "difficulty": "easy",
+      "q": "Sucheta Dalal's 1992 reports showed that what kind of money had been used in the share market?",
+      "options": ["Foreign aid money", "Pension fund money", "Bank money", "Temple trust money"],
+      "answer": 2,
+      "explanation": "Her reporting showed how funds from banks had been diverted into share trading through the securities market."
+    },
+    {
+      "id": "sucheta-dalal-q09",
+      "difficulty": "easy",
+      "q": "Which actress played Sucheta Dalal in the series Scam 1992?",
+      "options": ["Shreya Dhanwanthary", "Kubbra Sait", "Shriya Pilgaonkar", "Radhika Apte"],
+      "answer": 0,
+      "explanation": "Shreya Dhanwanthary played the journalist who broke the story, opposite Pratik Gandhi as Harshad Mehta."
+    },
+    {
+      "id": "sucheta-dalal-q10",
+      "difficulty": "easy",
+      "q": "Who directed Scam 1992, the series based on Sucheta Dalal's book?",
+      "options": ["Zoya Akhtar", "Vikramaditya Motwane", "Anurag Kashyap", "Hansal Mehta"],
+      "answer": 3,
+      "explanation": "Hansal Mehta directed the 2020 series, which drew on the book by Sucheta Dalal and Debashis Basu."
+    },
+    {
+      "id": "sucheta-dalal-q11",
+      "difficulty": "medium",
+      "q": "On what date did Sucheta Dalal's report on the securities scam appear?",
+      "options": ["14 January 1993", "23 April 1992", "9 November 1992", "1 April 1992"],
+      "answer": 1,
+      "explanation": "The Times of India carried her report on 23 April 1992; Harshad Mehta was arrested on 9 November that year."
+    },
+    {
+      "id": "sucheta-dalal-q12",
+      "difficulty": "medium",
+      "q": "In which year did Moneylife, co-founded by Sucheta Dalal, end its print edition?",
+      "options": ["2006", "2012", "2022", "2018"],
+      "answer": 3,
+      "explanation": "Moneylife stopped printing in May 2018, twelve years after its launch, and continued as a digital publication."
+    },
+    {
+      "id": "sucheta-dalal-q13",
+      "difficulty": "medium",
+      "q": "Which RBI committee put the 1992 securities scam that Sucheta Dalal exposed at about Rs 4,024 crore?",
+      "options": ["Malegam Committee", "Chagla Commission", "Janakiraman Committee", "Narasimham Committee"],
+      "answer": 2,
+      "explanation": "The RBI's Janakiraman Committee reported in stages from May 1992 to April 1993."
+    },
+    {
+      "id": "sucheta-dalal-q14",
+      "difficulty": "medium",
+      "q": "Which agency arrested Harshad Mehta in November 1992, months after Sucheta Dalal's report?",
+      "options": ["SEBI", "Mumbai Police", "Enforcement Directorate", "CBI"],
+      "answer": 3,
+      "explanation": "The CBI arrested Mehta on 9 November 1992; he faced dozens of criminal cases and hundreds of civil suits."
+    },
+    {
+      "id": "sucheta-dalal-q15",
+      "difficulty": "medium",
+      "q": "Who chaired the Joint Parliamentary Committee on the 1992 securities scam?",
+      "options": ["Jaswant Singh", "Pranab Mukherjee", "P. C. Chacko", "Ram Niwas Mirdha"],
+      "answer": 3,
+      "explanation": "The JPC under Ram Niwas Mirdha reported in December 1993."
+    },
+    {
+      "id": "sucheta-dalal-q16",
+      "difficulty": "medium",
+      "q": "In which year was Harshad Mehta convicted by a special court in the 1992 scam cases?",
+      "options": ["1999", "2001", "2003", "1992"],
+      "answer": 0,
+      "explanation": "In September 1999 a special court convicted him in the Maruti Udyog and UCO Bank case."
+    },
+    {
+      "id": "sucheta-dalal-q17",
+      "difficulty": "medium",
+      "q": "Besides journalism, Sucheta Dalal holds degrees that qualify her in which field?",
+      "options": ["Engineering", "Law", "Medicine", "Architecture"],
+      "answer": 1,
+      "explanation": "She studied law at Bombay University, earning LL.B. and LL.M. degrees, after a science degree in statistics."
+    },
+    {
+      "id": "sucheta-dalal-q18",
+      "difficulty": "medium",
+      "q": "What did the Supreme Court do with Harshad Mehta's conviction in January 2003?",
+      "options": ["Set it aside entirely", "Reduced it to a fine", "Upheld it by a 2-1 majority", "Ordered a fresh trial"],
+      "answer": 2,
+      "explanation": "On 14 January 2003, after his death, the court upheld the 1999 conviction by a two-to-one majority."
+    },
+    {
+      "id": "sucheta-dalal-q19",
+      "difficulty": "medium",
+      "q": "Which newspaper group did Sucheta Dalal join as consulting editor in 1998?",
+      "options": ["The Indian Express", "The Telegraph", "Hindustan Times", "The Hindu"],
+      "answer": 0,
+      "explanation": "After her years at The Times of India she joined the Indian Express group in 1998, and stayed until 2008."
+    },
+    {
+      "id": "sucheta-dalal-q20",
+      "difficulty": "medium",
+      "q": "In the 2021 film The Big Bull, which actress played a journalist character inspired by Sucheta Dalal?",
+      "options": ["Taapsee Pannu", "Kriti Sanon", "Ileana D'Cruz", "Vidya Balan"],
+      "answer": 2,
+      "explanation": "Ileana D'Cruz played Meera Rao, a reporter modelled on Dalal, in the film drawn from the 1992 securities scam."
+    },
+    {
+      "id": "sucheta-dalal-q21",
+      "difficulty": "medium",
+      "q": "Which actor played Harshad Mehta in Scam 1992, the series based on Sucheta Dalal's book?",
+      "options": ["Pratik Gandhi", "Manoj Bajpayee", "Abhishek Bachchan", "Rajkummar Rao"],
+      "answer": 0,
+      "explanation": "Pratik Gandhi played Mehta in the 2020 series; Abhishek Bachchan played a similar role in the 2021 film The Big Bull."
+    },
+    {
+      "id": "sucheta-dalal-q22",
+      "difficulty": "medium",
+      "q": "On which streaming platform was Scam 1992 released?",
+      "options": ["Amazon Prime Video", "SonyLIV", "Disney+ Hotstar", "Netflix"],
+      "answer": 1,
+      "explanation": "Scam 1992: The Harshad Mehta Story streamed on SonyLIV in 2020."
+    },
+    {
+      "id": "sucheta-dalal-q23",
+      "difficulty": "hard",
+      "q": "Dalal and Basu's book is titled \"The Scam: Who Won, Who Lost,\" and what?",
+      "options": ["Who Knew", "Who Cared", "Who Got Away", "Who Paid"],
+      "answer": 2,
+      "explanation": "The book's full title is \"The Scam: Who Won, Who Lost, Who Got Away\", and it became the basis of Scam 1992."
+    },
+    {
+      "id": "sucheta-dalal-q24",
+      "difficulty": "hard",
+      "q": "What sentence did a special court give Harshad Mehta in September 1999?",
+      "options": ["10 years' rigorous imprisonment", "3 years' simple imprisonment", "5 years' rigorous imprisonment", "Life imprisonment"],
+      "answer": 2,
+      "explanation": "He got five years and a Rs 25,000 fine in the Maruti Udyog and UCO Bank case."
+    },
+    {
+      "id": "sucheta-dalal-q25",
+      "difficulty": "hard",
+      "q": "Harshad Mehta's 1999 conviction came in a case involving Maruti Udyog and which bank?",
+      "options": ["State Bank of India", "Canara Bank", "UCO Bank", "Syndicate Bank"],
+      "answer": 2,
+      "explanation": "The special court convicted him in the Maruti Udyog and UCO Bank case, and the Supreme Court upheld it in 2003."
+    },
+    {
+      "id": "sucheta-dalal-q26",
+      "difficulty": "hard",
+      "q": "Sucheta Dalal's 2000 biography is about which pioneer of Indian finance and free enterprise?",
+      "options": ["A. D. Shroff", "Dhirubhai Ambani", "J. R. D. Tata", "G. D. Birla"],
+      "answer": 0,
+      "explanation": "Her book \"A. D. Shroff: Titan of Finance and Free Enterprise\" was published by Viking in 2000."
+    },
+    {
+      "id": "sucheta-dalal-q27",
+      "difficulty": "hard",
+      "q": "In the public record of the 1992 scam, what were the bank instruments known as BRs?",
+      "options": ["Bearer rupee bonds", "Bank receipts", "Borrowing requests", "Bank reserves"],
+      "answer": 1,
+      "explanation": "Bank receipts were meant to show a bank held securities for another; in the scam, receipts without real securities behind them were used to move bank money."
+    },
+    {
+      "id": "sucheta-dalal-q28",
+      "difficulty": "hard",
+      "q": "\"Absolute Power\", the 2021 book by Sucheta Dalal and Debashis Basu, is about which institution?",
+      "options": ["The National Stock Exchange", "The Life Insurance Corporation", "The Bombay Stock Exchange", "The Reserve Bank of India"],
+      "answer": 0,
+      "explanation": "The book traces the National Stock Exchange's rise and the questions of governance and regulation that later surrounded it."
+    },
+    {
+      "id": "sucheta-dalal-q29",
+      "difficulty": "hard",
+      "q": "In which year did the Joint Parliamentary Committee on the 1992 securities scam report?",
+      "options": ["2002", "1993", "1996", "1992"],
+      "answer": 1,
+      "explanation": "The Ram Niwas Mirdha JPC reported in December 1993; a later JPC on the 2001 scam reported in December 2002."
+    },
+    {
+      "id": "sucheta-dalal-q30",
+      "difficulty": "hard",
+      "q": "The non-profit Moneylife Foundation, linked to Sucheta Dalal's magazine, mainly works on what?",
+      "options": ["Rural electrification", "Film preservation", "Wildlife protection", "Financial literacy"],
+      "answer": 3,
+      "explanation": "The Moneylife Foundation runs financial literacy and investor-protection work alongside the Moneylife magazine."
+    }
+  ]
+}

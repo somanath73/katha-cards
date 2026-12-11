@@ -1,0 +1,245 @@
+{
+  "cardId": "qr-code-scam",
+  "questions": [
+    {
+      "id": "qr-code-scam-q01",
+      "difficulty": "easy",
+      "q": "A \"buyer\" on a resale site sends a QR code and asks the seller to scan it to receive payment. What does scanning it and entering the UPI PIN do?",
+      "options": ["Sends money from the seller", "Confirms the buyer's identity", "Registers the sale with the bank", "Credits money to the seller"],
+      "answer": 0,
+      "explanation": "The code is a request for payment, so the seller who scans it and enters a PIN pays the fraudster instead of being paid."
+    },
+    {
+      "id": "qr-code-scam-q02",
+      "difficulty": "easy",
+      "q": "According to NPCI's UPI safety advice, a UPI PIN is never needed for which of these?",
+      "options": ["Paying a utility bill", "Sending money to a friend", "Receiving money", "Paying a shopkeeper"],
+      "answer": 2,
+      "explanation": "NPCI says the UPI PIN is entered only to send money, so any request for it in order to \"receive\" a payment is a red flag."
+    },
+    {
+      "id": "qr-code-scam-q03",
+      "difficulty": "easy",
+      "q": "Which national helpline number should a person call at once after losing money to a QR code scam?",
+      "options": ["1963", "14422", "1909", "1930"],
+      "answer": 3,
+      "explanation": "1930 is the national cyber-fraud helpline; calling quickly gives banks a chance to hold the money. 1909 is for spam calls and 14422 checks a handset."
+    },
+    {
+      "id": "qr-code-scam-q04",
+      "difficulty": "easy",
+      "q": "What should you check on the payment screen before paying by scanning a QR code?",
+      "options": ["The colour of the code", "The sender's profile photo", "The size of the code", "The payee's name"],
+      "answer": 3,
+      "explanation": "CERT-In advises checking the payee's name the app shows before paying, since a code may belong to someone other than the person you expect."
+    },
+    {
+      "id": "qr-code-scam-q05",
+      "difficulty": "easy",
+      "q": "What do the letters QR stand for in \"QR code\"?",
+      "options": ["Quick Response", "Quick Routing", "Quick Receipt", "Quality Reader"],
+      "answer": 0,
+      "explanation": "QR stands for Quick Response, a square barcode a phone camera reads in an instant, which is why it is the everyday way to pay by UPI."
+    },
+    {
+      "id": "qr-code-scam-q06",
+      "difficulty": "easy",
+      "q": "In the typical QR code scam, whom does the fraudster pose as?",
+      "options": ["A tax inspector", "A buyer on a resale site", "A lottery official", "A mobile network engineer"],
+      "answer": 1,
+      "explanation": "The fraudster answers an online sale listing as an eager buyer, then sends a QR code claiming the seller must scan it to get paid."
+    },
+    {
+      "id": "qr-code-scam-q07",
+      "difficulty": "easy",
+      "q": "On which official website can a QR code fraud be reported online in India?",
+      "options": ["cybercrime.gov.in", "mca.gov.in", "incometax.gov.in", "passportindia.gov.in"],
+      "answer": 0,
+      "explanation": "The National Cyber Crime Reporting Portal, cybercrime.gov.in, takes complaints about online financial fraud alongside the 1930 helpline."
+    },
+    {
+      "id": "qr-code-scam-q08",
+      "difficulty": "easy",
+      "q": "QR code scams in India most often misuse which payment system?",
+      "options": ["RTGS", "UPI", "Cheque clearing", "Demand drafts"],
+      "answer": 1,
+      "explanation": "QR codes are the common way to pay through UPI, the Unified Payments Interface, which is why a payment request can be dressed up as a code."
+    },
+    {
+      "id": "qr-code-scam-q09",
+      "difficulty": "easy",
+      "q": "A buyer on a resale site insists you scan a code to \"collect\" your payment. What is the safe response?",
+      "options": ["Ask them to send a second code", "Scan it if the amount looks right", "Refuse, as receiving needs no scan", "Scan it but enter a wrong PIN"],
+      "answer": 2,
+      "explanation": "Receiving money never needs a scan and a PIN, so the safe move is to refuse and stop dealing with that \"buyer\"."
+    },
+    {
+      "id": "qr-code-scam-q10",
+      "difficulty": "easy",
+      "q": "To receive a UPI payment from a genuine buyer, what is all you need to give them?",
+      "options": ["A scan of their QR code", "Your UPI ID", "An OTP from your bank", "Your UPI PIN"],
+      "answer": 1,
+      "explanation": "A buyer pays into your UPI ID or account; your PIN, any OTP and any scanning stay on the payer's side, never the receiver's."
+    },
+    {
+      "id": "qr-code-scam-q11",
+      "difficulty": "medium",
+      "q": "Which organisation runs UPI and publishes the safety advice that the PIN is only for paying?",
+      "options": ["IRDAI", "NPCI", "CERSAI", "SEBI"],
+      "answer": 1,
+      "explanation": "The National Payments Corporation of India runs UPI and its fraud-awareness pages warn about strangers who send links or QR codes."
+    },
+    {
+      "id": "qr-code-scam-q12",
+      "difficulty": "medium",
+      "q": "Which agency's 2024 advisory \"Preventing Online Scams\" tells people to check the payee's name before paying by QR code?",
+      "options": ["DICGC", "CERT-In", "TRAI", "SEBI"],
+      "answer": 1,
+      "explanation": "CERT-In, India's national computer emergency response team, issued the advisory in October 2024, covering QR, lottery, job and other scams."
+    },
+    {
+      "id": "qr-code-scam-q13",
+      "difficulty": "medium",
+      "q": "You scan a QR code from a stranger by mistake and the app asks for your UPI PIN. What should you do?",
+      "options": ["Cancel without entering the PIN", "Call the number in their message", "Send them a screenshot of the screen", "Enter the PIN to accept the credit"],
+      "answer": 0,
+      "explanation": "A PIN prompt means money is about to leave your account; backing out before entering it means nothing is paid."
+    },
+    {
+      "id": "qr-code-scam-q14",
+      "difficulty": "medium",
+      "q": "In a genuine sale paid by UPI, who needs to enter a UPI PIN?",
+      "options": ["The resale website", "The buyer who is paying", "The seller's bank", "The seller who is being paid"],
+      "answer": 1,
+      "explanation": "Only the person sending money authorises it with a PIN; the seller simply receives the credit."
+    },
+    {
+      "id": "qr-code-scam-q15",
+      "difficulty": "medium",
+      "q": "The 1930 cyber-fraud helpline is run under which body?",
+      "options": ["Reserve Bank of India", "Telecom Regulatory Authority of India", "National Payments Corporation of India", "Indian Cyber Crime Coordination Centre"],
+      "answer": 3,
+      "explanation": "The Indian Cyber Crime Coordination Centre (I4C) of the Home Ministry runs both the 1930 helpline and cybercrime.gov.in."
+    },
+    {
+      "id": "qr-code-scam-q16",
+      "difficulty": "medium",
+      "q": "Why does speed matter when reporting a QR code fraud on 1930?",
+      "options": ["The money can be held before it moves on", "The UPI PIN can be reset only in an hour", "Banks accept complaints only on the same day", "The QR code stops working after a day"],
+      "answer": 0,
+      "explanation": "Reports on 1930 go to banks and police, who can put holds on the money; reporting in the first hour gives the best chance."
+    },
+    {
+      "id": "qr-code-scam-q17",
+      "difficulty": "medium",
+      "q": "A stranger sends a QR code saying that scanning it will credit a cashback reward to you. What is true?",
+      "options": ["Rewards can only be credited by a scan", "It is safe if it came on WhatsApp", "It is safe if the amount is small", "It is a warning sign of fraud"],
+      "answer": 3,
+      "explanation": "NPCI warns of strangers who send links or QR codes promising rewards; scanning a code and entering a PIN is only ever for paying."
+    },
+    {
+      "id": "qr-code-scam-q18",
+      "difficulty": "medium",
+      "q": "A \"buyer\" sent you a suspicious QR code but you lost no money. Where can you report the suspicious message?",
+      "options": ["SEBI's SCORES portal", "RBI's Sachet portal", "Chakshu on Sanchar Saathi", "The EPFO grievance portal"],
+      "answer": 2,
+      "explanation": "Chakshu, on the telecom department's Sanchar Saathi platform, takes reports of suspected fraud calls and messages where no money was lost."
+    },
+    {
+      "id": "qr-code-scam-q19",
+      "difficulty": "medium",
+      "q": "Besides calling 1930, whom should a QR code scam victim inform straight away?",
+      "options": ["The income tax office", "Their mobile operator", "Their employer", "Their own bank"],
+      "answer": 3,
+      "explanation": "The bank can try to stop or trace the transfer and records the complaint, which matters for any later claim."
+    },
+    {
+      "id": "qr-code-scam-q20",
+      "difficulty": "medium",
+      "q": "Which body published the fraud-awareness booklet BE(A)WARE, which warns never to scan a QR code to receive money?",
+      "options": ["Indian Computer Emergency Response Team", "National Payments Corporation of India", "Reserve Bank of India", "Securities and Exchange Board of India"],
+      "answer": 2,
+      "explanation": "The RBI released BE(A)WARE in March 2022 to explain common fraud tricks, including QR code and PIN traps, in plain language."
+    },
+    {
+      "id": "qr-code-scam-q21",
+      "difficulty": "medium",
+      "q": "At a shop, the name shown after scanning the counter QR code is not the shop's name. What is the safe step?",
+      "options": ["Check with the shopkeeper first", "Rescan until the name changes", "Pay anyway, as names often differ", "Pay half now and half later"],
+      "answer": 0,
+      "explanation": "Checking the payee name before paying is CERT-In's advice; if it does not match, confirm with the shop before sending anything."
+    },
+    {
+      "id": "qr-code-scam-q22",
+      "difficulty": "medium",
+      "q": "After losing money through a fraudster's QR code, which detail is most useful to quote in the complaint?",
+      "options": ["Your net-banking password", "Your card's CVV", "The UPI transaction ID", "Your UPI PIN"],
+      "answer": 2,
+      "explanation": "Transaction IDs, screenshots and the fraudster's number or ID help trace the money; a PIN, CVV or password should never be shared with anyone."
+    },
+    {
+      "id": "qr-code-scam-q23",
+      "difficulty": "hard",
+      "q": "From 1 October 2025, NPCI stopped processing which kind of UPI request?",
+      "options": ["Person-to-person collect requests", "Small-value UPI Lite payments", "Paying shops by scanning a QR code", "Paying bills through UPI apps"],
+      "answer": 0,
+      "explanation": "An NPCI circular of July 2025 ended person-to-person collect requests from 1 October 2025; collect requests by merchants continue."
+    },
+    {
+      "id": "qr-code-scam-q24",
+      "difficulty": "hard",
+      "q": "What does NPCI call its UPI fraud-awareness section, which states that a PIN is needed only to send money?",
+      "options": ["UPI Safety Shield", "Chakshu", "Sanchar Saathi", "Sachet"],
+      "answer": 0,
+      "explanation": "UPI Safety Shield is NPCI's advice page; Sanchar Saathi and Chakshu belong to the telecom department, and Sachet is an RBI portal."
+    },
+    {
+      "id": "qr-code-scam-q25",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 rule, a customer has zero liability for an unauthorised electronic transaction from a third-party breach if it is reported within how many working days?",
+      "options": ["Seven", "Ten", "Thirty", "Three"],
+      "answer": 3,
+      "explanation": "The July 2017 circular gives zero liability for third-party breaches reported within three working days, where the customer was not negligent."
+    },
+    {
+      "id": "qr-code-scam-q26",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 liability rule, who bears the loss until it is reported when it was caused by the customer's own negligence, such as sharing a PIN?",
+      "options": ["The payment app", "The payee's bank", "The customer", "The bank"],
+      "answer": 2,
+      "explanation": "Where the customer was negligent, the customer bears the loss until reporting it to the bank, which is why a PIN must never be entered for a stranger."
+    },
+    {
+      "id": "qr-code-scam-q27",
+      "difficulty": "hard",
+      "q": "Which other scam on this deck also relies on getting a person to enter a UPI PIN in the belief they will receive money?",
+      "options": ["Card skimming", "SIM swap fraud", "Pump and dump", "The UPI collect-request scam"],
+      "answer": 3,
+      "explanation": "The collect-request trick sends a payment request that looks like incoming money; as with a QR code, approving it with a PIN pays the sender."
+    },
+    {
+      "id": "qr-code-scam-q28",
+      "difficulty": "hard",
+      "q": "In which year did 1930 replace the earlier number 155260 as the national cyber-fraud helpline?",
+      "options": ["2020", "2019", "2022", "2024"],
+      "answer": 2,
+      "explanation": "The Home Ministry told the Rajya Sabha in April 2022 that 155260, soft-launched in April 2021, had been replaced by the shorter 1930."
+    },
+    {
+      "id": "qr-code-scam-q29",
+      "difficulty": "hard",
+      "q": "The 1930 helpline and cybercrime.gov.in come under which Union ministry?",
+      "options": ["Communications", "Home Affairs", "Electronics and IT", "Finance"],
+      "answer": 1,
+      "explanation": "Both are run by the Indian Cyber Crime Coordination Centre, an attached office of the Ministry of Home Affairs."
+    },
+    {
+      "id": "qr-code-scam-q30",
+      "difficulty": "hard",
+      "q": "What is the \"golden hour\" that police and banks stress after a QR code or other payment fraud?",
+      "options": ["The time limit for cancelling a UPI payment", "The early window when a report can freeze money", "The time for which a QR code stays valid", "The hour each day when banks process refunds"],
+      "answer": 1,
+      "explanation": "Quick reports on 1930 reach banks while the money may yet be traced and held, so the first hour after a fraud matters most."
+    }
+  ]
+}
