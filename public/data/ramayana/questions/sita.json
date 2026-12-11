@@ -7,7 +7,7 @@
       "q": "Who is Sita's father in the Ramayana?",
       "options": ["King Janaka", "King Dasharatha", "Sage Vishvamitra", "King Sugriva"],
       "answer": 0,
-      "explanation": "Sita is the adopted daughter of King Janaka, the ruler of Mithila."
+      "explanation": "Sita is the daughter of King Janaka, the ruler of Mithila, who raised her as his own."
     },
     {
       "id": "sita-q02",
@@ -180,7 +180,7 @@
     {
       "id": "sita-q23",
       "difficulty": "hard",
-      "q": "What was the name of the sacrifice during which Janaka discovered the infant Sita?",
+      "q": "During which of these did Janaka discover the infant Sita?",
       "options": ["A horse sacrifice (Ashvamedha)", "The ploughing of a field for a yajna", "A fire sacrifice for sons (Putrakameshti)", "A coronation rite (Rajasuya)"],
       "answer": 1,
       "explanation": "While ploughing the field to prepare ground for a yajna, Janaka's plough turned up the infant Sita from the furrow."

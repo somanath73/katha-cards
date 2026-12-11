@@ -1,0 +1,245 @@
+{
+  "cardId": "nsel-payment-crisis",
+  "questions": [
+    {
+      "id": "nsel-payment-crisis-q01",
+      "difficulty": "easy",
+      "q": "What was traded on the National Spot Exchange, which defaulted in 2013?",
+      "options": ["Foreign currency", "Commodities", "Government bonds", "Company shares"],
+      "answer": 1,
+      "explanation": "NSEL ran an electronic market for goods such as farm produce and metals, and in 2013 it failed to pay about 13,000 traders."
+    },
+    {
+      "id": "nsel-payment-crisis-q02",
+      "difficulty": "easy",
+      "q": "Whose business group promoted the National Spot Exchange?",
+      "options": ["Jignesh Shah's", "C. R. Bhansali's", "Ketan Parekh's", "Harshad Mehta's"],
+      "answer": 0,
+      "explanation": "NSEL was promoted by Jignesh Shah's group, which also built other exchanges and trading software."
+    },
+    {
+      "id": "nsel-payment-crisis-q03",
+      "difficulty": "easy",
+      "q": "In which year did the National Spot Exchange fail to pay its traders?",
+      "options": ["2008", "2016", "2013", "2010"],
+      "answer": 2,
+      "explanation": "The 2013 payment default, widely put at about Rs 5,600 crore, became one of India's biggest exchange crises."
+    },
+    {
+      "id": "nsel-payment-crisis-q04",
+      "difficulty": "easy",
+      "q": "Which tribunal approved a Rs 1,950 crore settlement for NSEL traders in November 2025?",
+      "options": ["SAT", "NCLT", "DRT", "NGT"],
+      "answer": 1,
+      "explanation": "The National Company Law Tribunal approved the one-time settlement on 28 November 2025, and the NCLAT later dismissed an appeal against it."
+    },
+    {
+      "id": "nsel-payment-crisis-q05",
+      "difficulty": "easy",
+      "q": "What did the Bombay High Court say in March 2026 about the NSEL settlement?",
+      "options": ["It ended all the cases", "It did not end the criminal cases", "It was illegal and void", "It must be paid twice over"],
+      "answer": 1,
+      "explanation": "The court held that the tribunal's approval of the settlement did not dilute the criminal offences alleged in the NSEL matter."
+    },
+    {
+      "id": "nsel-payment-crisis-q06",
+      "difficulty": "easy",
+      "q": "What does NSEL stand for?",
+      "options": ["National Securities Exchange Limited", "National Savings Exchange Limited", "National Spot Exchange Limited", "National Stock Exchange Limited"],
+      "answer": 2,
+      "explanation": "A spot exchange trades goods for near-immediate delivery, unlike a futures exchange."
+    },
+    {
+      "id": "nsel-payment-crisis-q07",
+      "difficulty": "easy",
+      "q": "Jignesh Shah also founded which commodity futures exchange?",
+      "options": ["MCX", "NMCE", "ICEX", "NCDEX"],
+      "answer": 0,
+      "explanation": "The Multi Commodity Exchange, India's main commodity futures market, was built by his group alongside NSEL."
+    },
+    {
+      "id": "nsel-payment-crisis-q08",
+      "difficulty": "easy",
+      "q": "Who were left unpaid when NSEL defaulted in 2013?",
+      "options": ["Pensioners", "Insurance policyholders", "Bank depositors", "Traders on the exchange"],
+      "answer": 3,
+      "explanation": "About 13,000 traders were left with claims worth roughly Rs 5,600 crore when the exchange could not pay."
+    },
+    {
+      "id": "nsel-payment-crisis-q09",
+      "difficulty": "easy",
+      "q": "Which city's bench of the NCLT approved the NSEL settlement in 2025?",
+      "options": ["Ahmedabad", "Chennai", "Mumbai", "New Delhi"],
+      "answer": 2,
+      "explanation": "NCLT Mumbai approved the settlement for 5,682 traders, who were to get at least about 42% of their claims."
+    },
+    {
+      "id": "nsel-payment-crisis-q10",
+      "difficulty": "easy",
+      "q": "Which of these describes the NSEL crisis of 2013?",
+      "options": ["An exchange failing to pay traders", "A company faking its accounts", "A bank failing to repay depositors", "A broker pledging clients' shares"],
+      "answer": 0,
+      "explanation": "NSEL could not pay traders what they were owed in 2013; the other three describe the PMC Bank, Satyam and Karvy cases."
+    },
+    {
+      "id": "nsel-payment-crisis-q11",
+      "difficulty": "medium",
+      "q": "Which regulator oversaw India's commodity futures markets when NSEL defaulted in 2013?",
+      "options": ["SEBI", "Forward Markets Commission", "The RBI", "Competition Commission"],
+      "answer": 1,
+      "explanation": "The Forward Markets Commission regulated commodity futures until it was merged into SEBI in 2015."
+    },
+    {
+      "id": "nsel-payment-crisis-q12",
+      "difficulty": "medium",
+      "q": "NSEL's paired contracts were said to offer steady fixed returns; what lesson do regulators draw from such offers?",
+      "options": ["Only big traders can lose money", "Commodity trades carry a state guarantee", "Exchange products are insured by the RBI", "Fixed returns on trading are a warning sign"],
+      "answer": 3,
+      "explanation": "Genuine trading carries risk; a product promising a steady fixed return from trading deserves close checking before any money goes in."
+    },
+    {
+      "id": "nsel-payment-crisis-q13",
+      "difficulty": "medium",
+      "q": "Which state-run trading company's appeal against the NSEL settlement was dismissed by the appellate tribunal?",
+      "options": ["MMTC", "STC", "NMDC", "PEC"],
+      "answer": 0,
+      "explanation": "The NCLAT dismissed MMTC's appeal, leaving the November 2025 settlement in place."
+    },
+    {
+      "id": "nsel-payment-crisis-q14",
+      "difficulty": "medium",
+      "q": "Which company, founded by Jignesh Shah, promoted the National Spot Exchange?",
+      "options": ["Financial Technologies", "Mastek", "Polaris Software", "Infotech Enterprises"],
+      "answer": 0,
+      "explanation": "Financial Technologies (India) Ltd built trading software and exchanges, and NSEL was one of its ventures."
+    },
+    {
+      "id": "nsel-payment-crisis-q15",
+      "difficulty": "medium",
+      "q": "What does a spot exchange such as NSEL trade, unlike a futures exchange?",
+      "options": ["Options on share indices", "Contracts for delivery months later", "Contracts for prompt delivery", "Insurance against crop loss"],
+      "answer": 2,
+      "explanation": "Spot contracts are settled by delivery within days, while futures fix a price for delivery at a later date."
+    },
+    {
+      "id": "nsel-payment-crisis-q16",
+      "difficulty": "medium",
+      "q": "Investigators in the NSEL case alleged that goods said to back trades were missing from where?",
+      "options": ["Bank vaults", "Customs depots", "Warehouses", "Ports"],
+      "answer": 2,
+      "explanation": "Trades were supposed to be backed by stocks of goods in warehouses, and the stocks were alleged to be far short of what was claimed."
+    },
+    {
+      "id": "nsel-payment-crisis-q17",
+      "difficulty": "medium",
+      "q": "What was Jignesh Shah's position in the NSEL criminal cases in 2026?",
+      "options": ["On bail, with trials pending", "Convicted and in prison", "Discharged after the settlement", "Acquitted of all charges"],
+      "answer": 0,
+      "explanation": "Jignesh Shah was accused, not convicted; in 2026 he was on bail and the NSEL criminal trials had not been decided."
+    },
+    {
+      "id": "nsel-payment-crisis-q18",
+      "difficulty": "medium",
+      "q": "Which tribunal hears appeals against orders of the NCLT, such as the NSEL settlement?",
+      "options": ["DRAT", "NCLAT", "APTEL", "SAT"],
+      "answer": 1,
+      "explanation": "The National Company Law Appellate Tribunal hears appeals from the NCLT, and appeals from it go to the Supreme Court."
+    },
+    {
+      "id": "nsel-payment-crisis-q19",
+      "difficulty": "medium",
+      "q": "What is a one-time settlement, such as the one approved for NSEL traders in 2025?",
+      "options": ["A tax rebate for those who lost money", "A yearly payment for a fixed term", "A single agreed payout to close claims", "A loan to the exchange from traders"],
+      "answer": 2,
+      "explanation": "In a one-time settlement, claimants accept an agreed sum, often less than their full claim, in return for closing those claims."
+    },
+    {
+      "id": "nsel-payment-crisis-q20",
+      "difficulty": "medium",
+      "q": "Under which law was the NCLT, which approved the NSEL settlement, set up?",
+      "options": ["Companies Act 2013", "Forward Contracts Act 1952", "SEBI Act 1992", "Banking Regulation Act 1949"],
+      "answer": 0,
+      "explanation": "The National Company Law Tribunal was set up in 2016 under the Companies Act 2013 to handle company and insolvency cases."
+    },
+    {
+      "id": "nsel-payment-crisis-q21",
+      "difficulty": "medium",
+      "q": "Which ministry's department told NSEL in 2013 to stop launching new contracts, shortly before the crisis?",
+      "options": ["Consumer Affairs", "Agriculture", "Commerce", "Corporate Affairs"],
+      "answer": 0,
+      "explanation": "The Department of Consumer Affairs, which had exempted NSEL from futures rules, directed it to stop new contracts, and the exchange soon suspended trading."
+    },
+    {
+      "id": "nsel-payment-crisis-q22",
+      "difficulty": "medium",
+      "q": "Which wing of the Mumbai Police investigated the NSEL payment default?",
+      "options": ["Crime Branch Narcotics Cell", "Anti-Terrorism Squad", "Cyber Police Station", "Economic Offences Wing"],
+      "answer": 3,
+      "explanation": "The EOW handles large financial frauds in Mumbai and led the criminal inquiry into the NSEL default."
+    },
+    {
+      "id": "nsel-payment-crisis-q23",
+      "difficulty": "hard",
+      "q": "In which month of 2013 did NSEL suspend trading, setting off the payment crisis?",
+      "options": ["October", "December", "March", "July"],
+      "answer": 3,
+      "explanation": "NSEL suspended most contracts at the end of July 2013, and payments to traders soon stopped."
+    },
+    {
+      "id": "nsel-payment-crisis-q24",
+      "difficulty": "hard",
+      "q": "NSEL's trouble centred on \"paired\" contracts that combined a short-dated buy with what?",
+      "options": ["A bank fixed deposit", "An insurance policy", "A share option", "A longer-dated sell"],
+      "answer": 3,
+      "explanation": "Critics said the paired contracts worked like financing deals with fixed returns rather than spot trades in goods."
+    },
+    {
+      "id": "nsel-payment-crisis-q25",
+      "difficulty": "hard",
+      "q": "Which 1952 law governed commodity futures and the Forward Markets Commission until 2015?",
+      "options": ["Essential Commodities Act", "Securities Contracts (Regulation) Act", "Forward Contracts (Regulation) Act", "Sale of Goods Act"],
+      "answer": 2,
+      "explanation": "The Forward Contracts (Regulation) Act 1952 was repealed when commodity markets moved under SEBI in 2015."
+    },
+    {
+      "id": "nsel-payment-crisis-q26",
+      "difficulty": "hard",
+      "q": "Under which Maharashtra law protecting depositors were assets linked to the NSEL case attached?",
+      "options": ["MRTP Act", "MCOCA", "Bombay Money-lenders Act", "MPID Act"],
+      "answer": 3,
+      "explanation": "The Maharashtra Protection of Interest of Depositors (in Financial Establishments) Act 1999 lets the state attach assets to repay investors."
+    },
+    {
+      "id": "nsel-payment-crisis-q27",
+      "difficulty": "hard",
+      "q": "In February 2026, an ED case against which exchange, separate from the NSEL matter, was closed?",
+      "options": ["NCDEX", "BSE", "NSE", "MCX"],
+      "answer": 3,
+      "explanation": "The Multi Commodity Exchange, also founded by Jignesh Shah's group, had faced a separate ED case that was closed in 2026."
+    },
+    {
+      "id": "nsel-payment-crisis-q28",
+      "difficulty": "hard",
+      "q": "Since commodity markets moved to SEBI in 2015, which 1956 law governs commodity derivatives?",
+      "options": ["Forward Contracts (Regulation) Act", "Securities Contracts (Regulation) Act", "Companies Act", "Essential Commodities Act"],
+      "answer": 1,
+      "explanation": "Commodity derivatives were brought under the Securities Contracts (Regulation) Act 1956, the same law that governs share trading."
+    },
+    {
+      "id": "nsel-payment-crisis-q29",
+      "difficulty": "hard",
+      "q": "What name did Jignesh Shah's group company that promoted NSEL take in 2016?",
+      "options": ["Nucleus Software", "63 moons technologies", "3i Infotech", "Intellect Design Arena"],
+      "answer": 1,
+      "explanation": "Financial Technologies (India) Ltd renamed itself 63 moons technologies in 2016."
+    },
+    {
+      "id": "nsel-payment-crisis-q30",
+      "difficulty": "hard",
+      "q": "Since 2015, appeals against SEBI orders on commodity markets go to which tribunal?",
+      "options": ["National Company Law Tribunal", "Securities Appellate Tribunal", "Debts Recovery Tribunal", "Competition Appellate Tribunal"],
+      "answer": 1,
+      "explanation": "Once the Forward Markets Commission merged into SEBI, commodity market orders became appealable to SAT like any other SEBI order."
+    }
+  ]
+}

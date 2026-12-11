@@ -1,0 +1,185 @@
+/* Sign up, Sign in and Pay now: the buttons in the profile menu, and the
+   account window (src/components/Account.jsx).
+   Nothing here spaces its letters, so Telugu and Hindi need no resets. */
+
+/* ---- the buttons in the profile menu ---- */
+.profile-btns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.profile-btns .btn-gold,
+.profile-btns .btn-ghost {
+  padding: 9px 16px;
+  font-size: 0.86rem;
+  align-self: auto;
+}
+/* "Sign up" beside "Sign in": two equal halves */
+.profile-btns > .btn-gold,
+.profile-btns > .btn-gold + .btn-ghost {
+  flex: 1 1 0;
+  justify-content: center;
+  text-align: center;
+  box-shadow: none;
+}
+.profile-btns .linklike {
+  font-size: 0.82rem;
+}
+.profile-prem:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+/* ---- the account window ---- */
+.modal-box.account {
+  width: min(420px, 94vw);
+  padding-top: 28px;
+}
+.acct-tabs {
+  display: flex;
+  gap: 2px;
+  margin: 0 46px 20px 0; /* clear of the close button */
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+}
+.acct-tabs button {
+  flex: 1 1 0;
+  min-height: 38px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-dim);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.35;
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+}
+.acct-tabs button:hover {
+  color: var(--ink);
+}
+.acct-tabs button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.acct-tabs button.on {
+  color: #241a05;
+  background: linear-gradient(120deg, #f0c75e, #d99a2b);
+}
+.acct-mark {
+  margin: 6px 0 10px;
+  font-size: 2.4rem;
+  line-height: 1;
+}
+.acct-title {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.3;
+}
+.acct-sub {
+  margin: 0 0 18px;
+  color: var(--ink-dim);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+.acct-sub b {
+  color: var(--ink);
+  overflow-wrap: anywhere; /* a long address breaks instead of widening the window */
+}
+.acct-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.acct-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.acct-field label {
+  color: var(--ink-dim);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.acct-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem; /* 16px: phones zoom the page on smaller fields */
+  outline: none;
+}
+.acct-field input:focus {
+  border-color: color-mix(in srgb, var(--gold) 55%, transparent);
+}
+.acct-pass {
+  position: relative;
+  display: block;
+}
+.acct-pass input {
+  padding-right: 84px; /* room for Show / Hide */
+}
+.acct-eye {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  min-height: 34px;
+  padding: 4px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--gold);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.acct-eye:hover {
+  color: var(--gold-2);
+}
+.acct-eye:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+.acct-go {
+  width: 100%;
+  justify-content: center;
+  margin-top: 4px;
+}
+.acct-go:disabled {
+  opacity: 0.65;
+  cursor: default;
+  transform: none;
+}
+.acct-note {
+  margin: 14px 0 0;
+  color: var(--gold);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.acct-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+.acct-fine {
+  color: var(--ink-dim);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+.acct-fine a {
+  color: var(--gold);
+}

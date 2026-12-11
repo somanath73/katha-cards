@@ -21,7 +21,7 @@
       "id": "the-zero-q03",
       "difficulty": "easy",
       "q": "What happens when any number is multiplied by zero?",
-      "options": ["The result equals the number", "The result is one", "The result is zero", "The number is unchanged"],
+      "options": ["The result equals the number", "The result is one", "The result is zero", "The result is infinity"],
       "answer": 2,
       "explanation": "Multiplying any number by zero always gives zero."
     },

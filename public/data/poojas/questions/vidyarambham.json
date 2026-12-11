@@ -23,7 +23,7 @@
       "q": "On which festival day is Vidyarambham held in Kerala?",
       "options": ["Thiruvathira", "Vijayadashami", "Onam", "Vishu"],
       "answer": 1,
-      "explanation": "Vijayadashami, the tenth day of Navaratri, is the favoured day for starting a child's learning in Kerala."
+      "explanation": "Vijayadashami, the tenth day, which follows the nine nights of Navaratri, is the favoured day for starting a child's learning in Kerala."
     },
     {
       "id": "vidyarambham-q04",
@@ -52,10 +52,10 @@
     {
       "id": "vidyarambham-q07",
       "difficulty": "easy",
-      "q": "Vidyarambha belongs to which group of Hindu rites?",
+      "q": "In the commonly cited list, Vidyarambha is counted among which group of Hindu rites?",
       "options": ["The Pancha Yajnas", "The Char Dham", "The sixteen samskaras", "The Navagraha poojas"],
       "answer": 2,
-      "explanation": "Vidyarambha is one of the sixteen samskaras, the rites of passage of a Hindu life."
+      "explanation": "The commonly cited list of sixteen samskaras, the rites of passage of a Hindu life, includes Vidyarambha, though not every older text counts it."
     },
     {
       "id": "vidyarambham-q08",
@@ -164,10 +164,10 @@
     {
       "id": "vidyarambham-q21",
       "difficulty": "medium",
-      "q": "Which samskara comes right after Vidyarambha in the standard list of sixteen?",
+      "q": "In the commonly cited list of sixteen samskaras, which rite comes right after Vidyarambha?",
       "options": ["Vivaha", "Upanayana", "Karnavedha", "Chudakarana"],
       "answer": 1,
-      "explanation": "After Vidyarambha comes Upanayana, the thread ceremony, in the usual order."
+      "explanation": "In that list Vidyarambha is tenth and is followed by Upanayana, the thread ceremony; lists that leave out Vidyarambha differ."
     },
     {
       "id": "vidyarambham-q22",

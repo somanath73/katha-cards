@@ -1,0 +1,245 @@
+{
+  "cardId": "red-flags-of-fraud",
+  "questions": [
+    {
+      "id": "red-flags-of-fraud-q01",
+      "difficulty": "easy",
+      "q": "What three-step advice did the government give for dealing with suspected frauds such as \"digital arrest\" calls?",
+      "options": ["Do Gaj Ki Doori", "Mutual Fund Sahi Hai", "Jaago Grahak Jaago", "Stop, Think, Take Action"],
+      "answer": 3,
+      "explanation": "The three steps urge a pause, a check with family or the bank, and a quick report to 1930 or cybercrime.gov.in."
+    },
+    {
+      "id": "red-flags-of-fraud-q02",
+      "difficulty": "easy",
+      "q": "Which of these will a genuine bank never ask you for?",
+      "options": ["Your preferred language", "Your name", "Your OTP", "Your city"],
+      "answer": 2,
+      "explanation": "RBI and bank advisories say banks never ask for a username, password, card details, CVV or OTP."
+    },
+    {
+      "id": "red-flags-of-fraud-q03",
+      "difficulty": "easy",
+      "q": "An investment scheme promises to double your money in six months with no risk. What is this?",
+      "options": ["A red flag of fraud", "A standard mutual fund offer", "A government savings scheme", "A normal bank fixed deposit"],
+      "answer": 0,
+      "explanation": "Guaranteed high returns with little or no risk are among the commonest signs of a Ponzi or other investment fraud."
+    },
+    {
+      "id": "red-flags-of-fraud-q04",
+      "difficulty": "easy",
+      "q": "Which helpline should you call quickly to report money lost to an online fraud?",
+      "options": ["1098", "1909", "1930", "1963"],
+      "answer": 2,
+      "explanation": "1930 is the national cyber-fraud helpline; a quick report gives police and banks the best chance to hold the money."
+    },
+    {
+      "id": "red-flags-of-fraud-q05",
+      "difficulty": "easy",
+      "q": "A video caller in uniform says you are under \"digital arrest\" and must pay to avoid jail. What is this?",
+      "options": ["A routine police verification", "A fraud, as no such arrest exists", "A new online court procedure", "A valid order if a badge is shown"],
+      "answer": 1,
+      "explanation": "There is no \"digital arrest\" in Indian law, and the CBI, ED and police do not arrest anyone over video calls."
+    },
+    {
+      "id": "red-flags-of-fraud-q06",
+      "difficulty": "easy",
+      "q": "An \"official\" asks you to pay a fine into a personal bank account. Why is this a red flag?",
+      "options": ["Personal accounts charge higher fees", "Real bodies never collect fines this way", "Fines can only be paid by cheque", "Fines must always be paid in cash"],
+      "answer": 1,
+      "explanation": "Requests to pay officials or companies through personal accounts are a classic sign of fraud."
+    },
+    {
+      "id": "red-flags-of-fraud-q07",
+      "difficulty": "easy",
+      "q": "Why do fraudsters often say you must act \"within two hours\"?",
+      "options": ["Because the offer is limited by law", "Because banks close in two hours", "Because the RBI sets that limit", "To rush you before you can check"],
+      "answer": 3,
+      "explanation": "False urgency stops people from pausing, thinking and checking with family or the bank, which is why \"Stop, Think\" comes first."
+    },
+    {
+      "id": "red-flags-of-fraud-q08",
+      "difficulty": "easy",
+      "q": "A caller asks you to install a screen-sharing app so he can \"help\" with a refund. What should you do?",
+      "options": ["Refuse and end the call", "Install it but watch the screen", "Install it after asking his name", "Install it and share only the OTP"],
+      "answer": 0,
+      "explanation": "CERT-In warns never to install remote-access software for anyone, as it gives complete control of the device."
+    },
+    {
+      "id": "red-flags-of-fraud-q09",
+      "difficulty": "easy",
+      "q": "A caller insists you tell no one, not even family, about a \"secret\" deal or investigation. What does this suggest?",
+      "options": ["A sign of a genuine officer", "A warning sign of fraud", "A standard bank procedure", "A normal legal requirement"],
+      "answer": 1,
+      "explanation": "Secrecy is a common red flag: fraudsters isolate people so nobody can tell them it is a scam."
+    },
+    {
+      "id": "red-flags-of-fraud-q10",
+      "difficulty": "easy",
+      "q": "You receive a message that you have won a lottery you never entered, and must pay a fee to claim it. What is it?",
+      "options": ["A government welfare payment", "A genuine prize with a usual tax", "A bank's loyalty reward", "A scam, as real prizes need no fee"],
+      "answer": 3,
+      "explanation": "CERT-In advises that alerts for lotteries you never entered are scams; never pay to collect winnings."
+    },
+    {
+      "id": "red-flags-of-fraud-q11",
+      "difficulty": "medium",
+      "q": "In which month and year did the Prime Minister give the advice \"Stop, Think, Take Action\" in Mann Ki Baat?",
+      "options": ["October 2024", "March 2026", "January 2022", "August 2019"],
+      "answer": 0,
+      "explanation": "In the episode of 27 October 2024 he warned against \"digital arrest\" frauds and urged people to report them."
+    },
+    {
+      "id": "red-flags-of-fraud-q12",
+      "difficulty": "medium",
+      "q": "Why are \"overly consistent returns\", month after month, a red flag for investors?",
+      "options": ["Banks are not allowed to pay them", "Real investments rise and fall", "They are taxed at a higher rate", "They show a scheme is too small"],
+      "answer": 1,
+      "explanation": "The US SEC lists overly consistent returns as a warning sign, since genuine market investments go up and down."
+    },
+    {
+      "id": "red-flags-of-fraud-q13",
+      "difficulty": "medium",
+      "q": "Which RBI booklet of March 2022 explains common fraud methods for the public?",
+      "options": ["Report on Currency and Finance", "Financial Stability Report", "BE(A)WARE", "RBI Kehta Hai"],
+      "answer": 2,
+      "explanation": "BE(A)WARE, released on 7 March 2022, describes frauds and how to avoid them; RBI Kehta Hai is the RBI's awareness campaign."
+    },
+    {
+      "id": "red-flags-of-fraud-q14",
+      "difficulty": "medium",
+      "q": "A buyer asks you to enter your UPI PIN to \"receive\" his payment. Why is this a red flag?",
+      "options": ["A PIN is needed only for large sums", "A PIN can be shared with buyers", "A PIN is needed only to send money", "A PIN works only once a day"],
+      "answer": 2,
+      "explanation": "NPCI and the RBI say a UPI PIN is never needed to receive money; entering it means money will leave your account."
+    },
+    {
+      "id": "red-flags-of-fraud-q15",
+      "difficulty": "medium",
+      "q": "Someone sends you a QR code to scan so you can \"receive\" a refund. What should you know?",
+      "options": ["QR codes are scanned only to pay", "QR codes work only for refunds", "QR codes are scanned only to receive", "QR codes are always safe to scan"],
+      "answer": 0,
+      "explanation": "The RBI and NPCI warn never to scan a QR code to receive money; scanning and entering a PIN is for paying."
+    },
+    {
+      "id": "red-flags-of-fraud-q16",
+      "difficulty": "medium",
+      "q": "Checking an adviser's registration on SEBI's website guards against which red flag?",
+      "options": ["False urgency", "Unregistered sellers", "Requests for secrecy", "Overly consistent returns"],
+      "answer": 1,
+      "explanation": "The SEC and SEBI both warn that unregistered or unlicensed sellers are a common sign of investment fraud."
+    },
+    {
+      "id": "red-flags-of-fraud-q17",
+      "difficulty": "medium",
+      "q": "According to CERT-In, real agencies do not use which channels for official communication?",
+      "options": ["Official email", "WhatsApp or Skype", "Court summons", "Registered post"],
+      "answer": 1,
+      "explanation": "CERT-In's 2024 advisory says genuine agencies never pressure people to pay at once and do not use WhatsApp or Skype officially."
+    },
+    {
+      "id": "red-flags-of-fraud-q18",
+      "difficulty": "medium",
+      "q": "A recruiter offers a job abroad or online but first asks for a \"registration fee\". What does CERT-In advise?",
+      "options": ["Pay through a friend's account", "Pay half first, half later", "Never pay for a job offer", "Pay if the salary is high"],
+      "answer": 2,
+      "explanation": "Paying to get a job is a common sign of fraud; CERT-In's advice is never to pay for a job offer."
+    },
+    {
+      "id": "red-flags-of-fraud-q19",
+      "difficulty": "medium",
+      "q": "Where should you take a company's customer-care number from?",
+      "options": ["A number in a social-media comment", "Its official website or app", "A map listing's phone number", "The first search-engine result"],
+      "answer": 1,
+      "explanation": "Officials warn that numbers found through search, maps or social media may be fake; use only the company's own website or app."
+    },
+    {
+      "id": "red-flags-of-fraud-q20",
+      "difficulty": "medium",
+      "q": "A relative's voice on a call urgently asks for money, but it might be a deepfake. What does CERT-In advise?",
+      "options": ["Call back on a number you know", "Pay half and check later", "Pay at once to be safe", "Ask the caller for a new number"],
+      "answer": 0,
+      "explanation": "CERT-In's November 2024 advisory on deepfakes advises verifying any voice or video request for money with a call-back on a known number."
+    },
+    {
+      "id": "red-flags-of-fraud-q21",
+      "difficulty": "medium",
+      "q": "A caller says a parcel in your name has been seized with illegal goods and you must pay a fine. What does CERT-In advise?",
+      "options": ["Pay the fine to avoid arrest", "Call the number the caller gives", "Share Aadhaar to prove identity", "Verify directly with the courier"],
+      "answer": 3,
+      "explanation": "CERT-In advises checking with the courier company directly, never through a number the caller supplies."
+    },
+    {
+      "id": "red-flags-of-fraud-q22",
+      "difficulty": "medium",
+      "q": "Which of these is on the US SEC's list of red flags for Ponzi schemes?",
+      "options": ["Returns that rise and fall with markets", "Clear, regular account statements", "A seller registered with the regulator", "Trouble getting your money paid out"],
+      "answer": 3,
+      "explanation": "The SEC lists problems with paperwork or payouts among its warning signs, along with unregistered sellers and overly consistent returns."
+    },
+    {
+      "id": "red-flags-of-fraud-q23",
+      "difficulty": "hard",
+      "q": "Which body's May 2024 advisory said the CBI, ED and police do not arrest people through video calls?",
+      "options": ["SEBI", "TRAI", "NPCI", "I4C"],
+      "answer": 3,
+      "explanation": "The Indian Cyber Crime Coordination Centre issued the warning as \"digital arrest\" frauds grew."
+    },
+    {
+      "id": "red-flags-of-fraud-q24",
+      "difficulty": "hard",
+      "q": "What is the common term for phishing carried out by SMS?",
+      "options": ["Smishing", "Pharming", "Skimming", "Vishing"],
+      "answer": 0,
+      "explanation": "Smishing uses text messages, while vishing uses phone calls; both impersonate banks or other trusted bodies."
+    },
+    {
+      "id": "red-flags-of-fraud-q25",
+      "difficulty": "hard",
+      "q": "The \"419\" in the old name for advance-fee scams refers to a section of which country's criminal code?",
+      "options": ["Nigeria", "Kenya", "Ghana", "South Africa"],
+      "answer": 0,
+      "explanation": "Section 419 of Nigeria's Criminal Code deals with fraud; such advance-fee letters spread widely from the 1980s."
+    },
+    {
+      "id": "red-flags-of-fraud-q26",
+      "difficulty": "hard",
+      "q": "The scam name \"pig butchering\" refers to what?",
+      "options": ["A cattle insurance fraud", "A meat export racket", "A farm investment scheme", "Fattening a pig before slaughter"],
+      "answer": 3,
+      "explanation": "Victims are \"fattened\" with trust and small gains before being drained; the Home Ministry has described it as a new cyber fraud."
+    },
+    {
+      "id": "red-flags-of-fraud-q27",
+      "difficulty": "hard",
+      "q": "Under which name did CERT-In issue its advisory of October 2024 on common online scams?",
+      "options": ["Preventing Online Scams", "Safe Banking Guide", "Digital India Alert", "Cyber Swachhta Kendra"],
+      "answer": 0,
+      "explanation": "The advisory, CIAD-2024-0050, covers phishing, lottery, job, investment, digital-arrest, parcel and loan scams, among others."
+    },
+    {
+      "id": "red-flags-of-fraud-q28",
+      "difficulty": "hard",
+      "q": "Which domain did the RBI require banks to move their websites to by 31 October 2025, to help spot fake sites?",
+      "options": [".org.in", ".bank.in", ".co.in", ".gov.in"],
+      "answer": 1,
+      "explanation": "Only real banks can register under .bank.in, so a \"bank\" site with any other ending is a warning sign."
+    },
+    {
+      "id": "red-flags-of-fraud-q29",
+      "difficulty": "hard",
+      "q": "Which agency did the Supreme Court make the lead investigator into digital arrest scams in December 2025?",
+      "options": ["NIA", "ED", "CBI", "SFIO"],
+      "answer": 2,
+      "explanation": "On 1 December 2025 the court gave the CBI a pan-India probe, including the role of bank officials."
+    },
+    {
+      "id": "red-flags-of-fraud-q30",
+      "difficulty": "hard",
+      "q": "According to official advisories, which groups are often targeted by task scams that start with small payouts for liking videos?",
+      "options": ["Foreign tourists in India", "Large companies and banks", "Retired people, women and unemployed youth", "Government officers on duty"],
+      "answer": 2,
+      "explanation": "Task scams lure people with small payouts, then freeze larger deposits; the official advice is never to pay to earn."
+    }
+  ]
+}

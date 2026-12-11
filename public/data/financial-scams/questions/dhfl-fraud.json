@@ -1,0 +1,245 @@
+{
+  "cardId": "dhfl-fraud",
+  "questions": [
+    {
+      "id": "dhfl-fraud-q01",
+      "difficulty": "easy",
+      "q": "Which agency booked DHFL and its promoters in 2022 for cheating a group of banks?",
+      "options": ["Central Bureau of Investigation", "National Investigation Agency", "Serious Fraud Investigation Office", "Directorate of Revenue Intelligence"],
+      "answer": 0,
+      "explanation": "The CBI's 2022 case accused DHFL and its promoters of cheating 17 banks of about Rs 34,615 crore."
+    },
+    {
+      "id": "dhfl-fraud-q02",
+      "difficulty": "easy",
+      "q": "Which promoters of DHFL were booked by the CBI in 2022?",
+      "options": ["Chanda and Deepak Kochhar", "Kapil and Dheeraj Wadhawan", "Anmol and Puneet Singh Jaggi", "Rakesh and Sarang Wadhawan"],
+      "answer": 1,
+      "explanation": "Kapil and Dheeraj Wadhawan were accused in the CBI case; Rakesh and Sarang Wadhawan were the HDIL promoters in the PMC case."
+    },
+    {
+      "id": "dhfl-fraud-q03",
+      "difficulty": "easy",
+      "q": "When the CBI registered it in 2022, how was the DHFL case described?",
+      "options": ["Its first cross-border case", "Its first case under the BNS", "Its largest bank-fraud case", "Its first crypto-fraud case"],
+      "answer": 2,
+      "explanation": "At about Rs 34,615 crore, the DHFL case was then the largest bank-fraud case the CBI had registered."
+    },
+    {
+      "id": "dhfl-fraud-q04",
+      "difficulty": "easy",
+      "q": "What does DHFL stand for?",
+      "options": ["Dewan Housing Finance Corporation", "Delhi Home Finance Limited", "Dewan Housing and Funding Limited", "Deccan Housing Finance Corporation"],
+      "answer": 0,
+      "explanation": "Dewan Housing Finance Corporation Ltd was a Mumbai-based lender that gave home loans, largely to lower and middle-income buyers."
+    },
+    {
+      "id": "dhfl-fraud-q05",
+      "difficulty": "easy",
+      "q": "What kind of loans was DHFL mainly known for?",
+      "options": ["Farm loans", "Home loans", "Car loans", "Gold loans"],
+      "answer": 1,
+      "explanation": "DHFL was a housing finance company, lending to home buyers and also to real-estate developers."
+    },
+    {
+      "id": "dhfl-fraud-q06",
+      "difficulty": "easy",
+      "q": "DHFL's funding dried up in 2018–19 after defaults at which infrastructure lender, on another card?",
+      "options": ["PMC Bank", "IL&FS", "Yes Bank", "Kingfisher"],
+      "answer": 1,
+      "explanation": "The IL&FS defaults of September 2018 made investors wary of lending to NBFCs and housing lenders, DHFL among them."
+    },
+    {
+      "id": "dhfl-fraud-q07",
+      "difficulty": "easy",
+      "q": "Which court granted the Wadhawan brothers bail in the DHFL case in December 2025?",
+      "options": ["Supreme Court", "Delhi High Court", "Bombay High Court", "A special CBI court"],
+      "answer": 0,
+      "explanation": "On 16 December 2025 the Supreme Court granted both brothers bail; they were accused, not convicted."
+    },
+    {
+      "id": "dhfl-fraud-q08",
+      "difficulty": "easy",
+      "q": "Which group took over DHFL through the insolvency process?",
+      "options": ["Bajaj Group", "Tata Group", "Piramal Group", "Adani Group"],
+      "answer": 2,
+      "explanation": "Piramal Capital & Housing Finance won DHFL after its lenders voted for the bid in the insolvency process."
+    },
+    {
+      "id": "dhfl-fraud-q09",
+      "difficulty": "easy",
+      "q": "Which regulator superseded DHFL's board in November 2019?",
+      "options": ["SEBI", "Reserve Bank of India", "National Housing Bank", "Ministry of Corporate Affairs"],
+      "answer": 1,
+      "explanation": "The RBI superseded the board, appointed an administrator and then sent DHFL for insolvency."
+    },
+    {
+      "id": "dhfl-fraud-q10",
+      "difficulty": "easy",
+      "q": "Under which law was DHFL's debt resolved after 2019?",
+      "options": ["SARFAESI Act", "Companies Act 1956", "Insolvency and Bankruptcy Code", "BUDS Act"],
+      "answer": 2,
+      "explanation": "DHFL went through the Insolvency and Bankruptcy Code process, which ended with its sale to the Piramal group."
+    },
+    {
+      "id": "dhfl-fraud-q11",
+      "difficulty": "medium",
+      "q": "Which bank led the consortium of 17 lenders in the CBI's DHFL case?",
+      "options": ["Bank of Baroda", "Punjab National Bank", "State Bank of India", "Union Bank of India"],
+      "answer": 3,
+      "explanation": "Union Bank of India led the 17-bank consortium and filed the complaint on which the CBI registered its case."
+    },
+    {
+      "id": "dhfl-fraud-q12",
+      "difficulty": "medium",
+      "q": "Which investigative news site accused DHFL's promoters of diverting funds in a January 2019 report?",
+      "options": ["Moneylife", "Cobrapost", "Scroll", "The Wire"],
+      "answer": 1,
+      "explanation": "Cobrapost's January 2019 report alleged that DHFL money had been moved to firms linked to its promoters, claims later taken up by investigators."
+    },
+    {
+      "id": "dhfl-fraud-q13",
+      "difficulty": "medium",
+      "q": "In which month of 2022 did the CBI arrest the Wadhawan brothers in the DHFL bank-fraud case?",
+      "options": ["November", "January", "April", "July"],
+      "answer": 3,
+      "explanation": "The CBI arrested Kapil and Dheeraj Wadhawan in July 2022, weeks after registering its case."
+    },
+    {
+      "id": "dhfl-fraud-q14",
+      "difficulty": "medium",
+      "q": "In January 2024 the Supreme Court cancelled which kind of bail given to the Wadhawans in December 2022?",
+      "options": ["Anticipatory bail", "Default bail", "Transit bail", "Bail on medical grounds"],
+      "answer": 1,
+      "explanation": "They had been given default (statutory) bail in December 2022; the Supreme Court cancelled it on 24 January 2024."
+    },
+    {
+      "id": "dhfl-fraud-q15",
+      "difficulty": "medium",
+      "q": "In 2019 regulation of housing finance companies such as DHFL passed from which body to the RBI?",
+      "options": ["National Housing Bank", "IRDAI", "SEBI", "NABARD"],
+      "answer": 0,
+      "explanation": "Housing finance companies had been regulated by the National Housing Bank until the RBI took over that role in 2019."
+    },
+    {
+      "id": "dhfl-fraud-q16",
+      "difficulty": "medium",
+      "q": "According to the CBI, which bank's investments in DHFL were linked to payments to firms tied to its co-founder?",
+      "options": ["IDBI Bank", "ICICI Bank", "Axis Bank", "Yes Bank"],
+      "answer": 3,
+      "explanation": "The CBI alleges Yes Bank put money into DHFL while DHFL's promoters paid firms linked to Rana Kapoor; all are accused."
+    },
+    {
+      "id": "dhfl-fraud-q17",
+      "difficulty": "medium",
+      "q": "In which year did the Piramal group complete its takeover of DHFL?",
+      "options": ["2024", "2019", "2018", "2021"],
+      "answer": 3,
+      "explanation": "The NCLT approved Piramal's resolution plan in 2021, and the deal was completed later that year."
+    },
+    {
+      "id": "dhfl-fraud-q18",
+      "difficulty": "medium",
+      "q": "The DHFL case overtook which case registered months earlier as the CBI's largest bank fraud?",
+      "options": ["Amrapali", "Kingfisher Airlines", "ABG Shipyard", "Videocon"],
+      "answer": 2,
+      "explanation": "The ABG Shipyard case of February 2022, about Rs 22,842 crore, was the CBI's largest until the DHFL case later that year."
+    },
+    {
+      "id": "dhfl-fraud-q19",
+      "difficulty": "medium",
+      "q": "Whose medical bail in the DHFL case was cancelled in August 2025?",
+      "options": ["Rakesh Wadhawan", "Kapil Wadhawan", "Sarang Wadhawan", "Dheeraj Wadhawan"],
+      "answer": 3,
+      "explanation": "Dheeraj Wadhawan's medical bail was cancelled on 5 August 2025; months later the Supreme Court granted both brothers bail."
+    },
+    {
+      "id": "dhfl-fraud-q20",
+      "difficulty": "medium",
+      "q": "Which tribunal approved the Piramal group's resolution plan for DHFL?",
+      "options": ["Securities Appellate Tribunal", "National Company Law Tribunal", "Debts Recovery Tribunal", "Customs Appellate Tribunal"],
+      "answer": 1,
+      "explanation": "The NCLT in Mumbai approved the plan in 2021 after DHFL's lenders voted for Piramal's bid."
+    },
+    {
+      "id": "dhfl-fraud-q21",
+      "difficulty": "medium",
+      "q": "In which city was DHFL headquartered?",
+      "options": ["Mumbai", "Pune", "New Delhi", "Ahmedabad"],
+      "answer": 0,
+      "explanation": "DHFL was run from Mumbai, where the insolvency case was also heard by the NCLT."
+    },
+    {
+      "id": "dhfl-fraud-q22",
+      "difficulty": "medium",
+      "q": "Apart from banks, which savers were among DHFL's creditors?",
+      "options": ["Provident fund members", "Chit-fund subscribers", "Gold-loan borrowers", "Fixed-deposit holders"],
+      "answer": 3,
+      "explanation": "DHFL took fixed deposits from the public and sold debentures, so many individual savers were caught in its collapse."
+    },
+    {
+      "id": "dhfl-fraud-q23",
+      "difficulty": "hard",
+      "q": "Whom did the RBI appoint as DHFL's administrator in 2019?",
+      "options": ["Uday Kotak", "Rajnish Kumar", "R. Subramaniakumar", "Prashant Kumar"],
+      "answer": 2,
+      "explanation": "R. Subramaniakumar, a former head of Indian Overseas Bank, ran DHFL as administrator through the insolvency process."
+    },
+    {
+      "id": "dhfl-fraud-q24",
+      "difficulty": "hard",
+      "q": "In 2019 DHFL became the first of which kind of firm sent by the RBI for insolvency under new special rules?",
+      "options": ["Financial services company", "Telecom operator", "Listed real-estate developer", "Public sector bank"],
+      "answer": 0,
+      "explanation": "New rules of 2019 let the RBI refer large financial service providers for insolvency; DHFL was the first such case."
+    },
+    {
+      "id": "dhfl-fraud-q25",
+      "difficulty": "hard",
+      "q": "Besides the CBI, which agency pursued DHFL's promoters under the money-laundering law?",
+      "options": ["Serious Fraud Investigation Office", "Directorate of Revenue Intelligence", "Enforcement Directorate", "Narcotics Control Bureau"],
+      "answer": 2,
+      "explanation": "The ED ran money-laundering cases against the Wadhawans, including one linked to the Yes Bank investments."
+    },
+    {
+      "id": "dhfl-fraud-q26",
+      "difficulty": "hard",
+      "q": "In which decade was DHFL founded?",
+      "options": ["1960s", "2000s", "1980s", "2010s"],
+      "answer": 2,
+      "explanation": "DHFL was set up in 1984 to lend to lower and middle-income home buyers."
+    },
+    {
+      "id": "dhfl-fraud-q27",
+      "difficulty": "hard",
+      "q": "DHFL's shares crashed in September 2018 after which mutual fund sold its commercial paper at a steep discount?",
+      "options": ["DSP Mutual Fund", "HDFC Mutual Fund", "SBI Mutual Fund", "UTI Mutual Fund"],
+      "answer": 0,
+      "explanation": "The sale by DSP Mutual Fund at a high yield sent DHFL's shares tumbling and spread fear about its finances."
+    },
+    {
+      "id": "dhfl-fraud-q28",
+      "difficulty": "hard",
+      "q": "Besides DHFL, which group with Wadhawan promoters was at the centre of the PMC Bank case?",
+      "options": ["Amrapali", "Videocon", "Unitech", "HDIL"],
+      "answer": 3,
+      "explanation": "HDIL's promoters Rakesh and Sarang Wadhawan were accused in the PMC case; DHFL's were Kapil and Dheeraj."
+    },
+    {
+      "id": "dhfl-fraud-q29",
+      "difficulty": "hard",
+      "q": "The CBI's 2022 DHFL case was registered under which criminal code, replaced by the BNS in 2024?",
+      "options": ["Code of Criminal Procedure", "Indian Penal Code", "Companies Act", "Indian Evidence Act"],
+      "answer": 1,
+      "explanation": "Cases of 2022 used the IPC's cheating and conspiracy sections; the Bharatiya Nyaya Sanhita replaced the IPC on 1 July 2024."
+    },
+    {
+      "id": "dhfl-fraud-q30",
+      "difficulty": "hard",
+      "q": "Cobrapost's 2019 report alleged that DHFL money reached promoter-linked firms in what form?",
+      "options": ["Loans to shell companies", "Payments for advertising", "Donations to temples", "Purchases of gold bars"],
+      "answer": 0,
+      "explanation": "The report alleged large loans to little-known companies linked to the promoters; these were allegations, later probed by agencies."
+    }
+  ]
+}

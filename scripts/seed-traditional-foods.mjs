@@ -157,9 +157,11 @@ const C = [
 
 if (C.length !== 100) throw new Error(`Expected 100 cards, got ${C.length}`)
 
-// A card with a photo in art/ (put there by scripts/fetch-wiki-images.mjs) keeps
-// its image field, the same rule scripts/update-cards-images.mjs applies, so
-// re-running this seed never drops the photos.
+// A card with a picture in art/ keeps its image field, the same rule
+// scripts/update-cards-images.mjs applies, so re-running this seed never drops the
+// pictures. This deck's pictures are generated locally (ComfyUI, text-to-image), one
+// per card, not fetched from Wikimedia: scripts/fetch-wiki-images.mjs refuses to run
+// for it unless told to, because it would put the photos back over them.
 const cards = C.map(([id, title, subtitle, type, emblem, palette, description], i) => ({
   id,
   order: i + 1,

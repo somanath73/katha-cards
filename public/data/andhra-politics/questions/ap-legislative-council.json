@@ -1,0 +1,245 @@
+{
+  "cardId": "ap-legislative-council",
+  "questions": [
+    {
+      "id": "ap-legislative-council-q01",
+      "difficulty": "easy",
+      "q": "In which year was Andhra Pradesh's Legislative Council first set up?",
+      "options": ["1958", "1962", "1953", "1956"],
+      "answer": 0,
+      "explanation": "The upper house was set up in 1958, two years after the formation of united Andhra Pradesh."
+    },
+    {
+      "id": "ap-legislative-council-q02",
+      "difficulty": "easy",
+      "q": "Which chief minister's government abolished the Andhra Pradesh Legislative Council in the 1980s?",
+      "options": ["Nadendla Bhaskara Rao", "Marri Chenna Reddy", "N. T. Rama Rao", "Kotla Vijaya Bhaskara Reddy"],
+      "answer": 2,
+      "explanation": "The council was abolished in 1985 under N. T. Rama Rao's TDP government."
+    },
+    {
+      "id": "ap-legislative-council-q03",
+      "difficulty": "easy",
+      "q": "Under which chief minister was the Andhra Pradesh Legislative Council revived in the 2000s?",
+      "options": ["N. Kiran Kumar Reddy", "K. Rosaiah", "N. Chandrababu Naidu", "Y. S. Rajasekhara Reddy"],
+      "answer": 3,
+      "explanation": "The council was revived in 2007, during Y. S. Rajasekhara Reddy's first term as chief minister."
+    },
+    {
+      "id": "ap-legislative-council-q04",
+      "difficulty": "easy",
+      "q": "In which year was the Andhra Pradesh Legislative Council abolished?",
+      "options": ["1989", "1984", "1985", "1983"],
+      "answer": 2,
+      "explanation": "The council was abolished in 1985 and stayed abolished for about 22 years, until its revival in 2007."
+    },
+    {
+      "id": "ap-legislative-council-q05",
+      "difficulty": "easy",
+      "q": "In which year was the Andhra Pradesh Legislative Council revived?",
+      "options": ["2009", "2004", "2014", "2007"],
+      "answer": 3,
+      "explanation": "The council came back in 2007 under the Congress government of Y. S. Rajasekhara Reddy, 22 years after its abolition."
+    },
+    {
+      "id": "ap-legislative-council-q06",
+      "difficulty": "easy",
+      "q": "Whose government had the assembly pass a resolution in January 2020 to abolish the council again?",
+      "options": ["N. Chandrababu Naidu", "Y. S. Jagan Mohan Reddy", "N. Kiran Kumar Reddy", "K. Rosaiah"],
+      "answer": 1,
+      "explanation": "The assembly passed the resolution on 27 January 2020 under Y. S. Jagan Mohan Reddy's YSRCP government."
+    },
+    {
+      "id": "ap-legislative-council-q07",
+      "difficulty": "easy",
+      "q": "In which year was the January 2020 resolution to abolish the council withdrawn?",
+      "options": ["2021", "2023", "2020", "2022"],
+      "answer": 0,
+      "explanation": "The assembly withdrew the resolution by a fresh one on 23 November 2021, so the council continued."
+    },
+    {
+      "id": "ap-legislative-council-q08",
+      "difficulty": "easy",
+      "q": "Creating or abolishing a state's Legislative Council needs a law passed by whom?",
+      "options": ["The Supreme Court", "The Governor", "The state assembly alone", "Parliament"],
+      "answer": 3,
+      "explanation": "The state assembly asks for it by resolution, but only an Act of Parliament can create or abolish a council."
+    },
+    {
+      "id": "ap-legislative-council-q09",
+      "difficulty": "easy",
+      "q": "What is a state Legislative Council called in Hindi?",
+      "options": ["Lok Sabha", "Vidhan Sabha", "Rajya Sabha", "Vidhan Parishad"],
+      "answer": 3,
+      "explanation": "The council is the Vidhan Parishad; the Vidhan Sabha is the Legislative Assembly, the lower house."
+    },
+    {
+      "id": "ap-legislative-council-q10",
+      "difficulty": "easy",
+      "q": "What are members of the Legislative Council called?",
+      "options": ["MPTCs", "MPs", "MLAs", "MLCs"],
+      "answer": 3,
+      "explanation": "Members of the Legislative Council are MLCs; MLAs sit in the assembly and MPTCs in mandal councils."
+    },
+    {
+      "id": "ap-legislative-council-q11",
+      "difficulty": "medium",
+      "q": "The 2020 resolution to abolish the council was withdrawn a day after the repeal of which law?",
+      "options": ["The Land Acquisition Act", "The three-capitals law", "The AP Reorganisation Act, 2014", "The AP Prohibition Act"],
+      "answer": 1,
+      "explanation": "The law for three capitals was repealed on 22 November 2021, and the council resolution was withdrawn on 23 November."
+    },
+    {
+      "id": "ap-legislative-council-q12",
+      "difficulty": "medium",
+      "q": "Which YSRCP leader became Leader of the Opposition in the Legislative Council in August 2024?",
+      "options": ["Botcha Satyanarayana", "Peddireddy Ramachandra Reddy", "Dharmana Prasada Rao", "Y. V. Subba Reddy"],
+      "answer": 0,
+      "explanation": "Botcha Satyanarayana took oath as an MLC on 21 August 2024 and became Leader of the Opposition in the council the next day."
+    },
+    {
+      "id": "ap-legislative-council-q13",
+      "difficulty": "medium",
+      "q": "Who was chief minister when Andhra Pradesh's Legislative Council was first set up in 1958?",
+      "options": ["Damodaram Sanjivayya", "Kasu Brahmananda Reddy", "Bezawada Gopala Reddy", "Neelam Sanjiva Reddy"],
+      "answer": 3,
+      "explanation": "Neelam Sanjiva Reddy was chief minister from 1956 to January 1960, so the council was formed during his first term."
+    },
+    {
+      "id": "ap-legislative-council-q14",
+      "difficulty": "medium",
+      "q": "Besides MLAs and local bodies, which two groups elect members of the Legislative Council?",
+      "options": ["Graduates and teachers", "Doctors and lawyers", "Students and pensioners", "Farmers and workers"],
+      "answer": 0,
+      "explanation": "Some MLCs are chosen by graduates' and teachers' constituencies, alongside those elected by MLAs and local authorities."
+    },
+    {
+      "id": "ap-legislative-council-q15",
+      "difficulty": "medium",
+      "q": "For how many years is a member of the Legislative Council elected?",
+      "options": ["Six", "Three", "Five", "Four"],
+      "answer": 0,
+      "explanation": "An MLC serves six years, like a member of the Rajya Sabha, while an MLA's term follows the assembly's five-year life."
+    },
+    {
+      "id": "ap-legislative-council-q16",
+      "difficulty": "medium",
+      "q": "Unlike the Legislative Assembly, what is true of the Legislative Council?",
+      "options": ["It elects the chief minister", "It is never dissolved", "It passes the state budget", "It sits only in winter"],
+      "answer": 1,
+      "explanation": "The council is a permanent house: its members retire in turns, and it cannot be dissolved like the assembly."
+    },
+    {
+      "id": "ap-legislative-council-q17",
+      "difficulty": "medium",
+      "q": "Who nominates some members of a state Legislative Council?",
+      "options": ["The President", "The Governor", "The Chief Minister", "The Speaker"],
+      "answer": 1,
+      "explanation": "The Governor nominates a share of the members from people known in fields such as literature, science, art and social service."
+    },
+    {
+      "id": "ap-legislative-council-q18",
+      "difficulty": "medium",
+      "q": "After bifurcation in 2014, which other state also had its own Legislative Council?",
+      "options": ["Kerala", "Telangana", "Tamil Nadu", "Odisha"],
+      "answer": 1,
+      "explanation": "Both Andhra Pradesh and Telangana kept councils after 2014; Tamil Nadu abolished its council in 1986."
+    },
+    {
+      "id": "ap-legislative-council-q19",
+      "difficulty": "medium",
+      "q": "Under the three-capitals plan whose repeal led to the council resolution's withdrawal, which city was to be the legislative capital?",
+      "options": ["Visakhapatnam", "Amaravati", "Kurnool", "Vijayawada"],
+      "answer": 1,
+      "explanation": "Amaravati was to be the legislative capital, Visakhapatnam the executive capital and Kurnool the judicial capital."
+    },
+    {
+      "id": "ap-legislative-council-q20",
+      "difficulty": "medium",
+      "q": "What is the Andhra Pradesh Legislative Council called in Telugu?",
+      "options": ["Grama Sabha", "Praja Parishad", "Shasana Mandali", "Shasana Sabha"],
+      "answer": 2,
+      "explanation": "The council is the Shasana Mandali, while the Legislative Assembly is the Shasana Sabha."
+    },
+    {
+      "id": "ap-legislative-council-q21",
+      "difficulty": "medium",
+      "q": "What is the minimum age to become a member of a state Legislative Council?",
+      "options": ["30 years", "25 years", "35 years", "21 years"],
+      "answer": 0,
+      "explanation": "An MLC must be at least 30 years old, while an MLA must be at least 25."
+    },
+    {
+      "id": "ap-legislative-council-q22",
+      "difficulty": "medium",
+      "q": "Which party was in power in Andhra Pradesh when the Legislative Council was revived?",
+      "options": ["Telugu Desam Party", "YSR Congress Party", "Congress", "Praja Rajyam Party"],
+      "answer": 2,
+      "explanation": "The Congress government of Y. S. Rajasekhara Reddy, in power from 2004, brought the council back in 2007."
+    },
+    {
+      "id": "ap-legislative-council-q23",
+      "difficulty": "hard",
+      "q": "Which Article of the Constitution provides for creating or abolishing a state's Legislative Council?",
+      "options": ["Article 370", "Article 169", "Article 356", "Article 239"],
+      "answer": 1,
+      "explanation": "Under Article 169, Parliament may create or abolish a council if the state assembly asks for it by a special majority."
+    },
+    {
+      "id": "ap-legislative-council-q24",
+      "difficulty": "hard",
+      "q": "What share of a Legislative Council's members is elected by the state's MLAs?",
+      "options": ["One-sixth", "One-twelfth", "One-half", "One-third"],
+      "answer": 3,
+      "explanation": "One-third are elected by MLAs and one-third by local authorities; graduates and teachers elect one-twelfth each, and the Governor nominates the rest."
+    },
+    {
+      "id": "ap-legislative-council-q25",
+      "difficulty": "hard",
+      "q": "On which date did the assembly pass the resolution to abolish the Andhra Pradesh Legislative Council?",
+      "options": ["23 November 2021", "27 January 2020", "31 July 2020", "22 November 2021"],
+      "answer": 1,
+      "explanation": "The resolution passed on 27 January 2020; the other dates are the withdrawal, the three-capitals repeal and that law's assent."
+    },
+    {
+      "id": "ap-legislative-council-q26",
+      "difficulty": "hard",
+      "q": "Botcha Satyanarayana entered the Legislative Council in 2024 from which local authorities constituency?",
+      "options": ["Visakhapatnam", "Srikakulam", "Vizianagaram", "East Godavari"],
+      "answer": 0,
+      "explanation": "Botcha was elected unopposed in the Visakhapatnam local authorities by-election and took oath on 21 August 2024."
+    },
+    {
+      "id": "ap-legislative-council-q27",
+      "difficulty": "hard",
+      "q": "What share of a Legislative Council's members retires every two years?",
+      "options": ["One-sixth", "One-half", "One-third", "One-fourth"],
+      "answer": 2,
+      "explanation": "Members serve six years, and one-third retire every second year, so the council is never dissolved as a whole."
+    },
+    {
+      "id": "ap-legislative-council-q28",
+      "difficulty": "hard",
+      "q": "Which neighbouring state abolished its own Legislative Council in 1986, a year after Andhra Pradesh?",
+      "options": ["Odisha", "Maharashtra", "Tamil Nadu", "Karnataka"],
+      "answer": 2,
+      "explanation": "Tamil Nadu abolished its council in 1986; Karnataka and Maharashtra have kept theirs."
+    },
+    {
+      "id": "ap-legislative-council-q29",
+      "difficulty": "hard",
+      "q": "Which Article of the Constitution sets out how a state Legislative Council is composed?",
+      "options": ["Article 174", "Article 200", "Article 171", "Article 168"],
+      "answer": 2,
+      "explanation": "Article 171 caps a council's size at one-third of the assembly's and lays down the shares for each group of electors."
+    },
+    {
+      "id": "ap-legislative-council-q30",
+      "difficulty": "hard",
+      "q": "What kind of vote must an assembly resolution asking Parliament to abolish its council win?",
+      "options": ["A special majority", "A unanimous vote", "A three-fourths majority", "A simple majority"],
+      "answer": 0,
+      "explanation": "It needs a majority of the assembly's total membership and two-thirds of the members present and voting."
+    }
+  ]
+}

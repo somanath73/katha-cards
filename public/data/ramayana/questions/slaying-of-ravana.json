@@ -84,10 +84,10 @@
     {
       "id": "slaying-of-ravana-q11",
       "difficulty": "medium",
-      "q": "Who advised Rama of the secret that the source of Ravana's life lay in his navel?",
+      "q": "In popular later retellings, who told Rama the secret that the source of Ravana's life lay in his navel?",
       "options": ["Hanuman", "Vibhishana", "Sugriva", "Jambavan"],
       "answer": 1,
-      "explanation": "Vibhishana, Ravana's righteous brother who joined Rama, revealed the secret of striking Ravana's navel."
+      "explanation": "In these later tellings Vibhishana, Ravana's righteous brother who joined Rama, reveals that nectar in Ravana's navel sustains his life."
     },
     {
       "id": "slaying-of-ravana-q12",
@@ -108,10 +108,10 @@
     {
       "id": "slaying-of-ravana-q14",
       "difficulty": "medium",
-      "q": "Which sage gave Rama the Brahmastra (the weapon of Brahma) used against Ravana?",
+      "q": "Which sage had given Rama, during the exile, the great Brahma-made arrow with which he slew Ravana?",
       "options": ["Vasishtha", "Agastya", "Vishwamitra", "Bharadwaja"],
-      "answer": 2,
-      "explanation": "The sage Vishwamitra had earlier imparted to Rama the divine astras, including the Brahmastra."
+      "answer": 1,
+      "explanation": "Valmiki says the arrow that killed Ravana was the one the sage Agastya had given Rama in the forest, charged with Brahma's power."
     },
     {
       "id": "slaying-of-ravana-q15",
@@ -188,18 +188,18 @@
     {
       "id": "slaying-of-ravana-q24",
       "difficulty": "hard",
-      "q": "Which divine craftsman is said to have forged the Brahmastra arrow described in Rama's final shot?",
-      "options": ["Vishwakarma fashioning it for Brahma", "Tvashta for Indra", "Maya the asura architect", "Kubera the lord of wealth"],
+      "q": "According to Valmiki, for which god had Brahma originally made the arrow of Rama's final shot?",
+      "options": ["Indra, king of the gods", "Varuna, lord of the waters", "Kubera, lord of wealth", "Yama, lord of death"],
       "answer": 0,
-      "explanation": "The supreme arrow was said to be fashioned by Brahma through Vishwakarma, charged with the power of the gods."
+      "explanation": "Valmiki says Brahma had made the arrow long ago for Indra, who wished to conquer the three worlds."
     },
     {
       "id": "slaying-of-ravana-q25",
       "difficulty": "hard",
       "q": "According to the Yuddha Kanda, what were the feathers of Rama's final Brahmastra arrow associated with?",
       "options": ["The winds (Vayu)", "The fire (Agni and the Sun)", "The oceans", "The mountains"],
-      "answer": 1,
-      "explanation": "Valmiki describes the decisive arrow as embodying Agni and the Sun in its tip, with the wind in its feathers, blazing with cosmic power."
+      "answer": 0,
+      "explanation": "Valmiki describes the decisive arrow with the wind in its feathers and Agni and the Sun in its tip, blazing with cosmic power."
     },
     {
       "id": "slaying-of-ravana-q26",
@@ -229,9 +229,9 @@
       "id": "slaying-of-ravana-q29",
       "difficulty": "hard",
       "q": "What was Ravana's original name before he gained his epithet meaning 'one who makes the universe roar'?",
-      "options": ["Dashanana", "Dashagriva", "Ravana from the roar he caused under Mount Kailasa", "Lankesha"],
-      "answer": 2,
-      "explanation": "Shiva named him 'Ravana' after he was crushed under Mount Kailasa and let out a terrible roar, the name meaning one who roars."
+      "options": ["Vaishravana", "Dashagriva", "Meghanada", "Lankesha"],
+      "answer": 1,
+      "explanation": "Born with ten heads, he was named Dashagriva by his father Vishrava; Shiva later called him Ravana after his terrible roar when crushed under Mount Kailasa."
     },
     {
       "id": "slaying-of-ravana-q30",

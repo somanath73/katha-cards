@@ -1,0 +1,245 @@
+{
+  "cardId": "pmc-bank-fraud",
+  "questions": [
+    {
+      "id": "pmc-bank-fraud-q01",
+      "difficulty": "easy",
+      "q": "What was the full name of PMC Bank?",
+      "options": ["Punjab & Malwa Co-operative Bank", "Punjab & Maharashtra Co-operative Bank", "Pune Municipal Co-operative Bank", "Punjab Mercantile Co-operative Bank"],
+      "answer": 1,
+      "explanation": "Punjab & Maharashtra Co-operative Bank was a large multi-state urban co-operative bank based in Mumbai."
+    },
+    {
+      "id": "pmc-bank-fraud-q02",
+      "difficulty": "easy",
+      "q": "PMC Bank was found to have hidden loans to which real-estate group?",
+      "options": ["DHFL", "Unitech", "Amrapali", "HDIL"],
+      "answer": 3,
+      "explanation": "About Rs 6,226 crore, some 73% of the bank's loans, had gone to the HDIL group."
+    },
+    {
+      "id": "pmc-bank-fraud-q03",
+      "difficulty": "easy",
+      "q": "Which regulator put curbs on PMC Bank in September 2019?",
+      "options": ["Reserve Bank of India", "NABARD", "SEBI", "The Finance Ministry"],
+      "answer": 0,
+      "explanation": "The RBI imposed restrictions on 23 September 2019, capping withdrawals and taking control of the bank's affairs."
+    },
+    {
+      "id": "pmc-bank-fraud-q04",
+      "difficulty": "easy",
+      "q": "How were PMC Bank's loans to the HDIL group hidden, according to the investigation?",
+      "options": ["In offshore branches", "As gold loans", "Behind dummy accounts", "As government bonds"],
+      "answer": 2,
+      "explanation": "Investigators said the HDIL loans had been masked behind a large number of dummy borrower accounts."
+    },
+    {
+      "id": "pmc-bank-fraud-q05",
+      "difficulty": "easy",
+      "q": "Which bank's 2020 crisis, on another card, followed the PMC curbs within months?",
+      "options": ["RBL Bank", "IDBI Bank", "Lakshmi Vilas Bank", "Yes Bank"],
+      "answer": 3,
+      "explanation": "Yes Bank came under a moratorium in March 2020; Lakshmi Vilas Bank followed later that year, in November."
+    },
+    {
+      "id": "pmc-bank-fraud-q06",
+      "difficulty": "easy",
+      "q": "Into which bank was PMC Bank merged in January 2022?",
+      "options": ["AU Small Finance Bank", "Ujjivan Small Finance Bank", "Equitas Small Finance Bank", "Unity Small Finance Bank"],
+      "answer": 3,
+      "explanation": "PMC Bank was merged into the newly formed Unity Small Finance Bank on 25 January 2022."
+    },
+    {
+      "id": "pmc-bank-fraud-q07",
+      "difficulty": "easy",
+      "q": "Which body insures deposits at banks such as PMC?",
+      "options": ["LIC", "NABARD", "DICGC", "SEBI"],
+      "answer": 2,
+      "explanation": "The Deposit Insurance and Credit Guarantee Corporation, an RBI subsidiary, insures deposits per depositor per bank."
+    },
+    {
+      "id": "pmc-bank-fraud-q08",
+      "difficulty": "easy",
+      "q": "What kind of bank was PMC Bank?",
+      "options": ["Regional rural bank", "Multi-state co-operative bank", "Payments bank", "Small finance bank"],
+      "answer": 1,
+      "explanation": "PMC was an urban co-operative bank registered as a multi-state co-operative society, with branches in several states."
+    },
+    {
+      "id": "pmc-bank-fraud-q09",
+      "difficulty": "easy",
+      "q": "What does HDIL, the group at the centre of the PMC case, stand for?",
+      "options": ["Habitat Design and Infrastructure Ltd", "Hindustan Development and Investment Ltd", "Housing Development and Infrastructure Ltd", "Housing Deposits and Insurance Ltd"],
+      "answer": 2,
+      "explanation": "Housing Development and Infrastructure Ltd was a Mumbai real-estate developer and PMC Bank's biggest borrower."
+    },
+    {
+      "id": "pmc-bank-fraud-q10",
+      "difficulty": "easy",
+      "q": "In which city was PMC Bank headquartered?",
+      "options": ["Mumbai", "Chandigarh", "Pune", "Amritsar"],
+      "answer": 0,
+      "explanation": "Despite its name, PMC Bank was headquartered in Mumbai, where most of its branches and depositors were."
+    },
+    {
+      "id": "pmc-bank-fraud-q11",
+      "difficulty": "medium",
+      "q": "When the curbs began in September 2019, PMC depositors could first withdraw only how much?",
+      "options": ["Rs 10,000", "Rs 50,000", "Rs 25,000", "Rs 1,000"],
+      "answer": 3,
+      "explanation": "The first limit was Rs 1,000 per account; after protests the RBI raised it in steps over the following months."
+    },
+    {
+      "id": "pmc-bank-fraud-q12",
+      "difficulty": "medium",
+      "q": "Unity Small Finance Bank, which took over PMC, was promoted by Centrum and which fintech firm?",
+      "options": ["BharatPe", "PhonePe", "Paytm", "MobiKwik"],
+      "answer": 0,
+      "explanation": "Unity Small Finance Bank was set up by Centrum Financial Services and BharatPe to take over PMC's business."
+    },
+    {
+      "id": "pmc-bank-fraud-q13",
+      "difficulty": "medium",
+      "q": "According to the probe, the dummy accounts kept PMC's HDIL loans out of what?",
+      "options": ["Its stock exchange filings", "Its reports to the RBI", "Its staff payroll", "Its tax returns"],
+      "answer": 1,
+      "explanation": "Because the loans were masked, the bank's returns to the RBI did not show how much it had lent to HDIL."
+    },
+    {
+      "id": "pmc-bank-fraud-q14",
+      "difficulty": "medium",
+      "q": "Which HDIL promoters were arrested in October 2019 in the PMC case?",
+      "options": ["Kapil and Dheeraj Wadhawan", "Chanda and Deepak Kochhar", "Rakesh and Sarang Wadhawan", "Anmol and Puneet Singh Jaggi"],
+      "answer": 2,
+      "explanation": "The HDIL promoters were in custody from October 2019; Kapil and Dheeraj Wadhawan are the accused promoters of DHFL."
+    },
+    {
+      "id": "pmc-bank-fraud-q15",
+      "difficulty": "medium",
+      "q": "Which court granted the HDIL promoters bail in April 2024?",
+      "options": ["Supreme Court", "A special CBI court", "Delhi High Court", "Bombay High Court"],
+      "answer": 3,
+      "explanation": "On 5 April 2024 the Bombay High Court granted Rakesh and Sarang Wadhawan bail in the ED and EOW cases."
+    },
+    {
+      "id": "pmc-bank-fraud-q16",
+      "difficulty": "medium",
+      "q": "Former PMC managing director Joy Thomas got bail from a special court in which year?",
+      "options": ["2024", "2022", "2019", "2020"],
+      "answer": 0,
+      "explanation": "Joy Thomas was granted bail in October 2024 after about five years in custody; no trial verdict had been reported."
+    },
+    {
+      "id": "pmc-bank-fraud-q17",
+      "difficulty": "medium",
+      "q": "Which Mumbai Police unit registered the first criminal case in the PMC Bank fraud?",
+      "options": ["Anti-Narcotics Cell", "Crime Intelligence Unit", "Economic Offences Wing", "Anti-Terrorism Squad"],
+      "answer": 2,
+      "explanation": "The Economic Offences Wing of the Mumbai Police registered the case against bank officials and HDIL promoters."
+    },
+    {
+      "id": "pmc-bank-fraud-q18",
+      "difficulty": "medium",
+      "q": "Which 2020 law change, after PMC, brought co-operative banks under closer RBI supervision?",
+      "options": ["BUDS Act 2019", "SARFAESI Act 2002", "Banking Regulation (Amendment) Act 2020", "Insolvency and Bankruptcy Code 2016"],
+      "answer": 2,
+      "explanation": "The 2020 amendment gave the RBI stronger powers over urban and multi-state co-operative banks like PMC."
+    },
+    {
+      "id": "pmc-bank-fraud-q19",
+      "difficulty": "medium",
+      "q": "In February 2020, months after PMC, deposit insurance per depositor per bank was raised to what?",
+      "options": ["Rs 2 lakh", "Rs 5 lakh", "Rs 25 lakh", "Rs 10 lakh"],
+      "answer": 1,
+      "explanation": "Deposit insurance cover rose from Rs 1 lakh to Rs 5 lakh on 4 February 2020, the first rise in decades."
+    },
+    {
+      "id": "pmc-bank-fraud-q20",
+      "difficulty": "medium",
+      "q": "When it imposed curbs on PMC Bank in 2019, whom did the RBI put in charge of the bank?",
+      "options": ["An administrator", "An official assignee", "A court receiver", "A liquidator"],
+      "answer": 0,
+      "explanation": "The RBI superseded the board and appointed an administrator to run the bank while the losses were assessed."
+    },
+    {
+      "id": "pmc-bank-fraud-q21",
+      "difficulty": "medium",
+      "q": "Under which law did the Enforcement Directorate investigate the PMC Bank case?",
+      "options": ["Benami Transactions Act", "Prevention of Money Laundering Act", "Foreign Contribution Regulation Act", "Fugitive Economic Offenders Act"],
+      "answer": 1,
+      "explanation": "The ED opened a money-laundering case and attached assets of the HDIL promoters."
+    },
+    {
+      "id": "pmc-bank-fraud-q22",
+      "difficulty": "medium",
+      "q": "A 2021 change let depositors of banks under RBI curbs, as at PMC, get insured money within how many days?",
+      "options": ["1 year", "90 days", "5 years", "7 days"],
+      "answer": 1,
+      "explanation": "A 2021 amendment to the deposit-insurance law provides for paying insured deposits within 90 days when a bank is placed under restrictions."
+    },
+    {
+      "id": "pmc-bank-fraud-q23",
+      "difficulty": "hard",
+      "q": "Besides the RBI, which authority oversaw PMC as a multi-state co-operative society?",
+      "options": ["Central Registrar of Co-operative Societies", "NABARD", "SEBI", "Ministry of Corporate Affairs"],
+      "answer": 0,
+      "explanation": "Co-operative banks faced dual control: the RBI for banking, and the Central Registrar for multi-state societies' management."
+    },
+    {
+      "id": "pmc-bank-fraud-q24",
+      "difficulty": "hard",
+      "q": "Under which section of the Banking Regulation Act did the RBI issue its 2019 directions to PMC?",
+      "options": ["Section 22", "Section 45", "Section 5", "Section 35A"],
+      "answer": 3,
+      "explanation": "Section 35A lets the RBI issue directions to a bank in the public or depositors' interest; Section 45 covers moratoriums."
+    },
+    {
+      "id": "pmc-bank-fraud-q25",
+      "difficulty": "hard",
+      "q": "Which co-operative bank collapsed in 2001 in the wake of the Ketan Parekh scam?",
+      "options": ["Saraswat Co-operative Bank", "Madhavpura Mercantile Co-operative Bank", "Cosmos Co-operative Bank", "Punjab & Maharashtra Co-operative Bank"],
+      "answer": 1,
+      "explanation": "Madhavpura Mercantile Co-operative Bank's money was used in Ketan Parekh's share deals; PMC's crisis came in 2019."
+    },
+    {
+      "id": "pmc-bank-fraud-q26",
+      "difficulty": "hard",
+      "q": "The 2020 change in banking law for co-operative banks first came in what form in June 2020?",
+      "options": ["A state law", "A Supreme Court order", "An RBI circular", "An ordinance"],
+      "answer": 3,
+      "explanation": "The Banking Regulation (Amendment) Ordinance of June 2020 was later replaced by the Act passed by Parliament."
+    },
+    {
+      "id": "pmc-bank-fraud-q27",
+      "difficulty": "hard",
+      "q": "In which Mumbai suburb was PMC Bank's head office?",
+      "options": ["Andheri", "Bhandup", "Dadar", "Borivali"],
+      "answer": 1,
+      "explanation": "PMC Bank was run from its head office in Bhandup, in Mumbai's eastern suburbs."
+    },
+    {
+      "id": "pmc-bank-fraud-q28",
+      "difficulty": "hard",
+      "q": "Besides capping withdrawals, what did the RBI's 2019 directions bar PMC Bank from doing?",
+      "options": ["Making new loans", "Opening its branches", "Filing annual returns", "Paying staff salaries"],
+      "answer": 0,
+      "explanation": "The directions stopped PMC from granting fresh loans or making investments without the RBI's approval."
+    },
+    {
+      "id": "pmc-bank-fraud-q29",
+      "difficulty": "hard",
+      "q": "HDIL itself was admitted in 2019 into which kind of proceedings?",
+      "options": ["Arbitration abroad", "SEBI settlement proceedings", "Insolvency proceedings", "A government bailout"],
+      "answer": 2,
+      "explanation": "HDIL was admitted into insolvency at the National Company Law Tribunal in 2019, around the time PMC's exposure came to light."
+    },
+    {
+      "id": "pmc-bank-fraud-q30",
+      "difficulty": "hard",
+      "q": "Which bigger housing lender, also with Wadhawan promoters, is the subject of another card?",
+      "options": ["DHFL", "HDFC", "Indiabulls Housing", "LIC Housing Finance"],
+      "answer": 0,
+      "explanation": "DHFL's promoters Kapil and Dheeraj Wadhawan were booked by the CBI in 2022; HDIL's were accused in the PMC case."
+    }
+  ]
+}

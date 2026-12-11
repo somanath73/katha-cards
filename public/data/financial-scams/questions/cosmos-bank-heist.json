@@ -1,0 +1,245 @@
+{
+  "cardId": "cosmos-bank-heist",
+  "questions": [
+    {
+      "id": "cosmos-bank-heist-q01",
+      "difficulty": "easy",
+      "q": "In which city is Cosmos Co-operative Bank, hit by a cyber heist of about Rs 94 crore, based?",
+      "options": ["Kolhapur", "Pune", "Nagpur", "Nashik"],
+      "answer": 1,
+      "explanation": "Pune's Cosmos Co-operative Bank lost about Rs 94.42 crore through cloned-card withdrawals and a SWIFT transfer."
+    },
+    {
+      "id": "cosmos-bank-heist-q02",
+      "difficulty": "easy",
+      "q": "How was most of the money in the Cosmos Bank heist taken out?",
+      "options": ["By robbing cash vans", "Through fake gold loans", "With forged cheques at branches", "With cloned cards at ATMs"],
+      "answer": 3,
+      "explanation": "About Rs 80.5 crore was withdrawn with cloned cards at ATMs in 28 countries and in India."
+    },
+    {
+      "id": "cosmos-bank-heist-q03",
+      "difficulty": "easy",
+      "q": "Over about how long was the money taken in the Cosmos Bank heist?",
+      "options": ["Three days", "Three months", "Three years", "Three hours"],
+      "answer": 0,
+      "explanation": "The withdrawals and transfers ran from 11 to 13 August 2018."
+    },
+    {
+      "id": "cosmos-bank-heist-q04",
+      "difficulty": "easy",
+      "q": "In which year did the Cosmos Bank cyber heist take place?",
+      "options": ["2013", "2021", "2016", "2018"],
+      "answer": 3,
+      "explanation": "The attack came in August 2018, two years after the 2016 debit-card data breach."
+    },
+    {
+      "id": "cosmos-bank-heist-q05",
+      "difficulty": "easy",
+      "q": "Through which international banking network was about Rs 14 crore sent abroad in the Cosmos heist?",
+      "options": ["NEFT", "UPI", "RTGS", "SWIFT"],
+      "answer": 3,
+      "explanation": "About Rs 13.92 crore went by SWIFT, the global interbank messaging network, to a bank in Hong Kong."
+    },
+    {
+      "id": "cosmos-bank-heist-q06",
+      "difficulty": "easy",
+      "q": "What part of Cosmos Bank's systems did the attackers break into?",
+      "options": ["Its mobile app", "Its ATM switch", "Its staff payroll", "Its branch vault"],
+      "answer": 1,
+      "explanation": "Malware on the bank's ATM switch, which approves card withdrawals, let fake withdrawals go through."
+    },
+    {
+      "id": "cosmos-bank-heist-q07",
+      "difficulty": "easy",
+      "q": "What kind of bank is Cosmos Bank?",
+      "options": ["A payments bank", "A foreign bank", "A co-operative bank", "A regional rural bank"],
+      "answer": 2,
+      "explanation": "Cosmos is an urban co-operative bank based in Pune, Maharashtra."
+    },
+    {
+      "id": "cosmos-bank-heist-q08",
+      "difficulty": "easy",
+      "q": "To which place's bank was the SWIFT money from the Cosmos heist sent?",
+      "options": ["London", "Hong Kong", "Singapore", "Dubai"],
+      "answer": 1,
+      "explanation": "About Rs 13.92 crore was transferred through SWIFT to a bank in Hong Kong."
+    },
+    {
+      "id": "cosmos-bank-heist-q09",
+      "difficulty": "easy",
+      "q": "A Pune court convicted 11 people for what part of the Cosmos heist?",
+      "options": ["Withdrawing the cash", "Running the bank", "Building the ATMs", "Auditing the bank"],
+      "answer": 0,
+      "explanation": "The 11 convicted in April 2023 were cash-out accused who had withdrawn money with cloned cards."
+    },
+    {
+      "id": "cosmos-bank-heist-q10",
+      "difficulty": "easy",
+      "q": "What is a cloned card, as used in the Cosmos heist?",
+      "options": ["A new card issued by the bank", "A prepaid gift card", "A copy carrying a real card's data", "A card with no number on it"],
+      "answer": 2,
+      "explanation": "A cloned card copies the data of a genuine card, so ATMs treat it as the real thing."
+    },
+    {
+      "id": "cosmos-bank-heist-q11",
+      "difficulty": "medium",
+      "q": "In which month was Cosmos Bank hit?",
+      "options": ["August", "January", "November", "April"],
+      "answer": 0,
+      "explanation": "The heist ran over three days, 11 to 13 August 2018."
+    },
+    {
+      "id": "cosmos-bank-heist-q12",
+      "difficulty": "medium",
+      "q": "Where were the cloned-card withdrawals in the Cosmos heist made?",
+      "options": ["Only in Maharashtra", "Only in Hong Kong", "In India and 28 other countries", "Only at Cosmos ATMs in Pune"],
+      "answer": 2,
+      "explanation": "Cloned cards were used at ATMs in 28 countries and in India to withdraw about Rs 80.5 crore."
+    },
+    {
+      "id": "cosmos-bank-heist-q13",
+      "difficulty": "medium",
+      "q": "What does a bank's ATM switch do?",
+      "options": ["Prints account statements", "Approves and routes card withdrawals", "Counts notes inside the ATM", "Records the ATM's CCTV video"],
+      "answer": 1,
+      "explanation": "The switch checks card transactions and approves or declines them; malware on Cosmos's switch let unauthorised withdrawals through."
+    },
+    {
+      "id": "cosmos-bank-heist-q14",
+      "difficulty": "medium",
+      "q": "In which year did a Pune court convict 11 people in the Cosmos Bank case?",
+      "options": ["2020", "2023", "2019", "2025"],
+      "answer": 1,
+      "explanation": "In April 2023 a Pune court convicted 11 cash-out accused and sentenced them to three or four years."
+    },
+    {
+      "id": "cosmos-bank-heist-q15",
+      "difficulty": "medium",
+      "q": "What kind of software did the attackers plant on the Cosmos Bank ATM switch?",
+      "options": ["A firmware update", "Malware", "Antivirus", "Payroll software"],
+      "answer": 1,
+      "explanation": "Malicious software on the ATM switch let fraudulent withdrawals be approved."
+    },
+    {
+      "id": "cosmos-bank-heist-q16",
+      "difficulty": "medium",
+      "q": "Which regulator supervises urban co-operative banks such as Cosmos?",
+      "options": ["NABARD", "Reserve Bank of India", "SEBI", "IRDAI"],
+      "answer": 1,
+      "explanation": "The RBI regulates and supervises urban co-operative banks; NABARD's supervision covers rural co-operative banks."
+    },
+    {
+      "id": "cosmos-bank-heist-q17",
+      "difficulty": "medium",
+      "q": "Which Indian law deals with cyber offences such as the Cosmos heist?",
+      "options": ["Indian Telegraph Act 1885", "Payment and Settlement Systems Act 2007", "Information Technology Act 2000", "Banking Regulation Act 1949"],
+      "answer": 2,
+      "explanation": "The IT Act 2000, amended in 2008, covers computer-related offences such as identity theft and cheating by personation."
+    },
+    {
+      "id": "cosmos-bank-heist-q18",
+      "difficulty": "medium",
+      "q": "Which national agency responds to cyber-security incidents such as attacks on banks' systems?",
+      "options": ["CERT-In", "I4C", "SFIO", "NIA"],
+      "answer": 0,
+      "explanation": "The Indian Computer Emergency Response Team handles cyber-security incidents; I4C deals with cyber crime and runs the 1930 helpline."
+    },
+    {
+      "id": "cosmos-bank-heist-q19",
+      "difficulty": "medium",
+      "q": "Which earlier incident involved malware in an ATM network run by Hitachi Payment Services?",
+      "options": ["The 2016 debit card breach", "The 2019 PMC Bank crisis", "The 2020 Yes Bank crisis", "The 2018 Cosmos heist"],
+      "answer": 0,
+      "explanation": "In 2016 malware in Hitachi Payment Services' systems exposed details of about 32 lakh debit cards."
+    },
+    {
+      "id": "cosmos-bank-heist-q20",
+      "difficulty": "medium",
+      "q": "Which of these was NOT a channel through which money left Cosmos Bank in the heist?",
+      "options": ["UPI payments", "Cloned cards at ATMs abroad", "Cloned cards at ATMs in India", "A SWIFT transfer"],
+      "answer": 0,
+      "explanation": "The money went out through cloned-card withdrawals in India and abroad and one SWIFT transfer to Hong Kong, not through UPI."
+    },
+    {
+      "id": "cosmos-bank-heist-q21",
+      "difficulty": "medium",
+      "q": "The cloned cards used at ATMs inside India in the Cosmos heist ran on which Indian card network?",
+      "options": ["Visa", "RuPay", "American Express", "Mastercard"],
+      "answer": 1,
+      "explanation": "Cloned RuPay cards were used at ATMs in India, while cloned Visa cards were used at ATMs abroad for most of the money."
+    },
+    {
+      "id": "cosmos-bank-heist-q22",
+      "difficulty": "medium",
+      "q": "Over which dates did the Cosmos heist run?",
+      "options": ["28 to 30 October", "15 to 17 June", "11 to 13 August", "1 to 3 March"],
+      "answer": 2,
+      "explanation": "The ATM withdrawals and the SWIFT transfer took place between 11 and 13 August 2018."
+    },
+    {
+      "id": "cosmos-bank-heist-q23",
+      "difficulty": "hard",
+      "q": "In which country is SWIFT, the network used to move money in the Cosmos heist, headquartered?",
+      "options": ["Belgium", "United Kingdom", "Switzerland", "United States"],
+      "answer": 0,
+      "explanation": "SWIFT, the Society for Worldwide Interbank Financial Telecommunication, is based in Belgium."
+    },
+    {
+      "id": "cosmos-bank-heist-q24",
+      "difficulty": "hard",
+      "q": "What does SWIFT, used to send money abroad in the Cosmos heist, stand for?",
+      "options": ["Society for Worldwide Interbank Financial Telecommunication", "System for Wire and International Fund Transfers", "Secure Worldwide Interbank Funds Transfer", "Standard World Interbank Financial Transfer"],
+      "answer": 0,
+      "explanation": "SWIFT carries payment messages between banks; it does not hold money itself."
+    },
+    {
+      "id": "cosmos-bank-heist-q25",
+      "difficulty": "hard",
+      "q": "What prison terms did the 11 people convicted in the Cosmos case receive?",
+      "options": ["Six months each", "Ten years each", "Life imprisonment", "Three or four years"],
+      "answer": 3,
+      "explanation": "The Pune court sentenced the 11 cash-out accused to three or four years in April 2023."
+    },
+    {
+      "id": "cosmos-bank-heist-q26",
+      "difficulty": "hard",
+      "q": "Which police force's special investigation team probed the Cosmos Bank heist and charged the cash-out accused?",
+      "options": ["Hyderabad Police", "Delhi Police", "Kolkata Police", "Pune Police"],
+      "answer": 3,
+      "explanation": "A special investigation team of the Pune Police traced and arrested the cash-out accused, 11 of whom were convicted in April 2023."
+    },
+    {
+      "id": "cosmos-bank-heist-q27",
+      "difficulty": "hard",
+      "q": "Which Home Ministry body runs the 1930 helpline and coordinates action against cyber crime?",
+      "options": ["CERT-In", "NATGRID", "NCRB", "I4C"],
+      "answer": 3,
+      "explanation": "The Indian Cyber Crime Coordination Centre, inaugurated in January 2020, runs the 1930 helpline and cybercrime.gov.in."
+    },
+    {
+      "id": "cosmos-bank-heist-q28",
+      "difficulty": "hard",
+      "q": "Under RBI rules of 2024, what must banks do with a fraud like the Cosmos heist once classified?",
+      "options": ["Keep it within the bank", "Report it only at year end", "Report it to SEBI first", "Report it to RBI within 14 days"],
+      "answer": 3,
+      "explanation": "RBI's 2024 fraud directions require reports in the Fraud Monitoring Return immediately and not later than 14 days after classification."
+    },
+    {
+      "id": "cosmos-bank-heist-q29",
+      "difficulty": "hard",
+      "q": "Which RBI database lets banks search past frauds, like those reported after the Cosmos heist?",
+      "options": ["Daksh Fraud Ledger", "CIBIL Score Register", "Central Fraud Registry", "National Defaulters List"],
+      "answer": 2,
+      "explanation": "The Central Fraud Registry is the RBI's searchable database of frauds reported by banks; Daksh is its supervisory monitoring system."
+    },
+    {
+      "id": "cosmos-bank-heist-q30",
+      "difficulty": "hard",
+      "q": "Which Ministry is CERT-In, the national cyber-incident response agency, part of?",
+      "options": ["Home Affairs", "Communications", "Electronics and Information Technology", "Finance"],
+      "answer": 2,
+      "explanation": "CERT-In works under MeitY; the I4C, which runs the 1930 helpline, is under the Ministry of Home Affairs."
+    }
+  ]
+}

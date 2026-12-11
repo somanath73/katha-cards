@@ -1,0 +1,245 @@
+{
+  "cardId": "barings-collapse",
+  "questions": [
+    {
+      "id": "barings-collapse-q01",
+      "difficulty": "easy",
+      "q": "Which trader's hidden losses brought down Barings Bank in 1995?",
+      "options": ["Jerome Kerviel", "Nick Leeson", "Kweku Adoboli", "Toshihide Iguchi"],
+      "answer": 1,
+      "explanation": "Nick Leeson, Barings' trader in Singapore, lost about £827 million on hidden trades, and the bank collapsed in February 1995."
+    },
+    {
+      "id": "barings-collapse-q02",
+      "difficulty": "easy",
+      "q": "In which city did Nick Leeson make the trades that sank Barings?",
+      "options": ["Tokyo", "Osaka", "Hong Kong", "Singapore"],
+      "answer": 3,
+      "explanation": "Leeson worked for Barings in Singapore, trading Japanese stock-index futures on the Singapore exchange."
+    },
+    {
+      "id": "barings-collapse-q03",
+      "difficulty": "easy",
+      "q": "Which Dutch financial group bought the collapsed Barings for £1?",
+      "options": ["Rabobank", "ABN AMRO", "ING", "HSBC"],
+      "answer": 2,
+      "explanation": "ING bought Barings for a symbolic £1 in 1995, taking on its business and its debts."
+    },
+    {
+      "id": "barings-collapse-q04",
+      "difficulty": "easy",
+      "q": "What did Nick Leeson do when his hidden losses at Barings could no longer be covered?",
+      "options": ["He confessed to his bosses", "He fled abroad", "He turned himself in to the exchange", "He went to the Bank of England"],
+      "answer": 1,
+      "explanation": "Leeson fled as the losses came to light and was arrested at Frankfurt airport; Barings collapsed on 26 February 1995."
+    },
+    {
+      "id": "barings-collapse-q05",
+      "difficulty": "easy",
+      "q": "Nick Leeson's hidden trades were mainly bets on the stock market of which country?",
+      "options": ["South Korea", "China", "Singapore", "Japan"],
+      "answer": 3,
+      "explanation": "Leeson bet heavily on Nikkei futures, which track Japanese shares, and the losses grew as the Japanese market fell."
+    },
+    {
+      "id": "barings-collapse-q06",
+      "difficulty": "easy",
+      "q": "Which earthquake of January 1995 sent the market down and deepened Nick Leeson's losses at Barings?",
+      "options": ["Kobe earthquake", "Tohoku earthquake", "Niigata earthquake", "Great Kanto earthquake"],
+      "answer": 0,
+      "explanation": "The Kobe earthquake of 17 January 1995 shook the Japanese market, and Leeson's positions lost heavily as it fell."
+    },
+    {
+      "id": "barings-collapse-q07",
+      "difficulty": "easy",
+      "q": "Barings, which collapsed in 1995, was Britain's oldest what?",
+      "options": ["Insurance company", "Merchant bank", "Stock exchange", "Building society"],
+      "answer": 1,
+      "explanation": "Barings was Britain's oldest merchant bank, advising governments and companies for more than 200 years."
+    },
+    {
+      "id": "barings-collapse-q08",
+      "difficulty": "easy",
+      "q": "To what prison term was Nick Leeson sentenced in December 1995?",
+      "options": ["Two years", "Fifteen years", "Life", "Six and a half years"],
+      "answer": 3,
+      "explanation": "Leeson was sentenced on 2 December 1995 to six and a half years and was released in July 1999."
+    },
+    {
+      "id": "barings-collapse-q09",
+      "difficulty": "easy",
+      "q": "Ewan McGregor played Nick Leeson in which 1999 film about the Barings collapse?",
+      "options": ["Rogue Trader", "Trading Places", "Margin Call", "Wall Street"],
+      "answer": 0,
+      "explanation": "Rogue Trader was based on Leeson's own book of the same name."
+    },
+    {
+      "id": "barings-collapse-q10",
+      "difficulty": "easy",
+      "q": "What number did the secret error account that hid Nick Leeson's losses carry?",
+      "options": ["88888", "77777", "10001", "12345"],
+      "answer": 0,
+      "explanation": "Account 88888, a number seen as lucky in Chinese tradition, hid Leeson's losing trades from Barings' managers in London."
+    },
+    {
+      "id": "barings-collapse-q11",
+      "difficulty": "medium",
+      "q": "On which exchange did Nick Leeson trade futures for Barings?",
+      "options": ["NASDAQ", "SIMEX", "CBOT", "LIFFE"],
+      "answer": 1,
+      "explanation": "The Singapore International Monetary Exchange (SIMEX) traded Nikkei futures, which Leeson used for his unauthorised positions."
+    },
+    {
+      "id": "barings-collapse-q12",
+      "difficulty": "medium",
+      "q": "In which city was Nick Leeson arrested after he fled in 1995?",
+      "options": ["Zurich", "Amsterdam", "Vienna", "Frankfurt"],
+      "answer": 3,
+      "explanation": "Leeson was arrested at Frankfurt airport and later extradited from Germany to Singapore to face trial."
+    },
+    {
+      "id": "barings-collapse-q13",
+      "difficulty": "medium",
+      "q": "In which year was Barings founded?",
+      "options": ["1762", "1815", "1857", "1694"],
+      "answer": 0,
+      "explanation": "Barings was founded in London in 1762, so its 1995 collapse ended more than 230 years of history."
+    },
+    {
+      "id": "barings-collapse-q14",
+      "difficulty": "medium",
+      "q": "In 1803 Barings helped finance which famous land deal?",
+      "options": ["The Louisiana Purchase", "The Gadsden Purchase", "The sale of Manhattan", "The Alaska Purchase"],
+      "answer": 0,
+      "explanation": "Barings helped the United States pay for the Louisiana Purchase from France in 1803."
+    },
+    {
+      "id": "barings-collapse-q15",
+      "difficulty": "medium",
+      "q": "In which country did Barings' bad loans cause the Barings crisis of 1890?",
+      "options": ["Brazil", "Mexico", "India", "Argentina"],
+      "answer": 3,
+      "explanation": "In 1890 heavy losses on Argentine loans nearly sank Barings, and the Bank of England organised a rescue."
+    },
+    {
+      "id": "barings-collapse-q16",
+      "difficulty": "medium",
+      "q": "What did the Bank of England do when Barings faced collapse in February 1995?",
+      "options": ["It guaranteed all its trades", "It nationalised the bank", "It declined to rescue the bank", "It bought the bank for £1"],
+      "answer": 2,
+      "explanation": "Unlike in 1890, the Bank of England did not rescue Barings, and the bank was placed in administration before ING bought it."
+    },
+    {
+      "id": "barings-collapse-q17",
+      "difficulty": "medium",
+      "q": "Which control failure let Nick Leeson hide his losses at Barings?",
+      "options": ["He had no access to the computer", "He ran both trading and settlement", "His trades were checked daily", "He reported directly to the Bank of England"],
+      "answer": 1,
+      "explanation": "Leeson ran both the trading desk and the back office that settled his trades, so no one independent checked his positions."
+    },
+    {
+      "id": "barings-collapse-q18",
+      "difficulty": "medium",
+      "q": "In which year was Nick Leeson, jailed over the Barings collapse, released from prison?",
+      "options": ["1996", "1999", "2005", "2001"],
+      "answer": 1,
+      "explanation": "Sentenced in December 1995 to six and a half years, Leeson was released in July 1999."
+    },
+    {
+      "id": "barings-collapse-q19",
+      "difficulty": "medium",
+      "q": "Which French bank lost billions in 2008 through trades by Jerome Kerviel, often compared with Barings?",
+      "options": ["Credit Agricole", "Natixis", "Societe Generale", "BNP Paribas"],
+      "answer": 2,
+      "explanation": "Societe Generale's 2008 losses on Kerviel's unauthorised trades made him the best-known rogue trader since Leeson."
+    },
+    {
+      "id": "barings-collapse-q20",
+      "difficulty": "medium",
+      "q": "In which country was Nick Leeson tried and sentenced over the Barings collapse?",
+      "options": ["Singapore", "Germany", "Britain", "Japan"],
+      "answer": 0,
+      "explanation": "After his arrest in Frankfurt he was sent back to Singapore, where he pleaded guilty and was sentenced in December 1995."
+    },
+    {
+      "id": "barings-collapse-q21",
+      "difficulty": "medium",
+      "q": "In which month of 1995 did Barings collapse?",
+      "options": ["January", "February", "October", "June"],
+      "answer": 1,
+      "explanation": "Barings collapsed on 26 February 1995, weeks after the Kobe earthquake hit the Japanese market."
+    },
+    {
+      "id": "barings-collapse-q22",
+      "difficulty": "medium",
+      "q": "Nick Leeson's losses at Barings came mainly from trading which kind of financial products?",
+      "options": ["Government bonds", "Commercial property", "Futures and options", "Foreign currency notes"],
+      "answer": 2,
+      "explanation": "Leeson's unauthorised positions were in stock-index futures and options, derivatives whose losses can mount very fast."
+    },
+    {
+      "id": "barings-collapse-q23",
+      "difficulty": "hard",
+      "q": "Leeson's options bets at Barings would make money only if the market did what?",
+      "options": ["Swung wildly", "Fell sharply", "Stayed fairly steady", "Rose sharply"],
+      "answer": 2,
+      "explanation": "He had sold options that paid off only in a calm market, so the sharp fall after the Kobe earthquake brought heavy losses."
+    },
+    {
+      "id": "barings-collapse-q24",
+      "difficulty": "hard",
+      "q": "Which Japanese bank revealed huge losses in 1995, the same year as Barings, through its New York trader Toshihide Iguchi?",
+      "options": ["Daiwa Bank", "Fuji Bank", "Sumitomo Bank", "Sanwa Bank"],
+      "answer": 0,
+      "explanation": "Daiwa Bank disclosed in 1995 that Iguchi had hidden bond-trading losses for years in New York."
+    },
+    {
+      "id": "barings-collapse-q25",
+      "difficulty": "hard",
+      "q": "Which Swiss bank's London trader, Kweku Adoboli, was jailed in 2012 for unauthorised trading?",
+      "options": ["Credit Suisse", "Julius Baer", "UBS", "Pictet"],
+      "answer": 2,
+      "explanation": "Kweku Adoboli was convicted in 2012 over UBS's 2011 losses, another rogue-trader case often set beside Barings."
+    },
+    {
+      "id": "barings-collapse-q26",
+      "difficulty": "hard",
+      "q": "After its sale for £1 in 1995, the Barings business traded under which name?",
+      "options": ["Royal Barings", "Barings Holland", "ING Merchant", "ING Barings"],
+      "answer": 3,
+      "explanation": "ING ran the business as ING Barings, keeping the old name alive for some years."
+    },
+    {
+      "id": "barings-collapse-q27",
+      "difficulty": "hard",
+      "q": "The Singapore futures exchange where Nick Leeson traded merged in 1999 into which exchange?",
+      "options": ["Singapore Exchange", "Bursa Malaysia", "Japan Exchange Group", "Hong Kong Exchanges"],
+      "answer": 0,
+      "explanation": "SIMEX and the Stock Exchange of Singapore merged in 1999 to form the Singapore Exchange (SGX)."
+    },
+    {
+      "id": "barings-collapse-q28",
+      "difficulty": "hard",
+      "q": "Under the 1818 Aix-la-Chapelle settlement, France's remaining war payments to the allies were to be made through bills on Baring Brothers and which other banking house?",
+      "options": ["N M Rothschild & Sons", "Hope and Co.", "Coutts & Co.", "Lazard Freres"],
+      "answer": 1,
+      "explanation": "The convention signed at Aix-la-Chapelle in 1818 named Hope and Co. and Baring Brothers for the payments, a sign of how central Barings was to European finance long before its collapse in 1995."
+    },
+    {
+      "id": "barings-collapse-q29",
+      "difficulty": "hard",
+      "q": "Why could Barings not survive Nick Leeson's losses of about £827 million?",
+      "options": ["The British government banned it", "The Singapore exchange seized the bank", "Its shares were delisted overnight", "They exceeded the bank's capital"],
+      "answer": 3,
+      "explanation": "The losses were larger than Barings' entire capital, leaving the bank insolvent before ING took it over."
+    },
+    {
+      "id": "barings-collapse-q30",
+      "difficulty": "hard",
+      "q": "Which body's Board of Banking Supervision reported on the Barings collapse in July 1995?",
+      "options": ["The Serious Fraud Office's", "The Treasury's", "The Bank of England's", "The London Stock Exchange's"],
+      "answer": 2,
+      "explanation": "The Bank of England's Board of Banking Supervision blamed serious failures of management and control within Barings."
+    }
+  ]
+}

@@ -31,6 +31,15 @@ export function drawQuestions(all, n, seenIds, opts = {}) {
   return shuffle(draw).slice(0, n)
 }
 
+// A card's public bank plus the server's protected questions (accounts mode),
+// skipping any the bank already has: while the public files still carry every
+// question, the server's copies are the same ones and would be drawn twice.
+export function withExtraQuestions(bank, extra) {
+  if (!extra?.length) return bank
+  const have = new Set(bank.map((q) => q.id))
+  return [...bank, ...extra.filter((q) => q && !have.has(q.id))]
+}
+
 export function toRoman(n) {
   const map = [
     [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'],

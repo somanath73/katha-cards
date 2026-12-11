@@ -1,4 +1,5 @@
-// Seeds public/data/pooja-vidhi/cards.json — the 100-card "Pooja Vidhi" deck:
+// Seeds public/data/pooja-vidhi/cards.json — the 100-card "Pooja Process" deck
+// (deck id pooja-vidhi; it was first published under the name "Pooja Vidhi"):
 // the steps, materials, mantras and ideas of Hindu worship
 // (cards only; questions are compiled separately by build-questions.mjs).
 // Run: node scripts/seed-pooja-vidhi.mjs
@@ -150,8 +151,8 @@ const cards = C.map(([id, title, subtitle, type, emblem, palette, description], 
 mkdirSync(join(outDir, 'questions'), { recursive: true })
 writeFileSync(
   join(outDir, 'cards.json'),
-  JSON.stringify({ category: 'pooja-vidhi', name: 'Pooja Vidhi', questionsPerCard: 30, types: TYPES, cards }, null, 2) + '\n',
+  JSON.stringify({ category: 'pooja-vidhi', name: 'Pooja Process', questionsPerCard: 30, types: TYPES, cards }, null, 2) + '\n',
 )
 const by = {}
 for (const c of cards) by[c.type] = (by[c.type] || 0) + 1
-console.log(`Wrote ${cards.length} Pooja Vidhi cards →`, JSON.stringify(by))
+console.log(`Wrote ${cards.length} Pooja Process cards →`, JSON.stringify(by))

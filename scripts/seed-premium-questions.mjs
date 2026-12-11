@@ -1,10 +1,10 @@
 // Uploads the medium + hard questions of every deck into Supabase
 // `premium_questions` (the RLS-protected table). Easy questions stay as public
-// static JSON (the free tier). Run with the SERVICE ROLE key — never ship it.
+// static JSON (the free tier). Run with the project's SECRET key (sb_secret_…;
+// the legacy service_role key also works) — never ship it or commit it.
 //
-//   npm i @supabase/supabase-js
 //   SUPABASE_URL=https://xxxx.supabase.co \
-//   SUPABASE_SERVICE_ROLE_KEY=eyJ... \
+//   SUPABASE_SECRET_KEY=sb_secret_... \
 //   node scripts/seed-premium-questions.mjs
 //
 // Add --strip-public to ALSO rewrite the public question files to keep only the
@@ -17,9 +17,9 @@ import { createClient } from '@supabase/supabase-js'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const url = process.env.SUPABASE_URL
-const key = process.env.SUPABASE_SERVICE_ROLE_KEY
+const key = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY
 if (!url || !key) {
-  console.error('Set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY')
+  console.error('Set SUPABASE_URL and SUPABASE_SECRET_KEY')
   process.exit(1)
 }
 const strip = process.argv.includes('--strip-public')

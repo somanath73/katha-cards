@@ -1,0 +1,245 @@
+{
+  "cardId": "christmas",
+  "questions": [
+    {
+      "id": "christmas-q01",
+      "difficulty": "easy",
+      "q": "On which date is Christmas kept in India?",
+      "options": ["1 January", "25 December", "26 December", "25 November"],
+      "answer": 1,
+      "explanation": "Christmas, the feast of the Nativity, falls on 25 December, a fixed date and a public holiday across India."
+    },
+    {
+      "id": "christmas-q02",
+      "difficulty": "easy",
+      "q": "Which Kolkata street, lit up with lights and full of revellers, is famous for its Christmas celebrations?",
+      "options": ["Park Street", "Rashbehari Avenue", "Strand Road", "College Street"],
+      "answer": 0,
+      "explanation": "Park Street, with its old restaurants and bakeries, is strung with lights at Christmas and becomes Kolkata's festive heart."
+    },
+    {
+      "id": "christmas-q03",
+      "difficulty": "easy",
+      "q": "Kulkuls, a Goan Christmas treat, are what kind of sweet?",
+      "options": ["A steamed rice cake", "A milk fudge", "Fried curls of sweet dough", "A layered coconut cake"],
+      "answer": 2,
+      "explanation": "Kulkuls are small curls of dough rolled on a fork or comb, fried and coated with sugar, and they are a staple of the Goan Christmas platter."
+    },
+    {
+      "id": "christmas-q04",
+      "difficulty": "easy",
+      "q": "According to the Gospels, in which town was Jesus born?",
+      "options": ["Jerusalem", "Bethlehem", "Nazareth", "Galilee"],
+      "answer": 1,
+      "explanation": "The Gospels of Matthew and Luke place the birth in Bethlehem, though Jesus grew up in Nazareth."
+    },
+    {
+      "id": "christmas-q05",
+      "difficulty": "easy",
+      "q": "What do the cribs set up in churches and homes at Christmas depict?",
+      "options": ["The birth of Jesus in a stable", "The crucifixion", "The baptism of Jesus", "The Last Supper"],
+      "answer": 0,
+      "explanation": "The crib shows the newborn Jesus in a manger with Mary, Joseph, shepherds and animals, and making one is a favourite Christmas custom."
+    },
+    {
+      "id": "christmas-q06",
+      "difficulty": "easy",
+      "q": "Santa Claus is based on which saint?",
+      "options": ["St George", "St Nicholas", "St Francis Xavier", "St Thomas"],
+      "answer": 1,
+      "explanation": "Santa Claus grew from the legends of St Nicholas, a bishop famed for secret gifts, whose Dutch name Sinterklaas became Santa Claus."
+    },
+    {
+      "id": "christmas-q07",
+      "difficulty": "easy",
+      "q": "Who was the mother of Jesus?",
+      "options": ["Martha", "Mary", "Anna", "Elizabeth"],
+      "answer": 1,
+      "explanation": "Mary gave birth to Jesus in Bethlehem; Elizabeth, her relative, was the mother of John the Baptist."
+    },
+    {
+      "id": "christmas-q08",
+      "difficulty": "easy",
+      "q": "Besides frankincense and myrrh, what gift did the wise men bring the infant Jesus?",
+      "options": ["Pearls", "Silk", "Silver", "Gold"],
+      "answer": 3,
+      "explanation": "The Gospel of Matthew tells of wise men from the east bringing gold, frankincense and myrrh."
+    },
+    {
+      "id": "christmas-q09",
+      "difficulty": "easy",
+      "q": "What is the season of preparation before Christmas called?",
+      "options": ["Epiphany", "Pentecost", "Advent", "Lent"],
+      "answer": 2,
+      "explanation": "Advent covers the four Sundays before Christmas; Lent, by contrast, comes before Easter."
+    },
+    {
+      "id": "christmas-q10",
+      "difficulty": "easy",
+      "q": "The paper star lanterns hung outside homes at Christmas recall which star?",
+      "options": ["The evening star", "The pole star of sailors", "The star that led the wise men", "The star of the new year"],
+      "answer": 2,
+      "explanation": "The lanterns recall the star that, in the Gospel of Matthew, guided the wise men to the infant Jesus."
+    },
+    {
+      "id": "christmas-q11",
+      "difficulty": "medium",
+      "q": "What do Goans call the assortment of homemade Christmas sweets shared with friends and neighbours?",
+      "options": ["Feni", "Xacuti", "Sorpotel", "Kuswar"],
+      "answer": 3,
+      "explanation": "Kuswar is the Christmas platter of sweets such as kulkuls, neureos and bebinca; sorpotel and xacuti are dishes and feni a spirit."
+    },
+    {
+      "id": "christmas-q12",
+      "difficulty": "medium",
+      "q": "Which layered Goan dessert, made with coconut milk, egg yolks and ghee, is part of the Christmas spread?",
+      "options": ["Bebinca", "Dodol", "Kulkuls", "Neureos"],
+      "answer": 0,
+      "explanation": "Bebinca is built up layer by layer, each baked before the next is added; dodol, neureos and kulkuls are other kuswar sweets."
+    },
+    {
+      "id": "christmas-q13",
+      "difficulty": "medium",
+      "q": "Neureos, made in Goa at Christmas, are filled pastries shaped like which other Indian sweet?",
+      "options": ["Modak", "Shankarpali", "Puran poli", "Karanji"],
+      "answer": 3,
+      "explanation": "Neureos are half-moon pastries stuffed with coconut and dried fruit, much like the karanji or gujiya."
+    },
+    {
+      "id": "christmas-q14",
+      "difficulty": "medium",
+      "q": "In which of these North-Eastern states do Christians form the majority of the people?",
+      "options": ["Sikkim", "Tripura", "Assam", "Mizoram"],
+      "answer": 3,
+      "explanation": "Christians are a majority in Mizoram, Nagaland and Meghalaya, where Christmas is the high point of the year."
+    },
+    {
+      "id": "christmas-q15",
+      "difficulty": "medium",
+      "q": "In Hindi and Urdu, Christmas is popularly called what?",
+      "options": ["Bada Mangal", "Naya Din", "Bada Din", "Shubh Din"],
+      "answer": 2,
+      "explanation": "Bada Din, the big day, is the common North Indian name for Christmas; Bada Mangal is a Lucknow festival of Hanuman on Tuesdays."
+    },
+    {
+      "id": "christmas-q16",
+      "difficulty": "medium",
+      "q": "What is Christmas commonly called in Goa, from the Portuguese?",
+      "options": ["Pascoa", "Feira", "Carnaval", "Natal"],
+      "answer": 3,
+      "explanation": "Natal is the Portuguese word for Christmas; Pascoa is Easter and Carnaval the pre-Lent festival."
+    },
+    {
+      "id": "christmas-q17",
+      "difficulty": "medium",
+      "q": "The English word Christmas comes from which phrase?",
+      "options": ["Christ's Mercy", "Christ's Mass", "Christ's Mountain", "Christ's Message"],
+      "answer": 1,
+      "explanation": "Christmas is from the Old English Cristes maesse, the Mass of Christ, celebrated on his feast day."
+    },
+    {
+      "id": "christmas-q18",
+      "difficulty": "medium",
+      "q": "In the Gospels, Joseph, Mary's husband, followed which trade?",
+      "options": ["Carpentry", "Tent-making", "Shepherding", "Fishing"],
+      "answer": 0,
+      "explanation": "Joseph is described as a carpenter; fishing was the trade of apostles such as Peter, and Paul was a tent-maker."
+    },
+    {
+      "id": "christmas-q19",
+      "difficulty": "medium",
+      "q": "The feast of the Epiphany on 6 January, closing the Christmas season, recalls the visit of whom?",
+      "options": ["John the Baptist", "The shepherds", "The Magi", "The angel Gabriel"],
+      "answer": 2,
+      "explanation": "In the Western church the Epiphany recalls the Magi, the wise men from the east, coming to see the infant Jesus."
+    },
+    {
+      "id": "christmas-q20",
+      "difficulty": "medium",
+      "q": "When is the Midnight Mass of Christmas celebrated?",
+      "options": ["On the night of 31 December", "On the night before Easter", "On the night of 24 December", "On the night of 5 January"],
+      "answer": 2,
+      "explanation": "Midnight Mass begins late on Christmas Eve and runs into Christmas Day, filling churches from Goa to Kohima."
+    },
+    {
+      "id": "christmas-q21",
+      "difficulty": "medium",
+      "q": "Which rich fruit cake, named after a fruit it seldom contains, is the classic Christmas cake of Indian bakeries?",
+      "options": ["Plum cake", "Pound cake", "Sponge cake", "Banana cake"],
+      "answer": 0,
+      "explanation": "Plum cake is made with raisins, currants and candied peel; 'plum' once meant any dried fruit, and the cake seldom has plums."
+    },
+    {
+      "id": "christmas-q22",
+      "difficulty": "medium",
+      "q": "Which Kolkata bakery in New Market, founded by a Jewish family, is famous for its Christmas fruit cakes?",
+      "options": ["Nahoum's", "Mambally's", "Karachi Bakery", "Theobroma"],
+      "answer": 0,
+      "explanation": "Nahoum and Sons, a Jewish family bakery, has sold cakes in New Market since the early twentieth century and draws queues at Christmas."
+    },
+    {
+      "id": "christmas-q23",
+      "difficulty": "hard",
+      "q": "In which Keralam town did a bakery bake what is widely called India's first Christmas cake, in 1883?",
+      "options": ["Thrissur", "Thalassery", "Kozhikode", "Kochi"],
+      "answer": 1,
+      "explanation": "Mambally Bapu of the Royal Biscuit Factory in Thalassery baked a Christmas cake in 1883, at the request of a British planter."
+    },
+    {
+      "id": "christmas-q24",
+      "difficulty": "hard",
+      "q": "What is the Christmas crib called in Malayalam?",
+      "options": ["Theru", "Pandal", "Nakshatram", "Pulkoodu"],
+      "answer": 3,
+      "explanation": "Pulkoodu, literally a nest of grass, recalls the manger, and building one is a favourite Christmas task in Keralam homes."
+    },
+    {
+      "id": "christmas-q25",
+      "difficulty": "hard",
+      "q": "Which Gospel tells of shepherds visiting the newborn Jesus?",
+      "options": ["Matthew", "Luke", "John", "Mark"],
+      "answer": 1,
+      "explanation": "Luke tells of angels announcing the birth to shepherds; Matthew tells of the wise men, while Mark and John have no nativity story."
+    },
+    {
+      "id": "christmas-q26",
+      "difficulty": "hard",
+      "q": "The saint from whom Santa Claus grew was bishop of Myra, in which present-day country?",
+      "options": ["Greece", "Italy", "Turkey", "Syria"],
+      "answer": 2,
+      "explanation": "Myra lay in Lycia, in present-day Turkey; his relics were later taken to Bari in Italy."
+    },
+    {
+      "id": "christmas-q27",
+      "difficulty": "hard",
+      "q": "Which Kolkata neighbourhood, home to an Anglo-Indian community, is known for its Christmas street celebrations?",
+      "options": ["Ballygunge", "Kumartuli", "Shyambazar", "Bow Barracks"],
+      "answer": 3,
+      "explanation": "Bow Barracks, near Bowbazar, is decorated by its Anglo-Indian residents and draws visitors for its Christmas festivities."
+    },
+    {
+      "id": "christmas-q28",
+      "difficulty": "hard",
+      "q": "Which Kolkata cathedral, near the Maidan, draws large crowds for its Christmas services?",
+      "options": ["Se Cathedral", "St Paul's Cathedral", "Santhome Cathedral", "St Philomena's Cathedral"],
+      "answer": 1,
+      "explanation": "St Paul's Cathedral, consecrated in 1847, is a Christmas landmark of Kolkata; the others are in Chennai, Old Goa and Mysuru."
+    },
+    {
+      "id": "christmas-q29",
+      "difficulty": "hard",
+      "q": "Goan Christmas marzipan is traditionally made with which nut instead of almonds?",
+      "options": ["Cashew", "Peanut", "Walnut", "Pistachio"],
+      "answer": 0,
+      "explanation": "Goa's marzipan is made from ground cashew nuts and sugar, pressed into moulds of flowers, fruit and stars for the kuswar."
+    },
+    {
+      "id": "christmas-q30",
+      "difficulty": "hard",
+      "q": "What do Keralam's Syrian Christians call the feast of the Epiphany that follows the Christmas season?",
+      "options": ["Denha", "Pethrutha", "Pesaha", "Kurishu"],
+      "answer": 0,
+      "explanation": "Denha, also written Danaha, marks the baptism of Jesus, and in some places it is kept as Pindi Perunnal with lamps on plantain stems."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "maramon-convention",
+  "questions": [
+    {
+      "id": "maramon-convention-q01",
+      "difficulty": "easy",
+      "q": "Which church holds the annual Maramon Convention?",
+      "options": ["The Church of South India", "The Latin Catholic Church", "The Syro-Malabar Church", "The Mar Thoma Church"],
+      "answer": 3,
+      "explanation": "The Maramon Convention is the yearly gathering of the Mar Thoma Church, a Syrian Christian church of Keralam."
+    },
+    {
+      "id": "maramon-convention-q02",
+      "difficulty": "easy",
+      "q": "On the sandbed of which river is the Maramon Convention held?",
+      "options": ["The Bharathapuzha", "The Pampa", "The Chaliyar", "The Periyar"],
+      "answer": 1,
+      "explanation": "The convention gathers on the wide, dry sandbed of the Pampa at Maramon in central Keralam."
+    },
+    {
+      "id": "maramon-convention-q03",
+      "difficulty": "easy",
+      "q": "In which month is the Maramon Convention held each year?",
+      "options": ["May", "December", "February", "August"],
+      "answer": 2,
+      "explanation": "The convention runs for about a week in February, in the dry season before the summer heat."
+    },
+    {
+      "id": "maramon-convention-q04",
+      "difficulty": "easy",
+      "q": "Why can the Maramon Convention be held on the riverbed in February?",
+      "options": ["The river freezes over in winter", "The Pampa runs low, leaving dry sand", "The river is drained by the church", "The river is dammed for the week"],
+      "answer": 1,
+      "explanation": "In the dry months the Pampa shrinks to a narrow stream, leaving a broad sandbank where the convention camp is set up."
+    },
+    {
+      "id": "maramon-convention-q05",
+      "difficulty": "easy",
+      "q": "In which year was the Maramon Convention first held?",
+      "options": ["1947", "1895", "1925", "1857"],
+      "answer": 1,
+      "explanation": "The convention was first held in 1895 and has met on the Pampa sands at Maramon year after year since."
+    },
+    {
+      "id": "maramon-convention-q06",
+      "difficulty": "easy",
+      "q": "Under what kind of structure do people gather at the Maramon Convention?",
+      "options": ["A fleet of houseboats", "A vast pandal", "A stone cathedral", "An open stadium"],
+      "answer": 1,
+      "explanation": "A huge temporary pandal is raised on the sand to shelter the crowds who come for prayer, hymns and preaching."
+    },
+    {
+      "id": "maramon-convention-q07",
+      "difficulty": "easy",
+      "q": "About how long does the Maramon Convention last?",
+      "options": ["About a month", "A single day", "About a week", "About three months"],
+      "answer": 2,
+      "explanation": "The convention runs for roughly a week, with meetings through the day on the Pampa sands."
+    },
+    {
+      "id": "maramon-convention-q08",
+      "difficulty": "easy",
+      "q": "What is the Maramon Convention chiefly devoted to?",
+      "options": ["A temple chariot festival", "Snake-boat racing", "A cattle and craft fair", "Prayer, hymns and preaching"],
+      "answer": 3,
+      "explanation": "The convention is a religious gathering of prayer, hymn singing and Bible preaching, addressed by speakers from India and abroad."
+    },
+    {
+      "id": "maramon-convention-q09",
+      "difficulty": "easy",
+      "q": "The name of the Mar Thoma Church, which holds the Maramon Convention, refers to which apostle?",
+      "options": ["St John", "St Paul", "St Thomas", "St Peter"],
+      "answer": 2,
+      "explanation": "Mar Thoma means St Thomas, the apostle who, by the tradition of Keralam's Syrian Christians, brought the faith to the region."
+    },
+    {
+      "id": "maramon-convention-q10",
+      "difficulty": "easy",
+      "q": "In which state is the Maramon Convention held?",
+      "options": ["Goa", "Karnataka", "Tamil Nadu", "Keralam"],
+      "answer": 3,
+      "explanation": "Maramon lies in Pathanamthitta district of Keralam, on the banks of the Pampa."
+    },
+    {
+      "id": "maramon-convention-q11",
+      "difficulty": "medium",
+      "q": "Near which town is Maramon, the site of the convention?",
+      "options": ["Kovalam", "Munnar", "Kozhencherry", "Kasaragod"],
+      "answer": 2,
+      "explanation": "Maramon sits on the Pampa beside Kozhencherry, a town in the central Travancore area of Keralam."
+    },
+    {
+      "id": "maramon-convention-q12",
+      "difficulty": "medium",
+      "q": "In which district of Keralam is the Maramon Convention held?",
+      "options": ["Idukki", "Kannur", "Wayanad", "Pathanamthitta"],
+      "answer": 3,
+      "explanation": "Maramon and Kozhencherry lie in Pathanamthitta district, in the hilly south-central part of Keralam."
+    },
+    {
+      "id": "maramon-convention-q13",
+      "difficulty": "medium",
+      "q": "Which body organises the Maramon Convention?",
+      "options": ["The Salvation Army", "The Mar Thoma Evangelistic Association", "The Syro-Malabar Synod", "The Travancore Devaswom Board"],
+      "answer": 1,
+      "explanation": "The Mar Thoma Evangelistic Association, the church's missionary body, has run the convention since it began."
+    },
+    {
+      "id": "maramon-convention-q14",
+      "difficulty": "medium",
+      "q": "In which town is the headquarters of the Mar Thoma Church, which holds the Maramon Convention?",
+      "options": ["Thrissur", "Tiruvalla", "Kozhikode", "Kottayam"],
+      "answer": 1,
+      "explanation": "The Mar Thoma Church is headquartered at Tiruvalla, not far from Maramon in central Keralam."
+    },
+    {
+      "id": "maramon-convention-q15",
+      "difficulty": "medium",
+      "q": "What title does the head of the Mar Thoma Church, host of the Maramon Convention, bear?",
+      "options": ["Catholicos", "Pope", "Metropolitan", "Cardinal"],
+      "answer": 2,
+      "explanation": "The church is led by the Mar Thoma Metropolitan, its senior bishop, a title kept from its Syrian Christian heritage."
+    },
+    {
+      "id": "maramon-convention-q16",
+      "difficulty": "medium",
+      "q": "The Pampa, whose sands host the Maramon Convention, also flows past which hill shrine upstream?",
+      "options": ["Guruvayur", "Chottanikkara", "Sabarimala", "Attukal"],
+      "answer": 2,
+      "explanation": "Pilgrims to Sabarimala bathe in the Pampa at the foot of the hills, far upstream of Maramon."
+    },
+    {
+      "id": "maramon-convention-q17",
+      "difficulty": "medium",
+      "q": "Near Maramon, on the same Pampa river, which temple town holds a famous snake-boat event at Onam?",
+      "options": ["Aranmula", "Thrissur", "Guruvayur", "Kalady"],
+      "answer": 0,
+      "explanation": "Aranmula, a few kilometres from Maramon, holds its snake-boat event on the Pampa in the Onam season."
+    },
+    {
+      "id": "maramon-convention-q18",
+      "difficulty": "medium",
+      "q": "In which language are most Maramon Convention sermons heard, with guest speakers interpreted?",
+      "options": ["Malayalam", "Tamil", "Kannada", "Konkani"],
+      "answer": 0,
+      "explanation": "The convention is conducted mainly in Malayalam, and sermons by visiting speakers from abroad are interpreted into it."
+    },
+    {
+      "id": "maramon-convention-q19",
+      "difficulty": "medium",
+      "q": "Where do most listeners sit at the Maramon Convention?",
+      "options": ["In tiered stadium seats", "On wooden church pews", "In boats moored nearby", "On the dry sand of the riverbed"],
+      "answer": 3,
+      "explanation": "The pandal floor is the riverbed itself, and most of the crowd sits on the sand, with chairs kept for the old and weak."
+    },
+    {
+      "id": "maramon-convention-q20",
+      "difficulty": "medium",
+      "q": "Traditionally, what is the vast Maramon Convention pandal thatched with?",
+      "options": ["Coconut palm fronds", "Banana stems", "Woven silk", "Sheets of tin"],
+      "answer": 0,
+      "explanation": "The pandal has traditionally been made of bamboo and thatched with plaited coconut fronds, a Keralam building craft."
+    },
+    {
+      "id": "maramon-convention-q21",
+      "difficulty": "medium",
+      "q": "What happens to the Maramon Convention pandal after the gathering?",
+      "options": ["It is taken down off the sand", "It is left for the next year", "It is floated down the Pampa", "It is moved to Tiruvalla"],
+      "answer": 0,
+      "explanation": "The pandal is temporary: it is built on the sandbed for the convention and dismantled before the river rises with the monsoon."
+    },
+    {
+      "id": "maramon-convention-q22",
+      "difficulty": "medium",
+      "q": "The Pampa, whose sands host the Maramon Convention, empties into which lake?",
+      "options": ["Ashtamudi Lake", "Chilika Lake", "Pulicat Lake", "Vembanad Lake"],
+      "answer": 3,
+      "explanation": "The Pampa flows west through Kuttanad and drains into Vembanad Lake, the backwater behind Alappuzha and Kochi."
+    },
+    {
+      "id": "maramon-convention-q23",
+      "difficulty": "hard",
+      "q": "In which decade of the nineteenth century was the Mar Thoma Evangelistic Association, which runs the Maramon Convention, founded?",
+      "options": ["The 1820s", "The 1840s", "The 1880s", "The 1860s"],
+      "answer": 2,
+      "explanation": "The Evangelistic Association was founded in 1888, and seven years later it began the convention at Maramon."
+    },
+    {
+      "id": "maramon-convention-q24",
+      "difficulty": "hard",
+      "q": "Until 2019, which meetings of the Maramon Convention were open to men only?",
+      "options": ["The evening meetings", "The opening service", "The morning Bible classes", "The afternoon meetings"],
+      "answer": 0,
+      "explanation": "The evening meetings were long kept for men; from 2019 women were allowed to attend them too."
+    },
+    {
+      "id": "maramon-convention-q25",
+      "difficulty": "hard",
+      "q": "Which nineteenth-century reformer is remembered as a founder of the Mar Thoma Church's reform movement?",
+      "options": ["Sadhu Sundar Singh", "Abraham Malpan", "Chavara Kuriakose Elias", "Kuriakose Gregorios"],
+      "answer": 1,
+      "explanation": "Abraham Malpan led a reform that translated the liturgy into Malayalam, out of which the Mar Thoma Church grew."
+    },
+    {
+      "id": "maramon-convention-q26",
+      "difficulty": "hard",
+      "q": "How are the morning Bible study classes of the Maramon Convention arranged?",
+      "options": ["Separately for men, women, youth and children", "Only for the clergy", "Only for speakers from abroad", "Only on the last day"],
+      "answer": 0,
+      "explanation": "Mornings begin with Bible classes held apart for men, women, youth and children, before the public meetings of the day."
+    },
+    {
+      "id": "maramon-convention-q27",
+      "difficulty": "hard",
+      "q": "The Mar Thoma Church, host of the Maramon Convention, uses a reformed form of which liturgy?",
+      "options": ["The Tridentine Mass", "The Liturgy of St Basil", "The Book of Common Prayer", "The Liturgy of St James"],
+      "answer": 3,
+      "explanation": "The Mar Thoma Church follows the West Syriac tradition and uses a reformed Malayalam form of the Liturgy of St James."
+    },
+    {
+      "id": "maramon-convention-q28",
+      "difficulty": "hard",
+      "q": "According to the tradition of Keralam's Syrian Christians, at which ancient port did St Thomas land?",
+      "options": ["Tuticorin", "Muziris", "Calicut", "Mangalore"],
+      "answer": 1,
+      "explanation": "By tradition St Thomas landed at Muziris, near today's Kodungallur, in 52 CE, a belief the Mar Thoma Church cherishes."
+    },
+    {
+      "id": "maramon-convention-q29",
+      "difficulty": "hard",
+      "q": "By what name is the Pampa, the river of the Maramon Convention, often honoured in Keralam?",
+      "options": ["Dakshina Bhagirathi", "Dakshina Yamuna", "Dakshina Kashi", "Dakshina Kaveri"],
+      "answer": 0,
+      "explanation": "The Pampa is honoured as the Dakshina Bhagirathi, the Ganga of the south, for its sacred place in Keralam's life."
+    },
+    {
+      "id": "maramon-convention-q30",
+      "difficulty": "hard",
+      "q": "In which region of Keralam do the Mar Thoma Church and its Maramon Convention have their heartland?",
+      "options": ["Central Travancore", "Malabar", "Kasaragod", "Wayanad"],
+      "answer": 0,
+      "explanation": "The church's parishes cluster in central Travancore, around Tiruvalla, Kozhencherry and the Pampa valley."
+    }
+  ]
+}

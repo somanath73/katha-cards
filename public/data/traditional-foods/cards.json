@@ -51,7 +51,8 @@
       "type": "main",
       "emblem": "mountain",
       "palette": "ocean",
-      "description": "A hearty Ladakhi stew of thumb-pressed pieces of wheat dough simmered with root vegetables, made to warm the body in the high-altitude cold."
+      "description": "A hearty Ladakhi stew of thumb-pressed pieces of wheat dough simmered with root vegetables, made to warm the body in the high-altitude cold.",
+      "image": "art/skyu.webp"
     },
     {
       "id": "butter-tea",
@@ -94,7 +95,8 @@
       "type": "main",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "A thick green dish of Uttarakhand made from spinach and fenugreek leaves, thickened with rice or wheat paste and traditionally cooked in an iron kadhai."
+      "description": "A thick green dish of Uttarakhand made from spinach and fenugreek leaves, thickened with rice or wheat paste and traditionally cooked in an iron kadhai.",
+      "image": "art/kafuli.webp"
     },
     {
       "id": "bal-mithai",
@@ -148,7 +150,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "dawn",
-      "description": "A rustic winter porridge of Haryana made from pounded pearl millet and lentils, slow-cooked and eaten with ghee, lassi or jaggery."
+      "description": "A rustic winter porridge of Haryana made from pounded pearl millet and lentils, slow-cooked and eaten with ghee, lassi or jaggery.",
+      "image": "art/bajra-khichdi.webp"
     },
     {
       "id": "butter-chicken",
@@ -477,7 +480,8 @@
       "type": "snack",
       "emblem": "sun",
       "palette": "forest",
-      "description": "A street dish of Indore made of grated corn cooked slowly in milk with spices, finished with coconut, coriander and lemon; 'kees' means grated."
+      "description": "A street dish of Indore made of grated corn cooked slowly in milk with spices, finished with coconut, coriander and lemon; 'kees' means grated.",
+      "image": "art/bhutte-ka-kees.webp"
     },
     {
       "id": "dal-bafla",
@@ -498,7 +502,8 @@
       "type": "snack",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "Steamed dumplings of rice flour from Chhattisgarh, shaped by hand into small cylinders and tossed in a tempering of sesame, chillies and curry leaves."
+      "description": "Steamed dumplings of rice flour from Chhattisgarh, shaped by hand into small cylinders and tossed in a tempering of sesame, chillies and curry leaves.",
+      "image": "art/fara.webp"
     },
     {
       "id": "bore-baasi",
@@ -508,7 +513,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "ocean",
-      "description": "Cooked rice soaked in water — overnight, for baasi — and eaten with salt, onion, chillies and pickle; the cooling summer meal of Chhattisgarh's farm workers."
+      "description": "Cooked rice soaked in water — overnight, for baasi — and eaten with salt, onion, chillies and pickle; the cooling summer meal of Chhattisgarh's farm workers.",
+      "image": "art/bore-baasi.webp"
     },
     {
       "id": "litti-chokha",
@@ -551,7 +557,8 @@
       "type": "drink",
       "emblem": "cup",
       "palette": "forest",
-      "description": "A summer drink of Bihar made by stirring sattu, the flour of roasted gram, into water with salt, lemon and roasted cumin — or with sugar for a sweet version."
+      "description": "A summer drink of Bihar made by stirring sattu, the flour of roasted gram, into water with salt, lemon and roasted cumin — or with sugar for a sweet version.",
+      "image": "art/sattu-sharbat.webp"
     },
     {
       "id": "dhuska",
@@ -814,7 +821,8 @@
       "type": "main",
       "emblem": "bowl",
       "palette": "forest",
-      "description": "The mild boiled stew of Mizoram, made of seasonal greens and vegetables cooked with little or no oil and often flavoured with fermented pork fat or bamboo shoot."
+      "description": "The mild boiled stew of Mizoram, made of seasonal greens and vegetables cooked with little or no oil and often flavoured with fermented pork fat or bamboo shoot.",
+      "image": "art/mizo-bai.webp"
     },
     {
       "id": "mui-borok",

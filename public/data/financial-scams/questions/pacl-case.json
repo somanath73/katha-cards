@@ -1,0 +1,245 @@
+{
+  "cardId": "pacl-case",
+  "questions": [
+    {
+      "id": "pacl-case-q01",
+      "difficulty": "easy",
+      "q": "Which market regulator held that PACL had run an illegal collective investment scheme?",
+      "options": ["RBI", "IRDAI", "SEBI", "NABARD"],
+      "answer": 2,
+      "explanation": "The Securities and Exchange Board of India passed the order against PACL, finding that its land schemes were an illegal collective investment scheme."
+    },
+    {
+      "id": "pacl-case-q02",
+      "difficulty": "easy",
+      "q": "What did PACL promise investors in return for their money?",
+      "options": ["Bike taxis", "Bitcoin", "Gold coins", "Plots of land"],
+      "answer": 3,
+      "explanation": "PACL raised money from millions of people for promised land; gold, bike taxis and bitcoin were the lures in other cases on this deck."
+    },
+    {
+      "id": "pacl-case-q03",
+      "difficulty": "easy",
+      "q": "Which former Chief Justice of India led the committee set up to refund PACL's investors?",
+      "options": ["R. M. Lodha", "T. S. Thakur", "J. S. Khehar", "Dipak Misra"],
+      "answer": 0,
+      "explanation": "R. M. Lodha, Chief Justice of India in 2014, was later asked by the Supreme Court to lead the committee that sells PACL's assets and repays investors."
+    },
+    {
+      "id": "pacl-case-q04",
+      "difficulty": "easy",
+      "q": "Who founded PACL?",
+      "options": ["Gautam Kundu", "Nirmal Singh Bhangoo", "Subrata Roy", "Mansoor Khan"],
+      "answer": 1,
+      "explanation": "Nirmal Singh Bhangoo founded PACL, part of his Pearls group; no trial verdict was given in the case in his lifetime."
+    },
+    {
+      "id": "pacl-case-q05",
+      "difficulty": "easy",
+      "q": "Which court set up the committee that refunds PACL's investors?",
+      "options": ["Rajasthan High Court", "Supreme Court of India", "Punjab and Haryana High Court", "Delhi High Court"],
+      "answer": 1,
+      "explanation": "The Supreme Court appointed the committee led by former Chief Justice R. M. Lodha to dispose of PACL's assets and pay investors back."
+    },
+    {
+      "id": "pacl-case-q06",
+      "difficulty": "easy",
+      "q": "In which year did SEBI pass its main order against PACL?",
+      "options": ["2009", "2021", "2018", "2014"],
+      "answer": 3,
+      "explanation": "SEBI's order of 22 August 2014 held that PACL's land schemes were an illegal collective investment scheme."
+    },
+    {
+      "id": "pacl-case-q07",
+      "difficulty": "easy",
+      "q": "In which year did PACL founder Nirmal Singh Bhangoo die?",
+      "options": ["2019", "2022", "2016", "2024"],
+      "answer": 3,
+      "explanation": "Bhangoo died in August 2024; refunds to PACL investors went on through the Lodha Committee."
+    },
+    {
+      "id": "pacl-case-q08",
+      "difficulty": "easy",
+      "q": "In a collective investment scheme like the one SEBI found PACL ran, what happens to investors' money?",
+      "options": ["It is insured by the DICGC", "It is pooled and managed for returns", "It is held as a bank fixed deposit", "It is lent to the government"],
+      "answer": 1,
+      "explanation": "A collective investment scheme pools many people's money and manages it to earn returns; in India such schemes must be registered with SEBI."
+    },
+    {
+      "id": "pacl-case-q09",
+      "difficulty": "easy",
+      "q": "What is the main task of the Supreme Court's committee in the PACL case?",
+      "options": ["Prosecuting PACL's directors", "Selling assets to refund investors", "Running PACL's land projects", "Fixing land prices for buyers"],
+      "answer": 1,
+      "explanation": "The committee sells PACL's properties and pays investors back; by May 2026 it had disbursed about Rs 3,720 crore."
+    },
+    {
+      "id": "pacl-case-q10",
+      "difficulty": "easy",
+      "q": "Roughly how many people had put money into PACL's land schemes, as the case record describes it?",
+      "options": ["Millions of people", "Only big institutions", "A few thousand traders", "A few hundred families"],
+      "answer": 0,
+      "explanation": "SEBI found that PACL raised about Rs 49,100 crore from millions of investors who were promised land."
+    },
+    {
+      "id": "pacl-case-q11",
+      "difficulty": "medium",
+      "q": "Where did the PACL refunds stand by May 2026?",
+      "options": ["Refunds stopped by SEBI", "About Rs 3,720 crore disbursed", "No money yet paid out", "All refunds completed"],
+      "answer": 1,
+      "explanation": "The Justice Lodha Committee had disbursed about Rs 3,720.67 crore against about 35.74 lakh eligible applications by 5 May 2026."
+    },
+    {
+      "id": "pacl-case-q12",
+      "difficulty": "medium",
+      "q": "In which month and year did the Supreme Court set up the PACL refund committee?",
+      "options": ["July 2019", "February 2016", "August 2014", "March 2020"],
+      "answer": 1,
+      "explanation": "The Supreme Court formed the Justice R. M. Lodha Committee on 2 February 2016, eighteen months after SEBI's order."
+    },
+    {
+      "id": "pacl-case-q13",
+      "difficulty": "medium",
+      "q": "Which agency uses a figure of about Rs 48,000 crore for the PACL money, slightly below SEBI's?",
+      "options": ["Lodha Committee", "Reserve Bank of India", "Enforcement Directorate", "Comptroller and Auditor General"],
+      "answer": 2,
+      "explanation": "SEBI's 2014 order put the sum at about Rs 49,100 crore; the ED, in its money-laundering case, uses about Rs 48,000 crore."
+    },
+    {
+      "id": "pacl-case-q14",
+      "difficulty": "medium",
+      "q": "Where do appeals against SEBI orders, such as the one against PACL, go first?",
+      "options": ["National Company Law Tribunal", "Banking Ombudsman", "Debts Recovery Tribunal", "Securities Appellate Tribunal"],
+      "answer": 3,
+      "explanation": "Appeals against SEBI orders go to the Securities Appellate Tribunal, and from there to the Supreme Court."
+    },
+    {
+      "id": "pacl-case-q15",
+      "difficulty": "medium",
+      "q": "Which 1992 Act gave SEBI the statutory powers it used against PACL?",
+      "options": ["Depositories Act", "Competition Act", "Companies Act", "SEBI Act"],
+      "answer": 3,
+      "explanation": "The SEBI Act of 1992 made SEBI a statutory regulator; the Companies Act is of 2013, the Depositories Act of 1996 and the Competition Act of 2002."
+    },
+    {
+      "id": "pacl-case-q16",
+      "difficulty": "medium",
+      "q": "The former Chief Justice who led the PACL refund committee also chaired a well-known reform panel for which body?",
+      "options": ["NSE", "RBI", "BCCI", "SEBI"],
+      "answer": 2,
+      "explanation": "The Lodha Committee of 2015–16 recommended sweeping changes to the Board of Control for Cricket in India."
+    },
+    {
+      "id": "pacl-case-q17",
+      "difficulty": "medium",
+      "q": "In which other case did the Supreme Court, in 2012, order investors to be refunded through SEBI?",
+      "options": ["Agri Gold", "Rose Valley", "Sahara", "Saradha"],
+      "answer": 2,
+      "explanation": "In August 2012 the Supreme Court ordered two Sahara companies to refund OFCD money with 15% interest through SEBI."
+    },
+    {
+      "id": "pacl-case-q18",
+      "difficulty": "medium",
+      "q": "Which law does the ED use to attach assets in cases like PACL's?",
+      "options": ["Securities Contracts (Regulation) Act", "Consumer Protection Act", "Indian Partnership Act", "Prevention of Money Laundering Act"],
+      "answer": 3,
+      "explanation": "The PMLA lets the ED attach property it says came from crime; the Adjudicating Authority confirms such attachments."
+    },
+    {
+      "id": "pacl-case-q19",
+      "difficulty": "medium",
+      "q": "Which warning sign does the US SEC list that fits a scheme like PACL's, as SEBI described it?",
+      "options": ["Returns that fall in bad years", "A seller licensed by the regulator", "An unregistered investment", "Full, audited disclosure"],
+      "answer": 2,
+      "explanation": "The SEC's Ponzi red flags include unregistered investments, unlicensed sellers and high returns with little or no risk."
+    },
+    {
+      "id": "pacl-case-q20",
+      "difficulty": "medium",
+      "q": "In the PACL case, what is the figure of about Rs 49,100 crore?",
+      "options": ["Money raised, as SEBI found", "Money refunded by May 2026", "A penalty imposed by SEBI", "Assets attached by the ED"],
+      "answer": 0,
+      "explanation": "SEBI found PACL had raised about Rs 49,100 crore; refunds through the Lodha Committee had reached about Rs 3,720 crore by May 2026."
+    },
+    {
+      "id": "pacl-case-q21",
+      "difficulty": "medium",
+      "q": "What did SEBI's order of August 2014 direct PACL to do?",
+      "options": ["Wind up its schemes and refund investors", "Register as a non-banking finance company", "List its shares on the stock exchanges", "Merge its business with a public sector bank"],
+      "answer": 0,
+      "explanation": "SEBI held PACL's land schemes to be an unregistered collective investment scheme and ordered it to wind them up and return investors' money."
+    },
+    {
+      "id": "pacl-case-q22",
+      "difficulty": "medium",
+      "q": "Which West Bengal case also has a refund committee, set up on the Calcutta High Court's direction?",
+      "options": ["Heera Gold", "Sahara", "Rose Valley", "Bike Bot"],
+      "answer": 2,
+      "explanation": "Rose Valley's Asset Disposal Committee, chaired by Justice Dilip Kumar Seth, refunds investors as the Lodha Committee does for PACL."
+    },
+    {
+      "id": "pacl-case-q23",
+      "difficulty": "hard",
+      "q": "Under which SEBI regulations of 1999 must collective investment schemes like PACL's be registered?",
+      "options": ["Collective Investment Schemes Regulations", "Portfolio Managers Regulations", "Mutual Funds Regulations", "Investment Advisers Regulations"],
+      "answer": 0,
+      "explanation": "SEBI's Collective Investment Schemes Regulations of 1999 require such schemes to register; running one without registration is illegal."
+    },
+    {
+      "id": "pacl-case-q24",
+      "difficulty": "hard",
+      "q": "PACL's name is short for what?",
+      "options": ["Pearls Agrotech Corporation Limited", "Prime Agro Construction Limited", "Punjab Agro Credit Limited", "Pearls Agri Capital Limited"],
+      "answer": 0,
+      "explanation": "PACL stood for Pearls Agrotech Corporation Limited, part of the Pearls group founded by Nirmal Singh Bhangoo."
+    },
+    {
+      "id": "pacl-case-q25",
+      "difficulty": "hard",
+      "q": "In which year was SEBI first set up, before the 1992 Act gave it the statutory powers it later used against PACL?",
+      "options": ["1996", "2003", "1975", "1988"],
+      "answer": 3,
+      "explanation": "SEBI was set up in 1988 as a non-statutory body and became a statutory regulator under the SEBI Act of 30 January 1992."
+    },
+    {
+      "id": "pacl-case-q26",
+      "difficulty": "hard",
+      "q": "Under the BUDS Act 2019, a scheme counts as regulated only if it falls under a regulator listed where?",
+      "options": ["The Companies Act register", "The Act's First Schedule", "The SEBI Act's preamble", "The RBI's annual report"],
+      "answer": 1,
+      "explanation": "The BUDS Act's First Schedule lists regulated schemes by regulator, such as SEBI, the RBI and IRDAI; anything outside it is banned."
+    },
+    {
+      "id": "pacl-case-q27",
+      "difficulty": "hard",
+      "q": "Which court tries offences under the money-laundering law in cases like PACL's?",
+      "options": ["Special courts under the PMLA", "The Securities Appellate Tribunal", "The National Company Law Tribunal", "Lok Adalats"],
+      "answer": 0,
+      "explanation": "PMLA offences are tried by special courts, while the Adjudicating Authority deals with the attachment of property."
+    },
+    {
+      "id": "pacl-case-q28",
+      "difficulty": "hard",
+      "q": "Long before SEBI's PACL order, which 1978 law had banned money-circulation schemes in India?",
+      "options": ["Chit Funds Act", "Monopolies and Restrictive Trade Practices Act", "Prize Chits and Money Circulation Schemes Act", "Usurious Loans Act"],
+      "answer": 2,
+      "explanation": "The Prize Chits and Money Circulation Schemes (Banning) Act 1978 bans prize chits and money circulation; the Chit Funds Act is of 1982."
+    },
+    {
+      "id": "pacl-case-q29",
+      "difficulty": "hard",
+      "q": "Which agency arrested PACL founder Nirmal Singh Bhangoo in January 2016?",
+      "options": ["CBI", "NIA", "SFIO", "DRI"],
+      "answer": 0,
+      "explanation": "The CBI, which had registered a case over PACL's schemes, arrested Bhangoo in January 2016; he died in August 2024 with no trial verdict."
+    },
+    {
+      "id": "pacl-case-q30",
+      "difficulty": "hard",
+      "q": "SEBI, which passed the PACL order, has its headquarters in which city?",
+      "options": ["New Delhi", "Mumbai", "Chennai", "Kolkata"],
+      "answer": 1,
+      "explanation": "SEBI is based at SEBI Bhavan in the Bandra-Kurla Complex, Mumbai."
+    }
+  ]
+}

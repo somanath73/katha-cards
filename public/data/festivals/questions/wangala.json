@@ -1,0 +1,245 @@
+{
+  "cardId": "wangala",
+  "questions": [
+    {
+      "id": "wangala-q01",
+      "difficulty": "easy",
+      "q": "Wangala is the post-harvest festival of which people?",
+      "options": ["The Khasi", "The Mizo", "The Naga", "The Garo"],
+      "answer": 3,
+      "explanation": "Wangala is the great thanksgiving of the Garo people, held after the harvest is gathered in."
+    },
+    {
+      "id": "wangala-q02",
+      "difficulty": "easy",
+      "q": "Whom do the Garos honour at Wangala as the sun god of fertility?",
+      "options": ["Ka Blei Synshar", "Misi Saljong", "Pathian", "Donyi Polo"],
+      "answer": 1,
+      "explanation": "Wangala gives thanks to Misi Saljong, the giver of crops; Ka Blei Synshar is honoured by the Khasis and Donyi Polo in Arunachal Pradesh."
+    },
+    {
+      "id": "wangala-q03",
+      "difficulty": "easy",
+      "q": "The famous Wangala festival near Tura is known as the festival of a hundred what?",
+      "options": ["Drums", "Lamps", "Horns", "Boats"],
+      "answer": 0,
+      "explanation": "The Hundred Drums Wangala Festival brings village troupes together, their long drums beating as they dance."
+    },
+    {
+      "id": "wangala-q04",
+      "difficulty": "easy",
+      "q": "In which state is Wangala chiefly celebrated?",
+      "options": ["Mizoram", "Meghalaya", "Tripura", "Nagaland"],
+      "answer": 1,
+      "explanation": "Wangala belongs to the Garo Hills of western Meghalaya, though Garo communities elsewhere keep it too."
+    },
+    {
+      "id": "wangala-q05",
+      "difficulty": "easy",
+      "q": "What does Wangala give thanks for?",
+      "options": ["The coming of the monsoon", "A victory in war", "A good harvest", "The birth of a prophet"],
+      "answer": 2,
+      "explanation": "Wangala is a thanksgiving after harvest, marking the end of the year's work in the fields."
+    },
+    {
+      "id": "wangala-q06",
+      "difficulty": "easy",
+      "q": "Near which town in the Garo Hills is the Hundred Drums Wangala Festival held?",
+      "options": ["Tura", "Shillong", "Aizawl", "Jowai"],
+      "answer": 0,
+      "explanation": "The festival is held near Tura, the main town of the Garo Hills; Shillong and Jowai are in the Khasi and Jaintia hills."
+    },
+    {
+      "id": "wangala-q07",
+      "difficulty": "easy",
+      "q": "In which months is Wangala usually held?",
+      "options": ["October or November", "January or February", "June or July", "March or April"],
+      "answer": 0,
+      "explanation": "Wangala falls after the harvest, in the autumn months of October and November."
+    },
+    {
+      "id": "wangala-q08",
+      "difficulty": "easy",
+      "q": "What are the long drums beaten by Wangala dancers called?",
+      "options": ["Dama", "Chenda", "Pung", "Dhol"],
+      "answer": 0,
+      "explanation": "The dama is the long Garo drum; the dhol is common across north India, the pung is from Manipur and the chenda from Keralam."
+    },
+    {
+      "id": "wangala-q09",
+      "difficulty": "easy",
+      "q": "What do Wangala dancers famously wear on their heads?",
+      "options": ["Silk turbans", "Brass helmets", "Plumed headdresses", "Flower crowns"],
+      "answer": 2,
+      "explanation": "Feathered headdresses and colourful clothes mark the Wangala troupes as they dance in long lines to the drums."
+    },
+    {
+      "id": "wangala-q10",
+      "difficulty": "easy",
+      "q": "Since which year has the Hundred Drums Wangala Festival been held near Tura?",
+      "options": ["1999", "1947", "1976", "1956"],
+      "answer": 2,
+      "explanation": "The first Hundred Drums Wangala Festival was held in 1976, gathering drum and dance troupes from many Garo villages."
+    },
+    {
+      "id": "wangala-q11",
+      "difficulty": "medium",
+      "q": "In the Garo villages, who leads the Wangala rites as the village headman?",
+      "options": ["The Gaonbura", "The Syiem", "The Lal", "The Nokma"],
+      "answer": 3,
+      "explanation": "The Nokma, the Garo village chief, hosts the first rites in his house; the Syiem is a Khasi chief and the Lal a Mizo chief."
+    },
+    {
+      "id": "wangala-q12",
+      "difficulty": "medium",
+      "q": "What is the opening Wangala rite, in which rice beer is poured as an offering, called?",
+      "options": ["Behdienkhlam", "Pomblang", "Chapchar", "Rugala"],
+      "answer": 3,
+      "explanation": "Rugala, the offering of rice beer, opens the festival in the Nokma's house; Pomblang is a Khasi rite and Chapchar a Mizo festival."
+    },
+    {
+      "id": "wangala-q13",
+      "difficulty": "medium",
+      "q": "By what name do the Garo people call themselves?",
+      "options": ["Hynniewtrep", "Bodo", "Mizo", "A·chik"],
+      "answer": 3,
+      "explanation": "The Garos call themselves A·chik, the hill people, and their land A·chik Asong; Hynniewtrep is a name of the Khasi and Jaintia peoples."
+    },
+    {
+      "id": "wangala-q14",
+      "difficulty": "medium",
+      "q": "Wangala's old rites belong to which traditional Garo faith?",
+      "options": ["Songsarek", "Sanamahi", "Niam Khasi", "Donyi-Polo"],
+      "answer": 0,
+      "explanation": "Songsarek is the traditional faith of the Garos, and Wangala began as its harvest rite; Niam Khasi is Khasi and Sanamahi is Meitei."
+    },
+    {
+      "id": "wangala-q15",
+      "difficulty": "medium",
+      "q": "At which village near Tura was the first Hundred Drums Wangala Festival held?",
+      "options": ["Nongpoh", "Asanang", "Mawlynnong", "Chibragre"],
+      "answer": 1,
+      "explanation": "The first edition was held at Asanang; recent editions have moved to the Wangala A·dam at Chibragre."
+    },
+    {
+      "id": "wangala-q16",
+      "difficulty": "medium",
+      "q": "What is the Garo rice beer offered and shared at Wangala called?",
+      "options": ["Zu", "Handia", "Chu", "Apong"],
+      "answer": 2,
+      "explanation": "Chu is the Garo rice beer; apong comes from Assam and Arunachal Pradesh, zu from Mizoram and handia from Jharkhand."
+    },
+    {
+      "id": "wangala-q17",
+      "difficulty": "medium",
+      "q": "What is the traditional wraparound garment of Garo women, worn at Wangala?",
+      "options": ["Dakmanda", "Jainsem", "Puan", "Mekhela"],
+      "answer": 0,
+      "explanation": "The dakmanda is the Garo woman's woven wrap; the mekhela is Assamese, the puan Mizo and the jainsem Khasi."
+    },
+    {
+      "id": "wangala-q18",
+      "difficulty": "medium",
+      "q": "Wangala grew out of which farming practice of the Garo Hills?",
+      "options": ["Terrace rice farming", "Shifting cultivation", "Tea plantation work", "Wet-rice farming"],
+      "answer": 1,
+      "explanation": "The Garos traditionally cleared hill plots for shifting, or jhum, cultivation, and Wangala gave thanks at the end of that year's work."
+    },
+    {
+      "id": "wangala-q19",
+      "difficulty": "medium",
+      "q": "In the Wangala dance, what do the men in the lines carry as they move?",
+      "options": ["Swords and shields", "Bows and arrows", "Bamboo poles", "Long drums"],
+      "answer": 3,
+      "explanation": "The men beat long dama drums slung from the shoulder, while the women dance in lines beside them."
+    },
+    {
+      "id": "wangala-q20",
+      "difficulty": "medium",
+      "q": "What is the Wangala rite in which incense is burnt as an offering, after the rice-beer rite, called?",
+      "options": ["Pomblang", "Chapchar", "Rugala", "Cha·chat So·a"],
+      "answer": 3,
+      "explanation": "In Cha·chat So·a incense is burnt as an offering, following Rugala, the rice-beer rite that opens the festival."
+    },
+    {
+      "id": "wangala-q21",
+      "difficulty": "medium",
+      "q": "Which other Meghalaya harvest festival, of the Khasis, is held at Smit in the same season?",
+      "options": ["Hornbill", "Nongkrem", "Losoong", "Bihu"],
+      "answer": 1,
+      "explanation": "The Khasi Nongkrem dance at Smit, near Shillong, is also an autumn thanksgiving, held by the chief of Hima Khyrim."
+    },
+    {
+      "id": "wangala-q22",
+      "difficulty": "medium",
+      "q": "Which instrument, a brass gong, is treasured in Garo homes and played at festivals?",
+      "options": ["Kartal", "Rang", "Thali", "Ghatam"],
+      "answer": 1,
+      "explanation": "The rang, a brass gong, is a treasured heirloom in Garo homes and a sign of a family's standing."
+    },
+    {
+      "id": "wangala-q23",
+      "difficulty": "hard",
+      "q": "By what other Garo name is Misi Saljong, the deity of Wangala, also known?",
+      "options": ["Pattigipa Ra·rongipa", "Abo Tani", "Pakhangba", "U Blei Nongthaw"],
+      "answer": 0,
+      "explanation": "Misi Saljong is also called Pattigipa Ra·rongipa; U Blei Nongthaw is a Khasi name for the creator, Abo Tani an ancestor in Arunachal tradition and Pakhangba a Meitei deity."
+    },
+    {
+      "id": "wangala-q24",
+      "difficulty": "hard",
+      "q": "At which venue near Tura was the Hundred Drums Wangala Festival held in November 2025?",
+      "options": ["Wangala A·dam, Chibragre", "Kisama Heritage Village", "Asanang village", "Polo Ground, Shillong"],
+      "answer": 0,
+      "explanation": "The 49th edition was held from 6 to 8 November 2025 at the Wangala A·dam at Chibragre, the festival's recent home."
+    },
+    {
+      "id": "wangala-q25",
+      "difficulty": "hard",
+      "q": "Which peak, the highest of the Garo Hills, rises in the homeland of Wangala?",
+      "options": ["Saramati", "Phawngpui", "Nokrek", "Shillong Peak"],
+      "answer": 2,
+      "explanation": "Nokrek, the highest point of the Garo Hills, is at the heart of a biosphere reserve; Saramati is in Nagaland and Phawngpui in Mizoram."
+    },
+    {
+      "id": "wangala-q26",
+      "difficulty": "hard",
+      "q": "Wangala marks the end of the farming year; which crop is chiefly harvested before it?",
+      "options": ["Cotton", "Wheat", "Rice", "Tea"],
+      "answer": 2,
+      "explanation": "The Garo jhum fields grow chiefly hill rice, along with millet, maize and vegetables, and Wangala follows their harvest."
+    },
+    {
+      "id": "wangala-q27",
+      "difficulty": "hard",
+      "q": "The Garo language of the Wangala songs is most closely related to which other language of the North-East?",
+      "options": ["Assamese", "Manipuri", "Khasi", "Bodo"],
+      "answer": 3,
+      "explanation": "Garo belongs with Bodo to the Bodo-Garo branch of the Tibeto-Burman languages; Khasi is Austroasiatic and Assamese Indo-Aryan."
+    },
+    {
+      "id": "wangala-q28",
+      "difficulty": "hard",
+      "q": "Besides Meghalaya, in which neighbouring country do Garo communities also live?",
+      "options": ["Myanmar", "Bangladesh", "Nepal", "Bhutan"],
+      "answer": 1,
+      "explanation": "The Garo Hills border Bangladesh, and Garo communities live across the border in Mymensingh and nearby districts."
+    },
+    {
+      "id": "wangala-q29",
+      "difficulty": "hard",
+      "q": "What are the Garo clan groups, into which children are born through their mother, called?",
+      "options": ["Hima", "Kur", "Machong", "Khel"],
+      "answer": 2,
+      "explanation": "A machong is a Garo clan, traced through the mother; kur is a Khasi clan, and hima a Khasi chiefdom."
+    },
+    {
+      "id": "wangala-q30",
+      "difficulty": "hard",
+      "q": "Which buffalo-horn trumpet is among the Garo instruments heard at Wangala?",
+      "options": ["Tutari", "Adil", "Ranasingha", "Karnal"],
+      "answer": 1,
+      "explanation": "The adil, made from buffalo horn, is played alongside the drums and gongs of Garo festivals."
+    }
+  ]
+}

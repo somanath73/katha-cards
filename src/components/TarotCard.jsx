@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import Emblem from './Emblem'
 import { paletteFor } from '../data/palettes'
 import { toRoman } from '../lib/random'
+import { useI18n } from '../i18n'
 
 // The ornate back shared by the deck, the quiz flip and the landing hero.
 export function CardBack({ className = '', style }) {
@@ -15,7 +16,10 @@ export function CardBack({ className = '', style }) {
   )
 }
 
-export default function TarotCard({ card, best = 0, imgSrc = null, onClick }) {
+// `typeLabel`: the card's type as a word in the player's language (the deck
+// screen supplies it); without it the type key itself is shown.
+export default function TarotCard({ card, typeLabel, best = 0, imgSrc = null, onClick }) {
+  const { t } = useI18n()
   const ref = useRef(null)
   const [imgOk, setImgOk] = useState(Boolean(imgSrc))
   const pal = paletteFor(card.palette)
@@ -64,7 +68,7 @@ export default function TarotCard({ card, best = 0, imgSrc = null, onClick }) {
         <div className="tcard-face">
           <div className="tcard-top">
             <span className="tcard-numeral">{toRoman(card.order)}</span>
-            <span className="tcard-type">{card.type}</span>
+            <span className="tcard-type">{typeLabel || card.type}</span>
           </div>
           {!hasArt && (
             <div className="tcard-emblem">
@@ -82,7 +86,7 @@ export default function TarotCard({ card, best = 0, imgSrc = null, onClick }) {
                   <span className="dim">{'★'.repeat(3 - best)}</span>
                 </>
               ) : (
-                <span className="dim">unplayed</span>
+                <span className="dim">{t('card.unplayed')}</span>
               )}
             </div>
           </div>

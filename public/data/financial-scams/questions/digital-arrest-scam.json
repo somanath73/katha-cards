@@ -1,0 +1,245 @@
+{
+  "cardId": "digital-arrest-scam",
+  "questions": [
+    {
+      "id": "digital-arrest-scam-q01",
+      "difficulty": "easy",
+      "q": "Does Indian law allow anyone to be placed under \"digital arrest\" over a video call?",
+      "options": ["No, there is no such arrest", "Yes, for serious cyber crimes", "Yes, with a court order", "Yes, but only by the CBI"],
+      "answer": 0,
+      "explanation": "The government has said no such thing as digital arrest exists in Indian law; the term is a fraudster's invention."
+    },
+    {
+      "id": "digital-arrest-scam-q02",
+      "difficulty": "easy",
+      "q": "Whom do \"digital arrest\" callers usually pretend to be?",
+      "options": ["Recruiters for jobs abroad", "Staff of a marriage bureau", "Lottery company agents", "Police, CBI or customs officers"],
+      "answer": 3,
+      "explanation": "Callers pose as police, CBI, customs, narcotics or other officials and claim the target is linked to a crime."
+    },
+    {
+      "id": "digital-arrest-scam-q03",
+      "difficulty": "easy",
+      "q": "What should you do if a video caller says you are under \"digital arrest\"?",
+      "options": ["Stay on camera as told", "Disconnect and call 1930", "Send your Aadhaar to prove innocence", "Pay the \"security deposit\""],
+      "answer": 1,
+      "explanation": "There is no digital arrest, so the safe step is to end the call, pay nothing and report it on 1930 or cybercrime.gov.in."
+    },
+    {
+      "id": "digital-arrest-scam-q04",
+      "difficulty": "easy",
+      "q": "Where can you report a suspected \"digital arrest\" call if you have not lost any money?",
+      "options": ["The eMigrate portal", "Chakshu on Sanchar Saathi", "The RBI Ombudsman", "SEBI's SCORES portal"],
+      "answer": 1,
+      "explanation": "Chakshu, on the telecom department's Sanchar Saathi platform, takes reports of suspected fraud calls; 1930 is for money already lost."
+    },
+    {
+      "id": "digital-arrest-scam-q05",
+      "difficulty": "easy",
+      "q": "What do \"digital arrest\" callers typically claim about the target?",
+      "options": ["They have won a prize", "They have a job offer", "They owe a phone bill", "They are linked to a crime"],
+      "answer": 3,
+      "explanation": "The caller says the target's name, number or documents have turned up in a crime such as drug smuggling or money laundering."
+    },
+    {
+      "id": "digital-arrest-scam-q06",
+      "difficulty": "easy",
+      "q": "What do \"digital arrest\" callers finally demand from the target?",
+      "options": ["A visit to a police station", "Money to \"clear\" their name", "A fresh passport photograph", "A signed written apology"],
+      "answer": 1,
+      "explanation": "The whole act builds to a demand for money, described as a fee, a fine or a deposit to clear the target."
+    },
+    {
+      "id": "digital-arrest-scam-q07",
+      "difficulty": "easy",
+      "q": "In which radio programme did the Prime Minister warn the nation about \"digital arrest\" in October 2024?",
+      "options": ["Rozgar Mela", "Pariksha Pe Charcha", "Mann Ki Baat", "Digital India Week"],
+      "answer": 2,
+      "explanation": "In the Mann Ki Baat episode of 27 October 2024, PM Modi said there is no system like digital arrest in law and called it a fraud."
+    },
+    {
+      "id": "digital-arrest-scam-q08",
+      "difficulty": "easy",
+      "q": "What three-step advice did the Prime Minister give against digital arrest calls in October 2024?",
+      "options": ["Stop, Think, Take Action", "Call, Click, Confirm", "Listen, Agree, Transfer", "Wait, Pay, Report"],
+      "answer": 0,
+      "explanation": "\"Stop, Think, Take Action\" asks people to pause, question the call and then report it rather than obey."
+    },
+    {
+      "id": "digital-arrest-scam-q09",
+      "difficulty": "easy",
+      "q": "A \"CBI officer\" contacts you on a WhatsApp video call and shows an ID card. What does CERT-In say?",
+      "options": ["Agencies don't work through WhatsApp", "The ID card proves the call is real", "You must follow orders on such calls", "Only CBI video calls are genuine"],
+      "answer": 0,
+      "explanation": "CERT-In's 2024 advisory says real agencies do not use WhatsApp or Skype for official communication."
+    },
+    {
+      "id": "digital-arrest-scam-q10",
+      "difficulty": "easy",
+      "q": "Why do digital-arrest callers insist the target stay on camera and tell no one?",
+      "options": ["Because the law requires total secrecy", "To protect other witnesses", "To record evidence for a court", "To stop them checking with others"],
+      "answer": 3,
+      "explanation": "Cutting the target off from others removes the one thing that breaks the spell: a calm second opinion."
+    },
+    {
+      "id": "digital-arrest-scam-q11",
+      "difficulty": "medium",
+      "q": "In May 2024, which body said that CBI, ED and police do not arrest people through video calls?",
+      "options": ["I4C", "SEBI", "TRAI", "NPCI"],
+      "answer": 0,
+      "explanation": "The Indian Cyber Crime Coordination Centre, under the Home Ministry, issued the advisory as digital-arrest complaints rose."
+    },
+    {
+      "id": "digital-arrest-scam-q12",
+      "difficulty": "medium",
+      "q": "The Home Ministry told Parliament in March 2025 that accounts on which platforms had been blocked for digital-arrest fraud?",
+      "options": ["Zoom and Google Meet", "Facebook and X", "Telegram and Signal", "Skype and WhatsApp"],
+      "answer": 3,
+      "explanation": "I4C had blocked thousands of Skype IDs and tens of thousands of WhatsApp accounts used in digital-arrest calls."
+    },
+    {
+      "id": "digital-arrest-scam-q13",
+      "difficulty": "medium",
+      "q": "In October 2025, which court took up digital-arrest scams on its own motion?",
+      "options": ["The Bombay High Court", "The Delhi High Court", "The NCLT", "The Supreme Court"],
+      "answer": 3,
+      "explanation": "The Supreme Court began a suo motu case on victims of digital arrest in October 2025."
+    },
+    {
+      "id": "digital-arrest-scam-q14",
+      "difficulty": "medium",
+      "q": "On 1 December 2025, which agency did the Supreme Court make the lead investigator of digital-arrest scams across India?",
+      "options": ["The CBI", "The SFIO", "The NIA", "The ED"],
+      "answer": 0,
+      "explanation": "The court made the CBI the main agency for a pan-India probe, asking states to give their consent."
+    },
+    {
+      "id": "digital-arrest-scam-q15",
+      "difficulty": "medium",
+      "q": "How do digital-arrest callers often describe the money they demand?",
+      "options": ["As a share purchase", "As a loan they will repay", "As a gift to charity", "As a refundable deposit or fee"],
+      "answer": 3,
+      "explanation": "CERT-In notes that the money is presented as a way to \"clear your name\" or as a refundable deposit, which is never returned."
+    },
+    {
+      "id": "digital-arrest-scam-q16",
+      "difficulty": "medium",
+      "q": "Digital-arrest calls often begin with a claim about what?",
+      "options": ["A parcel with illegal items", "A lottery ticket in your name", "An unpaid electricity bill", "A pending income tax refund"],
+      "answer": 0,
+      "explanation": "Parcel-scam calls are often handed on to fake customs or police officers and turn into a digital arrest."
+    },
+    {
+      "id": "digital-arrest-scam-q17",
+      "difficulty": "medium",
+      "q": "A caller says a warrant has been issued against you. What is a safe way to check?",
+      "options": ["Contact the local police yourself", "Stay on the call until it is sent", "Ask the caller to send it on WhatsApp", "Pay a fee to see the warrant"],
+      "answer": 0,
+      "explanation": "Checking independently through the local police, never through the caller, exposes the fake at once."
+    },
+    {
+      "id": "digital-arrest-scam-q18",
+      "difficulty": "medium",
+      "q": "Besides police and CBI, which bank regulator do digital-arrest callers sometimes claim to represent?",
+      "options": ["IRDAI", "RBI", "NABARD", "SEBI"],
+      "answer": 1,
+      "explanation": "CERT-In lists RBI officials among those that digital-arrest callers impersonate, alongside police, CBI, narcotics and ED officers."
+    },
+    {
+      "id": "digital-arrest-scam-q19",
+      "difficulty": "medium",
+      "q": "On which national portal can a digital-arrest fraud be reported online?",
+      "options": ["sebi.gov.in", "pgportal.gov.in", "cybercrime.gov.in", "rti.gov.in"],
+      "answer": 2,
+      "explanation": "The National Cyber Crime Reporting Portal takes complaints of cyber fraud; the 1930 helpline is the phone route."
+    },
+    {
+      "id": "digital-arrest-scam-q20",
+      "difficulty": "medium",
+      "q": "According to CERT-In, how do genuine investigating agencies handle money?",
+      "options": ["They collect fines on video calls", "They accept payment by UPI", "They never rush you to send money", "They hold savings for checking"],
+      "answer": 2,
+      "explanation": "CERT-In's 2024 advisory says real agencies never pressure people to send money immediately."
+    },
+    {
+      "id": "digital-arrest-scam-q21",
+      "difficulty": "medium",
+      "q": "I4C, which warned about video-call \"arrests\", works under which ministry?",
+      "options": ["Finance", "Law and Justice", "Home Affairs", "External Affairs"],
+      "answer": 2,
+      "explanation": "The Indian Cyber Crime Coordination Centre is an attached office of the Ministry of Home Affairs and runs the 1930 helpline."
+    },
+    {
+      "id": "digital-arrest-scam-q22",
+      "difficulty": "medium",
+      "q": "If money has already been sent to digital-arrest callers, why must you call 1930 quickly?",
+      "options": ["Police need it to issue a warrant", "Banks may freeze it before it moves on", "The callers may return it themselves", "Reports are refused after one day"],
+      "answer": 1,
+      "explanation": "1930 alerts banks to hold defrauded money, and reporting within the \"golden hour\" gives the best chance of stopping it."
+    },
+    {
+      "id": "digital-arrest-scam-q23",
+      "difficulty": "hard",
+      "q": "The Supreme Court's August 2026 directions on digital-arrest scams also dealt with which kind of bank accounts?",
+      "options": ["NRI accounts", "Joint accounts", "Mule accounts", "Dormant accounts"],
+      "answer": 2,
+      "explanation": "Mule accounts, opened or lent to receive and pass on fraud money, featured in the court's 4 August 2026 directions."
+    },
+    {
+      "id": "digital-arrest-scam-q24",
+      "difficulty": "hard",
+      "q": "The Supreme Court's suo motu case concerned victims of digital arrest related to what?",
+      "options": ["Lottery tickets", "Crypto wallets", "Forged documents", "Fake loan apps"],
+      "answer": 2,
+      "explanation": "The case, In Re: Victims of Digital Arrest Related to Forged Documents, was opened in October 2025."
+    },
+    {
+      "id": "digital-arrest-scam-q25",
+      "difficulty": "hard",
+      "q": "The Supreme Court's 1 December 2025 order also asked the CBI to examine the role of whom?",
+      "options": ["Judges", "Courier staff", "Telecom regulators", "Bank officials"],
+      "answer": 3,
+      "explanation": "The order made the CBI the main agency for a pan-India probe that was to include the role of bank officials."
+    },
+    {
+      "id": "digital-arrest-scam-q26",
+      "difficulty": "hard",
+      "q": "Which national agency's October 2024 advisory \"Preventing Online Scams\" covered digital-arrest fraud?",
+      "options": ["SEBI", "NPCI", "CERT-In", "The ED"],
+      "answer": 2,
+      "explanation": "CERT-In's advisory of 24 October 2024 covered digital arrest alongside phishing, parcel, loan and other scams."
+    },
+    {
+      "id": "digital-arrest-scam-q27",
+      "difficulty": "hard",
+      "q": "Why did the Supreme Court ask states to consent to the CBI's pan-India digital-arrest probe?",
+      "options": ["The CBI needs a state's consent", "States must pay for CBI probes", "Only states can register cyber cases", "The CBI reports to state governments"],
+      "answer": 0,
+      "explanation": "Under the Delhi Special Police Establishment Act, the CBI needs a state's consent to investigate within it unless a court orders otherwise."
+    },
+    {
+      "id": "digital-arrest-scam-q28",
+      "difficulty": "hard",
+      "q": "From which 1946 law does the CBI draw its powers?",
+      "options": ["Indian Evidence Act", "Delhi Special Police Establishment Act", "Police (Incitement to Disaffection) Act", "Official Secrets Act"],
+      "answer": 1,
+      "explanation": "The CBI, set up in 1963, works under the Delhi Special Police Establishment Act of 1946."
+    },
+    {
+      "id": "digital-arrest-scam-q29",
+      "difficulty": "hard",
+      "q": "Which Chief Justice headed the bench that handed the digital-arrest probe to the CBI on 1 December 2025?",
+      "options": ["D. Y. Chandrachud", "Surya Kant", "Sanjiv Khanna", "B. R. Gavai"],
+      "answer": 1,
+      "explanation": "A bench of Chief Justice Surya Kant and Justice Joymalya Bagchi passed the order in the suo motu case."
+    },
+    {
+      "id": "digital-arrest-scam-q30",
+      "difficulty": "hard",
+      "q": "What does it mean that the Supreme Court took up digital-arrest scams \"suo motu\"?",
+      "options": ["It ruled without hearing anyone", "It began the case on its own", "It heard an appeal", "It acted on a CBI request"],
+      "answer": 1,
+      "explanation": "Suo motu means the court acts of its own accord, here because of the scale and harm of digital-arrest fraud."
+    }
+  ]
+}

@@ -62,7 +62,8 @@
       "type": "pooja",
       "emblem": "mountain",
       "palette": "forest",
-      "description": "The day after Diwali, recalling Krishna lifting Mount Govardhan to shelter Vrindavan from Indra's storm; a 'mountain of food', the Annakut, is offered."
+      "description": "The day after Diwali, recalling Krishna lifting Mount Govardhan to shelter Vrindavan from Indra's storm; a 'mountain of food', the Annakut, is offered.",
+      "image": "art/govardhan-pooja.webp"
     },
     {
       "id": "bhai-dooj",
@@ -72,7 +73,8 @@
       "type": "pooja",
       "emblem": "star",
       "palette": "flame",
-      "description": "The second lunar day after Diwali's new moon, when sisters mark their brothers' foreheads with a tilak and pray for their long life; tied to the story of Yama and his sister Yamuna."
+      "description": "The second lunar day after Diwali's new moon, when sisters mark their brothers' foreheads with a tilak and pray for their long life; tied to the story of Yama and his sister Yamuna.",
+      "image": "art/bhai-dooj.webp"
     },
     {
       "id": "chopda-pooja",
@@ -82,7 +84,8 @@
       "type": "pooja",
       "emblem": "scroll",
       "palette": "royal",
-      "description": "The Diwali worship of new account books by Gujarati and Marwari traders, who mark them with a swastika and the words 'Shubh' and 'Labh' before the new business year."
+      "description": "The Diwali worship of new account books by Gujarati and Marwari traders, who mark them with a swastika and the words 'Shubh' and 'Labh' before the new business year.",
+      "image": "art/chopda-pooja.webp"
     },
     {
       "id": "durga-pooja",
@@ -158,7 +161,8 @@
       "type": "pooja",
       "emblem": "moon",
       "palette": "ocean",
-      "description": "The worship of Lakshmi on the full moon of Ashwin, Sharad Purnima, chiefly in Bengal, Odisha and Assam; the goddess is said to ask 'Who is awake?'"
+      "description": "The worship of Lakshmi on the full moon of Ashwin, Sharad Purnima, chiefly in Bengal, Odisha and Assam; the goddess is said to ask 'Who is awake?'",
+      "image": "art/kojagari-lakshmi-pooja.webp"
     },
     {
       "id": "kali-pooja",
@@ -201,7 +205,8 @@
       "type": "pooja",
       "emblem": "river",
       "palette": "ocean",
-      "description": "The ritual bathing of the Shiva linga with water, milk, curd, honey and other offerings while the Vedic hymn Sri Rudram is chanted."
+      "description": "The ritual bathing of the Shiva linga with water, milk, curd, honey and other offerings while the Vedic hymn Sri Rudram is chanted.",
+      "image": "art/rudrabhishek.webp"
     },
     {
       "id": "janmashtami-pooja",
@@ -299,7 +304,8 @@
       "type": "pooja",
       "emblem": "bowl",
       "palette": "dawn",
-      "description": "Tamil Nadu's four-day harvest festival in mid-January, when new rice is boiled with milk and jaggery in a decorated pot until it overflows, in thanks to the Sun."
+      "description": "Tamil Nadu's four-day harvest festival in mid-January, when new rice is boiled with milk and jaggery in a decorated pot until it overflows, in thanks to the Sun.",
+      "image": "art/thai-pongal.webp"
     },
     {
       "id": "ratha-saptami",
@@ -320,7 +326,8 @@
       "type": "pooja",
       "emblem": "crown",
       "palette": "dawn",
-      "description": "The third day of bright Vaishakha, held to bring undiminishing good fortune to anything begun on it, and so a favourite day for buying gold and starting ventures."
+      "description": "The third day of bright Vaishakha, held to bring undiminishing good fortune to anything begun on it, and so a favourite day for buying gold and starting ventures.",
+      "image": "art/akshaya-tritiya.webp"
     },
     {
       "id": "ugadi-gudi-padwa",
@@ -572,7 +579,8 @@
       "type": "pooja",
       "emblem": "leaf",
       "palette": "forest",
-      "description": "The worship of the cow, revered as Gomata and linked with the wish-granting Kamadhenu, done on Gopashtami, on Govatsa Dwadashi and at house-warmings."
+      "description": "The worship of the cow, revered as Gomata and linked with the wish-granting Kamadhenu, done on Gopashtami, on Govatsa Dwadashi and at house-warmings.",
+      "image": "art/go-pooja.webp"
     },
     {
       "id": "ganga-aarti",
@@ -593,7 +601,8 @@
       "type": "pooja",
       "emblem": "sun",
       "palette": "dawn",
-      "description": "The pre-dawn service of waking the deity with hymns; the best known, the Venkateswara Suprabhatam of Tirumala, was composed in the 15th century by Prativadi Bhayankaram Annan."
+      "description": "The pre-dawn service of waking the deity with hymns; the best known, the Venkateswara Suprabhatam of Tirumala, was composed in the 15th century by Prativadi Bhayankaram Annan.",
+      "image": "art/suprabhatam.webp"
     },
     {
       "id": "jagran",
@@ -603,7 +612,8 @@
       "type": "pooja",
       "emblem": "bell",
       "palette": "flame",
-      "description": "The all-night singing of the goddess's praises, popular in North India, in which the legend of Tara Rani is told; the shorter evening form is the Mata ki Chowki."
+      "description": "The all-night singing of the goddess's praises, popular in North India, in which the legend of Tara Rani is told; the shorter evening form is the Mata ki Chowki.",
+      "image": "art/jagran.webp"
     },
     {
       "id": "kumbhabhishekam",
@@ -635,7 +645,8 @@
       "type": "pooja",
       "emblem": "scroll",
       "palette": "ocean",
-      "description": "The yearly rite, called Upakarma, of changing the sacred thread and beginning Vedic study afresh, held on the full moon of Shravana by followers of the Yajurveda."
+      "description": "The yearly rite, called Upakarma, of changing the sacred thread and beginning Vedic study afresh, held on the full moon of Shravana by followers of the Yajurveda.",
+      "image": "art/avani-avittam.webp"
     },
     {
       "id": "akhand-ramayan-path",
@@ -645,7 +656,8 @@
       "type": "pooja",
       "emblem": "scroll",
       "palette": "flame",
-      "description": "The non-stop recitation of Tulsidas's Ramcharitmanas, read in turns over about twenty-four hours and concluded with a havan and an aarti."
+      "description": "The non-stop recitation of Tulsidas's Ramcharitmanas, read in turns over about twenty-four hours and concluded with a havan and an aarti.",
+      "image": "art/akhand-ramayan-path.webp"
     },
     {
       "id": "bhagavata-saptah",
@@ -655,7 +667,8 @@
       "type": "pooja",
       "emblem": "flute",
       "palette": "royal",
-      "description": "The seven-day recital and exposition of the Bhagavata Purana, modelled on the sage Shuka narrating it to King Parikshit, who had seven days left to live."
+      "description": "The seven-day recital and exposition of the Bhagavata Purana, modelled on the sage Shuka narrating it to King Parikshit, who had seven days left to live.",
+      "image": "art/bhagavata-saptah.webp"
     },
     {
       "id": "karva-chauth",
@@ -698,7 +711,8 @@
       "type": "vrat",
       "emblem": "conch",
       "palette": "ocean",
-      "description": "The fast for Vishnu on the eleventh lunar day of each fortnight, about twenty-four a year, in which grains are avoided; it is broken the next morning in a rite called parana."
+      "description": "The fast for Vishnu on the eleventh lunar day of each fortnight, about twenty-four a year, in which grains are avoided; it is broken the next morning in a rite called parana.",
+      "image": "art/ekadashi-vrat.webp"
     },
     {
       "id": "pradosh-vrat",
@@ -708,7 +722,8 @@
       "type": "vrat",
       "emblem": "trident",
       "palette": "dusk",
-      "description": "The fast for Shiva on the thirteenth lunar day of each fortnight, with worship in the twilight around sunset; Shani Pradosh, on a Saturday, is especially prized."
+      "description": "The fast for Shiva on the thirteenth lunar day of each fortnight, with worship in the twilight around sunset; Shani Pradosh, on a Saturday, is especially prized.",
+      "image": "art/pradosh-vrat.webp"
     },
     {
       "id": "shravan-somvar",
@@ -718,7 +733,8 @@
       "type": "vrat",
       "emblem": "trident",
       "palette": "ocean",
-      "description": "The fast kept on the Mondays of the monsoon month of Shravana, sacred to Shiva, with offerings of water, milk and bilva leaves on the linga."
+      "description": "The fast kept on the Mondays of the monsoon month of Shravana, sacred to Shiva, with offerings of water, milk and bilva leaves on the linga.",
+      "image": "art/shravan-somvar.webp"
     },
     {
       "id": "mangala-gauri-vrat",
@@ -728,7 +744,8 @@
       "type": "vrat",
       "emblem": "lotus",
       "palette": "flame",
-      "description": "The vow kept by newly married women on the Tuesdays of Shravana, worshipping Goddess Gauri for a happy married life, traditionally for the first five years of marriage."
+      "description": "The vow kept by newly married women on the Tuesdays of Shravana, worshipping Goddess Gauri for a happy married life, traditionally for the first five years of marriage.",
+      "image": "art/mangala-gauri-vrat.webp"
     },
     {
       "id": "sankashti-chaturthi",
@@ -738,7 +755,8 @@
       "type": "vrat",
       "emblem": "elephant",
       "palette": "dusk",
-      "description": "The fast for Ganesha on the fourth day after each full moon, broken only after sighting the moon; when it falls on a Tuesday it is called Angarki."
+      "description": "The fast for Ganesha on the fourth day after each full moon, broken only after sighting the moon; when it falls on a Tuesday it is called Angarki.",
+      "image": "art/sankashti-chaturthi.webp"
     },
     {
       "id": "varalakshmi-vratam",
@@ -759,7 +777,8 @@
       "type": "vrat",
       "emblem": "sweet",
       "palette": "flame",
-      "description": "The vow of sixteen successive Fridays to Santoshi Mata, with offerings of jaggery and roasted gram and no sour food; it swept India after the 1975 film Jai Santoshi Maa."
+      "description": "The vow of sixteen successive Fridays to Santoshi Mata, with offerings of jaggery and roasted gram and no sour food; it swept India after the 1975 film Jai Santoshi Maa.",
+      "image": "art/santoshi-maa-vrat.webp"
     },
     {
       "id": "ahoi-ashtami",
@@ -769,7 +788,8 @@
       "type": "vrat",
       "emblem": "star",
       "palette": "dusk",
-      "description": "The fast kept by mothers in North India for their children's well-being, four days after Karva Chauth, traditionally broken on sighting the stars."
+      "description": "The fast kept by mothers in North India for their children's well-being, four days after Karva Chauth, traditionally broken on sighting the stars.",
+      "image": "art/ahoi-ashtami.webp"
     },
     {
       "id": "jitiya-vrat",
@@ -790,7 +810,8 @@
       "type": "vrat",
       "emblem": "sun",
       "palette": "royal",
-      "description": "The custom of fasting on a deity's own weekday: Monday for Shiva, Tuesday for Hanuman, Thursday for Vishnu and Brihaspati, Friday for the goddess, Saturday for Shani."
+      "description": "The custom of fasting on a deity's own weekday: Monday for Shiva, Tuesday for Hanuman, Thursday for Vishnu and Brihaspati, Friday for the goddess, Saturday for Shani.",
+      "image": "art/weekday-vrats.webp"
     },
     {
       "id": "mandala-vratam",
@@ -811,7 +832,8 @@
       "type": "vrat",
       "emblem": "serpent",
       "palette": "ocean",
-      "description": "The four monsoon months from Devshayani Ekadashi in Ashadha to Prabodhini Ekadashi in Kartik, when Vishnu is said to sleep, vows are kept and weddings are not held."
+      "description": "The four monsoon months from Devshayani Ekadashi in Ashadha to Prabodhini Ekadashi in Kartik, when Vishnu is said to sleep, vows are kept and weddings are not held.",
+      "image": "art/chaturmas.webp"
     },
     {
       "id": "ganapati-homa",
@@ -832,7 +854,8 @@
       "type": "homa",
       "emblem": "trident",
       "palette": "dusk",
-      "description": "The fire ritual to Shiva as conqueror of death, with oblations offered to the Mahamrityunjaya mantra, performed for recovery from illness and on birthdays."
+      "description": "The fire ritual to Shiva as conqueror of death, with oblations offered to the Mahamrityunjaya mantra, performed for recovery from illness and on birthdays.",
+      "image": "art/mahamrityunjaya-homa.webp"
     },
     {
       "id": "chandi-homa",
@@ -842,7 +865,8 @@
       "type": "homa",
       "emblem": "sword",
       "palette": "flame",
-      "description": "The fire ritual to the goddess in which the 700 verses of the Durga Saptashati, from the Markandeya Purana, are recited with an oblation for each."
+      "description": "The fire ritual to the goddess in which the 700 verses of the Durga Saptashati, from the Markandeya Purana, are recited with an oblation for each.",
+      "image": "art/chandi-homa.webp"
     },
     {
       "id": "sudarshana-homa",
@@ -863,7 +887,8 @@
       "type": "homa",
       "emblem": "fire",
       "palette": "dawn",
-      "description": "The fire ritual for long life, addressed to Ayur Devata, traditionally performed on a child's first birthday as reckoned by the birth star."
+      "description": "The fire ritual for long life, addressed to Ayur Devata, traditionally performed on a child's first birthday as reckoned by the birth star.",
+      "image": "art/ayush-homa.webp"
     },
     {
       "id": "agnihotra",
@@ -873,7 +898,8 @@
       "type": "homa",
       "emblem": "fire",
       "palette": "dawn",
-      "description": "The simple Vedic offering of milk into the sacred fire, made every day at sunrise and sunset by a householder who maintains the consecrated fires."
+      "description": "The simple Vedic offering of milk into the sacred fire, made every day at sunrise and sunset by a householder who maintains the consecrated fires.",
+      "image": "art/agnihotra.webp"
     },
     {
       "id": "athirathram",
@@ -894,7 +920,8 @@
       "type": "samskara",
       "emblem": "chakra",
       "palette": "royal",
-      "description": "The shodasha samskaras, the sixteen rites of passage that mark a Hindu life from conception to cremation, described in the Grihya Sutras."
+      "description": "The shodasha samskaras, the sixteen rites of passage that mark a Hindu life from conception to cremation, described in the Grihya Sutras.",
+      "image": "art/sixteen-samskaras.webp"
     },
     {
       "id": "seemantham",
@@ -904,7 +931,8 @@
       "type": "samskara",
       "emblem": "lotus",
       "palette": "dawn",
-      "description": "The prenatal rite of simantonnayana, the 'parting of the hair', held in the later months of pregnancy; today's godh bharai and the Tamil valaikappu bangle ceremony continue it."
+      "description": "The prenatal rite of simantonnayana, the 'parting of the hair', held in the later months of pregnancy; today's godh bharai and the Tamil valaikappu bangle ceremony continue it.",
+      "image": "art/seemantham.webp"
     },
     {
       "id": "namakarana",
@@ -914,7 +942,8 @@
       "type": "samskara",
       "emblem": "star",
       "palette": "dawn",
-      "description": "The naming of a baby, traditionally on the eleventh or twelfth day after birth, the name often chosen by the syllable of the birth star and whispered in the child's ear."
+      "description": "The naming of a baby, traditionally on the eleventh or twelfth day after birth, the name often chosen by the syllable of the birth star and whispered in the child's ear.",
+      "image": "art/namakarana.webp"
     },
     {
       "id": "annaprashana",
@@ -924,7 +953,8 @@
       "type": "samskara",
       "emblem": "bowl",
       "palette": "dawn",
-      "description": "The baby's first solid food, usually sweet rice or kheer, given at around six months; called mukhe bhaat in Bengal and choroonu in Kerala."
+      "description": "The baby's first solid food, usually sweet rice or kheer, given at around six months; called mukhe bhaat in Bengal and choroonu in Kerala.",
+      "image": "art/annaprashana.webp"
     },
     {
       "id": "mundan",
@@ -934,7 +964,8 @@
       "type": "samskara",
       "emblem": "river",
       "palette": "ocean",
-      "description": "The chudakarana, a child's first shaving of the head, usually in the first or third year, often done at a pilgrimage place with the hair offered to the deity."
+      "description": "The chudakarana, a child's first shaving of the head, usually in the first or third year, often done at a pilgrimage place with the hair offered to the deity.",
+      "image": "art/mundan.webp"
     },
     {
       "id": "vidyarambham",
@@ -944,7 +975,8 @@
       "type": "samskara",
       "emblem": "scroll",
       "palette": "royal",
-      "description": "The initiation into learning, in which a child traces the first letters in rice or sand; in Kerala it is held on Vijayadashami and called Ezhuthiniruthu."
+      "description": "The initiation into learning, in which a child traces the first letters in rice or sand; in Kerala it is held on Vijayadashami and called Ezhuthiniruthu.",
+      "image": "art/vidyarambham.webp"
     },
     {
       "id": "upanayana",
@@ -954,7 +986,8 @@
       "type": "samskara",
       "emblem": "sun",
       "palette": "flame",
-      "description": "The initiation in which a boy receives the sacred thread and is taught the Gayatri mantra, becoming 'twice-born' and beginning his life as a student."
+      "description": "The initiation in which a boy receives the sacred thread and is taught the Gayatri mantra, becoming 'twice-born' and beginning his life as a student.",
+      "image": "art/upanayana.webp"
     },
     {
       "id": "vivaha",
@@ -964,7 +997,8 @@
       "type": "samskara",
       "emblem": "fire",
       "palette": "flame",
-      "description": "The marriage samskara, performed with the sacred fire as witness, with rites such as the exchange of garlands, panigrahana (taking the hand) and the seven steps."
+      "description": "The marriage samskara, performed with the sacred fire as witness, with rites such as the exchange of garlands, panigrahana (taking the hand) and the seven steps.",
+      "image": "art/vivaha.webp"
     },
     {
       "id": "kanyadaan",
@@ -985,7 +1019,8 @@
       "type": "samskara",
       "emblem": "fire",
       "palette": "dawn",
-      "description": "The seven steps taken together by bride and groom, each with a vow; under the Hindu Marriage Act of 1955 a marriage that includes the rite is complete and binding at the seventh step."
+      "description": "The seven steps taken together by bride and groom, each with a vow; under the Hindu Marriage Act of 1955 a marriage that includes the rite is complete and binding at the seventh step.",
+      "image": "art/saptapadi.webp"
     },
     {
       "id": "mangalsutra",
@@ -1017,7 +1052,8 @@
       "type": "samskara",
       "emblem": "crown",
       "palette": "dusk",
-      "description": "The rite marking the completion of sixty years, when the sixty-year cycle of named years comes back to that of one's birth; the couple often renew their marriage vows."
+      "description": "The rite marking the completion of sixty years, when the sixty-year cycle of named years comes back to that of one's birth; the couple often renew their marriage vows.",
+      "image": "art/shashtiabdapurti.webp"
     },
     {
       "id": "shraddha",
@@ -1027,7 +1063,8 @@
       "type": "samskara",
       "emblem": "river",
       "palette": "dusk",
-      "description": "The rites for departed ancestors, with offerings of rice balls called pinda and of water with sesame (tarpana), kept especially in the dark fortnight called Pitru Paksha."
+      "description": "The rites for departed ancestors, with offerings of rice balls called pinda and of water with sesame (tarpana), kept especially in the dark fortnight called Pitru Paksha.",
+      "image": "art/shraddha.webp"
     },
     {
       "id": "kanwar-yatra",

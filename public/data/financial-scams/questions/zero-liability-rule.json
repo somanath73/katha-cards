@@ -1,0 +1,245 @@
+{
+  "cardId": "zero-liability-rule",
+  "questions": [
+    {
+      "id": "zero-liability-rule-q01",
+      "difficulty": "easy",
+      "q": "Under the RBI's rule, within how many working days must an unauthorised electronic transaction be reported for the customer to bear zero loss?",
+      "options": ["Seven", "Three", "Fifteen", "Thirty"],
+      "answer": 1,
+      "explanation": "A customer who was not negligent and reports a third-party fraud within three working days bears zero liability."
+    },
+    {
+      "id": "zero-liability-rule-q02",
+      "difficulty": "easy",
+      "q": "Which regulator issued the rule limiting customers' liability for unauthorised electronic transactions?",
+      "options": ["TRAI", "NPCI", "Reserve Bank of India", "SEBI"],
+      "answer": 2,
+      "explanation": "The RBI's customer-protection circular applies to banks' electronic transactions such as card and online payments."
+    },
+    {
+      "id": "zero-liability-rule-q03",
+      "difficulty": "easy",
+      "q": "In which year did the RBI issue its circular on limiting customers' liability for unauthorised electronic banking transactions?",
+      "options": ["2017", "2010", "2024", "2020"],
+      "answer": 0,
+      "explanation": "The circular of 6 July 2017 set the three-day and seven-day reporting rules that banks follow."
+    },
+    {
+      "id": "zero-liability-rule-q04",
+      "difficulty": "easy",
+      "q": "You get an SMS about a card payment you never made. What should you do first?",
+      "options": ["Ignore it if the amount is small", "Report it to your bank at once", "Reply to the SMS with your card number", "Wait for the monthly statement"],
+      "answer": 1,
+      "explanation": "Speed matters: reporting within three working days, without negligence, means the customer bears no loss."
+    },
+    {
+      "id": "zero-liability-rule-q05",
+      "difficulty": "easy",
+      "q": "What kind of transactions does the RBI's three-day rule cover?",
+      "options": ["Cheques that bounce", "Cash withdrawals at a branch counter", "Loan instalments paid late", "Unauthorised electronic transactions"],
+      "answer": 3,
+      "explanation": "The 2017 circular deals with unauthorised electronic banking transactions, such as card, online and other digital payments."
+    },
+    {
+      "id": "zero-liability-rule-q06",
+      "difficulty": "easy",
+      "q": "If a customer lost money after sharing an OTP with a caller, who bears the loss until the fraud is reported?",
+      "options": ["The RBI", "The merchant", "The customer", "The bank"],
+      "answer": 2,
+      "explanation": "Sharing credentials such as an OTP counts as negligence, so the customer bears the loss until the fraud is reported to the bank."
+    },
+    {
+      "id": "zero-liability-rule-q07",
+      "difficulty": "easy",
+      "q": "If an unauthorised transaction happened because of the bank's own fault, what is the customer's liability?",
+      "options": ["Zero", "Whatever a court decides", "Half the amount", "The full amount"],
+      "answer": 0,
+      "explanation": "Where the bank is at fault, the customer bears no loss whether or not the fraud was reported quickly."
+    },
+    {
+      "id": "zero-liability-rule-q08",
+      "difficulty": "easy",
+      "q": "Under the RBI's rule, who has to prove that a customer was negligent?",
+      "options": ["The RBI Ombudsman", "The police", "The bank", "The customer"],
+      "answer": 2,
+      "explanation": "The burden of proving customer liability in an unauthorised electronic transaction lies on the bank."
+    },
+    {
+      "id": "zero-liability-rule-q09",
+      "difficulty": "easy",
+      "q": "If a third-party fraud is reported in four to seven working days, what is the customer's liability?",
+      "options": ["Limited to a cap set by account type", "Twice the amount lost", "Zero in every case", "The full amount lost"],
+      "answer": 0,
+      "explanation": "The customer pays the lower of the transaction value or a cap that depends on the kind of account, so quick reporting matters."
+    },
+    {
+      "id": "zero-liability-rule-q10",
+      "difficulty": "easy",
+      "q": "What happens to the customer's liability if a third-party fraud is reported after seven working days?",
+      "options": ["It is paid by the DICGC", "It always falls to zero", "It is decided by SEBI", "It follows the bank's board-approved policy"],
+      "answer": 3,
+      "explanation": "Beyond seven working days, the RBI leaves the liability to each bank's board-approved policy, so late reporting can cost more."
+    },
+    {
+      "id": "zero-liability-rule-q11",
+      "difficulty": "medium",
+      "q": "Within how many working days must a bank put back the disputed amount as a shadow credit after a customer reports a fraud?",
+      "options": ["60 working days", "1 working day", "180 working days", "10 working days"],
+      "answer": 3,
+      "explanation": "The bank must credit the amount within ten working days of the report, while it looks into the complaint."
+    },
+    {
+      "id": "zero-liability-rule-q12",
+      "difficulty": "medium",
+      "q": "What is the \"shadow credit\" a bank gives under the RBI's rule?",
+      "options": ["A waiver of the account's fees", "A loan from the RBI to the customer", "An insurance claim paid by DICGC", "A provisional credit of the disputed sum"],
+      "answer": 3,
+      "explanation": "The disputed amount is put back in the account while the bank investigates, so the customer is not out of pocket."
+    },
+    {
+      "id": "zero-liability-rule-q13",
+      "difficulty": "medium",
+      "q": "Within how many days must a bank resolve a customer's complaint about an unauthorised electronic transaction?",
+      "options": ["90 days", "30 days", "365 days", "7 days"],
+      "answer": 0,
+      "explanation": "The bank must settle the complaint within 90 days and decide the customer's liability under the rule."
+    },
+    {
+      "id": "zero-liability-rule-q14",
+      "difficulty": "medium",
+      "q": "For a basic savings bank deposit account, what is the cap on liability for a fraud reported in four to seven working days?",
+      "options": ["Rs 50,000", "Rs 500", "Rs 5,000", "Rs 1 lakh"],
+      "answer": 2,
+      "explanation": "Basic savings bank deposit accounts carry the lowest cap, Rs 5,000, to protect customers with small balances."
+    },
+    {
+      "id": "zero-liability-rule-q15",
+      "difficulty": "medium",
+      "q": "What does a \"third-party breach\" mean under the RBI's rule?",
+      "options": ["The customer lost a cheque book", "The fault lies with neither bank nor customer", "The customer shared an OTP", "A bank employee made an error"],
+      "answer": 1,
+      "explanation": "A third-party breach is a fault elsewhere in the system, where neither the bank nor the customer was deficient."
+    },
+    {
+      "id": "zero-liability-rule-q16",
+      "difficulty": "medium",
+      "q": "Under RBI directions of June 2026, effective 1 January 2027, how often can a person get compensation from the digital-fraud scheme?",
+      "options": ["Once in a lifetime", "Each time a fraud is reported", "Once a year", "Once per bank account"],
+      "answer": 0,
+      "explanation": "The scheme for small digital-fraud losses can be used by any person only once, and adds to the 2017 liability rule rather than replacing it."
+    },
+    {
+      "id": "zero-liability-rule-q17",
+      "difficulty": "medium",
+      "q": "Besides telling the bank within three working days, where else should an online fraud victim report?",
+      "options": ["1909", "1930", "1963", "14422"],
+      "answer": 1,
+      "explanation": "The 1930 helpline lets police and banks try to hold the money; telling the bank protects the customer's liability under the RBI rule."
+    },
+    {
+      "id": "zero-liability-rule-q18",
+      "difficulty": "medium",
+      "q": "Does the RBI's three-day limit count calendar days or working days?",
+      "options": ["Banking hours", "Weeks", "Calendar days", "Working days"],
+      "answer": 3,
+      "explanation": "The limits of three and seven are counted in working days, which gives customers a little more time over holidays."
+    },
+    {
+      "id": "zero-liability-rule-q19",
+      "difficulty": "medium",
+      "q": "Which of these is an example of customer negligence under the RBI's rule?",
+      "options": ["A skimmer fitted on an ATM", "Sharing an OTP with a caller", "A fault in the card network", "A hack of the bank's systems"],
+      "answer": 1,
+      "explanation": "Sharing credentials such as an OTP, PIN or password is negligence; hacks and skimmers are third-party breaches."
+    },
+    {
+      "id": "zero-liability-rule-q20",
+      "difficulty": "medium",
+      "q": "Your card was skimmed at an ATM and you report the withdrawal the next day, having shared nothing. What is your liability?",
+      "options": ["The full amount", "Up to Rs 25,000", "Half the amount", "Zero"],
+      "answer": 3,
+      "explanation": "Skimming is a third-party breach; reported within three working days without negligence, the customer bears no loss."
+    },
+    {
+      "id": "zero-liability-rule-q21",
+      "difficulty": "medium",
+      "q": "What did the 2017 rule require banks to ask customers to register for?",
+      "options": ["Yearly in-person KYC visits", "Biometric card payments", "SMS alerts for electronic transactions", "Paper passbook updates"],
+      "answer": 2,
+      "explanation": "SMS alerts let customers spot an unauthorised debit quickly, which is the key to reporting within three working days."
+    },
+    {
+      "id": "zero-liability-rule-q22",
+      "difficulty": "medium",
+      "q": "For an ordinary current account that is not an MSME account, what is the liability cap for a third-party fraud reported in four to seven working days?",
+      "options": ["Rs 1 lakh", "Rs 10,000", "Rs 25,000", "Rs 5,000"],
+      "answer": 2,
+      "explanation": "Other current accounts and higher-limit credit cards carry the highest of the rule's three caps, Rs 25,000, for frauds reported in four to seven working days."
+    },
+    {
+      "id": "zero-liability-rule-q23",
+      "difficulty": "hard",
+      "q": "A third-party fraud of Rs 40,000 on an ordinary savings account is reported on the sixth working day. What is the customer's maximum liability?",
+      "options": ["Zero", "Rs 40,000", "Rs 10,000", "Rs 5,000"],
+      "answer": 2,
+      "explanation": "Reported in four to seven working days, liability is the lower of the transaction value or the Rs 10,000 cap for savings accounts."
+    },
+    {
+      "id": "zero-liability-rule-q24",
+      "difficulty": "hard",
+      "q": "After a negligent customer reports a fraud, who bears any further unauthorised losses?",
+      "options": ["The bank", "The card network", "The customer", "The merchant"],
+      "answer": 0,
+      "explanation": "The customer bears losses until reporting; any loss after the report is the bank's responsibility."
+    },
+    {
+      "id": "zero-liability-rule-q25",
+      "difficulty": "hard",
+      "q": "What did the 2017 rule require banks to offer customers for reporting unauthorised transactions?",
+      "options": ["Round-the-clock reporting channels", "A paid premium helpline", "Reporting only by registered post", "Reporting only at the home branch"],
+      "answer": 0,
+      "explanation": "Banks had to give 24x7 ways to report, such as phone, SMS, website and email, so customers could act fast."
+    },
+    {
+      "id": "zero-liability-rule-q26",
+      "difficulty": "hard",
+      "q": "Which RBI booklet of March 2022 describes common fraud methods for the public?",
+      "options": ["Report on Currency and Finance", "BE(A)WARE", "Financial Stability Report", "RBI Kehta Hai"],
+      "answer": 1,
+      "explanation": "BE(A)WARE, released on 7 March 2022, explains common frauds and how to avoid them; RBI Kehta Hai is an awareness campaign."
+    },
+    {
+      "id": "zero-liability-rule-q27",
+      "difficulty": "hard",
+      "q": "If a bank fails to resolve a complaint about an unauthorised debit, where can the customer escalate it free of charge?",
+      "options": ["SEBI SCORES", "The RBI Ombudsman", "Chakshu", "The DICGC"],
+      "answer": 1,
+      "explanation": "The RBI Ombudsman takes complaints against banks that do not resolve them within 30 days."
+    },
+    {
+      "id": "zero-liability-rule-q28",
+      "difficulty": "hard",
+      "q": "Under the RBI's 2024 directions on fraud risk, within how many days of classifying a fraud must a bank report it to the RBI?",
+      "options": ["14 days", "180 days", "2 days", "60 days"],
+      "answer": 0,
+      "explanation": "The July 2024 Master Directions require reporting \"immediately, but not later than 14 days\", tighter than the earlier 21 days."
+    },
+    {
+      "id": "zero-liability-rule-q29",
+      "difficulty": "hard",
+      "q": "Under the RBI's 2026 digital-fraud compensation directions, up to how much can a victim receive?",
+      "options": ["Rs 5 lakh", "Rs 500", "Rs 50 lakh", "Rs 25,000"],
+      "answer": 3,
+      "explanation": "The scheme, effective 1 January 2027, pays up to Rs 25,000 for losses up to Rs 50,000, once in a lifetime."
+    },
+    {
+      "id": "zero-liability-rule-q30",
+      "difficulty": "hard",
+      "q": "The RBI's July 2017 circular is titled \"Customer Protection – Limiting Liability of Customers in Unauthorised\" what?",
+      "options": ["Safe Deposit Locker Operations", "Electronic Banking Transactions", "Cheque Clearing Operations", "Cash Deposit Transactions"],
+      "answer": 1,
+      "explanation": "The title shows the rule's scope: unauthorised electronic banking transactions, not cheques, cash or lockers."
+    }
+  ]
+}

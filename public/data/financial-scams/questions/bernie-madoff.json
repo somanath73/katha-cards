@@ -1,0 +1,245 @@
+{
+  "cardId": "bernie-madoff",
+  "questions": [
+    {
+      "id": "bernie-madoff-q01",
+      "difficulty": "easy",
+      "q": "What kind of fraud did Bernie Madoff run through his investment business, by his own guilty plea?",
+      "options": ["A pump-and-dump scheme", "An insider-trading ring", "A lottery scam", "A Ponzi scheme"],
+      "answer": 3,
+      "explanation": "Madoff paid old investors with new investors' money and invented the returns shown on their statements for decades."
+    },
+    {
+      "id": "bernie-madoff-q02",
+      "difficulty": "easy",
+      "q": "To how many years in prison was Bernie Madoff sentenced in June 2009?",
+      "options": ["150 years", "14 years", "25 years", "110 years"],
+      "answer": 0,
+      "explanation": "Madoff received the maximum term on 29 June 2009, about six months after his arrest."
+    },
+    {
+      "id": "bernie-madoff-q03",
+      "difficulty": "easy",
+      "q": "Which stock market had Bernie Madoff once served as chairman?",
+      "options": ["The London Stock Exchange", "Nasdaq", "The New York Stock Exchange", "The Chicago Board of Trade"],
+      "answer": 1,
+      "explanation": "Madoff was a respected Wall Street figure and a former Nasdaq chairman, which helped win investors' trust."
+    },
+    {
+      "id": "bernie-madoff-q04",
+      "difficulty": "easy",
+      "q": "In which month and year was Bernie Madoff arrested?",
+      "options": ["March 2012", "June 2009", "September 2001", "December 2008"],
+      "answer": 3,
+      "explanation": "Madoff was arrested on 11 December 2008, as the financial crisis left his scheme unable to meet investors' requests to withdraw money."
+    },
+    {
+      "id": "bernie-madoff-q05",
+      "difficulty": "easy",
+      "q": "In which city was Bernie Madoff's investment firm based?",
+      "options": ["Miami", "Chicago", "Boston", "New York"],
+      "answer": 3,
+      "explanation": "Bernard L. Madoff Investment Securities had its offices in Manhattan, close to the heart of Wall Street."
+    },
+    {
+      "id": "bernie-madoff-q06",
+      "difficulty": "easy",
+      "q": "How did Bernie Madoff plead to the charges against him in March 2009?",
+      "options": ["Guilty", "Not guilty", "No contest", "He never entered a plea"],
+      "answer": 0,
+      "explanation": "Madoff pleaded guilty on 12 March 2009 to 11 federal felonies, so there was no trial."
+    },
+    {
+      "id": "bernie-madoff-q07",
+      "difficulty": "easy",
+      "q": "What drew many investors to Bernie Madoff's fund, though regulators list it as a warning sign?",
+      "options": ["Very low fees on every trade", "A government guarantee on deposits", "Unusually steady returns year after year", "Free shares for every new client"],
+      "answer": 2,
+      "explanation": "The SEC lists overly consistent returns as a red flag; real markets go up and down, but Madoff's statements showed smooth gains."
+    },
+    {
+      "id": "bernie-madoff-q08",
+      "difficulty": "easy",
+      "q": "In which year did Bernie Madoff die in prison?",
+      "options": ["2024", "2009", "2021", "2015"],
+      "answer": 2,
+      "explanation": "Madoff died on 14 April 2021, about 12 years into his sentence."
+    },
+    {
+      "id": "bernie-madoff-q09",
+      "difficulty": "easy",
+      "q": "The kind of fraud Bernie Madoff ran is named after which man, who ran a similar scheme in Boston in 1920?",
+      "options": ["Charles Ponzi", "John Law", "Ivar Kreuger", "Victor Lustig"],
+      "answer": 0,
+      "explanation": "Charles Ponzi promised 50% in 45 days in 1920, paying early investors with later investors' money, and his name stuck to the trick."
+    },
+    {
+      "id": "bernie-madoff-q10",
+      "difficulty": "easy",
+      "q": "What does a scheme like Bernie Madoff's, paying old investors with new investors' money, need to keep going?",
+      "options": ["A rising price of gold", "Low interest rates at banks", "A steady flow of money from new investors", "A licence from a foreign regulator"],
+      "answer": 2,
+      "explanation": "Such a scheme has no real profits to pay out, so it collapses when new money dries up or too many ask to withdraw."
+    },
+    {
+      "id": "bernie-madoff-q11",
+      "difficulty": "medium",
+      "q": "Which fraud investigator repeatedly warned the SEC about Bernie Madoff from 2000 onwards?",
+      "options": ["Harry Markopolos", "Bethany McLean", "Irving Picard", "Eliot Spitzer"],
+      "answer": 0,
+      "explanation": "Harry Markopolos sent the SEC detailed warnings in 2000, 2001 and 2005, but the agency did not stop Madoff."
+    },
+    {
+      "id": "bernie-madoff-q12",
+      "difficulty": "medium",
+      "q": "What was the title of the 2005 memo in which a Boston fraud investigator laid out for the SEC his case against Bernie Madoff?",
+      "options": ["Follow the Money", "The Emperor Has No Clothes", "The World's Largest Hedge Fund is a Fraud", "Too Good to Be True"],
+      "answer": 2,
+      "explanation": "The 2005 memo listed many red flags in Madoff's returns, but the SEC's inquiries did not uncover the scheme."
+    },
+    {
+      "id": "bernie-madoff-q13",
+      "difficulty": "medium",
+      "q": "What is the name of the 2010 book by the investigator who spent years warning the SEC about Bernie Madoff?",
+      "options": ["No One Would Listen", "Extraordinary Circumstances", "Bad Blood", "The Wizard of Lies"],
+      "answer": 0,
+      "explanation": "No One Would Listen tells how Markopolos tried for years to get the SEC to act; he also testified to Congress in February 2009."
+    },
+    {
+      "id": "bernie-madoff-q14",
+      "difficulty": "medium",
+      "q": "Which investment strategy did Bernie Madoff claim to use to produce his steady returns?",
+      "options": ["Merger arbitrage", "Pairs trading", "Split-strike conversion", "High-frequency market making"],
+      "answer": 2,
+      "explanation": "Madoff said he traded blue-chip shares hedged with options, a strategy that could not explain returns so smooth, as critics later showed."
+    },
+    {
+      "id": "bernie-madoff-q15",
+      "difficulty": "medium",
+      "q": "In which US state was the federal prison medical centre where Bernie Madoff died in 2021?",
+      "options": ["Florida", "North Carolina", "New York", "Texas"],
+      "answer": 1,
+      "explanation": "Madoff died at the Federal Medical Center in Butner, North Carolina, where he had been held for most of his sentence."
+    },
+    {
+      "id": "bernie-madoff-q16",
+      "difficulty": "medium",
+      "q": "Which actor played Bernie Madoff in the 2017 HBO film The Wizard of Lies?",
+      "options": ["Al Pacino", "Robert De Niro", "Leonardo DiCaprio", "Michael Douglas"],
+      "answer": 1,
+      "explanation": "The HBO film, directed by Barry Levinson, was based on a book of the same name by a New York Times reporter."
+    },
+    {
+      "id": "bernie-madoff-q17",
+      "difficulty": "medium",
+      "q": "Which journalist wrote The Wizard of Lies, a book on Bernie Madoff that became an HBO film?",
+      "options": ["Sucheta Dalal", "Diana Henriques", "Gretchen Morgenson", "Bethany McLean"],
+      "answer": 1,
+      "explanation": "Diana Henriques of The New York Times interviewed Madoff in prison for the book, published in 2011."
+    },
+    {
+      "id": "bernie-madoff-q18",
+      "difficulty": "medium",
+      "q": "Which lawyer was appointed trustee to recover money for the victims of Bernie Madoff's firm?",
+      "options": ["Kenneth Feinberg", "Preet Bharara", "Ralph Janvey", "Irving Picard"],
+      "answer": 3,
+      "explanation": "Irving Picard was appointed in December 2008 and recovered billions, partly by suing those who had been paid out of the scheme."
+    },
+    {
+      "id": "bernie-madoff-q19",
+      "difficulty": "medium",
+      "q": "What were feeder funds in the Bernie Madoff story?",
+      "options": ["Funds that lent money to Madoff's victims", "Funds that passed their clients' money to Madoff", "Pension funds that refused to invest", "Charities set up by the SEC after the arrest"],
+      "answer": 1,
+      "explanation": "Feeder funds collected money from many investors and handed it to Madoff to manage, spreading the losses around the world."
+    },
+    {
+      "id": "bernie-madoff-q20",
+      "difficulty": "medium",
+      "q": "Which federal judge sentenced Bernie Madoff to 150 years in 2009?",
+      "options": ["Jed Rakoff", "Richard Berman", "Denny Chin", "Lewis Kaplan"],
+      "answer": 2,
+      "explanation": "Judge Denny Chin called Madoff's crimes extraordinarily evil when he imposed the maximum term in June 2009."
+    },
+    {
+      "id": "bernie-madoff-q21",
+      "difficulty": "medium",
+      "q": "What did Bernie Madoff admit about the share trades shown on his advisory clients' statements?",
+      "options": ["They were all made at a loss", "They were made on foreign exchanges", "They were made by his feeder funds", "They had never been made"],
+      "answer": 3,
+      "explanation": "Madoff admitted that for years he had not invested the advisory clients' money at all, and the statements were invented."
+    },
+    {
+      "id": "bernie-madoff-q22",
+      "difficulty": "medium",
+      "q": "Which office prosecuted Bernie Madoff in 2009?",
+      "options": ["The New York State Attorney General", "The Manhattan District Attorney", "The US Attorney for New Jersey", "The US Attorney for the Southern District of New York"],
+      "answer": 3,
+      "explanation": "Federal prosecutors in Manhattan charged Madoff with securities fraud and other crimes, and he pleaded guilty in their court."
+    },
+    {
+      "id": "bernie-madoff-q23",
+      "difficulty": "hard",
+      "q": "In which Manhattan building, known for its oval shape, did Bernie Madoff's firm have its offices?",
+      "options": ["The Lipstick Building", "The Woolworth Building", "The Flatiron Building", "The Chrysler Building"],
+      "answer": 0,
+      "explanation": "The firm occupied floors of the Lipstick Building on Third Avenue, with the investment advisory business kept on a separate floor."
+    },
+    {
+      "id": "bernie-madoff-q24",
+      "difficulty": "hard",
+      "q": "In which kind of business did Bernie Madoff's firm build its legitimate reputation?",
+      "options": ["Currency exchange", "Insurance broking", "Mortgage lending", "Market making in shares"],
+      "answer": 3,
+      "explanation": "The firm was a pioneer of electronic market making, which helped bring about Nasdaq, while the advisory side ran the fraud."
+    },
+    {
+      "id": "bernie-madoff-q25",
+      "difficulty": "hard",
+      "q": "Which 2016 ABC miniseries starred Richard Dreyfuss as Bernie Madoff?",
+      "options": ["Madoff", "Ponzi", "Wall Street", "The Wizard of Lies"],
+      "answer": 0,
+      "explanation": "Madoff, a two-part miniseries, aired in 2016, a year before HBO's own Madoff film."
+    },
+    {
+      "id": "bernie-madoff-q26",
+      "difficulty": "hard",
+      "q": "What was the title of the 2023 Netflix documentary series about Bernie Madoff?",
+      "options": ["Madoff: The Monster of Wall Street", "Madoff: The Last Trade", "Madoff: The Wizard of Lies", "Madoff: Chasing the Ponzi"],
+      "answer": 0,
+      "explanation": "The four-part Netflix series by Joe Berlinger looked at how the scheme ran for decades and who missed the warnings."
+    },
+    {
+      "id": "bernie-madoff-q27",
+      "difficulty": "hard",
+      "q": "Under which US law was Irving Picard appointed trustee for the liquidation of Bernie Madoff's firm?",
+      "options": ["The Sarbanes-Oxley Act", "The Securities Investor Protection Act", "The Investment Company Act", "The Bank Secrecy Act"],
+      "answer": 1,
+      "explanation": "SIPA, passed in 1970, provides for the liquidation of failed brokers and limited protection for their customers."
+    },
+    {
+      "id": "bernie-madoff-q28",
+      "difficulty": "hard",
+      "q": "Who first told the authorities in December 2008 that Bernie Madoff had confessed to his fraud?",
+      "options": ["A newspaper reporter", "An SEC examiner", "His own sons", "Harry Markopolos"],
+      "answer": 2,
+      "explanation": "Madoff confessed to his sons, who reported him to the authorities, and he was arrested the next day."
+    },
+    {
+      "id": "bernie-madoff-q29",
+      "difficulty": "hard",
+      "q": "Which journalist questioned Bernie Madoff's suspiciously smooth returns in a 2001 Barron's article?",
+      "options": ["John Carreyrou", "Erin Arvedlund", "Diana Henriques", "Bethany McLean"],
+      "answer": 1,
+      "explanation": "Erin Arvedlund's article Don't Ask, Don't Tell raised doubts in May 2001, more than seven years before Madoff's arrest."
+    },
+    {
+      "id": "bernie-madoff-q30",
+      "difficulty": "hard",
+      "q": "After the SEC's failures over Madoff and the 2008 crisis, which 2010 US law created the SEC's whistleblower reward programme?",
+      "options": ["The JOBS Act", "The Dodd-Frank Act", "The Patriot Act", "The Sarbanes-Oxley Act"],
+      "answer": 1,
+      "explanation": "The Dodd-Frank Act of 2010 created a programme that pays rewards to people whose tips lead to successful SEC enforcement actions."
+    }
+  ]
+}

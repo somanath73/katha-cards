@@ -1,7 +1,7 @@
 # Katha Cards — Stripe billing Worker
 
 A tiny Cloudflare Worker that lets the static Katha Cards site sell the
-**$0.99 / month Premium** subscription through Stripe, and tells the app whether
+**$1 / month Premium** subscription through Stripe, and tells the app whether
 a device's subscription is active. Until this is deployed, the in-app Upgrade
 button just unlocks Premium locally so you can test the flow.
 
@@ -22,13 +22,13 @@ the Worker to check Stripe live, so Premium unlocks on any device, after a
 reinstall, or in another browser. No passwords or magic links required.
 
 > Note: email restore is unverified (anyone who knows a subscriber's email could
-> restore on their own device). At $0.99 that's an accepted trade-off; for
+> restore on their own device). At $1 a month that's an accepted trade-off; for
 > airtight verification, add a one-time email code (needs a mail provider).
 
 ## One-time setup
 
 ### 1. Stripe
-1. Create a **Product** with a **recurring Price** of `$0.99 / month`. Copy the
+1. Create a **Product** with a **recurring Price** of `$1 / month`. Copy the
    price id (`price_...`).
 2. Grab your **Secret key** (`sk_live_...` / `sk_test_...`).
 
@@ -63,7 +63,7 @@ In [`src/lib/premium.js`](../src/lib/premium.js) set:
 export const BILLING = {
   apiBase: 'https://katha-billing.<you>.workers.dev',
   paymentLink: '',
-  price: '$0.99',
+  price: '$1',
   period: 'month',
 }
 ```

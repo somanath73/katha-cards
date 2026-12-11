@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { mergeRowsIntoData, mergeRowsIntoMeta, rowsAheadOfSaved } from '../lib/progressSync'
 
 const KEY = 'katha-progress-v1' // per-card progress
 const MKEY = 'katha-meta-v1' // per-deck play + daily streak (drives the dashboard stats)
@@ -54,21 +55,22 @@ export function useProgress() {
     syncRef.current = fn
   }, [])
 
+  // Fold the account's saved progress into this device's (accounts mode, on sign-in).
   const mergeRemote = useCallback((rows) => {
     if (!rows?.length) return
-    setData((d) => {
-      const next = { ...d }
-      for (const r of rows) {
-        const cur = next[r.card_id] || { plays: 0, best: 0, seen: [] }
-        next[r.card_id] = {
-          plays: Math.max(cur.plays, r.plays || 0),
-          best: Math.max(cur.best, r.best || 0),
-          seen: Array.from(new Set([...cur.seen, ...(r.seen || [])])),
-        }
-      }
-      return next
-    })
+    setData((d) => mergeRowsIntoData(d, rows))
+    setMeta((m) => mergeRowsIntoMeta(m, rows))
   }, [])
+
+  // Latest state for the helper below, without making it change on every play.
+  const dataRef = useRef(data)
+  dataRef.current = data
+  const metaRef = useRef(meta)
+  metaRef.current = meta
+
+  // What this device has that the account's saved copy (rows) lacks, as rows ready
+  // to upload. Ask before mergeRemote(rows), which makes the two equal.
+  const localAhead = useCallback((rows) => rowsAheadOfSaved(dataRef.current, metaRef.current, rows), [])
 
   const seenFor = useCallback((cardId) => new Set(data[cardId]?.seen || []), [data])
   const bestFor = useCallback((cardId) => data[cardId]?.best || 0, [data])
@@ -133,5 +135,5 @@ export function useProgress() {
     [meta],
   )
 
-  return { record, seenFor, bestFor, stats, setSync, mergeRemote, overall, deckPct }
+  return { record, seenFor, bestFor, stats, setSync, mergeRemote, localAhead, overall, deckPct }
 }

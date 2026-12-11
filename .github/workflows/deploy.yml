@@ -25,6 +25,16 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+        env:
+          # Accounts mode (Supabase). Set both as repository VARIABLES (Settings →
+          # Secrets and variables → Actions → Variables); both are public values.
+          # While they are unset the site builds in the static mode, as before.
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+          # Optional third variable. Leave it unset: "Pay now" then uses the Stripe
+          # Payment Link. Set it to true only after the Stripe webhook has been
+          # tested (supabase/README.md, step 3); payments then go through the server.
+          VITE_SERVER_CHECKOUT: ${{ vars.VITE_SERVER_CHECKOUT }}
       - uses: actions/configure-pages@v4
       - uses: actions/upload-pages-artifact@v3
         with:

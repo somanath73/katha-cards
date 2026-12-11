@@ -1,0 +1,245 @@
+{
+  "cardId": "money-mule-accounts",
+  "questions": [
+    {
+      "id": "money-mule-accounts-q01",
+      "difficulty": "easy",
+      "q": "In fraud, what is a money mule?",
+      "options": ["A bank's armoured cash van", "An app that splits restaurant bills", "Someone whose account moves stolen money", "A courier who carries cash for banks"],
+      "answer": 2,
+      "explanation": "A money mule lets fraudsters use their bank account, card or SIM to receive and pass on stolen money, often for a commission."
+    },
+    {
+      "id": "money-mule-accounts-q02",
+      "difficulty": "easy",
+      "q": "What do fraudsters usually offer people who rent out their bank accounts to them?",
+      "options": ["A bank loan", "A commission", "A government job", "A free insurance policy"],
+      "answer": 1,
+      "explanation": "Fraudsters buy, rent or borrow accounts and SIMs from ordinary people, tempting them with a cut of the money passing through."
+    },
+    {
+      "id": "money-mule-accounts-q03",
+      "difficulty": "easy",
+      "q": "Which AI tool, announced in December 2024, helps banks detect mule accounts?",
+      "options": ["MuleHunter.AI", "Daksh", "Chakshu", "SCORES"],
+      "answer": 0,
+      "explanation": "MuleHunter.AI was announced on 6 December 2024 to flag accounts used to move stolen money; Chakshu, Daksh and SCORES are other official systems."
+    },
+    {
+      "id": "money-mule-accounts-q04",
+      "difficulty": "easy",
+      "q": "What can happen to a person who lets fraudsters use their bank account?",
+      "options": ["Nothing, if they did not know the victim", "Criminal charges and a frozen account", "A reward from the bank", "A higher credit score"],
+      "answer": 1,
+      "explanation": "The account holder can face legal action and have the account frozen, even if they only rented it out for a small fee."
+    },
+    {
+      "id": "money-mule-accounts-q05",
+      "difficulty": "easy",
+      "q": "What is the RBI's simple advice on money mules in its 'RBI Kehta Hai' campaign?",
+      "options": ["Change your PIN every week", "Do not let others operate your account", "Keep at least two savings accounts", "Use only cash for payments"],
+      "answer": 1,
+      "explanation": "RBI Kehta Hai warns that people who allow others to use their account can face legal action, and asks them to report such offers."
+    },
+    {
+      "id": "money-mule-accounts-q06",
+      "difficulty": "easy",
+      "q": "Besides bank accounts, what else do fraudsters often buy or borrow from ordinary people to move stolen money?",
+      "options": ["Library cards", "Ration cards", "SIM cards", "Voter ID cards"],
+      "answer": 2,
+      "explanation": "Mobile SIMs in other people's names help fraudsters receive one-time passwords and stay hidden from investigators."
+    },
+    {
+      "id": "money-mule-accounts-q07",
+      "difficulty": "easy",
+      "q": "A stranger offers you a 'part-time job' receiving money in your account and forwarding most of it on. What is this most likely to be?",
+      "options": ["A bank's referral offer", "A genuine payroll job", "A money-mule recruitment", "A government subsidy scheme"],
+      "answer": 2,
+      "explanation": "Receiving and passing on money for a commission is the classic pattern of mule recruitment, and the money is usually stolen."
+    },
+    {
+      "id": "money-mule-accounts-q08",
+      "difficulty": "easy",
+      "q": "Which helpline should you call to report a money-mule offer or a fraud linked to your account?",
+      "options": ["1098", "139", "112", "1930"],
+      "answer": 3,
+      "explanation": "1930 is the national helpline for financial cyber fraud; the RBI also asks people to tell their bank and use cybercrime.gov.in."
+    },
+    {
+      "id": "money-mule-accounts-q09",
+      "difficulty": "easy",
+      "q": "A friend asks to borrow your debit card and cheque book for a few weeks for 'business'. What should you do?",
+      "options": ["Lend them if he pays a fee", "Refuse and keep them yourself", "Lend them but keep the PIN", "Lend them for a week only"],
+      "answer": 1,
+      "explanation": "Handing over the tools of your account lets someone else run it, and the law can hold the account holder responsible."
+    },
+    {
+      "id": "money-mule-accounts-q10",
+      "difficulty": "easy",
+      "q": "Why is it called a 'money mule'?",
+      "options": ["The person carries money for others", "It was named after a bank called Mule", "Mules were used to rob banks", "The scheme began on a mule farm"],
+      "answer": 0,
+      "explanation": "Like a pack animal carrying a load, the mule carries other people's stolen money from one account to the next."
+    },
+    {
+      "id": "money-mule-accounts-q11",
+      "difficulty": "medium",
+      "q": "Which body built MuleHunter.AI?",
+      "options": ["National Payments Corporation of India", "Reserve Bank Innovation Hub", "State Bank of India", "Indian Computer Emergency Response Team"],
+      "answer": 1,
+      "explanation": "The Reserve Bank Innovation Hub, set up by the RBI, built the tool and piloted it with two public sector banks."
+    },
+    {
+      "id": "money-mule-accounts-q12",
+      "difficulty": "medium",
+      "q": "MuleHunter.AI was first piloted with which kind of banks?",
+      "options": ["Public sector banks", "Payments banks", "Foreign banks", "Co-operative banks"],
+      "answer": 0,
+      "explanation": "The RBI said in December 2024 that the tool had been piloted with two public sector banks; more banks took it up in 2025."
+    },
+    {
+      "id": "money-mule-accounts-q13",
+      "difficulty": "medium",
+      "q": "In September 2024, which body launched a Suspect Registry that shares data on mule accounts with banks?",
+      "options": ["Central Board of Direct Taxes", "Indian Cyber Crime Coordination Centre", "Telecom Regulatory Authority of India", "Securities and Exchange Board of India"],
+      "answer": 1,
+      "explanation": "The I4C launched the registry on its first Foundation Day, 10 September 2024, to help banks spot accounts linked to cyber fraud."
+    },
+    {
+      "id": "money-mule-accounts-q14",
+      "difficulty": "medium",
+      "q": "How does MuleHunter.AI help banks find mule accounts?",
+      "options": ["It checks fingerprints at branches", "It reads customers' text messages", "It phones every account holder", "It uses machine learning on account data"],
+      "answer": 3,
+      "explanation": "The tool applies artificial intelligence and machine learning to transaction patterns to flag accounts likely to be mules."
+    },
+    {
+      "id": "money-mule-accounts-q15",
+      "difficulty": "medium",
+      "q": "Besides the 1930 helpline, which website does the RBI point to for reporting a fraud involving your account?",
+      "options": ["sebi.gov.in", "passportindia.gov.in", "incometax.gov.in", "cybercrime.gov.in"],
+      "answer": 3,
+      "explanation": "The national cybercrime portal takes online complaints; the RBI also asks people to tell their own bank at once."
+    },
+    {
+      "id": "money-mule-accounts-q16",
+      "difficulty": "medium",
+      "q": "In August 2026, the Supreme Court asked which body to frame a standard procedure on mule accounts?",
+      "options": ["Reserve Bank of India", "National Green Tribunal", "Election Commission of India", "Comptroller and Auditor General"],
+      "answer": 0,
+      "explanation": "The direction came on 4 August 2026 in the court's case on digital-arrest scams, along with directions on compensation."
+    },
+    {
+      "id": "money-mule-accounts-q17",
+      "difficulty": "medium",
+      "q": "In which large case does the ED allege that mule accounts were used to move money?",
+      "options": ["The Mahadev betting app case", "The NSE co-location case", "The Sahara refund case", "The Satyam accounting case"],
+      "answer": 0,
+      "explanation": "The Enforcement Directorate alleges that the Mahadev online betting operation routed money through mule accounts."
+    },
+    {
+      "id": "money-mule-accounts-q18",
+      "difficulty": "medium",
+      "q": "Which portal lets you check how many mobile connections are registered in your name, in case a SIM is misused?",
+      "options": ["Sanchar Saathi", "eMigrate", "DigiLocker", "UMANG"],
+      "answer": 0,
+      "explanation": "Sanchar Saathi, run by the Department of Telecommunications, shows the connections in your name so you can report ones you never took."
+    },
+    {
+      "id": "money-mule-accounts-q19",
+      "difficulty": "medium",
+      "q": "Who is usually targeted by people looking for money-mule accounts?",
+      "options": ["Only foreign tourists", "Only company directors", "People who need quick, easy money", "Only bank managers"],
+      "answer": 2,
+      "explanation": "Students, job-seekers and others short of money are common targets, tempted by a commission for 'just receiving payments'."
+    },
+    {
+      "id": "money-mule-accounts-q20",
+      "difficulty": "medium",
+      "q": "Your account suddenly receives money from a stranger, and a caller asks you to send it on to another account. What should you do?",
+      "options": ["Forward it to be polite", "Tell your bank and do not forward it", "Withdraw it as cash and hand it over", "Forward it and keep a fee"],
+      "answer": 1,
+      "explanation": "Passing on unexplained money can make you a link in a fraud chain; report it to your bank and on 1930 instead."
+    },
+    {
+      "id": "money-mule-accounts-q21",
+      "difficulty": "medium",
+      "q": "Why do fraudsters need mule accounts at all?",
+      "options": ["To earn interest on deposits", "To get cheaper bank charges", "To hide the trail of stolen money", "To open fixed deposits"],
+      "answer": 2,
+      "explanation": "Moving money through many accounts in other people's names makes it harder for banks and police to trace and freeze it."
+    },
+    {
+      "id": "money-mule-accounts-q22",
+      "difficulty": "medium",
+      "q": "Which official term did the I4C use for the first accounts that receive defrauded money, in its Suspect Registry data?",
+      "options": ["Tier-zero accounts", "Primary savings accounts", "Gold-class accounts", "Layer-1 mule accounts"],
+      "answer": 3,
+      "explanation": "By June 2026 the I4C said its Suspect Registry had shared lakhs of Layer-1 mule accounts with banks and others."
+    },
+    {
+      "id": "money-mule-accounts-q23",
+      "difficulty": "hard",
+      "q": "In which city is the Reserve Bank Innovation Hub, which built MuleHunter.AI, based?",
+      "options": ["Hyderabad", "Pune", "Bengaluru", "Mumbai"],
+      "answer": 2,
+      "explanation": "The Reserve Bank Innovation Hub, a wholly owned subsidiary of the RBI, works from Bengaluru on fintech and safety tools."
+    },
+    {
+      "id": "money-mule-accounts-q24",
+      "difficulty": "hard",
+      "q": "On which occasion did the I4C launch its Suspect Registry in September 2024?",
+      "options": ["The G20 summit", "Its first Foundation Day", "Cyber Jaagrookta Diwas", "Independence Day"],
+      "answer": 1,
+      "explanation": "On 10 September 2024 the I4C also launched the Cyber Fraud Mitigation Centre, the Samanvaya platform and the Cyber Commandos programme."
+    },
+    {
+      "id": "money-mule-accounts-q25",
+      "difficulty": "hard",
+      "q": "The Supreme Court's August 2026 directions on mule accounts came in a case on which kind of scam?",
+      "options": ["Ponzi deposits", "Card skimming", "Pump and dump", "Digital arrest"],
+      "answer": 3,
+      "explanation": "The suo motu case on digital-arrest scams led to directions on standard procedures, mule accounts and compensation on 4 August 2026."
+    },
+    {
+      "id": "money-mule-accounts-q26",
+      "difficulty": "hard",
+      "q": "Which centre, launched by the I4C in September 2024, brings banks, telecom firms and police together to act quickly on cyber fraud?",
+      "options": ["Cyber Fraud Mitigation Centre", "National Cyber Research Centre", "Central Fraud Registry", "Cyber Swachhta Kendra"],
+      "answer": 0,
+      "explanation": "Launched on 10 September 2024, the centre seats representatives of banks, payment firms, telecom companies and police side by side."
+    },
+    {
+      "id": "money-mule-accounts-q27",
+      "difficulty": "hard",
+      "q": "Under the BNS, the 'organised crime' section covers economic offences including what kind of fraud against many people?",
+      "options": ["Tax return errors", "Unpaid parking fines", "Late loan repayment", "Mass-marketing fraud"],
+      "answer": 3,
+      "explanation": "Section 111 of the Bharatiya Nyaya Sanhita includes mass-marketing fraud and cyber-crimes, carrying a minimum of five years."
+    },
+    {
+      "id": "money-mule-accounts-q28",
+      "difficulty": "hard",
+      "q": "Which module of the Sanchar Saathi platform lets you report a suspicious call or message, such as an offer to rent your account?",
+      "options": ["Chakshu", "TAFCOP", "CEIR", "Know Your Mobile"],
+      "answer": 0,
+      "explanation": "Chakshu takes reports of suspected fraud calls and messages; money already lost should be reported on 1930 instead."
+    },
+    {
+      "id": "money-mule-accounts-q29",
+      "difficulty": "hard",
+      "q": "Moving stolen money through mule accounts to hide where it came from is an example of what offence?",
+      "options": ["Front-running", "Insider trading", "Money laundering", "Tax planning"],
+      "answer": 2,
+      "explanation": "Layering money through many accounts to disguise its source is laundering, which the ED investigates under the PMLA."
+    },
+    {
+      "id": "money-mule-accounts-q30",
+      "difficulty": "hard",
+      "q": "Which RBI awareness campaign has a page warning people not to become money mules?",
+      "options": ["Jago Grahak Jago", "Stop, Think, Take Action", "Mutual Funds Sahi Hai", "RBI Kehta Hai"],
+      "answer": 3,
+      "explanation": "RBI Kehta Hai is the RBI's public-awareness campaign; Jago Grahak Jago is the consumer ministry's and Mutual Funds Sahi Hai the fund industry's."
+    }
+  ]
+}

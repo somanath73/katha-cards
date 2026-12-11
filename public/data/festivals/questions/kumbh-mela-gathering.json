@@ -1,0 +1,245 @@
+{
+  "cardId": "kumbh-mela-gathering",
+  "questions": [
+    {
+      "id": "kumbh-mela-gathering-q01",
+      "difficulty": "easy",
+      "q": "Which of these cities hosts the Kumbh Mela in its turn?",
+      "options": ["Mathura", "Varanasi", "Ujjain", "Puri"],
+      "answer": 2,
+      "explanation": "The Kumbh Mela rotates between Prayagraj, Haridwar, Ujjain and Nashik, as the positions of Jupiter and the Sun decide."
+    },
+    {
+      "id": "kumbh-mela-gathering-q02",
+      "difficulty": "easy",
+      "q": "What does the word kumbh in Kumbh Mela mean?",
+      "options": ["Bath", "River", "Crowd", "Pot"],
+      "answer": 3,
+      "explanation": "Kumbh means pot or pitcher, recalling the pot of amrit, the nectar of immortality, in the legend behind the fair."
+    },
+    {
+      "id": "kumbh-mela-gathering-q03",
+      "difficulty": "easy",
+      "q": "According to legend, the Kumbh Mela sites are where drops of amrit fell during which event?",
+      "options": ["The battle of Lanka", "The churning of the ocean", "The descent of the Ganga", "The marriage of Shiva"],
+      "answer": 1,
+      "explanation": "By the legend, drops of amrit fell at the four sites as the pot from the Samudra Manthan was carried away."
+    },
+    {
+      "id": "kumbh-mela-gathering-q04",
+      "difficulty": "easy",
+      "q": "What is the meeting point of the rivers at Prayagraj, focus of its Kumbh Mela, called?",
+      "options": ["Har ki Pauri", "Ramkund", "Panch Prayag", "Triveni Sangam"],
+      "answer": 3,
+      "explanation": "The Triveni Sangam at Prayagraj is the bathing place of its Kumbh; Har ki Pauri is in Haridwar and Ramkund in Nashik."
+    },
+    {
+      "id": "kumbh-mela-gathering-q05",
+      "difficulty": "easy",
+      "q": "In which year did UNESCO inscribe the Kumbh Mela on its Representative List?",
+      "options": ["2025", "2017", "2021", "2008"],
+      "answer": 1,
+      "explanation": "UNESCO inscribed the Kumbh Mela in 2017 as part of the intangible cultural heritage of humanity."
+    },
+    {
+      "id": "kumbh-mela-gathering-q06",
+      "difficulty": "easy",
+      "q": "Every how many years is the Purna Kumbh held at Prayagraj?",
+      "options": ["3", "12", "24", "6"],
+      "answer": 1,
+      "explanation": "The Purna Kumbh returns to Prayagraj every 12 years, with an Ardh Kumbh at the midpoint, six years on."
+    },
+    {
+      "id": "kumbh-mela-gathering-q07",
+      "difficulty": "easy",
+      "q": "On which river is the Kumbh Mela at Nashik held?",
+      "options": ["Godavari", "Narmada", "Tapi", "Krishna"],
+      "answer": 0,
+      "explanation": "Nashik's Kumbh is held on the Godavari, with bathing at Ramkund and at Trimbakeshwar near the river's source."
+    },
+    {
+      "id": "kumbh-mela-gathering-q08",
+      "difficulty": "easy",
+      "q": "On which river is the Kumbh Mela at Ujjain held?",
+      "options": ["Narmada", "Chambal", "Shipra", "Betwa"],
+      "answer": 2,
+      "explanation": "Ujjain's Kumbh, the Simhastha, is held on the banks of the Shipra, also spelt Kshipra."
+    },
+    {
+      "id": "kumbh-mela-gathering-q09",
+      "difficulty": "easy",
+      "q": "What is the central act of pilgrims at the Kumbh Mela?",
+      "options": ["Circling a temple tank", "Pulling a chariot", "A holy bath in the river", "Climbing a sacred hill"],
+      "answer": 2,
+      "explanation": "Pilgrims come above all to bathe in the sacred river at the auspicious times, which by belief washes away sins."
+    },
+    {
+      "id": "kumbh-mela-gathering-q10",
+      "difficulty": "easy",
+      "q": "By what name was Prayagraj, the best-known Kumbh Mela city, known until 2018?",
+      "options": ["Allahabad", "Mirzapur", "Fatehpur", "Faizabad"],
+      "answer": 0,
+      "explanation": "The city was renamed Prayagraj in 2018, reviving the old name Prayag for the place of the confluence."
+    },
+    {
+      "id": "kumbh-mela-gathering-q11",
+      "difficulty": "medium",
+      "q": "The 2025 Maha Kumbh at Prayagraj ended on which festival?",
+      "options": ["Holi", "Maha Shivaratri", "Basant Panchami", "Rama Navami"],
+      "answer": 1,
+      "explanation": "The 2025 Maha Kumbh opened with the bath of Paush Purnima and closed with the bath of Maha Shivaratri."
+    },
+    {
+      "id": "kumbh-mela-gathering-q12",
+      "difficulty": "medium",
+      "q": "On what ground is the tent city of the Prayagraj Kumbh Mela set up?",
+      "options": ["A plateau on the hills above the city", "The sandy floodplain by the Sangam", "The lanes of the old city", "The grounds inside the fort"],
+      "answer": 1,
+      "explanation": "The camps rise on the broad sandbanks left by the Ganga and Yamuna after the monsoon, and are cleared before the next rains."
+    },
+    {
+      "id": "kumbh-mela-gathering-q13",
+      "difficulty": "medium",
+      "q": "The Kumbh at Ujjain and Nashik is called Simhastha after Jupiter's position in which sign?",
+      "options": ["Taurus", "Leo", "Aquarius", "Aries"],
+      "answer": 1,
+      "explanation": "Simha is Leo, and the fair at Ujjain and Nashik is held when Jupiter is in that sign, hence the name Simhastha."
+    },
+    {
+      "id": "kumbh-mela-gathering-q14",
+      "difficulty": "medium",
+      "q": "What is the Kumbh held midway in the 12-year cycle at Prayagraj and Haridwar called?",
+      "options": ["Ardh Kumbh", "Simhastha", "Purna Kumbh", "Magh Mela"],
+      "answer": 0,
+      "explanation": "The Ardh, or half, Kumbh falls six years after a Purna Kumbh at Prayagraj and Haridwar."
+    },
+    {
+      "id": "kumbh-mela-gathering-q15",
+      "difficulty": "medium",
+      "q": "Which ascetics, often ash-smeared and unclothed, are famed for leading the great baths of the Kumbh Mela?",
+      "options": ["Pandas", "Kalpavasis", "Naga sadhus", "Pujaris"],
+      "answer": 2,
+      "explanation": "The Naga sadhus of the akharas lead the grand processions to the river on the chief bathing days."
+    },
+    {
+      "id": "kumbh-mela-gathering-q16",
+      "difficulty": "medium",
+      "q": "What are the akharas whose processions mark the Kumbh Mela?",
+      "options": ["Orders of ascetics", "Temple trusts", "Guilds of boatmen", "Pilgrim lodges"],
+      "answer": 0,
+      "explanation": "The akharas are monastic orders of sadhus, and their order of bathing on the main days follows long tradition."
+    },
+    {
+      "id": "kumbh-mela-gathering-q17",
+      "difficulty": "medium",
+      "q": "What is kalpavas, kept by many pilgrims at Prayagraj during the Kumbh and Magh Mela?",
+      "options": ["A month's stay by the Sangam", "A walk around the city", "A fast of forty days", "A night of chanting"],
+      "answer": 0,
+      "explanation": "Kalpavasis live in simple camps by the Sangam through the month of Magha, bathing daily and keeping austere rules."
+    },
+    {
+      "id": "kumbh-mela-gathering-q18",
+      "difficulty": "medium",
+      "q": "Which new-moon day of Magha is one of the chief bathing days at the Prayagraj Kumbh?",
+      "options": ["Hariyali Amavasya", "Mauni Amavasya", "Diwali Amavasya", "Mahalaya Amavasya"],
+      "answer": 1,
+      "explanation": "Mauni Amavasya, the silent new moon of Magha, is one of the most important bathing days at Prayagraj."
+    },
+    {
+      "id": "kumbh-mela-gathering-q19",
+      "difficulty": "medium",
+      "q": "In the churning legend behind the Kumbh Mela, which divine physician rose from the ocean holding the pot of amrit?",
+      "options": ["Dhanvantari", "Charaka", "Sushruta", "Agastya"],
+      "answer": 0,
+      "explanation": "By the legend Dhanvantari emerged from the churned ocean carrying the pot of amrit that gives the Kumbh its name."
+    },
+    {
+      "id": "kumbh-mela-gathering-q20",
+      "difficulty": "medium",
+      "q": "Which ghat at Haridwar is the focus of the Kumbh bath there?",
+      "options": ["Ramkund", "Dashashwamedh Ghat", "Har ki Pauri", "Assi Ghat"],
+      "answer": 2,
+      "explanation": "Har ki Pauri, with its Brahma Kund, is the chief bathing place of Haridwar's Kumbh; the others are in Varanasi and Nashik."
+    },
+    {
+      "id": "kumbh-mela-gathering-q21",
+      "difficulty": "medium",
+      "q": "What is the yearly bathing fair at Prayagraj, held in the years between Kumbh fairs, called?",
+      "options": ["Baneshwar Mela", "Pushkar Mela", "Magh Mela", "Sonepur Mela"],
+      "answer": 2,
+      "explanation": "The Magh Mela is held at the Sangam every year in Magha, and the Kumbh years are its greatest editions."
+    },
+    {
+      "id": "kumbh-mela-gathering-q22",
+      "difficulty": "medium",
+      "q": "According to the churning legend behind the Kumbh Mela, which mountain served as the churning rod?",
+      "options": ["Kailasa", "Govardhana", "Meru", "Mandara"],
+      "answer": 3,
+      "explanation": "The gods and asuras used Mount Mandara as the rod, and by tradition Vishnu as the tortoise Kurma bore it up on his back."
+    },
+    {
+      "id": "kumbh-mela-gathering-q23",
+      "difficulty": "hard",
+      "q": "Which Chinese pilgrim described a great gathering at Prayag under King Harsha in the 7th century?",
+      "options": ["Xuanzang", "Yijing", "Faxian", "Song Yun"],
+      "answer": 0,
+      "explanation": "Xuanzang wrote of Harsha's great assembly and gift-giving at the confluence at Prayag, an account often cited in the history of the Kumbh."
+    },
+    {
+      "id": "kumbh-mela-gathering-q24",
+      "difficulty": "hard",
+      "q": "At Ujjain's Simhastha Kumbh, pilgrims also visit which jyotirlinga of the city?",
+      "options": ["Mahakaleshwar", "Omkareshwar", "Grishneshwar", "Somnath"],
+      "answer": 0,
+      "explanation": "Mahakaleshwar is Ujjain's jyotirlinga; Omkareshwar is elsewhere in Madhya Pradesh and Grishneshwar near Ellora."
+    },
+    {
+      "id": "kumbh-mela-gathering-q25",
+      "difficulty": "hard",
+      "q": "At Trimbakeshwar near Nashik, Shaiva akharas take their Kumbh bath in which sacred tank?",
+      "options": ["Manikarnika Kund", "Kushavarta", "Brahma Kund", "Pushkar Sarovar"],
+      "answer": 1,
+      "explanation": "The Kushavarta tank at Trimbakeshwar, by tradition the source of the Godavari, is the Shaiva akharas' bathing place."
+    },
+    {
+      "id": "kumbh-mela-gathering-q26",
+      "difficulty": "hard",
+      "q": "Which ancient banyan inside the fort at Prayagraj is visited by many Kumbh pilgrims?",
+      "options": ["Panchavati", "Bodhi Tree", "Kalpavriksha", "Akshayavat"],
+      "answer": 3,
+      "explanation": "The Akshayavat, the undying banyan, stands in the fort by the Sangam and is a stop on many pilgrims' rounds."
+    },
+    {
+      "id": "kumbh-mela-gathering-q27",
+      "difficulty": "hard",
+      "q": "At the Bade Hanuman temple near the Sangam, often visited at the Prayagraj Kumbh, in what posture is Hanuman shown?",
+      "options": ["Dancing", "Flying", "Kneeling", "Reclining"],
+      "answer": 3,
+      "explanation": "The Bade Hanuman temple near the Sangam has a large image of Hanuman lying down, and pilgrims visit it after bathing."
+    },
+    {
+      "id": "kumbh-mela-gathering-q28",
+      "difficulty": "hard",
+      "q": "The 2025 Maha Kumbh at Prayagraj began on which full moon?",
+      "options": ["Magha Purnima", "Kartika Purnima", "Sharad Purnima", "Paush Purnima"],
+      "answer": 3,
+      "explanation": "The 2025 Maha Kumbh opened with the bath of Paush Purnima, and the Makar Sankranti bath followed the next day."
+    },
+    {
+      "id": "kumbh-mela-gathering-q29",
+      "difficulty": "hard",
+      "q": "At the Triveni Sangam of the Prayagraj Kumbh, which third river is believed to join the Ganga and Yamuna unseen?",
+      "options": ["Gomti", "Sarayu", "Sindhu", "Saraswati"],
+      "answer": 3,
+      "explanation": "By belief the Saraswati joins the Ganga and Yamuna underground at the Sangam, which is why it is called Triveni, the three-braided."
+    },
+    {
+      "id": "kumbh-mela-gathering-q30",
+      "difficulty": "hard",
+      "q": "In the churning legend behind the Kumbh Mela, which serpent served as the churning rope?",
+      "options": ["Takshaka", "Kaliya", "Vasuki", "Shesha"],
+      "answer": 2,
+      "explanation": "The serpent king Vasuki was wound around Mount Mandara as the rope, with gods and asuras pulling at either end."
+    }
+  ]
+}

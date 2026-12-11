@@ -1,0 +1,245 @@
+{
+  "cardId": "pump-and-dump",
+  "questions": [
+    {
+      "id": "pump-and-dump-q01",
+      "difficulty": "easy",
+      "q": "What happens in a pump-and-dump scheme?",
+      "options": ["A fund pays old investors with new money", "A share is hyped up, then insiders sell", "A company buys back its own shares", "A bank lends money and never collects it"],
+      "answer": 1,
+      "explanation": "Promoters push up the price with tips and hype, sell their holdings to the buyers drawn in, and the price then collapses."
+    },
+    {
+      "id": "pump-and-dump-q02",
+      "difficulty": "easy",
+      "q": "Which kind of shares are most often used in pump-and-dump schemes?",
+      "options": ["Index fund units", "Government bonds", "Small, thinly traded shares", "Large, heavily traded shares"],
+      "answer": 2,
+      "explanation": "Few shares change hands in a small, little-known company, so a burst of buying can push its price up sharply."
+    },
+    {
+      "id": "pump-and-dump-q03",
+      "difficulty": "easy",
+      "q": "In SEBI's Sadhna Broadcast case, misleading videos on which platform were used to push up the share price?",
+      "options": ["YouTube", "LinkedIn", "Doordarshan", "Instagram"],
+      "answer": 0,
+      "explanation": "SEBI found that misleading YouTube videos had been used to talk up the shares, and penalised dozens of people in 2025."
+    },
+    {
+      "id": "pump-and-dump-q04",
+      "difficulty": "easy",
+      "q": "Which body regulates India's stock markets and acts against share-price manipulation?",
+      "options": ["IRDAI", "SEBI", "NABARD", "TRAI"],
+      "answer": 1,
+      "explanation": "The Securities and Exchange Board of India can bar people from the market and penalise them for manipulation."
+    },
+    {
+      "id": "pump-and-dump-q05",
+      "difficulty": "easy",
+      "q": "For how long did SEBI's final order of 29 May 2025 in the Sadhna Broadcast case bar the people it named from the market?",
+      "options": ["One to five weeks", "For life", "One to five days", "One to five years"],
+      "answer": 3,
+      "explanation": "SEBI's final order barred 59 people and firms for periods of one to five years and imposed penalties ranging from Rs 5 lakh to Rs 5 crore."
+    },
+    {
+      "id": "pump-and-dump-q06",
+      "difficulty": "easy",
+      "q": "Who usually loses the most money in a pump and dump?",
+      "options": ["People who buy near the top", "The promoters who start it", "The company's auditors", "The stock exchange"],
+      "answer": 0,
+      "explanation": "Late buyers, drawn in by the hype, are left holding shares whose price falls once the promoters have sold."
+    },
+    {
+      "id": "pump-and-dump-q07",
+      "difficulty": "easy",
+      "q": "A WhatsApp message you never asked for says a tiny company's share will double by Monday. What should you do?",
+      "options": ["Forward it to your family", "Buy a little before Monday", "Ignore it and do not buy", "Buy, then sell on Monday"],
+      "answer": 2,
+      "explanation": "SEBI warns investors to be wary of unsolicited tips on small, little-known shares, which is how pump-and-dump schemes draw buyers in."
+    },
+    {
+      "id": "pump-and-dump-q08",
+      "difficulty": "easy",
+      "q": "In a pump and dump, what is the 'dump'?",
+      "options": ["Investors donating shares to charity", "Promoters selling their shares at high prices", "The exchange suspending the share", "The company issuing new shares"],
+      "answer": 1,
+      "explanation": "Once the price has been pumped up, the promoters dump their holdings on the new buyers and the price falls."
+    },
+    {
+      "id": "pump-and-dump-q09",
+      "difficulty": "easy",
+      "q": "Where do pump-and-dump tips often spread in India, according to SEBI's warnings?",
+      "options": ["SEBI's own circulars", "Stock exchange notices", "WhatsApp and Telegram groups", "Company annual reports"],
+      "answer": 2,
+      "explanation": "SEBI warned in May 2025 of rising stock-market scams on WhatsApp and Telegram and asked investors not to join unknown groups."
+    },
+    {
+      "id": "pump-and-dump-q10",
+      "difficulty": "easy",
+      "q": "Which is a classic warning sign of a pumped-up share?",
+      "options": ["A sharp rise with no company news", "Regular, audited dividends", "Steady growth over many years", "Coverage in the company's annual report"],
+      "answer": 0,
+      "explanation": "A sudden, steep price jump in a small share with no real news behind it, alongside loud tips, points to manipulation."
+    },
+    {
+      "id": "pump-and-dump-q11",
+      "difficulty": "medium",
+      "q": "Which SEBI regulations of 2003 prohibit manipulation such as pump and dump?",
+      "options": ["Substantial Acquisition of Shares and Takeovers", "Prohibition of Fraudulent and Unfair Trade Practices", "Listing Obligations and Disclosure Requirements", "Issue of Capital and Disclosure Requirements"],
+      "answer": 1,
+      "explanation": "The PFUTP Regulations 2003 bar fraudulent and manipulative dealings in securities, and SEBI relies on them in such cases."
+    },
+    {
+      "id": "pump-and-dump-q12",
+      "difficulty": "medium",
+      "q": "In which year did SEBI pass its interim order in the Sadhna Broadcast case?",
+      "options": ["2025", "2018", "2020", "2023"],
+      "answer": 3,
+      "explanation": "The interim order of 2 March 2023 was followed by the final order of 29 May 2025."
+    },
+    {
+      "id": "pump-and-dump-q13",
+      "difficulty": "medium",
+      "q": "Pump and dump is a form of which kind of wrongdoing in the securities market?",
+      "options": ["Tax evasion", "Insider trading", "Money laundering", "Market manipulation"],
+      "answer": 3,
+      "explanation": "Pumping a price with false hype and then selling distorts the market, which is why regulators treat it as manipulation."
+    },
+    {
+      "id": "pump-and-dump-q14",
+      "difficulty": "medium",
+      "q": "A small company's share hits its 'upper circuit' day after day with no news. What does the upper circuit mean?",
+      "options": ["A rise approved by the company", "The share's all-time high price", "The day's maximum allowed price rise", "A price set by SEBI each morning"],
+      "answer": 2,
+      "explanation": "Exchanges set daily price bands; a share stuck at its upper band with no news behind it is a common sign of manipulation."
+    },
+    {
+      "id": "pump-and-dump-q15",
+      "difficulty": "medium",
+      "q": "Where can you check whether a person giving share tips is a SEBI-registered investment adviser?",
+      "options": ["On SEBI's website", "On a stock-price app's chat", "On the person's own channel", "In the tip group's description"],
+      "answer": 0,
+      "explanation": "SEBI's website lists registered intermediaries, including investment advisers and research analysts; unregistered tipsters are a warning sign."
+    },
+    {
+      "id": "pump-and-dump-q16",
+      "difficulty": "medium",
+      "q": "Since August 2024, SEBI's rules bar regulated entities from associating with whom?",
+      "options": ["Retired bank officers", "Listed companies' auditors", "Unregistered finfluencers", "Foreign stock exchanges"],
+      "answer": 2,
+      "explanation": "The amended rules took effect on 29 August 2024 to curb unregistered social-media 'finfluencers' promoting shares and services."
+    },
+    {
+      "id": "pump-and-dump-q17",
+      "difficulty": "medium",
+      "q": "Which film of 2013 is based on the memoir of a broker whose firm ran pump-and-dump schemes?",
+      "options": ["Wall Street", "Margin Call", "The Wolf of Wall Street", "The Big Short"],
+      "answer": 2,
+      "explanation": "Martin Scorsese's film, starring Leonardo DiCaprio, tells the story of Jordan Belfort and his brokerage firm."
+    },
+    {
+      "id": "pump-and-dump-q18",
+      "difficulty": "medium",
+      "q": "Why do pump-and-dump promoters push the same \"hot tip\" into many chat groups at once?",
+      "options": ["To help small investors sell early", "To draw in enough buyers to lift the price", "To push the share's price down", "To meet SEBI's disclosure rules"],
+      "answer": 1,
+      "explanation": "The hype only works if many people buy together; once the price has risen, the promoters sell to them and the price falls."
+    },
+    {
+      "id": "pump-and-dump-q19",
+      "difficulty": "medium",
+      "q": "The 'K-10' shares are linked with the market rigging of 1998 to 2001 around which broker?",
+      "options": ["C. R. Bhansali", "Jignesh Shah", "Ketan Parekh", "Harshad Mehta"],
+      "answer": 2,
+      "explanation": "Ketan Parekh was arrested on 30 March 2001; a Joint Parliamentary Committee reported on the scam in December 2002."
+    },
+    {
+      "id": "pump-and-dump-q20",
+      "difficulty": "medium",
+      "q": "Where do you file a complaint against a SEBI-registered broker or adviser?",
+      "options": ["SCORES", "CPGRAMS", "eMigrate", "Chakshu"],
+      "answer": 0,
+      "explanation": "SCORES is SEBI's complaints system; its 2.0 version went live on 1 April 2024, and outright fraud can also go to 1930."
+    },
+    {
+      "id": "pump-and-dump-q21",
+      "difficulty": "medium",
+      "q": "What does SEBI call an order to give up profits made unlawfully, often used in manipulation cases?",
+      "options": ["Delisting", "Demerger", "Debarment", "Disgorgement"],
+      "answer": 3,
+      "explanation": "Disgorgement makes wrongdoers hand back unlawful gains; debarment, by contrast, bars them from the market."
+    },
+    {
+      "id": "pump-and-dump-q22",
+      "difficulty": "medium",
+      "q": "Where do appeals against SEBI's orders in market-manipulation cases go, before the Supreme Court?",
+      "options": ["Debt Recovery Tribunal", "Securities Appellate Tribunal", "National Company Law Tribunal", "Competition Appellate Tribunal"],
+      "answer": 1,
+      "explanation": "Appeals against SEBI orders go to the Securities Appellate Tribunal in Mumbai, and from there to the Supreme Court."
+    },
+    {
+      "id": "pump-and-dump-q23",
+      "difficulty": "hard",
+      "q": "What was the name of Jordan Belfort's brokerage firm, known for high-pressure sales of hyped shares?",
+      "options": ["Drexel Burnham Lambert", "Lehman Brothers", "Bear Stearns", "Stratton Oakmont"],
+      "answer": 3,
+      "explanation": "Stratton Oakmont pushed small-company shares through aggressive cold-calling before regulators shut it down in the 1990s."
+    },
+    {
+      "id": "pump-and-dump-q24",
+      "difficulty": "hard",
+      "q": "What is a 'boiler room' in the world of share fraud?",
+      "options": ["A stock exchange's trading floor", "A high-pressure phone sales operation", "A regulator's surveillance unit", "A bank's cash vault"],
+      "answer": 1,
+      "explanation": "Boiler rooms cold-call investors to push dubious shares; the name gave a title to the 2000 film Boiler Room."
+    },
+    {
+      "id": "pump-and-dump-q25",
+      "difficulty": "hard",
+      "q": "Under which framework can Indian exchanges place shares with abnormal price moves, adding curbs such as higher margins?",
+      "options": ["Insolvency resolution process", "Additional Surveillance Measure", "Basel III framework", "Prompt Corrective Action"],
+      "answer": 1,
+      "explanation": "The NSE and BSE use the Additional Surveillance Measure and Graded Surveillance Measure frameworks to cool suspicious price moves."
+    },
+    {
+      "id": "pump-and-dump-q26",
+      "difficulty": "hard",
+      "q": "In the United States, which regulator brings civil cases against pump-and-dump promoters?",
+      "options": ["Securities and Exchange Commission", "Internal Revenue Service", "Federal Reserve", "Federal Deposit Insurance Corporation"],
+      "answer": 0,
+      "explanation": "The SEC, created in 1934, polices securities fraud in the US, much as SEBI does in India."
+    },
+    {
+      "id": "pump-and-dump-q27",
+      "difficulty": "hard",
+      "q": "In a pump and dump, why are thinly traded shares easier to manipulate?",
+      "options": ["A little buying moves the price a lot", "Their prices are fixed by the company", "They are exempt from SEBI rules", "They cannot be sold short"],
+      "answer": 0,
+      "explanation": "With few buyers and sellers, even modest orders shift the price, so hype can produce steep rises quickly."
+    },
+    {
+      "id": "pump-and-dump-q28",
+      "difficulty": "hard",
+      "q": "How does a pump and dump differ from a Ponzi scheme?",
+      "options": ["It needs a steady flow of new depositors", "It pays old investors with new money", "It promises fixed monthly interest", "It profits from a rigged share price"],
+      "answer": 3,
+      "explanation": "A Ponzi scheme pays earlier investors with later investors' money; a pump and dump profits by selling shares at an inflated price."
+    },
+    {
+      "id": "pump-and-dump-q29",
+      "difficulty": "hard",
+      "q": "Which promise from a share tipster is a red flag on its own?",
+      "options": ["Guaranteed high returns", "A receipt for the fee paid", "A SEBI registration number", "A written risk disclosure"],
+      "answer": 0,
+      "explanation": "No one can guarantee share returns; regulators list promised high returns with little risk as a leading sign of fraud."
+    },
+    {
+      "id": "pump-and-dump-q30",
+      "difficulty": "hard",
+      "q": "In what way did SEBI's Avadhut Sathe Trading Academy order of December 2025 differ from a pump-and-dump case?",
+      "options": ["It concerned a bank loan default", "It concerned a foreign exchange", "It concerned an insurance claim", "It concerned unregistered advice"],
+      "answer": 3,
+      "explanation": "SEBI's interim order impounded about Rs 546 crore over unregistered investment advice, not over hyping a share and selling it."
+    }
+  ]
+}

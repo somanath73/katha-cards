@@ -1,0 +1,245 @@
+{
+  "cardId": "advance-fee-lottery-scam",
+  "questions": [
+    {
+      "id": "advance-fee-lottery-scam-q01",
+      "difficulty": "easy",
+      "q": "A message says you have won a lottery prize, but you must first pay a processing fee to collect it. What is this?",
+      "options": ["An advance-fee scam", "A bank KYC check", "A tax refund notice", "A genuine prize claim"],
+      "answer": 0,
+      "explanation": "Asking for a fee, tax or charge before releasing a prize is the mark of an advance-fee scam; the prize never arrives."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q02",
+      "difficulty": "easy",
+      "q": "What does \"advance fee\" mean in the name of this scam?",
+      "options": ["A loan given before salary day", "A deposit for a rented house", "A bonus paid before a festival", "Paying first for a promised reward"],
+      "answer": 3,
+      "explanation": "The victim is asked to pay in advance, as a fee, tax or charge, to receive a large sum that does not exist."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q03",
+      "difficulty": "easy",
+      "q": "What does the number \"419\", long linked with advance-fee emails, refer to?",
+      "options": ["A US postal code in Nevada", "An Indian income tax form", "A section of Nigeria's Criminal Code", "A bank's internal error code"],
+      "answer": 2,
+      "explanation": "Section 419 of Nigeria's Criminal Code deals with fraud, which is why such schemes became known as \"419\" scams."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q04",
+      "difficulty": "easy",
+      "q": "CERT-In's advice on an alert that you won a lottery you never entered is what?",
+      "options": ["It is a scam; never pay to collect", "Share bank details to verify", "Pay the fee if the amount is small", "Pay the tax before the deadline"],
+      "answer": 0,
+      "explanation": "CERT-In's 2024 advisory says alerts for lotteries you never entered are scams and that winnings never require a payment first."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q05",
+      "difficulty": "easy",
+      "q": "Does paying the fee in a lottery or prize scam ever lead to a payout?",
+      "options": ["Only for the first prize", "Only after the tax is paid", "Only for small prizes", "Never"],
+      "answer": 3,
+      "explanation": "The advance-fee pattern never ends in a payout; each payment is usually followed by a demand for another charge."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q06",
+      "difficulty": "easy",
+      "q": "Which national helpline should a person call after losing money to a lottery or prize scam?",
+      "options": ["1909", "1963", "14422", "1930"],
+      "answer": 3,
+      "explanation": "1930 is the national cyber-fraud helpline; complaints can also be filed on cybercrime.gov.in."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q07",
+      "difficulty": "easy",
+      "q": "A message says a gift parcel from a foreign friend is held at customs until you pay a charge. What is this most likely?",
+      "options": ["A courier's delivery update", "An advance-fee scam", "A routine customs notice", "A bank's security check"],
+      "answer": 1,
+      "explanation": "Gift parcels \"held\" until a customs charge is paid are a common form of the advance-fee scam; no parcel exists."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q08",
+      "difficulty": "easy",
+      "q": "What is true of a genuine prize or lottery win?",
+      "options": ["It always needs a customs fee", "It never requires paying first", "It needs a processing charge", "It needs a deposit to unlock"],
+      "answer": 1,
+      "explanation": "A genuine prize does not require the winner to pay anything upfront; any such demand marks the offer as fraud."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q09",
+      "difficulty": "easy",
+      "q": "Besides lottery wins and prizes, which other promise is a classic lure in advance-fee scams?",
+      "options": ["A railway seat upgrade", "An unclaimed inheritance", "A cheaper mobile plan", "A free health check-up"],
+      "answer": 1,
+      "explanation": "Messages about an inheritance from a distant relative or stranger, released only after a fee, follow the same advance-fee pattern."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q10",
+      "difficulty": "easy",
+      "q": "Which nickname is often given to email advance-fee scams?",
+      "options": ["The Nigerian prince scam", "The South Sea email scam", "The Dutch tulip scam", "The Ponzi letter scam"],
+      "answer": 0,
+      "explanation": "Many early 419 emails came from people posing as Nigerian officials or royalty offering a share of a fortune for a fee."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q11",
+      "difficulty": "medium",
+      "q": "From about which decade did the \"419\" advance-fee pattern become widespread?",
+      "options": ["The 1940s", "The 2010s", "The 1960s", "The 1980s"],
+      "answer": 3,
+      "explanation": "The pattern became widespread from the 1980s and later moved online, where the \"419\" label stuck to it."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q12",
+      "difficulty": "medium",
+      "q": "According to the US Federal Reserve Bank of Richmond, what are victims of advance-fee scams asked to pay upfront?",
+      "options": ["Only a courier charge", "Only a refundable deposit", "Only a bank account opening fee", "Fees, taxes or legal costs"],
+      "answer": 3,
+      "explanation": "Victims are told that fees, taxes or legal costs must be paid before a large reward can be released."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q13",
+      "difficulty": "medium",
+      "q": "Which agency's October 2024 advisory \"Preventing Online Scams\" warns about lottery scams?",
+      "options": ["SEBI", "TRAI", "NPCI", "CERT-In"],
+      "answer": 3,
+      "explanation": "CERT-In's advisory covers lottery, job, parcel, loan and other scams and the warning signs for each."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q14",
+      "difficulty": "medium",
+      "q": "An SMS says your mobile number won a car in a lucky draw and asks you to pay GST to claim it. What should you do?",
+      "options": ["Pay the GST to claim the car", "Pay half now and half on delivery", "Ignore it and report it", "Reply asking for the car's photo"],
+      "answer": 2,
+      "explanation": "An unexpected prize with a payment to \"claim\" it is the advance-fee pattern; suspected fraud messages can be reported on Chakshu."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q15",
+      "difficulty": "medium",
+      "q": "You get a lottery-win message but have not paid anything. Where can you report the suspicious message?",
+      "options": ["SEBI's SCORES portal", "Chakshu on Sanchar Saathi", "RBI's Sachet portal", "The RBI Ombudsman"],
+      "answer": 1,
+      "explanation": "Chakshu, on the telecom department's Sanchar Saathi platform, takes reports of suspected fraud calls and messages where no money was lost."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q16",
+      "difficulty": "medium",
+      "q": "How is income tax on genuine lottery winnings in India usually collected?",
+      "options": ["Deducted at source by the payer", "Paid to an agent before release", "Collected by a courier on delivery", "Paid by the winner in advance"],
+      "answer": 0,
+      "explanation": "Tax on real winnings is deducted at source before the payout, so a demand to pay \"tax\" upfront to collect a prize is a red flag."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q17",
+      "difficulty": "medium",
+      "q": "In a related scam, a caller says a parcel in your name was seized with illegal items. What does CERT-In advise?",
+      "options": ["Share your Aadhaar to clear it", "Call the number the caller gives", "Verify directly with the courier", "Pay the fine to avoid arrest"],
+      "answer": 2,
+      "explanation": "CERT-In advises checking with the courier company itself, never through a number supplied by the caller."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q18",
+      "difficulty": "medium",
+      "q": "Which other scam on this deck also asks victims to pay a \"customs\" or \"fine\" charge, often with fake officials?",
+      "options": ["Pump and dump", "Courier parcel scam", "SIM swap fraud", "Card skimming"],
+      "answer": 1,
+      "explanation": "Parcel scams claim goods are held or seized and demand a payment, often handing the target on to fake customs or police officers."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q19",
+      "difficulty": "medium",
+      "q": "After a lottery scammer receives the first \"processing fee\", what usually follows?",
+      "options": ["Demands for further charges", "A letter from the lottery office", "A partial payout of the prize", "A refund of the fee"],
+      "answer": 0,
+      "explanation": "The advance-fee pattern repeats: taxes, customs or legal charges keep appearing until the victim stops paying."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q20",
+      "difficulty": "medium",
+      "q": "Before email, how were \"419\" advance-fee letters mainly sent?",
+      "options": ["By radio broadcast", "By post and fax", "By pager message", "By telegram only"],
+      "answer": 1,
+      "explanation": "The letters went out by post and fax in the 1980s and moved to email as the internet spread."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q21",
+      "difficulty": "medium",
+      "q": "Which of these is a red flag in a prize message?",
+      "options": ["The organiser is named", "Tax is deducted at source", "You never entered any draw", "The prize is paid by cheque"],
+      "answer": 2,
+      "explanation": "CERT-In notes that alerts for lotteries you never entered are scams; you cannot win a draw you did not join."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q22",
+      "difficulty": "medium",
+      "q": "On which website can a lottery or prize scam be reported online?",
+      "options": ["indiapost.gov.in", "cybercrime.gov.in", "incometax.gov.in", "gst.gov.in"],
+      "answer": 1,
+      "explanation": "The National Cyber Crime Reporting Portal takes online fraud complaints; transaction IDs and screenshots help the case."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q23",
+      "difficulty": "hard",
+      "q": "In India, cheating and dishonestly inducing delivery of property, once IPC section 420, falls under which BNS section from July 2024?",
+      "options": ["319(2)", "316(2)", "318(4)", "111(1)"],
+      "answer": 2,
+      "explanation": "Section 318(4) of the Bharatiya Nyaya Sanhita, which replaced the IPC, covers the offence once known by the number 420."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q24",
+      "difficulty": "hard",
+      "q": "Indian slang calls a cheat a \"char sau bees\" after which section of the old Indian Penal Code?",
+      "options": ["302", "498", "420", "376"],
+      "answer": 2,
+      "explanation": "Section 420 of the IPC punished cheating and dishonestly inducing delivery of property, and its number became everyday slang."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q25",
+      "difficulty": "hard",
+      "q": "Why do prize scammers demand a \"tax\" or \"customs charge\" upfront instead of taking it out of the winnings?",
+      "options": ["Indian law bars deducting tax from prizes", "Banks cannot handle prize money", "Customs must be paid in cash only", "There are no winnings to take it from"],
+      "answer": 3,
+      "explanation": "A real payer could simply deduct charges from a real prize; the upfront demand exists because the only money involved is the victim's."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q26",
+      "difficulty": "hard",
+      "q": "Under BNS section 319, which replaced IPC sections 416 and 419, what offence is punished?",
+      "options": ["Cheating by personation", "Criminal breach of trust", "Organised crime", "Forgery of documents"],
+      "answer": 0,
+      "explanation": "Cheating by pretending to be someone else carries up to five years; the old IPC section 419 shares its number with the Nigerian \"419\"."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q27",
+      "difficulty": "hard",
+      "q": "You have already paid one \"processing fee\" for a prize, and then a \"customs charge\" is demanded. What should you do?",
+      "options": ["Pay it, as it is the last charge", "Ask for a discount on the charge", "Stop paying and report it on 1930", "Pay it to recover the first fee"],
+      "answer": 2,
+      "explanation": "Every new charge is another loss; stopping at once and reporting to 1930 and the bank gives the best chance of holding money already sent."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q28",
+      "difficulty": "hard",
+      "q": "FedEx India's trust page asks people who get suspicious \"parcel\" calls to report them where, before paying anything?",
+      "options": ["To SEBI online", "To FedEx by email", "To their employer", "To the RBI by post"],
+      "answer": 1,
+      "explanation": "FedEx asks people to email its India fraud team before paying anything, and to use 1930 or cybercrime.gov.in if money was lost."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q29",
+      "difficulty": "hard",
+      "q": "CERT-In, whose 2024 advisory warns against paying to collect winnings, comes under which Union ministry?",
+      "options": ["Electronics and Information Technology", "External Affairs", "Finance", "Home Affairs"],
+      "answer": 0,
+      "explanation": "CERT-In is part of MeitY, while the 1930 helpline and the cybercrime portal are run by I4C under the Home Ministry."
+    },
+    {
+      "id": "advance-fee-lottery-scam-q30",
+      "difficulty": "hard",
+      "q": "Calls to 1930 feed which system, set up in 2021, that lets banks put holds on money sent to fraudsters?",
+      "options": ["CFCFRMS", "CEIR", "CRILC", "CERSAI"],
+      "answer": 0,
+      "explanation": "The Citizen Financial Cyber Fraud Reporting and Management System connects police with banks and wallets to freeze defrauded funds."
+    }
+  ]
+}

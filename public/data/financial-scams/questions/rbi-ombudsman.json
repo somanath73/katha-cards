@@ -1,0 +1,245 @@
+{
+  "cardId": "rbi-ombudsman",
+  "questions": [
+    {
+      "id": "rbi-ombudsman-q01",
+      "difficulty": "easy",
+      "q": "How long must a customer usually wait for a bank to resolve a complaint before going to the RBI Ombudsman?",
+      "options": ["6 months", "2 years", "30 days", "7 days"],
+      "answer": 2,
+      "explanation": "The customer must first complain to the bank; if it is not resolved within 30 days, the Ombudsman can be approached."
+    },
+    {
+      "id": "rbi-ombudsman-q02",
+      "difficulty": "easy",
+      "q": "How much does it cost to file a complaint with the RBI Ombudsman?",
+      "options": ["Nothing, it is free", "A lawyer's fee is compulsory", "Rs 500 per complaint", "1% of the amount claimed"],
+      "answer": 0,
+      "explanation": "The Ombudsman scheme is free of charge, and no lawyer is needed to file a complaint."
+    },
+    {
+      "id": "rbi-ombudsman-q03",
+      "difficulty": "easy",
+      "q": "On which website can a complaint to the RBI Ombudsman be filed?",
+      "options": ["scores.sebi.gov.in", "cms.rbi.org.in", "sancharsaathi.gov.in", "cybercrime.gov.in"],
+      "answer": 1,
+      "explanation": "The RBI's Complaint Management System at cms.rbi.org.in takes Ombudsman complaints online; the others are police, SEBI and telecom portals."
+    },
+    {
+      "id": "rbi-ombudsman-q04",
+      "difficulty": "easy",
+      "q": "What must a customer do before taking a complaint to the RBI Ombudsman?",
+      "options": ["File a police FIR", "Close the account", "Complain to the bank first", "Hire a lawyer"],
+      "answer": 2,
+      "explanation": "The Ombudsman steps in only after the regulated entity has had a chance to resolve the complaint itself."
+    },
+    {
+      "id": "rbi-ombudsman-q05",
+      "difficulty": "easy",
+      "q": "Which regulator runs the Ombudsman scheme for complaints against banks?",
+      "options": ["Ministry of Finance", "Indian Banks' Association", "Reserve Bank of India", "SEBI"],
+      "answer": 2,
+      "explanation": "The Reserve Bank of India runs the Integrated Ombudsman Scheme for banks and other entities it regulates."
+    },
+    {
+      "id": "rbi-ombudsman-q06",
+      "difficulty": "easy",
+      "q": "On which date did the RBI's revised Integrated Ombudsman Scheme of 2026 take effect?",
+      "options": ["12 November 2021", "1 January 2027", "1 April 2025", "1 July 2026"],
+      "answer": 3,
+      "explanation": "The 2026 scheme, issued on 16 January 2026, replaced the 2021 scheme from 1 July 2026."
+    },
+    {
+      "id": "rbi-ombudsman-q07",
+      "difficulty": "easy",
+      "q": "Besides banks, which kind of firm can a customer complain about to the RBI Ombudsman?",
+      "options": ["A stockbroker", "An insurance company", "A mutual fund", "A large NBFC"],
+      "answer": 3,
+      "explanation": "The scheme covers larger NBFCs as well as banks; brokers and mutual funds come under SEBI and insurers under IRDAI."
+    },
+    {
+      "id": "rbi-ombudsman-q08",
+      "difficulty": "easy",
+      "q": "A complaint against a stockbroker should go where, rather than to the RBI Ombudsman?",
+      "options": ["SEBI SCORES", "The CRPC in Chandigarh", "TRAI", "The DICGC"],
+      "answer": 0,
+      "explanation": "Market firms such as brokers are regulated by SEBI, whose SCORES system handles complaints against them."
+    },
+    {
+      "id": "rbi-ombudsman-q09",
+      "difficulty": "easy",
+      "q": "Your bank has not answered your complaint about a wrong charge for 30 days. What is a sensible next step?",
+      "options": ["Complain online to the RBI Ombudsman", "File a complaint on SEBI SCORES", "Stop repaying your loan to the bank", "Post your account details online"],
+      "answer": 0,
+      "explanation": "After 30 days without a resolution, the customer can complain free of charge to the RBI Ombudsman through cms.rbi.org.in."
+    },
+    {
+      "id": "rbi-ombudsman-q10",
+      "difficulty": "easy",
+      "q": "Which slogan described the RBI's integrated ombudsman scheme when it was launched in 2021?",
+      "options": ["Jaago Grahak Jaago", "Do Gaj Ki Doori", "One Nation, One Ombudsman", "Mutual Fund Sahi Hai"],
+      "answer": 2,
+      "explanation": "The 2021 scheme merged separate ombudsman schemes into one, with a single place to complain under the motto One Nation, One Ombudsman."
+    },
+    {
+      "id": "rbi-ombudsman-q11",
+      "difficulty": "medium",
+      "q": "Under the 2026 scheme, how soon after the entity's timeline ends or its last reply must a complaint be filed?",
+      "options": ["Within 90 days", "Within 7 days", "Within 3 years", "Within 10 years"],
+      "answer": 0,
+      "explanation": "The 2026 scheme set a shorter filing window of 90 days, so customers should not wait long after the entity's reply."
+    },
+    {
+      "id": "rbi-ombudsman-q12",
+      "difficulty": "medium",
+      "q": "Under the 2026 scheme, up to how much can the Ombudsman award for a customer's loss?",
+      "options": ["Rs 1 lakh", "Rs 30 lakh", "Rs 5 lakh", "Rs 5 crore"],
+      "answer": 1,
+      "explanation": "The 2026 scheme raised the cap on the award for loss from Rs 20 lakh to Rs 30 lakh."
+    },
+    {
+      "id": "rbi-ombudsman-q13",
+      "difficulty": "medium",
+      "q": "Within the scheme, an appeal against an Ombudsman's decision goes to which authority?",
+      "options": ["The Appellate Authority", "Debt Recovery Tribunal", "National Company Law Tribunal", "Securities Appellate Tribunal"],
+      "answer": 0,
+      "explanation": "Appeals go to the Appellate Authority set up under the scheme itself; SAT hears appeals against SEBI orders."
+    },
+    {
+      "id": "rbi-ombudsman-q14",
+      "difficulty": "medium",
+      "q": "Within how many days must an appeal against the Ombudsman's decision be filed?",
+      "options": ["30 days", "365 days", "180 days", "7 days"],
+      "answer": 0,
+      "explanation": "A customer unhappy with the decision has 30 days to appeal to the Appellate Authority."
+    },
+    {
+      "id": "rbi-ombudsman-q15",
+      "difficulty": "medium",
+      "q": "Complaints to the RBI Ombudsman sent by post go to the Centralised Receipt and Processing Centre in which city?",
+      "options": ["Mumbai", "Nagpur", "New Delhi", "Chandigarh"],
+      "answer": 3,
+      "explanation": "The CRPC in Chandigarh receives physical complaints, while most people file online at cms.rbi.org.in."
+    },
+    {
+      "id": "rbi-ombudsman-q16",
+      "difficulty": "medium",
+      "q": "Which of these is covered by the RBI Ombudsman scheme?",
+      "options": ["Insurance companies", "Credit information companies", "Stockbrokers", "Pension fund managers"],
+      "answer": 1,
+      "explanation": "The scheme covers banks, larger NBFCs, non-bank prepaid instrument issuers and credit information companies."
+    },
+    {
+      "id": "rbi-ombudsman-q17",
+      "difficulty": "medium",
+      "q": "Which kind of firm counts as a \"non-bank prepaid payment instrument issuer\" under the scheme?",
+      "options": ["A mobile wallet company", "A stock exchange", "A life insurance company", "A chit fund"],
+      "answer": 0,
+      "explanation": "Non-bank wallet and prepaid card issuers are regulated by the RBI and so come under its Ombudsman."
+    },
+    {
+      "id": "rbi-ombudsman-q18",
+      "difficulty": "medium",
+      "q": "In which year was the integrated scheme issued that the 2026 scheme replaced?",
+      "options": ["2019", "2021", "2016", "2006"],
+      "answer": 1,
+      "explanation": "The Integrated Ombudsman Scheme of 12 November 2021 was replaced by the 2026 scheme from 1 July 2026."
+    },
+    {
+      "id": "rbi-ombudsman-q19",
+      "difficulty": "medium",
+      "q": "Under the 2021 integrated scheme, when could a customer go to the Ombudsman before 30 days had passed?",
+      "options": ["When the bank is a co-operative bank", "When the bank has rejected the complaint", "When the customer is a senior citizen", "When the amount is over Rs 1 lakh"],
+      "answer": 1,
+      "explanation": "The Ombudsman can be approached once the entity rejects the complaint, wholly or partly, or fails to resolve it in 30 days."
+    },
+    {
+      "id": "rbi-ombudsman-q20",
+      "difficulty": "medium",
+      "q": "The 2021 integrated scheme merged the banking ombudsman scheme with the schemes for NBFCs and for what?",
+      "options": ["Digital transactions", "Stock trading", "Insurance policies", "Pension accounts"],
+      "answer": 0,
+      "explanation": "It combined the banking, NBFC and digital-transactions ombudsman schemes into one, so customers no longer had to pick the right scheme."
+    },
+    {
+      "id": "rbi-ombudsman-q21",
+      "difficulty": "medium",
+      "q": "Under the 2026 scheme, what extra compensation can the Ombudsman award besides the loss itself?",
+      "options": ["For lost stock-market profits", "For the customer's tax dues", "For time, expense and harassment", "For the bank's legal costs"],
+      "answer": 2,
+      "explanation": "Up to Rs 3 lakh can be awarded for the customer's time, expenses and harassment, on top of the award for the loss."
+    },
+    {
+      "id": "rbi-ombudsman-q22",
+      "difficulty": "medium",
+      "q": "Under the 2021 integrated scheme, which complaint would the RBI Ombudsman not take up?",
+      "options": ["One about a delayed refund", "One about a failed ATM withdrawal", "One already being heard by a court", "One about a wrongly charged fee"],
+      "answer": 2,
+      "explanation": "Matters already pending before a court or tribunal are outside the scheme, to avoid two forums deciding the same dispute."
+    },
+    {
+      "id": "rbi-ombudsman-q23",
+      "difficulty": "hard",
+      "q": "In which year did the RBI first introduce a Banking Ombudsman Scheme?",
+      "options": ["1969", "2006", "1985", "1995"],
+      "answer": 3,
+      "explanation": "The first Banking Ombudsman Scheme came in 1995; it was revised several times, including in 2006, before the integrated scheme of 2021."
+    },
+    {
+      "id": "rbi-ombudsman-q24",
+      "difficulty": "hard",
+      "q": "The RBI frames its ombudsman schemes using powers under which Act, among others?",
+      "options": ["Companies Act 2013", "Consumer Protection Act 2019", "Banking Regulation Act 1949", "SEBI Act 1992"],
+      "answer": 2,
+      "explanation": "The schemes draw on the Banking Regulation Act, the RBI Act and the Payment and Settlement Systems Act."
+    },
+    {
+      "id": "rbi-ombudsman-q25",
+      "difficulty": "hard",
+      "q": "Under the 2021 scheme, what was the window for filing a complaint with the Ombudsman?",
+      "options": ["3 years", "5 years", "30 days", "One year"],
+      "answer": 3,
+      "explanation": "Under the 2021 scheme a complaint could be filed within a year of the entity's reply; the 2026 scheme cut this to 90 days."
+    },
+    {
+      "id": "rbi-ombudsman-q26",
+      "difficulty": "hard",
+      "q": "Who was RBI Governor when the 2026 Integrated Ombudsman Scheme was issued in January 2026?",
+      "options": ["Urjit Patel", "Sanjay Malhotra", "Shaktikanta Das", "Raghuram Rajan"],
+      "answer": 1,
+      "explanation": "Sanjay Malhotra became the RBI's 26th Governor in December 2024 and was in office when the scheme was issued."
+    },
+    {
+      "id": "rbi-ombudsman-q27",
+      "difficulty": "hard",
+      "q": "Which RBI portal takes complaints about unregulated deposit-taking and lending, unlike the Ombudsman?",
+      "options": ["CRILC", "Sachet", "Samanvaya", "Daksh"],
+      "answer": 1,
+      "explanation": "Sachet, at sachet.rbi.org.in, takes complaints about entities collecting deposits or lending illegally."
+    },
+    {
+      "id": "rbi-ombudsman-q28",
+      "difficulty": "hard",
+      "q": "Which RBI awareness campaign, successor to \"Suno RBI Kya Kehta Hai\" of 2017, tells customers about their rights?",
+      "options": ["Mutual Fund Sahi Hai", "RBI Kehta Hai", "Cyber Dost", "Jaago Grahak Jaago"],
+      "answer": 1,
+      "explanation": "RBI Kehta Hai carries the Reserve Bank's public messages, from fraud warnings to how to use the Ombudsman."
+    },
+    {
+      "id": "rbi-ombudsman-q29",
+      "difficulty": "hard",
+      "q": "Under the RBI's 2017 rule, within how many days must a bank resolve a complaint about an unauthorised electronic debit?",
+      "options": ["30 days", "365 days", "7 days", "90 days"],
+      "answer": 3,
+      "explanation": "A bank that fails to settle such a complaint in 90 days can be taken to the Ombudsman."
+    },
+    {
+      "id": "rbi-ombudsman-q30",
+      "difficulty": "hard",
+      "q": "Under the 2026 scheme, NBFCs come under the Ombudsman if their assets are at least how much?",
+      "options": ["Rs 1 crore", "Rs 50,000 crore", "Rs 10,000 crore", "Rs 100 crore"],
+      "answer": 3,
+      "explanation": "Smaller NBFCs fall outside the scheme; those with assets of Rs 100 crore or more are covered along with banks."
+    }
+  ]
+}

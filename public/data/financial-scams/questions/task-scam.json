@@ -1,0 +1,245 @@
+{
+  "cardId": "task-scam",
+  "questions": [
+    {
+      "id": "task-scam-q01",
+      "difficulty": "easy",
+      "q": "Task scams offer part-time income for doing what?",
+      "options": ["Driving a cab at weekends", "Delivering food orders at night", "Teaching online tuition classes", "Liking videos and rating hotels"],
+      "answer": 3,
+      "explanation": "The \"tasks\" are simple online chores such as liking videos, rating hotels or places on maps and writing reviews."
+    },
+    {
+      "id": "task-scam-q02",
+      "difficulty": "easy",
+      "q": "How do task scams win a victim's trust at the start?",
+      "options": ["Small early payouts", "A signed offer letter", "A visit to an office", "A free company laptop"],
+      "answer": 0,
+      "explanation": "Paying out small sums for the first tasks makes the job look real before the demands for money begin."
+    },
+    {
+      "id": "task-scam-q03",
+      "difficulty": "easy",
+      "q": "What do the \"prepaid tasks\" in a task scam demand from the victim?",
+      "options": ["A police verification", "Ever larger deposits", "Longer working hours", "A higher typing speed"],
+      "answer": 1,
+      "explanation": "Victims are told to deposit money to unlock bigger tasks and earnings; the deposits keep growing and are never returned."
+    },
+    {
+      "id": "task-scam-q04",
+      "difficulty": "easy",
+      "q": "What is the clearest sign that a part-time job offer is a task scam?",
+      "options": ["The pay is calculated per task", "The job is offered on a phone app", "You must pay money to get the work", "The work can be done from home"],
+      "answer": 2,
+      "explanation": "Genuine employers do not ask workers to pay; any demand for a deposit or fee to keep working marks the offer as fraud."
+    },
+    {
+      "id": "task-scam-q05",
+      "difficulty": "easy",
+      "q": "Which national helpline should a task-scam victim call to report the money lost?",
+      "options": ["1930", "1915", "1912", "139"],
+      "answer": 0,
+      "explanation": "1930 is the national cyber-fraud helpline; complaints can also be filed on cybercrime.gov.in."
+    },
+    {
+      "id": "task-scam-q06",
+      "difficulty": "easy",
+      "q": "On which messaging apps do task-scam \"agents\" usually hand out the tasks?",
+      "options": ["WhatsApp or Telegram", "Gmail or Outlook", "LinkedIn or Naukri", "Zoom or Google Meet"],
+      "answer": 0,
+      "explanation": "Online adverts lead victims to an \"agent\" on WhatsApp or Telegram, who gives out tasks and later demands deposits."
+    },
+    {
+      "id": "task-scam-q07",
+      "difficulty": "easy",
+      "q": "A recruiter says you must deposit money to unlock a higher-paying task. What is CERT-In's advice?",
+      "options": ["Pay if earlier tasks paid out", "Never pay for a job offer", "Pay only a small first deposit", "Pay through UPI, not cash"],
+      "answer": 1,
+      "explanation": "CERT-In's 2024 advisory says never to pay for a job offer; the early payouts are bait for the bigger deposits that follow."
+    },
+    {
+      "id": "task-scam-q08",
+      "difficulty": "easy",
+      "q": "What happens to the deposits victims make for \"prepaid tasks\"?",
+      "options": ["They become shares in the firm", "They are never returned", "They are paid back as a bonus", "They are refunded with salary"],
+      "answer": 1,
+      "explanation": "The promised earnings appear on a screen, but the deposits are frozen and lost, however much more the victim pays."
+    },
+    {
+      "id": "task-scam-q09",
+      "difficulty": "easy",
+      "q": "How does a task scam usually first reach people?",
+      "options": ["A campus placement drive", "An unsolicited message or online ad", "An employment exchange letter", "A newspaper tender notice"],
+      "answer": 1,
+      "explanation": "Most victims are approached out of the blue by text, chat message or online advert offering easy part-time income."
+    },
+    {
+      "id": "task-scam-q10",
+      "difficulty": "easy",
+      "q": "On which website can a task scam be reported online?",
+      "options": ["ncs.gov.in", "cybercrime.gov.in", "esic.gov.in", "epfindia.gov.in"],
+      "answer": 1,
+      "explanation": "The National Cyber Crime Reporting Portal takes online fraud complaints; quick reporting on it or 1930 helps banks hold the money."
+    },
+    {
+      "id": "task-scam-q11",
+      "difficulty": "medium",
+      "q": "Which groups does an official release name as often targeted by task scams?",
+      "options": ["Full-time stock-market traders", "Company executives and auditors", "Large exporters and importers", "Retired people, women and jobless youth"],
+      "answer": 3,
+      "explanation": "The government's release on the scam said retired people, women and unemployed youth are often targeted with offers of easy income."
+    },
+    {
+      "id": "task-scam-q12",
+      "difficulty": "medium",
+      "q": "In December 2023 the government blocked over 100 websites running task-based job frauds. Which ministry blocked them?",
+      "options": ["Electronics and Information Technology", "Labour and Employment", "Corporate Affairs", "Home Affairs"],
+      "answer": 0,
+      "explanation": "MeitY blocked the sites under the IT Act after I4C's threat analytics unit identified them; Home Affairs runs I4C but did not do the blocking."
+    },
+    {
+      "id": "task-scam-q13",
+      "difficulty": "medium",
+      "q": "According to the government in December 2023, the task-scam websites it blocked were operated by whom?",
+      "options": ["Actors based overseas", "Registered job portals", "College placement cells", "State employment exchanges"],
+      "answer": 0,
+      "explanation": "The websites were identified as being run by overseas actors, which makes tracing the money especially hard."
+    },
+    {
+      "id": "task-scam-q14",
+      "difficulty": "medium",
+      "q": "Besides task-based job frauds, the websites blocked in December 2023 ran what other kind of fraud?",
+      "options": ["Lottery draws", "Matrimonial frauds", "Illegal investment frauds", "Fake charity drives"],
+      "answer": 2,
+      "explanation": "The 100-plus sites ran task-based part-time job frauds and illegal investment frauds, both aimed at drawing out deposits."
+    },
+    {
+      "id": "task-scam-q15",
+      "difficulty": "medium",
+      "q": "What official advice is given about money dealings with unknown WhatsApp or Telegram contacts offering work?",
+      "options": ["Transact only by bank transfer", "Transact only in small amounts", "Transact only after a video call", "Do not transact without verification"],
+      "answer": 3,
+      "explanation": "The government's advice is not to send money to unknown contacts on these apps without verifying who they are."
+    },
+    {
+      "id": "task-scam-q16",
+      "difficulty": "medium",
+      "q": "Your task \"earnings\" are frozen and the agent says a fee will release them. What should you do?",
+      "options": ["Pay the fee to release the money", "Do more tasks to clear the freeze", "Borrow to pay, then repay later", "Stop paying and report on 1930"],
+      "answer": 3,
+      "explanation": "Each fee is followed by another; stopping payment and reporting fast gives the best chance of holding any money in transit."
+    },
+    {
+      "id": "task-scam-q17",
+      "difficulty": "medium",
+      "q": "Which other task is typically offered in this scam, besides liking videos?",
+      "options": ["Rating places on maps", "Filling forms on paper", "Packing goods at home", "Selling insurance policies"],
+      "answer": 0,
+      "explanation": "Official descriptions mention liking videos and rating places on maps; each \"task\" takes seconds, which makes the pay seem easy."
+    },
+    {
+      "id": "task-scam-q18",
+      "difficulty": "medium",
+      "q": "Which unit of the Indian Cyber Crime Coordination Centre identified the task-scam websites blocked in 2023?",
+      "options": ["National Cyber Forensic Laboratory", "National Cyber Crime Training Centre", "National Cybercrime Threat Analytics Unit", "Cyber Crime Ecosystem Management Unit"],
+      "answer": 2,
+      "explanation": "The threat analytics unit is one of I4C's seven components; it flagged the sites, and MeitY then blocked them."
+    },
+    {
+      "id": "task-scam-q19",
+      "difficulty": "medium",
+      "q": "Which body runs the 1930 helpline to which task scams are reported?",
+      "options": ["Ministry of Labour and Employment", "National Payments Corporation of India", "Indian Cyber Crime Coordination Centre", "Reserve Bank of India"],
+      "answer": 2,
+      "explanation": "The Indian Cyber Crime Coordination Centre (I4C), under the Home Ministry, runs 1930 and cybercrime.gov.in."
+    },
+    {
+      "id": "task-scam-q20",
+      "difficulty": "medium",
+      "q": "You get a suspicious part-time job message but lost no money. Where can you report it?",
+      "options": ["The EPFO grievance portal", "Chakshu on Sanchar Saathi", "SEBI's SCORES portal", "RBI's Sachet portal"],
+      "answer": 1,
+      "explanation": "Chakshu, on the telecom department's Sanchar Saathi platform, takes reports of suspected fraud calls and messages where no money was lost."
+    },
+    {
+      "id": "task-scam-q21",
+      "difficulty": "medium",
+      "q": "Why do task scams pay out small sums for the first few tasks?",
+      "options": ["To pay the victim's income tax", "To test the victim's bank account", "Because the law requires it", "To make the job seem genuine"],
+      "answer": 3,
+      "explanation": "Real early payouts lower the victim's guard, so the later demand for deposits seems a normal step to bigger earnings."
+    },
+    {
+      "id": "task-scam-q22",
+      "difficulty": "medium",
+      "q": "Which related fraud on this deck lures Indians abroad with fake jobs, into scam centres in Cambodia, Laos and Myanmar?",
+      "options": ["Card skimming", "Pump and dump", "Fake jobs abroad", "SIM swap fraud"],
+      "answer": 2,
+      "explanation": "Indian embassies have warned of fake job offers, mostly on social media, that lead to criminal syndicates running cyber fraud."
+    },
+    {
+      "id": "task-scam-q23",
+      "difficulty": "hard",
+      "q": "Under which law did MeitY block the task-scam websites in December 2023?",
+      "options": ["Information Technology Act 2000", "Prevention of Money Laundering Act 2002", "Bharatiya Nyaya Sanhita 2023", "Consumer Protection Act 2019"],
+      "answer": 0,
+      "explanation": "Section 69A of the IT Act lets the government block websites and apps; it has also been used against illegal loan apps."
+    },
+    {
+      "id": "task-scam-q24",
+      "difficulty": "hard",
+      "q": "Which section of the IT Act lets the government block websites and apps such as those running task scams?",
+      "options": ["43A", "79", "69A", "66A"],
+      "answer": 2,
+      "explanation": "Section 69A allows blocking orders; section 66A was struck down by the Supreme Court in 2015, and section 79 deals with intermediary safe harbour."
+    },
+    {
+      "id": "task-scam-q25",
+      "difficulty": "hard",
+      "q": "How many components make up the Indian Cyber Crime Coordination Centre, whose analytics unit flagged the task-scam sites?",
+      "options": ["Twelve", "Seven", "Three", "Five"],
+      "answer": 1,
+      "explanation": "I4C's seven components include the threat analytics unit, the reporting portal and the forensic laboratory ecosystem."
+    },
+    {
+      "id": "task-scam-q26",
+      "difficulty": "hard",
+      "q": "In which year was the Indian Cyber Crime Coordination Centre inaugurated?",
+      "options": ["2016", "2018", "2020", "2023"],
+      "answer": 2,
+      "explanation": "The scheme was approved in October 2018 and I4C was inaugurated by Amit Shah on 10 January 2020."
+    },
+    {
+      "id": "task-scam-q27",
+      "difficulty": "hard",
+      "q": "CERT-In's 2024 advisory places the \"pay to unlock work\" trick under which category of scam?",
+      "options": ["Loan scams", "Job scams", "Parcel scams", "Charity scams"],
+      "answer": 1,
+      "explanation": "The \"Preventing Online Scams\" advisory lists job scams alongside lottery, parcel, charity and loan scams, and advises never paying for a job."
+    },
+    {
+      "id": "task-scam-q28",
+      "difficulty": "hard",
+      "q": "What is the name of I4C's social-media awareness handle that warns about scams like these?",
+      "options": ["Cyber Sathi", "Cyber Mitra", "Cyber Rakshak", "Cyber Dost"],
+      "answer": 3,
+      "explanation": "Cyber Dost is the Home Ministry's awareness handle, run by I4C, that shares warnings about new online frauds."
+    },
+    {
+      "id": "task-scam-q29",
+      "difficulty": "hard",
+      "q": "Calls to 1930 about task-scam losses feed which system, set up in 2021, that lets banks put holds on the money?",
+      "options": ["CEIR", "CRILC", "CERSAI", "CFCFRMS"],
+      "answer": 3,
+      "explanation": "The Citizen Financial Cyber Fraud Reporting and Management System connects police with banks and wallets to freeze defrauded funds."
+    },
+    {
+      "id": "task-scam-q30",
+      "difficulty": "hard",
+      "q": "To avoid fake job offers abroad, a related fraud, recruiting agents must be registered under which law?",
+      "options": ["Emigration Act 1983", "Passports Act 1967", "Foreigners Act 1946", "Employment Exchanges Act 1959"],
+      "answer": 0,
+      "explanation": "Registered recruiting agents can be checked on the eMigrate portal, and the MEA advises against taking work abroad on a tourist visa."
+    }
+  ]
+}

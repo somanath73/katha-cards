@@ -1,0 +1,245 @@
+{
+  "cardId": "mahadev-app-case",
+  "questions": [
+    {
+      "id": "mahadev-app-case-q01",
+      "difficulty": "easy",
+      "q": "The Mahadev app, at the centre of a money-laundering case, was a platform for what?",
+      "options": ["Crypto trading", "Instant loans", "Gold savings", "Online betting"],
+      "answer": 3,
+      "explanation": "The ED alleges that money bet on the Mahadev online betting app was laundered through a web of mule bank accounts; these are allegations, not court findings."
+    },
+    {
+      "id": "mahadev-app-case-q02",
+      "difficulty": "easy",
+      "q": "From which country was Saurabh Chandrakar, whom the ED accuses of running the Mahadev app, extradited to India in 2026?",
+      "options": ["United Arab Emirates", "Qatar", "Oman", "Bahrain"],
+      "answer": 2,
+      "explanation": "The CBI brought Chandrakar from Oman on 1 November 2026, after the Royal Oman Police detained him on an Interpol Red Notice."
+    },
+    {
+      "id": "mahadev-app-case-q03",
+      "difficulty": "easy",
+      "q": "Which central agency alleges that the Mahadev betting app laundered money through mule bank accounts?",
+      "options": ["Reserve Bank of India", "Enforcement Directorate", "National Investigation Agency", "Securities and Exchange Board of India"],
+      "answer": 1,
+      "explanation": "The Enforcement Directorate, which enforces the money-laundering law, made the allegations against the app's promoters."
+    },
+    {
+      "id": "mahadev-app-case-q04",
+      "difficulty": "easy",
+      "q": "A stranger offers you money to let him use your bank account for transfers, the kind of account the ED alleges Mahadev money passed through. What does the RBI advise?",
+      "options": ["Agree but keep the debit card", "Agree if he signs a written promise", "Agree if the amounts are small", "Refuse; it can lead to legal action"],
+      "answer": 3,
+      "explanation": "The RBI's \"RBI Kehta Hai\" campaign says never let others operate your account; those who do face legal action, and offers should be reported to the bank or 1930."
+    },
+    {
+      "id": "mahadev-app-case-q05",
+      "difficulty": "easy",
+      "q": "Under which law does the ED pursue its case against the Mahadev app's promoters?",
+      "options": ["BUDS Act 2019", "Prize Chits Act 1978", "SEBI Act 1992", "PMLA 2002"],
+      "answer": 3,
+      "explanation": "The Prevention of Money Laundering Act 2002 is the law under which the ED investigates laundering and files cases in special courts."
+    },
+    {
+      "id": "mahadev-app-case-q06",
+      "difficulty": "easy",
+      "q": "In which month of 2026 was Saurabh Chandrakar extradited to India in the Mahadev case?",
+      "options": ["November", "January", "June", "September"],
+      "answer": 0,
+      "explanation": "He was brought from Oman on 1 November 2026 and was to be produced before a special CBI court in Raipur the next day."
+    },
+    {
+      "id": "mahadev-app-case-q07",
+      "difficulty": "easy",
+      "q": "Which Indian agency carried out Saurabh Chandrakar's extradition in the Mahadev case?",
+      "options": ["Narcotics Control Bureau", "National Investigation Agency", "Central Bureau of Investigation", "Intelligence Bureau"],
+      "answer": 2,
+      "explanation": "The CBI, India's link with Interpol, brought Chandrakar back on 1 November 2026; the ED arrested him later that month."
+    },
+    {
+      "id": "mahadev-app-case-q08",
+      "difficulty": "easy",
+      "q": "On what kind of notice was Saurabh Chandrakar detained abroad before his extradition in the Mahadev case?",
+      "options": ["A European Arrest Warrant", "A UN sanctions listing", "An Interpol Red Notice", "An FATF blacklist entry"],
+      "answer": 2,
+      "explanation": "A Red Notice is Interpol's request to police worldwide to find and provisionally arrest a wanted person pending extradition."
+    },
+    {
+      "id": "mahadev-app-case-q09",
+      "difficulty": "easy",
+      "q": "In which city was Saurabh Chandrakar to be produced before a special court the day after his extradition?",
+      "options": ["Bhopal", "Ranchi", "Raipur", "Nagpur"],
+      "answer": 2,
+      "explanation": "After his extradition the CBI was to produce him before its special court in Raipur, Chhattisgarh, on 2 November 2026."
+    },
+    {
+      "id": "mahadev-app-case-q10",
+      "difficulty": "easy",
+      "q": "Saurabh Chandrakar was extradited to India in the Mahadev case. What does extradition mean?",
+      "options": ["A court cancelling a person's passport", "One country handing a wanted person to another", "A country expelling a tourist for overstaying", "A person returning home of his own accord"],
+      "answer": 1,
+      "explanation": "Extradition is a formal transfer between countries so that a person can face legal proceedings; Chandrakar was brought from Oman."
+    },
+    {
+      "id": "mahadev-app-case-q11",
+      "difficulty": "medium",
+      "q": "Ravi Uppal, named by the ED as a promoter of the Mahadev app, was detained in December 2023 in which city?",
+      "options": ["Dubai", "Singapore", "Doha", "Muscat"],
+      "answer": 0,
+      "explanation": "Uppal was detained in Dubai in December 2023, almost three years before Chandrakar was brought to India from Oman."
+    },
+    {
+      "id": "mahadev-app-case-q12",
+      "difficulty": "medium",
+      "q": "Which agency took over the criminal investigation of the Mahadev app case in 2024-25, alongside the ED's laundering case?",
+      "options": ["National Investigation Agency", "Directorate of Revenue Intelligence", "Serious Fraud Investigation Office", "Central Bureau of Investigation"],
+      "answer": 3,
+      "explanation": "The CBI took over the case in 2024-25 and registered its own FIR in 2025; an FIR records allegations, not findings of guilt."
+    },
+    {
+      "id": "mahadev-app-case-q13",
+      "difficulty": "medium",
+      "q": "Which agency arrested Saurabh Chandrakar twelve days after his extradition?",
+      "options": ["Income Tax Department", "Narcotics Control Bureau", "National Investigation Agency", "Enforcement Directorate"],
+      "answer": 3,
+      "explanation": "The ED, which investigates the case under the money-laundering law, arrested him on 13 November 2026, twelve days after his return."
+    },
+    {
+      "id": "mahadev-app-case-q14",
+      "difficulty": "medium",
+      "q": "On 10 September 2026 the ED filed a supplementary what in the Mahadev case, its court filing under the money-laundering law?",
+      "options": ["Look-out circular", "First information report", "Prosecution complaint", "Show-cause notice"],
+      "answer": 2,
+      "explanation": "Under PMLA the ED files a prosecution complaint in a special court, its equivalent of a police charge sheet."
+    },
+    {
+      "id": "mahadev-app-case-q15",
+      "difficulty": "medium",
+      "q": "What is a mule account, of the kind the ED says was used in the Mahadev case?",
+      "options": ["An account frozen for unpaid tax", "A joint account held for a minor", "A dormant account closed by a bank", "An account others use to move money"],
+      "answer": 3,
+      "explanation": "A mule account carries money for someone else and hides where it came from; the RBI warns that lending your account can bring legal action."
+    },
+    {
+      "id": "mahadev-app-case-q16",
+      "difficulty": "medium",
+      "q": "In which year did the ED's allegations about the Mahadev betting app first make national headlines?",
+      "options": ["2026", "2023", "2020", "2017"],
+      "answer": 1,
+      "explanation": "The ED's case became prominent in 2023; its later filings put the alleged sums far higher than its first estimates."
+    },
+    {
+      "id": "mahadev-app-case-q17",
+      "difficulty": "medium",
+      "q": "What role does the ED say Saurabh Chandrakar and Ravi Uppal played in the Mahadev app?",
+      "options": ["They were its lead bankers", "They ran it as its promoters", "They were whistle-blowers against it", "They audited its accounts"],
+      "answer": 1,
+      "explanation": "The ED names Chandrakar and Uppal as the men who ran the app; both are accused, and the allegations have not been decided by a court."
+    },
+    {
+      "id": "mahadev-app-case-q18",
+      "difficulty": "medium",
+      "q": "The Enforcement Directorate, which brought the Mahadev money-laundering case, works under which ministry?",
+      "options": ["Ministry of Finance", "Ministry of Law and Justice", "Ministry of External Affairs", "Ministry of Home Affairs"],
+      "answer": 0,
+      "explanation": "The ED sits in the Department of Revenue of the Ministry of Finance, where it has been since 1960."
+    },
+    {
+      "id": "mahadev-app-case-q19",
+      "difficulty": "medium",
+      "q": "What is the RBI's AI tool, announced in December 2024, for spotting mule accounts like those alleged in the Mahadev case?",
+      "options": ["Sachet", "MuleHunter.AI", "Samanvaya", "Daksh"],
+      "answer": 1,
+      "explanation": "MuleHunter.AI was built by the Reserve Bank Innovation Hub and first piloted with two public sector banks; Daksh is the RBI's supervisory system."
+    },
+    {
+      "id": "mahadev-app-case-q20",
+      "difficulty": "medium",
+      "q": "Which I4C database, launched in September 2024, shares details of suspected mule accounts like those in the Mahadev case with banks?",
+      "options": ["CERSAI registry", "Central Fraud Registry", "Sachet portal", "Suspect Registry"],
+      "answer": 3,
+      "explanation": "I4C launched the Suspect Registry on 10 September 2024 so that banks can be warned about accounts used to move money for others."
+    },
+    {
+      "id": "mahadev-app-case-q21",
+      "difficulty": "medium",
+      "q": "How have the ED's estimates of the money involved in the Mahadev case changed since 2023?",
+      "options": ["They have stayed the same", "They have been withdrawn", "They have grown much larger", "They have fallen sharply"],
+      "answer": 2,
+      "explanation": "The ED's figure rose from about Rs 6,000 crore in 2023 to over Rs 92,000 crore in a filing of September 2026; all of it is alleged, not proven."
+    },
+    {
+      "id": "mahadev-app-case-q22",
+      "difficulty": "medium",
+      "q": "Besides the money-laundering law, which 2018 law does the ED, the agency in the Mahadev case, enforce against offenders who flee India?",
+      "options": ["Fugitive Economic Offenders Act", "Passports Act", "Extradition Act", "Foreigners Act"],
+      "answer": 0,
+      "explanation": "The ED enforces PMLA 2002, FEMA 1999 and the Fugitive Economic Offenders Act 2018, which targets those who leave India to avoid trial."
+    },
+    {
+      "id": "mahadev-app-case-q23",
+      "difficulty": "hard",
+      "q": "Under India's money-laundering law, used in the Mahadev case, which body confirms the ED's attachment of property?",
+      "options": ["The Securities Appellate Tribunal", "The National Company Law Tribunal", "The Adjudicating Authority", "The Debts Recovery Tribunal"],
+      "answer": 2,
+      "explanation": "Under PMLA the ED investigates, an Adjudicating Authority confirms attachments, and special courts try the cases."
+    },
+    {
+      "id": "mahadev-app-case-q24",
+      "difficulty": "hard",
+      "q": "In which 2022 judgment did the Supreme Court uphold the main provisions of India's money-laundering law, used in the Mahadev case?",
+      "options": ["Vijay Madanlal Choudhary v Union of India", "Lily Thomas v Union of India", "Shreya Singhal v Union of India", "K. S. Puttaswamy v Union of India"],
+      "answer": 0,
+      "explanation": "On 27 July 2022 the Court upheld the ED's main powers under PMLA; review petitions against the ruling were pending in 2026."
+    },
+    {
+      "id": "mahadev-app-case-q25",
+      "difficulty": "hard",
+      "q": "In which year did India's money-laundering law, under which the ED pursues the Mahadev case, come into force?",
+      "options": ["2005", "2002", "2010", "1999"],
+      "answer": 0,
+      "explanation": "The Prevention of Money Laundering Act was passed in 2002 but came into force only on 1 July 2005."
+    },
+    {
+      "id": "mahadev-app-case-q26",
+      "difficulty": "hard",
+      "q": "The ED, which brought the Mahadev case, began in 1956 as an Enforcement Unit to enforce which law?",
+      "options": ["Income Tax Act 1961", "FERA 1947", "Customs Act 1962", "FEMA 1999"],
+      "answer": 1,
+      "explanation": "The Enforcement Unit was formed on 1 May 1956 to enforce the Foreign Exchange Regulation Act 1947 and was renamed the Enforcement Directorate in 1957."
+    },
+    {
+      "id": "mahadev-app-case-q27",
+      "difficulty": "hard",
+      "q": "In August 2026 the Supreme Court asked which body for a standard procedure to deal with mule accounts, like those alleged in the Mahadev case?",
+      "options": ["Insurance Regulatory and Development Authority", "Reserve Bank of India", "Securities and Exchange Board of India", "National Payments Corporation of India"],
+      "answer": 1,
+      "explanation": "On 4 August 2026, in its digital-arrest case, the Supreme Court asked the RBI for an SOP on mule accounts."
+    },
+    {
+      "id": "mahadev-app-case-q28",
+      "difficulty": "hard",
+      "q": "Saurabh Chandrakar and Ravi Uppal, named by the ED as the Mahadev app's promoters, come from which state?",
+      "options": ["Jharkhand", "Chhattisgarh", "Odisha", "Madhya Pradesh"],
+      "answer": 1,
+      "explanation": "Both men are from Bhilai in Chhattisgarh; both are accused, and no court has ruled on the ED's allegations."
+    },
+    {
+      "id": "mahadev-app-case-q29",
+      "difficulty": "hard",
+      "q": "Under India's money-laundering law, used against the Mahadev app's promoters, which courts try the cases?",
+      "options": ["Special courts", "Family courts", "Lok Adalats", "Consumer commissions"],
+      "answer": 0,
+      "explanation": "PMLA cases are tried by designated special courts after the ED files a prosecution complaint."
+    },
+    {
+      "id": "mahadev-app-case-q30",
+      "difficulty": "hard",
+      "q": "What is the basic idea of money laundering, which the ED alleges in the Mahadev case?",
+      "options": ["Making illegal money look legitimate", "Lending money without a licence", "Evading tax on legal income", "Printing counterfeit currency notes"],
+      "answer": 0,
+      "explanation": "Laundering passes the proceeds of crime through layers of accounts and businesses so they appear to come from lawful sources."
+    }
+  ]
+}

@@ -101,7 +101,7 @@
       "id": "sanjeevani-q13",
       "difficulty": "medium",
       "q": "Lakshmana fell gravely wounded by a powerful weapon hurled by which warrior?",
-      "options": ["Kumbhakarna", "Indrajit (Meghanada)", "Ravana", "Khara"],
+      "options": ["Kumbhakarna", "Indrajit (Meghanada)", "Atikaya", "Khara"],
       "answer": 1,
       "explanation": "Ravana's son Indrajit struck Lakshmana down with a deadly missile, prompting the search for the herb."
     },
@@ -196,10 +196,10 @@
     {
       "id": "sanjeevani-q25",
       "difficulty": "hard",
-      "q": "In the Valmiki Ramayana, on which earlier night does Lakshmana also fall, requiring Hanuman's first herb-mountain journey?",
-      "options": ["When struck by Indrajit's Brahmastra-empowered shakti weapon", "When bitten by a serpent", "When poisoned by Surpanakha", "When wounded by Kumbhakarna's mace"],
+      "q": "In the Valmiki Ramayana, what had felled Lakshmana, Rama and much of the army before Hanuman's first herb-mountain journey?",
+      "options": ["Indrajit's Brahmastra", "A serpent's bite", "Poison from Surpanakha", "Kumbhakarna's mace"],
       "answer": 0,
-      "explanation": "In Valmiki's telling Lakshmana is felled by Indrajit's mighty shakti (dart), prompting the herb mission."
+      "explanation": "In Valmiki's telling Indrajit's Brahmastra laid low Rama, Lakshmana and the army before the first herb mission; Ravana's shakti wounded Lakshmana later."
     },
     {
       "id": "sanjeevani-q26",
@@ -236,10 +236,10 @@
     {
       "id": "sanjeevani-q30",
       "difficulty": "hard",
-      "q": "In Valmiki's account, after the herbs revived the fallen, what additionally happened to slain vanaras whose bodies had been cast into the sea?",
-      "options": ["They could not be revived, as their bodies were lost", "They all rose instantly from the seabed", "They turned into stars", "They were reborn as humans"],
+      "q": "In Valmiki's account, the herbs revived the fallen vanaras; why did the slain rakshasas not rise again too?",
+      "options": ["Ravana had had their bodies thrown into the sea", "The herbs worked only on vanaras", "Brahma had forbidden their return", "Hanuman kept the herbs from them"],
       "answer": 0,
-      "explanation": "Valmiki notes that vanaras whose bodies had been thrown into the ocean could not be revived by the herbs, since they were beyond reach."
+      "explanation": "Valmiki says Ravana, to hide his losses, had ordered the bodies of slain rakshasas cast into the sea, so none of them were revived."
     }
   ]
 }

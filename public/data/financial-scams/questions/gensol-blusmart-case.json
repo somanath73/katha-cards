@@ -1,0 +1,245 @@
+{
+  "cardId": "gensol-blusmart-case",
+  "questions": [
+    {
+      "id": "gensol-blusmart-case-q01",
+      "difficulty": "easy",
+      "q": "Which ride-hailing service was meant to use the vehicles bought with loans in the Gensol case?",
+      "options": ["BluSmart", "Meru", "Ola", "Uber"],
+      "answer": 0,
+      "explanation": "Gensol Engineering took loans to buy vehicles that were to be leased to the BluSmart cab service."
+    },
+    {
+      "id": "gensol-blusmart-case-q02",
+      "difficulty": "easy",
+      "q": "What did SEBI's April 2025 interim order say Gensol's promoters had done with loans taken for vehicles?",
+      "options": ["Returned them unused", "Put them in bonds", "Repaid them early", "Diverted them"],
+      "answer": 3,
+      "explanation": "SEBI's interim order said loan money meant for vehicles had been diverted; the promoters are accused, not convicted."
+    },
+    {
+      "id": "gensol-blusmart-case-q03",
+      "difficulty": "easy",
+      "q": "Which brothers did SEBI bar from the securities market in the Gensol case?",
+      "options": ["Malvinder and Shivinder Singh", "Anmol and Puneet Singh Jaggi", "Kapil and Dheeraj Wadhawan", "Rakesh and Sarang Wadhawan"],
+      "answer": 1,
+      "explanation": "SEBI's order of 15 April 2025 barred Gensol's promoters, the Jaggi brothers, and confirmed the bar in July 2025."
+    },
+    {
+      "id": "gensol-blusmart-case-q04",
+      "difficulty": "easy",
+      "q": "Which regulator passed the April 2025 order against Gensol Engineering's promoters?",
+      "options": ["The RBI", "IRDAI", "The Competition Commission", "SEBI"],
+      "answer": 3,
+      "explanation": "The Securities and Exchange Board of India barred the brothers and later confirmed its directions."
+    },
+    {
+      "id": "gensol-blusmart-case-q05",
+      "difficulty": "easy",
+      "q": "What kind of vehicles were the loans in the Gensol case meant to buy?",
+      "options": ["CNG autorickshaws", "Electric cars", "Diesel buses", "Electric scooters"],
+      "answer": 1,
+      "explanation": "The loans were taken to buy electric cars that would be leased to the BluSmart cab service."
+    },
+    {
+      "id": "gensol-blusmart-case-q06",
+      "difficulty": "easy",
+      "q": "Which tribunal admitted Gensol Engineering into insolvency in 2025?",
+      "options": ["DRT", "NCLT", "SAT", "NGT"],
+      "answer": 1,
+      "explanation": "The National Company Law Tribunal admitted the company into insolvency in June 2025."
+    },
+    {
+      "id": "gensol-blusmart-case-q07",
+      "difficulty": "easy",
+      "q": "Besides the securities market, what did SEBI bar the Jaggi brothers from in 2025?",
+      "options": ["Owning any property", "Travelling outside India", "Using their bank accounts", "Holding director posts"],
+      "answer": 3,
+      "explanation": "The order kept the brothers out of both the securities market and the boardroom."
+    },
+    {
+      "id": "gensol-blusmart-case-q08",
+      "difficulty": "easy",
+      "q": "Which central agency searched Gensol's premises in April 2025?",
+      "options": ["The NIA", "The SFIO", "The CBI", "The ED"],
+      "answer": 3,
+      "explanation": "The Enforcement Directorate carried out searches on 24 April 2025, days after SEBI's interim order."
+    },
+    {
+      "id": "gensol-blusmart-case-q09",
+      "difficulty": "easy",
+      "q": "What did SEBI do with its Gensol interim order in July 2025?",
+      "options": ["Stayed it", "Settled it", "Confirmed it", "Withdrew it"],
+      "answer": 2,
+      "explanation": "On 30 July 2025 SEBI confirmed the interim directions against Gensol and the Jaggi brothers."
+    },
+    {
+      "id": "gensol-blusmart-case-q10",
+      "difficulty": "easy",
+      "q": "What was Gensol Engineering's main business?",
+      "options": ["Steel making", "Solar power projects", "Retail banking", "Running cab services"],
+      "answer": 1,
+      "explanation": "Gensol Engineering built and advised on solar power projects; BluSmart, a separate company, ran the cab service."
+    },
+    {
+      "id": "gensol-blusmart-case-q11",
+      "difficulty": "medium",
+      "q": "What did SEBI's 2025 interim order say had been forged in the Gensol case?",
+      "options": ["Tax returns", "Vehicle registration papers", "Lenders' conduct letters", "Share certificates"],
+      "answer": 2,
+      "explanation": "SEBI found that letters said to come from lenders, describing how Gensol was servicing its loans, had been forged."
+    },
+    {
+      "id": "gensol-blusmart-case-q12",
+      "difficulty": "medium",
+      "q": "On whose petition was Gensol Engineering admitted into insolvency in 2025?",
+      "options": ["IREDA", "NABARD", "SBI", "LIC"],
+      "answer": 0,
+      "explanation": "The Indian Renewable Energy Development Agency, one of Gensol's lenders, petitioned the NCLT."
+    },
+    {
+      "id": "gensol-blusmart-case-q13",
+      "difficulty": "medium",
+      "q": "Which bench of the NCLT admitted Gensol Engineering into insolvency?",
+      "options": ["New Delhi", "Chennai", "Ahmedabad", "Mumbai"],
+      "answer": 2,
+      "explanation": "The Ahmedabad bench admitted the company into insolvency around 13 June 2025."
+    },
+    {
+      "id": "gensol-blusmart-case-q14",
+      "difficulty": "medium",
+      "q": "Under which law did the ED search Gensol in April 2025?",
+      "options": ["RERA", "FEMA", "BNS", "IBC"],
+      "answer": 1,
+      "explanation": "The searches were under the Foreign Exchange Management Act 1999, which the Enforcement Directorate enforces."
+    },
+    {
+      "id": "gensol-blusmart-case-q15",
+      "difficulty": "medium",
+      "q": "What is IREDA, which petitioned for Gensol's insolvency?",
+      "options": ["A stock exchange for green bonds", "A private electric car maker", "A state lender for clean energy", "A credit rating agency"],
+      "answer": 2,
+      "explanation": "The Indian Renewable Energy Development Agency is a government-owned finance company for renewable energy projects."
+    },
+    {
+      "id": "gensol-blusmart-case-q16",
+      "difficulty": "medium",
+      "q": "Under which 2016 law are companies such as Gensol admitted into insolvency?",
+      "options": ["SARFAESI Act", "Insolvency and Bankruptcy Code", "Companies Act", "Recovery of Debts Act"],
+      "answer": 1,
+      "explanation": "The Insolvency and Bankruptcy Code 2016 lets creditors take a defaulting company to the NCLT for resolution."
+    },
+    {
+      "id": "gensol-blusmart-case-q17",
+      "difficulty": "medium",
+      "q": "What is a lender's \"conduct letter\", of the kind SEBI found forged in the Gensol case?",
+      "options": ["A notice announcing a share sale", "A licence to run a city cab service", "A note on a borrower's repayment record", "A letter appointing a new director"],
+      "answer": 2,
+      "explanation": "Conduct letters tell others, such as rating agencies, whether a borrower has been paying on time."
+    },
+    {
+      "id": "gensol-blusmart-case-q18",
+      "difficulty": "medium",
+      "q": "As of December 2026, what was the legal position of the Jaggi brothers in the Gensol matter?",
+      "options": ["Accused, with no conviction", "Convicted by a special court", "Acquitted after a trial", "Cleared by a final SEBI order"],
+      "answer": 0,
+      "explanation": "SEBI's 2025 orders were interim and confirmatory directions; no final SEBI order or criminal conviction had followed by December 2026."
+    },
+    {
+      "id": "gensol-blusmart-case-q19",
+      "difficulty": "medium",
+      "q": "In which month of 2025 was Gensol Engineering admitted into insolvency?",
+      "options": ["October", "August", "April", "June"],
+      "answer": 3,
+      "explanation": "The NCLT admitted the company around 13 June 2025, on IREDA's petition."
+    },
+    {
+      "id": "gensol-blusmart-case-q20",
+      "difficulty": "medium",
+      "q": "In company law, who is a \"promoter\", as the Jaggi brothers were at Gensol?",
+      "options": ["A founder who controls the company", "A bank that lends to the company", "The company's statutory auditor", "An independent outside director"],
+      "answer": 0,
+      "explanation": "Promoters found or control a listed company, which is why SEBI holds them responsible for how its money is used."
+    },
+    {
+      "id": "gensol-blusmart-case-q21",
+      "difficulty": "medium",
+      "q": "What kind of SEBI order first acted against Gensol's promoters in April 2025?",
+      "options": ["An interim order", "A final order", "A court decree", "A settlement order"],
+      "answer": 0,
+      "explanation": "An interim order acts quickly on SEBI's early findings, before a full hearing and a final order."
+    },
+    {
+      "id": "gensol-blusmart-case-q22",
+      "difficulty": "medium",
+      "q": "Which ministry oversees IREDA, the lender that petitioned against Gensol?",
+      "options": ["Heavy Industries", "Road Transport and Highways", "New and Renewable Energy", "Corporate Affairs"],
+      "answer": 2,
+      "explanation": "IREDA is a public sector company under the Ministry of New and Renewable Energy."
+    },
+    {
+      "id": "gensol-blusmart-case-q23",
+      "difficulty": "hard",
+      "q": "Which of these came first in the Gensol case in 2025?",
+      "options": ["SEBI's confirmatory order", "The ED's searches", "The insolvency admission", "SEBI's interim order"],
+      "answer": 3,
+      "explanation": "SEBI's interim order came on 15 April 2025, before the ED searches in April, insolvency in June and confirmation in July."
+    },
+    {
+      "id": "gensol-blusmart-case-q24",
+      "difficulty": "hard",
+      "q": "What does FEMA, the law used in the ED's Gensol searches, stand for?",
+      "options": ["Financial Enforcement Monitoring Act", "Foreign Exchange Management Act", "Fraud and Economic Misconduct Act", "Fiscal Expenditure Management Act"],
+      "answer": 1,
+      "explanation": "The Foreign Exchange Management Act 1999 governs cross-border money and replaced the stricter FERA."
+    },
+    {
+      "id": "gensol-blusmart-case-q25",
+      "difficulty": "hard",
+      "q": "When the NCLT admits a company such as Gensol into insolvency, who takes over its management?",
+      "options": ["An insolvency resolution professional", "The state government's chief secretary", "An auditor appointed by SEBI", "The company's largest shareholder"],
+      "answer": 0,
+      "explanation": "On admission, the board's powers pass to a resolution professional, who runs the company while creditors decide its future."
+    },
+    {
+      "id": "gensol-blusmart-case-q26",
+      "difficulty": "hard",
+      "q": "Which tribunal hears appeals against NCLT orders such as Gensol's insolvency admission?",
+      "options": ["NCLAT", "DRAT", "APTEL", "SAT"],
+      "answer": 0,
+      "explanation": "The National Company Law Appellate Tribunal hears appeals from the NCLT, and appeals from it go to the Supreme Court."
+    },
+    {
+      "id": "gensol-blusmart-case-q27",
+      "difficulty": "hard",
+      "q": "Which tribunal hears appeals against SEBI orders such as the one against the Jaggi brothers?",
+      "options": ["Appellate Tribunal for Electricity", "Debts Recovery Tribunal", "Securities Appellate Tribunal", "National Company Law Tribunal"],
+      "answer": 2,
+      "explanation": "Appeals against SEBI's orders go to the Securities Appellate Tribunal in Mumbai, and from there to the Supreme Court."
+    },
+    {
+      "id": "gensol-blusmart-case-q28",
+      "difficulty": "hard",
+      "q": "In the Gensol case, what does \"diversion\" of loans mean?",
+      "options": ["Paying a loan back ahead of time", "Moving a loan over to another bank", "Turning a loan into company shares", "Using loan money for other purposes"],
+      "answer": 3,
+      "explanation": "Diversion means money borrowed for one stated purpose, here vehicles for a cab service, was used for something else."
+    },
+    {
+      "id": "gensol-blusmart-case-q29",
+      "difficulty": "hard",
+      "q": "In an insolvency such as Gensol's, who votes on a plan to rescue or sell the company?",
+      "options": ["The company's employees", "The committee of creditors", "The company's promoters", "The National Company Law Appellate Tribunal"],
+      "answer": 1,
+      "explanation": "Under the Insolvency and Bankruptcy Code the financial creditors form a committee that approves or rejects a resolution plan."
+    },
+    {
+      "id": "gensol-blusmart-case-q30",
+      "difficulty": "hard",
+      "q": "Why could SEBI act against Gensol Engineering's promoters?",
+      "options": ["Gensol was a listed company", "Gensol ran a bank", "Gensol sold insurance", "Gensol was a mutual fund"],
+      "answer": 0,
+      "explanation": "SEBI oversees companies whose shares trade on stock exchanges and the people who control them."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "phishing-scam",
+  "questions": [
+    {
+      "id": "phishing-scam-q01",
+      "difficulty": "easy",
+      "q": "What is phishing?",
+      "options": ["Tampering with ATMs to copy cards", "Stealing letters from post boxes", "Fake messages that steal your details", "Selling shares in fake companies"],
+      "answer": 2,
+      "explanation": "Phishing uses emails, SMS or links that copy a bank, courier or government site to collect passwords, card numbers or OTPs."
+    },
+    {
+      "id": "phishing-scam-q02",
+      "difficulty": "easy",
+      "q": "An SMS says your account will be closed in two hours unless you click a link. Which phishing sign is this?",
+      "options": ["A short message", "False urgency", "Correct spelling", "A personal greeting"],
+      "answer": 1,
+      "explanation": "Phishers rush their targets so they act before thinking; RBI lists false urgency and threats to block accounts as warning signs."
+    },
+    {
+      "id": "phishing-scam-q03",
+      "difficulty": "easy",
+      "q": "What is the safest way to check a message that claims to be from your bank?",
+      "options": ["Call the number in the message", "Reply and ask if it is genuine", "Tap the link in the message", "Open the bank's own app yourself"],
+      "answer": 3,
+      "explanation": "Going to the bank through its own app or a typed address avoids any link or number the fraudster has planted."
+    },
+    {
+      "id": "phishing-scam-q04",
+      "difficulty": "easy",
+      "q": "Which national helpline number should you call to report a cyber financial fraud in India?",
+      "options": ["1930", "14422", "1909", "1915"],
+      "answer": 0,
+      "explanation": "1930 is the national cyber-fraud helpline; quick calls help banks hold money before it is moved on."
+    },
+    {
+      "id": "phishing-scam-q05",
+      "difficulty": "easy",
+      "q": "On which national portal can you file a complaint after losing money to phishing?",
+      "options": ["cybercrime.gov.in", "incometax.gov.in", "emigrate.gov.in", "scores.sebi.gov.in"],
+      "answer": 0,
+      "explanation": "The National Cyber Crime Reporting Portal at cybercrime.gov.in takes complaints, which can then be tracked online."
+    },
+    {
+      "id": "phishing-scam-q06",
+      "difficulty": "easy",
+      "q": "What is phishing done by SMS commonly called?",
+      "options": ["Sniffing", "Spamming", "Skimming", "Smishing"],
+      "answer": 3,
+      "explanation": "Smishing blends SMS and phishing: a text with a link that copies a bank, courier or government site."
+    },
+    {
+      "id": "phishing-scam-q07",
+      "difficulty": "easy",
+      "q": "The word phishing is a play on which activity?",
+      "options": ["Philosophy", "Phoning", "Photography", "Fishing"],
+      "answer": 3,
+      "explanation": "Like an angler, the fraudster casts out bait and waits for someone to bite; the \"ph\" spelling comes from early hacker slang."
+    },
+    {
+      "id": "phishing-scam-q08",
+      "difficulty": "easy",
+      "q": "Which of these will a bank never ask you for by SMS, email or call?",
+      "options": ["A convenient time to call back", "Your preferred language", "Your OTP or PIN", "Feedback on a branch visit"],
+      "answer": 2,
+      "explanation": "RBI says banks never ask customers for passwords, PINs or OTPs, so any such request is a fraud."
+    },
+    {
+      "id": "phishing-scam-q09",
+      "difficulty": "easy",
+      "q": "Which detail in a link is a common sign of phishing?",
+      "options": ["A misspelt web address", "A bookmark you saved yourself", "The bank's own app", "An address you typed yourself"],
+      "answer": 0,
+      "explanation": "Fake sites use addresses that look almost right, with a letter changed or added, to pass a quick glance."
+    },
+    {
+      "id": "phishing-scam-q10",
+      "difficulty": "easy",
+      "q": "What do phishing emails often copy to look genuine?",
+      "options": ["Your bank passbook number", "Your family photographs", "The logos of trusted organisations", "Your own handwriting"],
+      "answer": 2,
+      "explanation": "CERT-In warns that scam emails and messages often carry trusted organisations' logos, so a familiar logo proves nothing."
+    },
+    {
+      "id": "phishing-scam-q11",
+      "difficulty": "medium",
+      "q": "What does RBI call fraud phone calls that impersonate bank, e-wallet or telecom staff?",
+      "options": ["Smishing", "Vishing", "Pharming", "Whaling"],
+      "answer": 1,
+      "explanation": "Vishing is voice phishing: the phone version of the same trick of posing as someone the victim trusts."
+    },
+    {
+      "id": "phishing-scam-q12",
+      "difficulty": "medium",
+      "q": "To help customers tell real bank sites from copies, RBI required Indian banks to move to which web domain in 2025?",
+      "options": [".co.in", ".bank.in", ".rbi.in", ".gov.in"],
+      "answer": 1,
+      "explanation": "RBI's April 2025 circular set 31 October 2025 as the deadline for banks to shift their websites to the .bank.in domain."
+    },
+    {
+      "id": "phishing-scam-q13",
+      "difficulty": "medium",
+      "q": "What is phishing aimed at one particular person, using their name and personal details, called?",
+      "options": ["Spear phishing", "Bulk phishing", "Angler phishing", "Clone phishing"],
+      "answer": 0,
+      "explanation": "Spear phishing tailors the bait to one target, which makes it far more convincing than a mass message."
+    },
+    {
+      "id": "phishing-scam-q14",
+      "difficulty": "medium",
+      "q": "Does a padlock symbol in the address bar prove a site belongs to your bank?",
+      "options": ["Yes, if the padlock is green", "Only on a mobile phone", "No, fake sites can show one too", "Yes, only banks may use it"],
+      "answer": 2,
+      "explanation": "The padlock means the connection is encrypted, not that the site is genuine; many phishing sites have one."
+    },
+    {
+      "id": "phishing-scam-q15",
+      "difficulty": "medium",
+      "q": "What kind of body is CERT-In, which issues advisories on phishing?",
+      "options": ["India's telecom regulator", "A national cyber emergency team", "A national police force", "India's banking regulator"],
+      "answer": 1,
+      "explanation": "CERT-In, the Indian Computer Emergency Response Team, issues security advisories, including its 2024 guidance on online scams."
+    },
+    {
+      "id": "phishing-scam-q16",
+      "difficulty": "medium",
+      "q": "You typed your card details into a page reached from a phishing SMS. What should you do first?",
+      "options": ["Reply to the sender to complain", "Wait to see if money is taken", "Just delete the message", "Call your bank to block the card"],
+      "answer": 3,
+      "explanation": "Blocking the card at once stops misuse; then report on 1930 or cybercrime.gov.in."
+    },
+    {
+      "id": "phishing-scam-q17",
+      "difficulty": "medium",
+      "q": "Where can you report a suspected phishing SMS or call even if you lost no money?",
+      "options": ["The eMigrate portal", "Chakshu on Sanchar Saathi", "The RBI Ombudsman", "SEBI's SCORES portal"],
+      "answer": 1,
+      "explanation": "Chakshu, on the telecom department's Sanchar Saathi platform, takes reports of suspected fraud calls and messages."
+    },
+    {
+      "id": "phishing-scam-q18",
+      "difficulty": "medium",
+      "q": "Why should a phishing loss be reported on 1930 as fast as possible?",
+      "options": ["Late reports are not accepted at all", "Banks can hold the money in time", "The bank charges a fee for delay", "Police close cases after one day"],
+      "answer": 1,
+      "explanation": "1930 feeds a system that alerts banks to freeze defrauded money, and acting within the \"golden hour\" improves the chance."
+    },
+    {
+      "id": "phishing-scam-q19",
+      "difficulty": "medium",
+      "q": "What is it called when a message's sender name or address is faked to look like a bank's?",
+      "options": ["Throttling", "Jamming", "Skimming", "Spoofing"],
+      "answer": 3,
+      "explanation": "RBI describes phishing as spoofed emails or SMS that impersonate a bank or e-wallet."
+    },
+    {
+      "id": "phishing-scam-q20",
+      "difficulty": "medium",
+      "q": "Why should you not call the phone number given in a suspicious message?",
+      "options": ["It sends your number to advertisers", "The bank blocks such calls", "It always costs a high call charge", "It may lead to the fraudsters"],
+      "answer": 3,
+      "explanation": "Fraudsters list their own numbers in fake messages; take contact details only from the bank's official website or app."
+    },
+    {
+      "id": "phishing-scam-q21",
+      "difficulty": "medium",
+      "q": "Which wrong move do phishing SMS messages most want you to make?",
+      "options": ["Tap a link and enter your details", "Report the number on Chakshu", "Delete the SMS unread", "Forward the SMS to your bank"],
+      "answer": 0,
+      "explanation": "The link leads to a copy of a real site, which captures whatever passwords, card numbers or OTPs are typed in."
+    },
+    {
+      "id": "phishing-scam-q22",
+      "difficulty": "medium",
+      "q": "The 1930 cyber-fraud helpline is run under which ministry?",
+      "options": ["Communications", "Finance", "Home Affairs", "Electronics and IT"],
+      "answer": 2,
+      "explanation": "1930 is run by the Indian Cyber Crime Coordination Centre, part of the Ministry of Home Affairs."
+    },
+    {
+      "id": "phishing-scam-q23",
+      "difficulty": "hard",
+      "q": "Which body is the registrar for the .bank.in domain used by Indian banks?",
+      "options": ["IDRBT", "NPCI", "NIXI", "CERT-In"],
+      "answer": 0,
+      "explanation": "The Institute for Development and Research in Banking Technology, set up by RBI, registers .bank.in names only for genuine banks."
+    },
+    {
+      "id": "phishing-scam-q24",
+      "difficulty": "hard",
+      "q": "What is the name of RBI's March 2022 booklet describing common fraud methods?",
+      "options": ["Jago Grahak Jago", "RBI Kehta Hai", "BE(A)WARE", "Mutual Funds Sahi Hai"],
+      "answer": 2,
+      "explanation": "RBI's BE(A)WARE booklet explains common tricks such as phishing and vishing and how to avoid them."
+    },
+    {
+      "id": "phishing-scam-q25",
+      "difficulty": "hard",
+      "q": "What is phishing aimed at senior executives, such as chief executives, often called?",
+      "options": ["Netting", "Trawling", "Whaling", "Baiting"],
+      "answer": 2,
+      "explanation": "Whaling targets the \"big fish\" of an organisation, whose authority can unlock large payments or sensitive data."
+    },
+    {
+      "id": "phishing-scam-q26",
+      "difficulty": "hard",
+      "q": "CERT-In functions under which central ministry?",
+      "options": ["Communications", "Electronics and Information Technology", "Home Affairs", "Finance"],
+      "answer": 1,
+      "explanation": "CERT-In is part of the Ministry of Electronics and Information Technology and is India's nodal agency for cyber incidents."
+    },
+    {
+      "id": "phishing-scam-q27",
+      "difficulty": "hard",
+      "q": "The term phishing first spread in the mid-1990s among users of which online service?",
+      "options": ["Hotmail", "AOL", "MySpace", "Yahoo"],
+      "answer": 1,
+      "explanation": "Fraudsters posing as AOL staff tricked users into revealing passwords, and the term phishing grew out of that scene."
+    },
+    {
+      "id": "phishing-scam-q28",
+      "difficulty": "hard",
+      "q": "Under the Bharatiya Nyaya Sanhita, cheating by pretending to be someone else is called what?",
+      "options": ["Extortion", "Criminal trespass", "Defamation", "Cheating by personation"],
+      "answer": 3,
+      "explanation": "Section 319 of the BNS, which replaced the IPC in July 2024, covers cheating by personation, which can apply when fraudsters pose as a bank."
+    },
+    {
+      "id": "phishing-scam-q29",
+      "difficulty": "hard",
+      "q": "RBI's January 2022 caution said vishing calls impersonate staff of banks, e-wallets and which other firms?",
+      "options": ["Telecom companies", "Insurance brokers", "Airlines", "Railway booking offices"],
+      "answer": 0,
+      "explanation": "RBI warned of calls posing as bank, e-wallet or telecom staff, often citing KYC updates or unblocking a SIM or account."
+    },
+    {
+      "id": "phishing-scam-q30",
+      "difficulty": "hard",
+      "q": "What does I4C, which runs the 1930 helpline, stand for?",
+      "options": ["Indian Cyber Crime Coordination Centre", "Integrated Cyber Crime Control Cell", "Indian Cyber Intelligence Council", "Indian Centre for Internet Crime Cases"],
+      "answer": 0,
+      "explanation": "The Indian Cyber Crime Coordination Centre was inaugurated in January 2020 and runs both 1930 and cybercrime.gov.in."
+    }
+  ]
+}

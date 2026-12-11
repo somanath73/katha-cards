@@ -1,0 +1,245 @@
+{
+  "cardId": "bank-call-series-1600",
+  "questions": [
+    {
+      "id": "bank-call-series-1600-q01",
+      "difficulty": "easy",
+      "q": "Under TRAI's rules, banks' service and transaction calls must come from numbers starting with which digits?",
+      "options": ["1600", "1930", "1909", "140"],
+      "answer": 0,
+      "explanation": "Banks and other regulated financial firms moved their service and transaction calls to the 1600 series in early 2026."
+    },
+    {
+      "id": "bank-call-series-1600-q02",
+      "difficulty": "easy",
+      "q": "Which number series is used for promotional calls?",
+      "options": ["1930", "112", "140", "1600"],
+      "answer": 2,
+      "explanation": "Marketing calls come from the 140 series, so a sales pitch is easy to tell apart from a bank's service call."
+    },
+    {
+      "id": "bank-call-series-1600-q03",
+      "difficulty": "easy",
+      "q": "A \"bank officer\" calls you from an ordinary ten-digit mobile number. What does this suggest?",
+      "options": ["It proves the caller is senior", "It is a warning sign of fraud", "It is normal for urgent cases", "It is required by RBI rules"],
+      "answer": 1,
+      "explanation": "Since 2026, banks' service and transaction calls come from 1600-series numbers, so a \"bank\" call from a mobile number calls for caution."
+    },
+    {
+      "id": "bank-call-series-1600-q04",
+      "difficulty": "easy",
+      "q": "Which regulator set the staggered 2026 deadlines for banks, NBFCs, mutual funds and brokers to move to 1600 numbers?",
+      "options": ["TRAI", "IRDAI", "RBI", "SEBI"],
+      "answer": 0,
+      "explanation": "The Telecom Regulatory Authority of India set deadlines running from January to March 2026 for different kinds of financial firms."
+    },
+    {
+      "id": "bank-call-series-1600-q05",
+      "difficulty": "easy",
+      "q": "Which kind of calls can be blocked through Do-Not-Disturb settings?",
+      "options": ["140-series promotional calls", "1600-series service calls", "Calls from the police helpline", "Calls from your own bank's branch"],
+      "answer": 0,
+      "explanation": "Promotional 140 calls can be blocked through DND; 1600 calls carry service and transaction messages and cannot."
+    },
+    {
+      "id": "bank-call-series-1600-q06",
+      "difficulty": "easy",
+      "q": "Which number takes complaints about spam calls and SMS and registers Do-Not-Disturb preferences?",
+      "options": ["140", "1600", "1909", "1930"],
+      "answer": 2,
+      "explanation": "Call or text 1909, or use TRAI's DND app, to complain about spam or set Do-Not-Disturb preferences."
+    },
+    {
+      "id": "bank-call-series-1600-q07",
+      "difficulty": "easy",
+      "q": "By which date did commercial banks have to move service and transaction calls to the 1600 series?",
+      "options": ["1 October 2024", "1 April 2027", "1 January 2025", "1 January 2026"],
+      "answer": 3,
+      "explanation": "Commercial banks were the first group under TRAI's staggered timeline, ahead of NBFCs, mutual funds and brokers."
+    },
+    {
+      "id": "bank-call-series-1600-q08",
+      "difficulty": "easy",
+      "q": "What does TRAI stand for?",
+      "options": ["Telecom Revenue Administration of India", "Telecom Regulatory Authority of India", "Telecom Registration Agency of India", "Telephone Rights Association of India"],
+      "answer": 1,
+      "explanation": "TRAI regulates telecom services and set the 1600 and 140 number series for calls."
+    },
+    {
+      "id": "bank-call-series-1600-q09",
+      "difficulty": "easy",
+      "q": "A caller from a 1600 number says it is your bank and asks for the OTP just sent to you. What should you do?",
+      "options": ["Refuse, as banks never ask for OTPs", "Share it, since 1600 numbers are official", "Share only part of the OTP", "Share it after they confirm your name"],
+      "answer": 0,
+      "explanation": "The 1600 series is a useful check, but a genuine bank never asks for an OTP, PIN or CVV on any call."
+    },
+    {
+      "id": "bank-call-series-1600-q10",
+      "difficulty": "easy",
+      "q": "TRAI's first direction on 1600 numbers covered entities regulated by which bodies?",
+      "options": ["Only SEBI", "RBI, SEBI and PFRDA", "TRAI, CCI and CAG", "Only the RBI"],
+      "answer": 1,
+      "explanation": "Firms regulated by the RBI, SEBI and the pension regulator PFRDA had to use 1600 numbers; insurers were added by a later direction."
+    },
+    {
+      "id": "bank-call-series-1600-q11",
+      "difficulty": "medium",
+      "q": "In which month and year did TRAI issue its direction on 1600-series numbers?",
+      "options": ["March 2023", "November 2025", "January 2024", "July 2026"],
+      "answer": 1,
+      "explanation": "TRAI's direction of 19 November 2025 set staggered deadlines for different kinds of financial firms."
+    },
+    {
+      "id": "bank-call-series-1600-q12",
+      "difficulty": "medium",
+      "q": "Which group had the last deadline, 15 March 2026, to move to 1600 numbers?",
+      "options": ["Mutual funds", "Stockbrokers", "Commercial banks", "Large NBFCs"],
+      "answer": 1,
+      "explanation": "Stockbrokers were given until 15 March 2026, after banks, NBFCs and mutual funds."
+    },
+    {
+      "id": "bank-call-series-1600-q13",
+      "difficulty": "medium",
+      "q": "Insurers were brought under the 1600 rule by a TRAI direction of December 2025. Which regulator oversees insurers?",
+      "options": ["IRDAI", "SEBI", "PFRDA", "NABARD"],
+      "answer": 0,
+      "explanation": "The Insurance Regulatory and Development Authority of India regulates insurers, which the later TRAI direction brought under the 1600 rule."
+    },
+    {
+      "id": "bank-call-series-1600-q14",
+      "difficulty": "medium",
+      "q": "Which app does TRAI offer for Do-Not-Disturb settings and spam complaints?",
+      "options": ["BHIM app", "mAadhaar app", "TRAI DND app", "DigiLocker app"],
+      "answer": 2,
+      "explanation": "The TRAI DND app lets users block promotional calls and report spam; BHIM is a UPI app and DigiLocker stores documents."
+    },
+    {
+      "id": "bank-call-series-1600-q15",
+      "difficulty": "medium",
+      "q": "Why can 1600-series calls not be blocked through Do-Not-Disturb?",
+      "options": ["They carry service and transaction calls", "They are free international calls", "They are only used for advertising", "They are only used by the police"],
+      "answer": 0,
+      "explanation": "Service and transaction calls, such as fraud alerts from a bank, are meant to reach customers, so DND does not block them."
+    },
+    {
+      "id": "bank-call-series-1600-q16",
+      "difficulty": "medium",
+      "q": "A caller from a mobile number says he is from your bank's \"KYC team\" and must verify you at once. What should you do?",
+      "options": ["Install the app he suggests", "Pay a small fee to avoid a block", "Share your Aadhaar to verify", "Call the number on the bank's website"],
+      "answer": 3,
+      "explanation": "Hang up and contact the bank through numbers on its official website or branch, as the RBI advises for KYC calls."
+    },
+    {
+      "id": "bank-call-series-1600-q17",
+      "difficulty": "medium",
+      "q": "Where can you report a suspected fraud call claiming to be from a bank, if you have not lost money?",
+      "options": ["The DICGC", "Chakshu on Sanchar Saathi", "The RBI Ombudsman", "SEBI SCORES"],
+      "answer": 1,
+      "explanation": "Chakshu takes reports of suspected fraud calls and messages; money already lost goes to 1930."
+    },
+    {
+      "id": "bank-call-series-1600-q18",
+      "difficulty": "medium",
+      "q": "PFRDA, whose regulated firms must use 1600 numbers, oversees what?",
+      "options": ["Pension funds such as NPS", "Insurance companies", "Stock exchanges", "Telecom operators"],
+      "answer": 0,
+      "explanation": "The Pension Fund Regulatory and Development Authority regulates pension products such as the National Pension System."
+    },
+    {
+      "id": "bank-call-series-1600-q19",
+      "difficulty": "medium",
+      "q": "Which of these will a genuine bank caller never ask you for?",
+      "options": ["Your name", "Your preferred language", "Your OTP or CVV", "Whether you made a payment"],
+      "answer": 2,
+      "explanation": "Banks may confirm a payment with you, but they never ask for an OTP, CVV, PIN or password on a call."
+    },
+    {
+      "id": "bank-call-series-1600-q20",
+      "difficulty": "medium",
+      "q": "Which of these could be a genuine call from a bank's 1600-series number?",
+      "options": ["A request to install a screen-sharing app", "A demand for a \"KYC fee\"", "A request for your UPI PIN", "A check on whether you made a payment"],
+      "answer": 3,
+      "explanation": "Banks use 1600 numbers for service and transaction calls such as payment checks; they never ask for a PIN, a fee or a screen-sharing app."
+    },
+    {
+      "id": "bank-call-series-1600-q21",
+      "difficulty": "medium",
+      "q": "Which number should you use to report an incoming international call that shows an Indian number?",
+      "options": ["140", "1909", "1600", "1963"],
+      "answer": 3,
+      "explanation": "Such calls disguise their origin; 1963 and the Sanchar Saathi module take these reports."
+    },
+    {
+      "id": "bank-call-series-1600-q22",
+      "difficulty": "medium",
+      "q": "What does DND stand for in TRAI's rules on unwanted calls?",
+      "options": ["Direct Network Dialling", "Digital Number Database", "Do Not Disturb", "Dial Number Directory"],
+      "answer": 2,
+      "explanation": "Do-Not-Disturb preferences let users block promotional 140-series calls and messages."
+    },
+    {
+      "id": "bank-call-series-1600-q23",
+      "difficulty": "hard",
+      "q": "Since October 2024, promotional 140-series calls run on a DLT platform. What does DLT stand for?",
+      "options": ["Direct Line Telephony", "Dial-Linked Transfer", "Digital Licence Tracking", "Distributed Ledger Technology"],
+      "answer": 3,
+      "explanation": "TRAI's DLT system records registered businesses and their headers, making unregistered marketing easier to trace."
+    },
+    {
+      "id": "bank-call-series-1600-q24",
+      "difficulty": "hard",
+      "q": "By which date did co-operative banks and regional rural banks have to move to 1600 numbers?",
+      "options": ["1 April 2023", "1 October 2024", "1 July 2027", "1 March 2026"],
+      "answer": 3,
+      "explanation": "Other NBFCs, co-operative banks and regional rural banks had until 1 March 2026 under TRAI's staggered timeline."
+    },
+    {
+      "id": "bank-call-series-1600-q25",
+      "difficulty": "hard",
+      "q": "Under which Act was TRAI set up?",
+      "options": ["TRAI Act 1997", "Indian Telegraph Act 1885", "Telecommunications Act 2023", "Information Technology Act 2000"],
+      "answer": 0,
+      "explanation": "The Telecom Regulatory Authority of India Act of 1997 created TRAI as the independent regulator of telecom services."
+    },
+    {
+      "id": "bank-call-series-1600-q26",
+      "difficulty": "hard",
+      "q": "Where should you take a bank's phone number from, to call it back safely after a suspicious call?",
+      "options": ["The first search-engine result", "A link in the caller's SMS", "The bank's official website or card", "A social-media page in the bank's name"],
+      "answer": 2,
+      "explanation": "Official advisories warn that numbers found through search, maps or social media may be fake; use the bank's website, app or card."
+    },
+    {
+      "id": "bank-call-series-1600-q27",
+      "difficulty": "hard",
+      "q": "What does the RBI call frauds carried out by phone calls that impersonate bank, wallet or telecom staff?",
+      "options": ["Skimming", "Vishing", "Pharming", "Smishing"],
+      "answer": 1,
+      "explanation": "Vishing is voice phishing; smishing is phishing by SMS and skimming copies card data at ATMs."
+    },
+    {
+      "id": "bank-call-series-1600-q28",
+      "difficulty": "hard",
+      "q": "Which telecom security rules, notified in November 2024, were made under the Telecommunications Act 2023?",
+      "options": ["Unsolicited Commercial Rules", "Mobile Number Portability Rules", "Spectrum Auction Rules", "Telecom Cyber Security Rules"],
+      "answer": 3,
+      "explanation": "The Telecommunications (Telecom Cyber Security) Rules 2024 were notified on 21 November 2024 under the new Act."
+    },
+    {
+      "id": "bank-call-series-1600-q29",
+      "difficulty": "hard",
+      "q": "Which RBI step, alongside the 1600 numbers, helps customers tell real bank channels from fakes online?",
+      "options": ["New ATM PIN lengths", "A new bank account format", "The .bank.in website domain", "Fresh cheque book designs"],
+      "answer": 2,
+      "explanation": "The RBI required banks to move their websites to .bank.in by 31 October 2025, so look-alike sites stand out."
+    },
+    {
+      "id": "bank-call-series-1600-q30",
+      "difficulty": "hard",
+      "q": "By which date did mutual funds and asset management companies have to move service calls to 1600 numbers?",
+      "options": ["1 October 2025", "15 February 2026", "1 January 2026", "15 March 2026"],
+      "answer": 1,
+      "explanation": "Mutual funds and AMCs had until 15 February 2026 under TRAI's staggered timeline for financial firms."
+    }
+  ]
+}

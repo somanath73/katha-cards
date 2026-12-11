@@ -28,18 +28,18 @@
     {
       "id": "karpura-q04",
       "difficulty": "easy",
-      "q": "What is camphor called in Hindi?",
-      "options": ["Kumkum", "Kapoor", "Kasturi", "Kesar"],
+      "q": "Besides its use in worship, camphor is often kept among stored clothes to keep away what?",
+      "options": ["Creases", "Insects", "Dust", "Damp"],
       "answer": 1,
-      "explanation": "Kapoor, from the Sanskrit karpura, is the white crystalline substance lit at the end of the pooja."
+      "explanation": "The strong smell of camphor repels moths and other insects, so camphor tablets are often tucked among stored clothes and in cupboards."
     },
     {
       "id": "karpura-q05",
       "difficulty": "easy",
-      "q": "Camphor is obtained from the wood of which tree?",
-      "options": ["The camphor laurel", "The neem", "The sandalwood", "The peepal"],
+      "q": "Natural camphor is distilled from the wood of a tree of which plant family?",
+      "options": ["The laurel family", "The mahogany family", "The sandalwood family", "The fig family"],
       "answer": 0,
-      "explanation": "Natural camphor is distilled from the wood of the camphor laurel, though much of it today is made synthetically."
+      "explanation": "Natural camphor is distilled from the wood of the camphor tree, a member of the laurel family, though much of it today is made synthetically."
     },
     {
       "id": "karpura-q06",
@@ -180,7 +180,7 @@
     {
       "id": "karpura-q23",
       "difficulty": "hard",
-      "q": "Camphor laurel belongs to which genus, shared with cinnamon?",
+      "q": "The camphor tree belongs to which genus, shared with cinnamon?",
       "options": ["Cinnamomum", "Aegle", "Ocimum", "Santalum"],
       "answer": 0,
       "explanation": "Cinnamomum camphora is the camphor laurel, a relative of the cinnamon trees."
@@ -239,7 +239,7 @@
       "q": "Which Uttarakhand town on the Ganga is known for the evening Ganga Aarti at Triveni Ghat and Parmarth Niketan?",
       "options": ["Badrinath", "Rishikesh", "Devprayag", "Gangotri"],
       "answer": 1,
-      "explanation": "Rishikesh, below Haridwar, holds a popular evening Ganga Aarti with lamps and hymns on the river bank."
+      "explanation": "Rishikesh, upstream of Haridwar, holds a popular evening Ganga Aarti with lamps and hymns on the river bank."
     }
   ]
 }

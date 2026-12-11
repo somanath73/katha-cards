@@ -1,0 +1,245 @@
+{
+  "cardId": "video-call-blackmail",
+  "questions": [
+    {
+      "id": "video-call-blackmail-q01",
+      "difficulty": "easy",
+      "q": "In video-call blackmail, what does the stranger threaten to do unless paid?",
+      "options": ["Send a recorded clip to family", "Post a fake loan in their name", "Report the victim's bank account", "Cancel the victim's SIM card"],
+      "answer": 0,
+      "explanation": "The caller records the call, then threatens to send a compromising clip to family and friends unless money is paid."
+    },
+    {
+      "id": "video-call-blackmail-q02",
+      "difficulty": "easy",
+      "q": "What is the official advice to a person being blackmailed after a recorded video call?",
+      "options": ["Pay once to end it", "Pay only if they show proof", "Do not pay", "Pay half and negotiate"],
+      "answer": 2,
+      "explanation": "Official advice is clear: do not pay, keep the evidence, block the account and report the threat to the police."
+    },
+    {
+      "id": "video-call-blackmail-q03",
+      "difficulty": "easy",
+      "q": "Who sometimes calls the victim after the first threat, to add pressure?",
+      "options": ["A genuine court clerk", "Fake \"police\" officers", "The victim's bank manager", "A telecom engineer"],
+      "answer": 1,
+      "explanation": "Follow-up calls from people posing as police or other officials are part of the pressure; real police do not settle cases for money over the phone."
+    },
+    {
+      "id": "video-call-blackmail-q04",
+      "difficulty": "easy",
+      "q": "Police warn people against accepting what, to avoid this kind of blackmail?",
+      "options": ["Video calls from unknown numbers", "Emails from their own bank", "Voice calls from saved contacts", "Text messages from the operator"],
+      "answer": 0,
+      "explanation": "Police advice issued in November 2025 is not to accept video calls from unknown numbers, the usual start of this scam."
+    },
+    {
+      "id": "video-call-blackmail-q05",
+      "difficulty": "easy",
+      "q": "On which website can video-call blackmail be reported online?",
+      "options": ["rbi.org.in", "sebi.gov.in", "cybercrime.gov.in", "uidai.gov.in"],
+      "answer": 2,
+      "explanation": "The National Cyber Crime Reporting Portal takes such complaints, and money already paid should also be reported on 1930."
+    },
+    {
+      "id": "video-call-blackmail-q06",
+      "difficulty": "easy",
+      "q": "What should the target do with chats, numbers and the blackmailer's messages?",
+      "options": ["Keep them as evidence", "Delete them at once", "Send them back to the caller", "Forward them to friends"],
+      "answer": 0,
+      "explanation": "Screenshots, phone numbers, profile links and any payment details help police trace the people behind the threat."
+    },
+    {
+      "id": "video-call-blackmail-q07",
+      "difficulty": "easy",
+      "q": "After saving the evidence, what should the target do with the blackmailer's account?",
+      "options": ["Block it", "Send a payment", "Add it to a group", "Keep chatting"],
+      "answer": 0,
+      "explanation": "Blocking cuts off the pressure; the account can also be reported to the platform and to the police."
+    },
+    {
+      "id": "video-call-blackmail-q08",
+      "difficulty": "easy",
+      "q": "Which national helpline should be called if money has already been paid to a video-call blackmailer?",
+      "options": ["1909", "14422", "139", "1930"],
+      "answer": 3,
+      "explanation": "1930 is the national cyber-fraud helpline; quick reports give banks a chance to hold money that has been sent."
+    },
+    {
+      "id": "video-call-blackmail-q09",
+      "difficulty": "easy",
+      "q": "How does video-call blackmail usually begin?",
+      "options": ["A video call from a stranger", "A visit from a courier", "An ATM receipt", "A letter from a bank"],
+      "answer": 0,
+      "explanation": "The stranger makes contact online, then starts a video call that is recorded and later used for threats."
+    },
+    {
+      "id": "video-call-blackmail-q10",
+      "difficulty": "easy",
+      "q": "Demanding money by threatening to share a recorded clip is a form of which crime?",
+      "options": ["Counterfeiting", "Extortion", "Insider trading", "Forgery"],
+      "answer": 1,
+      "explanation": "Extortion means obtaining money by threats; it is a crime whoever the victim is, which is why victims should report rather than pay."
+    },
+    {
+      "id": "video-call-blackmail-q11",
+      "difficulty": "medium",
+      "q": "What name do police and officials often use for this kind of online blackmail?",
+      "options": ["Skimming", "Vishing", "Sextortion", "Smishing"],
+      "answer": 2,
+      "explanation": "The term covers threats to share private images or edited clips unless paid; smishing and vishing are SMS and phone frauds."
+    },
+    {
+      "id": "video-call-blackmail-q12",
+      "difficulty": "medium",
+      "q": "A CERT-In advisory on this kind of online blackmail tells users to watch out for what on social media?",
+      "options": ["Government handles", "Verified business pages", "Bank customer-care pages", "Fake profiles"],
+      "answer": 3,
+      "explanation": "Blackmailers often contact targets through fake profiles, so CERT-In advises care with unknown accounts and private content."
+    },
+    {
+      "id": "video-call-blackmail-q13",
+      "difficulty": "medium",
+      "q": "A caller claiming to be a cyber police officer says the case will be closed if you pay. What should you do?",
+      "options": ["Hang up and report the call", "Pay after they send an ID photo", "Pay to close the case quickly", "Ask for a discount on the amount"],
+      "answer": 0,
+      "explanation": "Real police do not close cases for payment over the phone; such calls are part of the same extortion attempt."
+    },
+    {
+      "id": "video-call-blackmail-q14",
+      "difficulty": "medium",
+      "q": "In a May 2024 advisory, which body said that the CBI, ED and police do not arrest people through video calls?",
+      "options": ["Telecom Regulatory Authority of India", "Indian Cyber Crime Coordination Centre", "National Payments Corporation of India", "Securities and Exchange Board of India"],
+      "answer": 1,
+      "explanation": "The I4C advisory came amid fake arrest calls, a tactic also used in the follow-up stage of video-call blackmail."
+    },
+    {
+      "id": "video-call-blackmail-q15",
+      "difficulty": "medium",
+      "q": "According to CERT-In's 2024 advisory, which apps do real government agencies not use for official communication?",
+      "options": ["Their official websites", "Official email domains", "Registered post", "WhatsApp or Skype"],
+      "answer": 3,
+      "explanation": "Genuine agencies use formal channels; a \"police officer\" making demands over WhatsApp or Skype is a warning sign."
+    },
+    {
+      "id": "video-call-blackmail-q16",
+      "difficulty": "medium",
+      "q": "The fake officials who call after video-call blackmail use the same pressure as which other scam on this deck?",
+      "options": ["Card skimming", "Digital arrest scam", "Pump and dump", "SIM swap fraud"],
+      "answer": 1,
+      "explanation": "In digital arrest scams, callers pose as police or other officials and demand money to \"clear your name\"."
+    },
+    {
+      "id": "video-call-blackmail-q17",
+      "difficulty": "medium",
+      "q": "Which three-step advice did the Prime Minister give in Mann Ki Baat in October 2024 against fake-official calls?",
+      "options": ["Wait, Watch, Respond", "Save, Share, Report", "Call, Pay, Forget", "Stop, Think, Take Action"],
+      "answer": 3,
+      "explanation": "In the 27 October 2024 episode he said \"digital arrest\" does not exist in law and advised people to stop, think and take action."
+    },
+    {
+      "id": "video-call-blackmail-q18",
+      "difficulty": "medium",
+      "q": "What do real investigating agencies never do, according to CERT-In's 2024 advisory?",
+      "options": ["Give you a case number", "Pressure you to send money at once", "Send written notices", "Ask you to visit a station"],
+      "answer": 1,
+      "explanation": "Real agencies follow legal procedure; a demand for immediate payment is a clear mark of a fraudster posing as an official."
+    },
+    {
+      "id": "video-call-blackmail-q19",
+      "difficulty": "medium",
+      "q": "Besides the police, to whom can the blackmailer's account be reported so that it can be taken down?",
+      "options": ["The victim's employer", "The social media platform", "The mobile phone maker", "The victim's bank"],
+      "answer": 1,
+      "explanation": "Platforms can suspend accounts used for blackmail, which also helps protect other people being targeted."
+    },
+    {
+      "id": "video-call-blackmail-q20",
+      "difficulty": "medium",
+      "q": "Which body runs cybercrime.gov.in, where such blackmail is reported?",
+      "options": ["Intelligence Bureau", "Central Bureau of Investigation", "National Investigation Agency", "Indian Cyber Crime Coordination Centre"],
+      "answer": 3,
+      "explanation": "The Indian Cyber Crime Coordination Centre (I4C), under the Home Ministry, runs the portal and the 1930 helpline."
+    },
+    {
+      "id": "video-call-blackmail-q21",
+      "difficulty": "medium",
+      "q": "What kind of content does CERT-In's advisory warn against sharing on calls or social media?",
+      "options": ["Public news articles", "Recipes and cooking videos", "Intimate or private content", "Holiday photos with friends"],
+      "answer": 2,
+      "explanation": "CERT-In advises never sharing intimate or private content with online contacts, since it can be recorded and used to threaten."
+    },
+    {
+      "id": "video-call-blackmail-q22",
+      "difficulty": "medium",
+      "q": "The national cybercrime portal lets complaints about crimes against women and children be filed in what special way?",
+      "options": ["Only by post", "Anonymously", "Only through a lawyer", "Only in person"],
+      "answer": 1,
+      "explanation": "Such complaints can be filed and tracked online without giving the complainant's name, which helps people who fear embarrassment."
+    },
+    {
+      "id": "video-call-blackmail-q23",
+      "difficulty": "hard",
+      "q": "In which year was the National Cyber Crime Reporting Portal, cybercrime.gov.in, launched as a pilot?",
+      "options": ["2014", "2019", "2022", "2016"],
+      "answer": 1,
+      "explanation": "The portal launched on 30 August 2019; a 2018 predecessor covered only child sexual abuse material and crimes against women."
+    },
+    {
+      "id": "video-call-blackmail-q24",
+      "difficulty": "hard",
+      "q": "In which year did 1930 replace 155260 as the national cyber-fraud helpline?",
+      "options": ["2024", "2020", "2022", "2019"],
+      "answer": 2,
+      "explanation": "The Home Ministry told the Rajya Sabha in April 2022 that 1930 had replaced 155260, which had been soft-launched in April 2021."
+    },
+    {
+      "id": "video-call-blackmail-q25",
+      "difficulty": "hard",
+      "q": "Which agency did the Supreme Court make the main investigator of digital arrest scams across India on 1 December 2025?",
+      "options": ["Serious Fraud Investigation Office", "National Investigation Agency", "Enforcement Directorate", "Central Bureau of Investigation"],
+      "answer": 3,
+      "explanation": "In its own case on digital arrest frauds, the Court asked the CBI to lead a pan-India probe, including into the role of bank officials."
+    },
+    {
+      "id": "video-call-blackmail-q26",
+      "difficulty": "hard",
+      "q": "Besides losing money, why is paying a video-call blackmailer discouraged?",
+      "options": ["Paying usually brings further demands", "Paying is itself a punishable offence", "Paying makes the clip public at once", "Paying cancels any police complaint"],
+      "answer": 0,
+      "explanation": "A payment shows the blackmailer the target will pay, so demands tend to continue; official advice is to stop contact, keep evidence and report."
+    },
+    {
+      "id": "video-call-blackmail-q27",
+      "difficulty": "hard",
+      "q": "You receive a threatening video call but have paid nothing. Where can you report the suspicious number to the telecom department?",
+      "options": ["Chakshu on Sanchar Saathi", "SEBI's SCORES portal", "The RBI Ombudsman", "RBI's Sachet portal"],
+      "answer": 0,
+      "explanation": "Chakshu takes reports of suspected fraud calls and messages, which helps the telecom department act against numbers misused for crime."
+    },
+    {
+      "id": "video-call-blackmail-q28",
+      "difficulty": "hard",
+      "q": "According to the Home Ministry in March 2025, which messaging accounts had I4C blocked in large numbers for use in digital arrest calls?",
+      "options": ["Signal accounts", "Email inboxes", "WhatsApp accounts", "Telegram channels"],
+      "answer": 2,
+      "explanation": "The ministry told the Rajya Sabha that I4C had blocked tens of thousands of WhatsApp accounts and thousands of Skype IDs used for such calls."
+    },
+    {
+      "id": "video-call-blackmail-q29",
+      "difficulty": "hard",
+      "q": "In the PM's 27 October 2024 Mann Ki Baat, what did he say about \"digital arrest\"?",
+      "options": ["It lasts at most a day", "It applies only to tax cases", "No such system exists in law", "It needs a magistrate's order"],
+      "answer": 2,
+      "explanation": "He said there is no system like digital arrest in law, so any caller claiming to hold someone under it is a fraudster."
+    },
+    {
+      "id": "video-call-blackmail-q30",
+      "difficulty": "hard",
+      "q": "Which ministry does the Indian Cyber Crime Coordination Centre, which runs 1930, belong to?",
+      "options": ["Women and Child Development", "Electronics and IT", "Law and Justice", "Home Affairs"],
+      "answer": 3,
+      "explanation": "I4C is an attached office of the Ministry of Home Affairs and was inaugurated in January 2020."
+    }
+  ]
+}

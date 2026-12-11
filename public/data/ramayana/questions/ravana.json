@@ -228,18 +228,18 @@
     {
       "id": "ravana-q29",
       "difficulty": "hard",
-      "q": "Where in Ravana's body did Rama strike the fatal arrow to finally kill him?",
-      "options": ["His heart's navel region", "His throat", "His forehead", "His foot"],
+      "q": "In Valmiki's Ramayana, where in Ravana's body did Rama's fatal arrow strike?",
+      "options": ["His heart", "His throat", "His forehead", "His foot"],
       "answer": 0,
-      "explanation": "Rama's Brahmastra struck Ravana's navel, said to hold the nectar that sustained his life."
+      "explanation": "Valmiki says Rama's Brahmastra pierced Ravana's heart; the story of nectar hidden in his navel belongs to later retellings."
     },
     {
       "id": "ravana-q30",
       "difficulty": "hard",
-      "q": "Which conqueror-king is Ravana famously recorded as having once defeated and imprisoned, the ruler of the celestials?",
-      "options": ["Yama, lord of death", "Indra, king of the gods", "Varuna, lord of waters", "Kubera alone"],
+      "q": "Ravana's war on the heavens ended with which god being captured and carried off to Lanka by Ravana's son?",
+      "options": ["Yama, lord of death", "Indra, king of the gods", "Varuna, lord of waters", "Kubera, lord of wealth"],
       "answer": 1,
-      "explanation": "Ravana's son captured Indra, king of the gods, earning the son the title Indrajit ('conqueror of Indra')."
+      "explanation": "Ravana's son Meghanada captured Indra, king of the gods, and took him to Lanka, earning the title Indrajit ('conqueror of Indra')."
     }
   ]
 }

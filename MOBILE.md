@@ -13,49 +13,179 @@ Apple and Google **require** digital goods to use their in‑app purchase system
 so the native builds sell Premium through **RevenueCat** (StoreKit / Play
 Billing) instead of Stripe. The switch is automatic at runtime
 (`Capacitor.isNativePlatform()` in `src/lib/iap.js` + `src/lib/premium.js`).
+The store builds have no accounts and no web payment link.
+
+Nothing here has been built or run on a phone yet: this PC has no Mac and no
+Android tools. The first Codemagic builds and the first TestFlight / internal
+test installs are the real test.
 
 ---
 
 ## What's already done (code side)
 
 - `capacitor.config.json` — appId `com.kathacards.app`, dark splash.
-- `ios/` and `android/` native projects generated, with all plugins linked
-  (App, StatusBar, SplashScreen, RevenueCat).
-- App icons + light/dark splash generated into both projects from
-  `public/icon-512.png` (regenerate with `npm run cap:assets`).
-- Native IAP flow (`src/lib/iap.js`) wired into `usePremium`; paywall shows a
-  native **Restore purchases** button + auto‑renew disclosure + Terms/Privacy.
-- `public/privacy.html` and `public/terms.html` (review before publishing).
+- `ios/` and `android/` native projects, with all plugins linked (App,
+  StatusBar, SplashScreen, RevenueCat). Version 1.0.
+- App icons + splash in both projects (regenerate with `npm run cap:assets`).
+- `codemagic.yaml` — two build workflows, **iOS – TestFlight** and
+  **Android – Play internal**. Each stamps the build with a rising build number,
+  and the Android one signs the release with the keystore you upload to Codemagic.
+- Purchases (`src/lib/iap.js`): buy, restore, and the price shown is the store's
+  own price for the buyer's country. The paywall has **Restore purchases**, the
+  auto‑renew wording and Terms / Privacy links.
+- `public/privacy.html`, `public/terms.html`, `public/support.html`.
+- Store text in `STORE-LISTING.md`; six iPhone screenshots in
+  `store-assets/screenshots/ios/`.
 
-Until a RevenueCat key is set, native **Upgrade** unlocks locally for testing
-(same as the web test mode).
-
----
-
-## 0. Prerequisites
-
-- **Apple Developer Program** ($99/yr) — you have this. ✅
-- **Google Play Developer** ($25 one‑time) — create at play.google.com/console.
-- **iOS builds need macOS + Xcode.** You're on Windows, so use either:
-  - a Mac (or rented cloud Mac), or
-  - **[Codemagic](https://codemagic.io)** / Ionic Appflow CI — builds & signs
-    iOS from this repo with no local Mac. Recommended for you.
-- **Android builds** work on Windows: install **Android Studio** (gives the SDK
-  + JDK), then `npm run cap:android`.
+Until a RevenueCat key is set in `src/lib/iap.js`, the store build unlocks
+Premium **for free** and says payments are not connected. Do not send a build
+like that for review.
 
 ---
 
-## 1. Confirm the bundle ID *before* creating store records
+## Prices by country
 
-Default is `com.kathacards.app`. To change it, do it now (it's permanent once an
-app record exists):
+| Where | United States | India | Other countries |
+| --- | --- | --- | --- |
+| App Store | $1.00 | ₹99 | Apple's converted price (editable per country) |
+| Google Play | $1.00 | ₹99 | Google's converted price (editable per country) |
+| Website (Stripe) | $1.00 | ₹99 | $1.00 |
 
-1. Edit `appId` in `capacitor.config.json`.
-2. `rm -rf ios android` then `npx cap add ios && npx cap add android && npm run cap:sync`.
+- **Store apps.** You set the prices in each store (steps A5 and G6). The app
+  asks the store for the price and shows exactly that, in the buyer's currency.
+- **Website.** `BILLING.price` (`$1`) and `BILLING.localPrices` (`IN: '₹99'`) in
+  `src/lib/premium.js` are what the site *shows*; India is recognised by the
+  device's time zone. What a buyer is *charged* is the Stripe price behind the
+  payment link. For the two to agree, that Stripe price must be **USD 1.00 with
+  INR 99 added as a second currency** (Stripe: open the product, add a price, use
+  "add another currency"). Stripe then shows rupees to buyers in India by itself.
+  A Stripe price cannot be edited once made, so this is a new price; point the
+  payment link at it, and if the link's address changes, put the new address in
+  `BILLING.paymentLink`.
+- To see what a buyer in India gets, open the payment link with
+  `?prefilled_email=test%2Blocation_IN%40example.com` added to it. Look only; do
+  not pay.
 
 ---
 
-## 2. Daily build commands
+## Publishing, step by step
+
+Menu names in these consoles change now and then; take the nearest match.
+
+### Before either store
+
+1. **Merge the work into `main`.** Codemagic builds from GitHub.
+2. **RevenueCat** — make a free account at revenuecat.com and a project named
+   Katha Cards. It connects the app to both stores' subscriptions.
+3. **Codemagic** — sign up at codemagic.io with GitHub and add the
+   `katha-cards` repository. It reads `codemagic.yaml` from the repository.
+
+### Apple App Store
+
+- **A1. Membership.** Apple Developer Program, $99 a year (you have this).
+- **A2. App ID.** developer.apple.com → Account → Certificates, Identifiers &
+  Profiles → Identifiers → add an App ID with the bundle ID
+  `com.kathacards.app`.
+- **A3. App record.** appstoreconnect.apple.com → Apps → New App: iOS, name
+  Katha Cards, language English (U.S.), that bundle ID, any SKU (`kathacards`).
+- **A4. Paid Apps agreement.** App Store Connect → Business: accept the Paid
+  Apps agreement and add your bank and tax details. Subscriptions cannot be
+  sold or tested until it is active.
+- **A5. The subscription.** In the app → Subscriptions: make a group (Premium),
+  then a subscription with product ID `katha_premium_monthly`, duration 1 month.
+  Price: choose United States and $1.00 (under "See Additional Prices" if it is
+  not in the short list). Then, in the list of countries, change India to ₹99.
+  Add a display name and description, and a screenshot of the Premium screen
+  for the reviewer.
+- **A6. Two keys** (App Store Connect → Users and Access → Integrations). Each
+  downloads once as a `.p8` file; keep both safe and never put them in the
+  repository.
+  - *App Store Connect API* key with App Manager access → for Codemagic. Note
+    its Key ID and the Issuer ID.
+  - *In‑App Purchase* key → for RevenueCat.
+- **A7. RevenueCat.** Add an App Store app (bundle ID, the In‑App Purchase key).
+  Add the product `katha_premium_monthly`. Make an Entitlement named exactly
+  **`premium`** and attach the product. Put the product in the current
+  Offering as its monthly package. Copy the **public** Apple SDK key (`appl_…`)
+  into `iosApiKey` in `src/lib/iap.js`, then commit and push.
+- **A8. Codemagic signing.** Team settings → Team integrations → Developer
+  Portal → Manage keys: add the App Store Connect API key and name it exactly
+  **`KathaCards_ASC`**. Then codemagic.yaml settings → Code signing identities:
+  add a distribution certificate (iOS certificates) and the App Store
+  provisioning profile for `com.kathacards.app` (iOS provisioning profiles; make
+  the profile at developer.apple.com → Profiles first if none is offered).
+- **A9. Build.** Codemagic → Start new build → workflow **iOS – TestFlight**,
+  branch `main`. The build lands in App Store Connect → TestFlight. Answer the
+  encryption question there (the app only uses ordinary HTTPS).
+- **A10. Test on an iPhone.** Install the TestFlight app, add yourself as a
+  tester, and make a sandbox tester (Users and Access → Sandbox) so buying costs
+  nothing. Check: decks and pictures, the three languages, Go Premium, Restore
+  purchases, the Terms and Privacy links, and that the price shown is the
+  store's.
+- **A11. The listing.** On the version page: screenshots, description,
+  keywords, support and privacy addresses (all in `STORE-LISTING.md`), the build,
+  and under In‑App Purchases and Subscriptions the subscription from A5 (the
+  first one has to go in with a version). Fill in App Privacy and the age
+  rating. The project targets iPhone and iPad, so Apple also asks for 13‑inch
+  iPad screenshots (2064×2752), which are not made yet; setting the Xcode
+  project to iPhone only removes that.
+- **A12. Submit for review.** Usually one to three days.
+
+### Google Play
+
+- **G1. Account.** play.google.com/console, $25 once, with identity checks. A
+  *personal* account made after 13 November 2023 must run a closed test with at
+  least 12 testers for 14 days in a row before it may publish (G10). An
+  organisation account does not have that rule.
+- **G2. Upload keystore.** Needs Java's `keytool` (installing Android Studio
+  gives you one). Run this, choose the passwords yourself, and keep the file and
+  the passwords for good:
+
+  ```bash
+  keytool -genkey -v -keystore kathacards-upload.keystore -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias kathacards
+  ```
+
+  In Codemagic → Team settings → codemagic.yaml settings → Code signing
+  identities → Android keystores: upload it with the reference name exactly
+  **`KathaCardsKeystore`**. Never put the keystore in the repository.
+- **G3. Create the app.** Play Console → Create app: Katha Cards, English,
+  Game, Free.
+- **G4. Service account.** Google Cloud Console → IAM & Admin → create a service
+  account and a JSON key for it. Play Console → Users and permissions → invite
+  that account's address, with access to this app's releases and, for
+  RevenueCat, to its orders, subscriptions and financial data. In Codemagic, add
+  the JSON as a secret variable named `GCLOUD_SERVICE_ACCOUNT_CREDENTIALS` in a
+  variable group named **`google_play`**. Google can take a day before a new
+  key works.
+- **G5. First build, by hand.** Codemagic → Start new build → workflow
+  **Android – Play internal**. Google takes an app's very first upload only by
+  hand, so the build's publishing step fails this once: download the `.aab` from
+  the build's artifacts and upload it in Play Console → Testing → Internal
+  testing → Create new release. Later builds upload themselves, as drafts.
+- **G6. The subscription.** Play Console → Monetize → Subscriptions (needs a
+  payments profile and the build from G5): product ID `katha_premium_monthly`,
+  a base plan `monthly` that renews every month. Set the price to $1.00 for the
+  United States and change India to ₹99. Activate it.
+- **G7. RevenueCat.** Add a Play Store app (package `com.kathacards.app`, the
+  JSON key from G4). Add the product, attach it to the entitlement `premium`
+  and to the same Offering's monthly package. Copy the **public** Google SDK key
+  (`goog_…`) into `androidApiKey` in `src/lib/iap.js`, commit, push, build again.
+- **G8. Test.** Play Console → Setup → License testing: add your Gmail address
+  so buying costs nothing. Install from the internal test link and check the
+  same things as in A10.
+- **G9. The listing and the forms.** Store listing: text from
+  `STORE-LISTING.md`, the 512×512 icon, a **1024×500 feature graphic** and at
+  least two phone screenshots no taller than 2:1 (neither is made yet; the
+  iPhone set is too tall). App content: privacy policy address, no ads, no
+  sign‑in needed, content rating, target age 13 and over, Data safety.
+- **G10. Closed test, then production.** Testing → Closed testing: add 12 or
+  more testers' Gmail addresses and send them the opt‑in link; they must stay
+  opted in for 14 days. Then apply for production access on the Dashboard and,
+  once granted, make a production release.
+
+---
+
+## Daily build commands (with a Mac or Android Studio)
 
 ```bash
 npm run cap:sync       # build web (native mode) + copy into ios/ and android/
@@ -64,103 +194,34 @@ npm run cap:ios        # sync, then open Xcode   (Mac only)
 npm run cap:assets     # regenerate icons/splash after changing assets/logo.png
 ```
 
-Run `npm run cap:sync` after **every** web code change before building native.
+Codemagic runs the build and sync itself; these are only for building on your
+own machine.
 
 ---
 
-## 3. Turn on real in‑app purchases (the important part)
+## Compliance forms
 
-### 3a. Create the subscription product
-
-- **App Store Connect** → your app → Subscriptions → create an
-  **auto‑renewable subscription**, e.g. product id `katha_premium_monthly`,
-  price $0.99/month. Add a localized display name + description.
-- **Google Play Console** → Monetize → Subscriptions → create the matching
-  subscription with the same idea.
-
-### 3b. RevenueCat
-
-1. Create a free [RevenueCat](https://www.revenuecat.com) account, add the app
-   for both platforms.
-2. Add the App Store & Play products to RevenueCat.
-3. Create an **Entitlement** with identifier **`premium`** and attach the
-   products to a **Current Offering**.
-4. Copy the **public SDK keys** (Apple `appl_…`, Google `goog_…`).
-
-### 3c. Paste the keys
-
-In `src/lib/iap.js`:
-
-```js
-export const IAP = {
-  iosApiKey: 'appl_xxxxxxxx',
-  androidApiKey: 'goog_xxxxxxxx',
-  entitlementId: 'premium', // must match the RevenueCat entitlement id
-}
-```
-
-Then `npm run cap:sync` and rebuild. Native Upgrade now charges through the
-store and the entitlement is verified on launch + restore. (If the entitlement
-id is something other than `premium`, change it here too.)
-
-> Tip: test purchases with a StoreKit sandbox tester (iOS) / license tester
-> (Android) before submitting — real money is not charged in sandbox.
-
----
-
-## 4. Store listing assets
-
-- **iOS**: 1024×1024 marketing icon (auto‑generated, opaque ✅), screenshots for
-  6.7" and 6.5" iPhones (and iPad if you enable it).
-- **Android**: 512×512 icon ✅, **1024×500 feature graphic** (still to make),
-  phone + tablet screenshots.
-- Short + full description, keywords, category: Education / Trivia.
-- Capture screenshots from your six live decks (the card flip + quiz reveal show
-  well).
-
----
-
-## 5. Compliance forms (block submission if missing)
-
-- **Privacy Policy URL** — host `privacy.html`. Once pushed it's live at
-  `https://somanath73.github.io/katha-cards/privacy.html`. Use that URL in both
-  consoles. Terms: `…/terms.html`.
-- **Apple privacy “nutrition” labels** — declare: email (optional, for
-  restore/accounts), a device identifier, and purchase data. No tracking/ads.
-- **Google Play Data safety** — same disclosures.
-- **Age rating** — complete Apple's and Google's IARC questionnaires (this is a
-  general‑audience educational trivia app).
-- The paywall already shows price, auto‑renew terms, and Terms/Privacy links —
-  Apple requires these on subscription screens.
-
-## 6. Apple‑specific rules to know
-
-- **Restore Purchases** button — present in the paywall (native mode). ✅
-- **Sign in with Apple** — only required if you also offer a *social* login. The
-  current email magic‑link (accounts mode, dormant) does not trigger this. If you
-  enable Google/Facebook login later, you must add Sign in with Apple.
-- **Account deletion in‑app** — required only if you ship accounts mode. The
-  static/native build has no accounts, so this doesn't apply yet.
-- **Guideline 4.2 (minimum functionality)** — a thin web wrapper gets rejected.
-  This build uses native IAP, native splash/status bar, and ships offline static
-  content, which satisfies it.
-
-## 7. Test tracks before production
-
-- **iOS** — upload a build to **TestFlight**, test the purchase + restore in
-  sandbox, then submit for review (~1–3 days).
-- **Android** — new personal developer accounts must run **closed testing with
-  12+ testers for 14 days** before production is unlocked. Start this early.
+- **Privacy policy:** `https://somanath73.github.io/katha-cards/privacy.html`.
+  **Terms:** `…/terms.html`. **Support:** `…/support.html`.
+- **Apple App Privacy / Google Data safety.** The store builds have no accounts
+  and no ads. RevenueCat keeps the purchase history to check the subscription;
+  its guides "Apple App Privacy" and "Google Play's Data Safety" list the exact
+  answers to give.
+- **Age rating:** both stores' questionnaires; a general‑audience trivia game.
+- **Sign in with Apple** and **in‑app account deletion** apply only to apps with
+  accounts. The store builds have none.
 
 ---
 
 ## Gotchas
 
-- Always `npm run cap:sync` after web changes — native uses a *copied* snapshot
-  of `dist/`, not your live source.
-- The web GitHub Pages deploy is unchanged (`npm run build` → `/katha-cards/`).
-  Don't deploy a `dist/` left over from `build:native` (root paths); the CI
-  rebuilds correctly, so this only matters for manual local deploys.
-- iOS uses Swift Package Manager (no CocoaPods needed), so `cap add ios` works
-  from Windows; you still need a Mac/CI to compile and sign.
-- Commit `ios/` and `android/` to the repo so cloud CI (Codemagic) can build.
+- The bundle ID `com.kathacards.app` is permanent once a store record exists.
+  To change it first: edit `appId` in `capacitor.config.json`, delete `ios/` and
+  `android/`, then `npx cap add ios && npx cap add android && npm run cap:sync`.
+- Native uses a *copied* snapshot of `dist/`, not the live source: a web change
+  reaches the phones only through a new build.
+- The Codemagic build needs Node 22 and, for Android, Java 21 (set in
+  `codemagic.yaml`); the GitHub Pages deploy is separate and unchanged.
+- iOS uses Swift Package Manager (no CocoaPods), so `cap add ios` works from
+  Windows; compiling and signing still need a Mac or Codemagic.
+- `ios/` and `android/` are committed so Codemagic can build them.

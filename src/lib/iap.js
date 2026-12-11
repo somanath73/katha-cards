@@ -10,7 +10,7 @@
 // first, and the RevenueCat SDK is only dynamically imported on a real device.
 //
 // TO ACTIVATE (see MOBILE.md):
-//   1. Create the $0.99/month auto-renewing subscription in App Store Connect and
+//   1. Create the $1/month auto-renewing subscription in App Store Connect and
 //      Google Play Console.
 //   2. Add the app in RevenueCat, attach the product to an Offering, and define
 //      an Entitlement (default id below: "premium").
@@ -65,14 +65,35 @@ export async function isPremiumNative() {
   return hasEntitlement(customerInfo)
 }
 
+// What "Go Premium" sells: the first package of the current Offering in
+// RevenueCat. getOfferings() answers with the offerings themselves ({ all,
+// current }), not wrapped in a key the way getCustomerInfo() is.
+async function premiumPackage() {
+  await configureIAP()
+  const Purchases = await sdk()
+  const offerings = await Purchases.getOfferings()
+  return offerings?.current?.availablePackages?.[0] || null
+}
+
+// The price the store will charge, worded by the store for the buyer's country
+// ("$1.00", "₹89.00"). Null while purchases are not connected or the store can't
+// be asked; the caller then shows the app's own figure (premium.js, displayPrice).
+export async function premiumPriceNative() {
+  if (!iapConfigured()) return null
+  try {
+    const pkg = await premiumPackage()
+    return pkg?.product?.priceString || null
+  } catch {
+    return null
+  }
+}
+
 // Buy Premium through the App Store / Play. Throws on real errors; the caller
 // distinguishes a user cancel via the thrown error's userCancelled flag.
 export async function purchasePremiumNative() {
-  await configureIAP()
-  const Purchases = await sdk()
-  const { offerings } = await Purchases.getOfferings()
-  const pkg = offerings?.current?.availablePackages?.[0]
+  const pkg = await premiumPackage()
   if (!pkg) throw new Error('No RevenueCat offering/package available')
+  const Purchases = await sdk()
   const { customerInfo } = await Purchases.purchasePackage({ aPackage: pkg })
   return hasEntitlement(customerInfo)
 }

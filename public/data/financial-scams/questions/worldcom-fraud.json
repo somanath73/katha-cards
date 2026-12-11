@@ -1,0 +1,245 @@
+{
+  "cardId": "worldcom-fraud",
+  "questions": [
+    {
+      "id": "worldcom-fraud-q01",
+      "difficulty": "easy",
+      "q": "How did WorldCom inflate its profits, as the public record of the fraud describes it?",
+      "options": ["It hid cash in a fake bank account", "It booked ordinary costs as investments", "It sold the same shares twice", "It printed fake share certificates"],
+      "answer": 1,
+      "explanation": "WorldCom recorded routine operating costs as capital investments, spreading them over years so that profits looked far higher."
+    },
+    {
+      "id": "worldcom-fraud-q02",
+      "difficulty": "easy",
+      "q": "Which internal auditor led the team that uncovered the WorldCom fraud in 2002?",
+      "options": ["Sherron Watkins", "Erin Brockovich", "Cynthia Cooper", "Bethany McLean"],
+      "answer": 2,
+      "explanation": "Cynthia Cooper, head of internal audit, and her team traced the false entries and reported them to WorldCom's audit committee."
+    },
+    {
+      "id": "worldcom-fraud-q03",
+      "difficulty": "easy",
+      "q": "To how many years in prison was WorldCom chief executive Bernard Ebbers sentenced in 2005?",
+      "options": ["25 years", "110 years", "150 years", "5 years"],
+      "answer": 0,
+      "explanation": "Ebbers was sentenced in July 2005, months after a jury convicted him of fraud and conspiracy over the false accounts."
+    },
+    {
+      "id": "worldcom-fraud-q04",
+      "difficulty": "easy",
+      "q": "In what kind of business was WorldCom?",
+      "options": ["Energy trading", "Dairy foods", "Blood testing", "Telecommunications"],
+      "answer": 3,
+      "explanation": "WorldCom was one of the biggest US long-distance telephone and internet carriers before its collapse in 2002."
+    },
+    {
+      "id": "worldcom-fraud-q05",
+      "difficulty": "easy",
+      "q": "In which month and year did WorldCom file for bankruptcy?",
+      "options": ["December 2001", "July 2002", "January 2000", "June 2008"],
+      "answer": 1,
+      "explanation": "WorldCom filed on 21 July 2002, a month after the fraud was announced, in what was then the biggest bankruptcy in US history."
+    },
+    {
+      "id": "worldcom-fraud-q06",
+      "difficulty": "easy",
+      "q": "Which accounting firm audited WorldCom's accounts during the years of the fraud?",
+      "options": ["Grant Thornton", "Arthur Andersen", "Ernst & Young", "Deloitte"],
+      "answer": 1,
+      "explanation": "Arthur Andersen, already ruined by Enron, had also been WorldCom's auditor and failed to catch the false entries."
+    },
+    {
+      "id": "worldcom-fraud-q07",
+      "difficulty": "easy",
+      "q": "Which 2002 US law on company accounts was hurried through after the WorldCom fraud came to light?",
+      "options": ["The Sarbanes-Oxley Act", "The Patriot Act", "The Dodd-Frank Act", "The Glass-Steagall Act"],
+      "answer": 0,
+      "explanation": "The Sarbanes-Oxley Act was signed on 30 July 2002, days after WorldCom's bankruptcy, to tighten corporate accounting and auditing."
+    },
+    {
+      "id": "worldcom-fraud-q08",
+      "difficulty": "easy",
+      "q": "Which US magazine named Cynthia Cooper one of its 2002 Persons of the Year?",
+      "options": ["Time", "Forbes", "Newsweek", "Fortune"],
+      "answer": 0,
+      "explanation": "Time honoured three women whistleblowers as its 2002 Persons of the Year, among them Cynthia Cooper of WorldCom and Sherron Watkins of Enron."
+    },
+    {
+      "id": "worldcom-fraud-q09",
+      "difficulty": "easy",
+      "q": "Which US regulator filed civil fraud charges against WorldCom in June 2002?",
+      "options": ["The Securities and Exchange Commission", "The Federal Trade Commission", "The Federal Communications Commission", "The Federal Reserve"],
+      "answer": 0,
+      "explanation": "The SEC, created in 1934 to police the securities markets, sued WorldCom the day after its announcement."
+    },
+    {
+      "id": "worldcom-fraud-q10",
+      "difficulty": "easy",
+      "q": "To which body of WorldCom's board did Cynthia Cooper's team take its findings in June 2002?",
+      "options": ["The audit committee", "The annual shareholders' meeting", "The pay committee", "The nominations committee"],
+      "answer": 0,
+      "explanation": "Cooper reported the false entries to the board's audit committee, which brought in new auditors and led to the June 2002 announcement."
+    },
+    {
+      "id": "worldcom-fraud-q11",
+      "difficulty": "medium",
+      "q": "Which long-distance company did WorldCom merge with in 1998?",
+      "options": ["Sprint", "Verizon", "MCI", "AT&T"],
+      "answer": 2,
+      "explanation": "The 1998 merger created MCI WorldCom, then one of the largest mergers in US history."
+    },
+    {
+      "id": "worldcom-fraud-q12",
+      "difficulty": "medium",
+      "q": "The costs WorldCom wrongly booked as investments were mainly line costs. What were they?",
+      "options": ["Fees paid to other carriers for using their networks", "Salaries of its telephone operators", "Interest on its bank loans", "Taxes owed to the US government"],
+      "answer": 0,
+      "explanation": "Line costs were what WorldCom paid other telephone companies to carry its calls, an ordinary expense that should have hit profits at once."
+    },
+    {
+      "id": "worldcom-fraud-q13",
+      "difficulty": "medium",
+      "q": "Which telecom company bought the business that had been WorldCom, in early 2006?",
+      "options": ["Verizon", "AT&T", "Sprint", "Comcast"],
+      "answer": 0,
+      "explanation": "Verizon completed its takeover of MCI in January 2006, closing the story of the company that had been WorldCom."
+    },
+    {
+      "id": "worldcom-fraud-q14",
+      "difficulty": "medium",
+      "q": "In which country was WorldCom chief executive Bernard Ebbers born?",
+      "options": ["Canada", "Australia", "United States", "Ireland"],
+      "answer": 0,
+      "explanation": "Ebbers was born in Edmonton, Canada, and built WorldCom from a small long-distance reseller in Mississippi."
+    },
+    {
+      "id": "worldcom-fraud-q15",
+      "difficulty": "medium",
+      "q": "In which US state was WorldCom headquartered?",
+      "options": ["California", "New York", "Texas", "Mississippi"],
+      "answer": 3,
+      "explanation": "WorldCom grew from a small long-distance company in Mississippi and kept its headquarters in Clinton, Mississippi."
+    },
+    {
+      "id": "worldcom-fraud-q16",
+      "difficulty": "medium",
+      "q": "Which planned merger of WorldCom was blocked by US and European regulators in 2000?",
+      "options": ["MCI", "Sprint", "AT&T", "BellSouth"],
+      "answer": 1,
+      "explanation": "US and European competition regulators opposed the WorldCom-Sprint deal, and it was abandoned in 2000."
+    },
+    {
+      "id": "worldcom-fraud-q17",
+      "difficulty": "medium",
+      "q": "What is the 2008 book by Cynthia Cooper about uncovering the WorldCom fraud called?",
+      "options": ["Bad Blood", "No One Would Listen", "Extraordinary Circumstances", "The Smartest Guys in the Room"],
+      "answer": 2,
+      "explanation": "Extraordinary Circumstances: The Journey of a Corporate Whistleblower tells how her audit team traced the false entries."
+    },
+    {
+      "id": "worldcom-fraud-q18",
+      "difficulty": "medium",
+      "q": "Why does booking an expense as a capital investment make a company's profit look higher?",
+      "options": ["The cost is paid by the government", "The cost is moved to a subsidiary abroad", "The cost is cancelled by the auditor", "The cost is spread over many years"],
+      "answer": 3,
+      "explanation": "A capital investment is depreciated over its useful life, so only a small slice of it reduces each year's profit, unlike an expense."
+    },
+    {
+      "id": "worldcom-fraud-q19",
+      "difficulty": "medium",
+      "q": "In which year did Bernard Ebbers die, months after his release from prison?",
+      "options": ["2012", "2020", "2017", "2006"],
+      "answer": 1,
+      "explanation": "Ebbers was released early in December 2019 on health grounds and died on 2 February 2020."
+    },
+    {
+      "id": "worldcom-fraud-q20",
+      "difficulty": "medium",
+      "q": "WorldCom's July 2002 bankruptcy overtook which company's as the largest in US history up to then?",
+      "options": ["General Motors", "Enron", "Parmalat", "Lehman Brothers"],
+      "answer": 1,
+      "explanation": "Enron had filed only seven months earlier; WorldCom's bankruptcy was larger, and Lehman Brothers' in 2008 later passed both."
+    },
+    {
+      "id": "worldcom-fraud-q21",
+      "difficulty": "medium",
+      "q": "Bernard Ebbers stepped down as WorldCom's chief executive in April 2002 amid questions about what?",
+      "options": ["A failed bid to buy Enron", "A tax dispute in Canada", "Large personal loans from WorldCom", "His shares in Parmalat"],
+      "answer": 2,
+      "explanation": "Ebbers had borrowed heavily from the company, partly to support his own WorldCom shares, and resigned in April 2002, before the fraud was revealed."
+    },
+    {
+      "id": "worldcom-fraud-q22",
+      "difficulty": "medium",
+      "q": "Before building WorldCom, Bernard Ebbers ran a chain of what in Mississippi?",
+      "options": ["Grocery shops", "Cinemas", "Petrol stations", "Motels"],
+      "answer": 3,
+      "explanation": "Ebbers, a former basketball coach, owned motels in Mississippi before investing in the long-distance company that became WorldCom."
+    },
+    {
+      "id": "worldcom-fraud-q23",
+      "difficulty": "hard",
+      "q": "Under what name did WorldCom begin in 1983?",
+      "options": ["US West", "GTE", "LDDS", "MCI"],
+      "answer": 2,
+      "explanation": "Long Distance Discount Services, or LDDS, began as a small reseller of long-distance calls and later took the name WorldCom."
+    },
+    {
+      "id": "worldcom-fraud-q24",
+      "difficulty": "hard",
+      "q": "Which WorldCom executive was chief financial officer when the false entries were made?",
+      "options": ["Andrew Fastow", "Richard Causey", "Scott Sullivan", "Mark Swartz"],
+      "answer": 2,
+      "explanation": "Scott Sullivan was WorldCom's finance chief; Andrew Fastow held that role at Enron and Mark Swartz at Tyco."
+    },
+    {
+      "id": "worldcom-fraud-q25",
+      "difficulty": "hard",
+      "q": "Which federal judge sentenced Bernard Ebbers to 25 years in July 2005?",
+      "options": ["Denny Chin", "Jed Rakoff", "Barbara Jones", "David Hittner"],
+      "answer": 2,
+      "explanation": "Judge Barbara Jones of the Manhattan federal court imposed the sentence; Denny Chin later sentenced Madoff and David Hittner sentenced Stanford."
+    },
+    {
+      "id": "worldcom-fraud-q26",
+      "difficulty": "hard",
+      "q": "In which city's federal court was Bernard Ebbers tried and convicted?",
+      "options": ["Washington, DC", "New York", "Jackson", "Houston"],
+      "answer": 1,
+      "explanation": "Ebbers was tried in Manhattan federal court, where a jury convicted him in March 2005."
+    },
+    {
+      "id": "worldcom-fraud-q27",
+      "difficulty": "hard",
+      "q": "Which accounting firm took over as WorldCom's auditor in 2002 after Arthur Andersen?",
+      "options": ["PricewaterhouseCoopers", "KPMG", "Ernst & Young", "Grant Thornton"],
+      "answer": 1,
+      "explanation": "KPMG replaced Andersen in 2002, and the restated accounts showed how far earlier profits had been inflated."
+    },
+    {
+      "id": "worldcom-fraud-q28",
+      "difficulty": "hard",
+      "q": "Which reform of the Sarbanes-Oxley Act directly answered cases like WorldCom by making bosses personally sign off their accounts?",
+      "options": ["A cap on executive salaries", "A ban on stock options", "Government seats on company boards", "Certification by the CEO and CFO"],
+      "answer": 3,
+      "explanation": "Under the Act, chief executives and finance chiefs must certify that their company's reports are accurate, and face penalties if they knowingly sign false ones."
+    },
+    {
+      "id": "worldcom-fraud-q29",
+      "difficulty": "hard",
+      "q": "Which Time 2002 Person of the Year was a whistleblower at the FBI rather than at a company?",
+      "options": ["Sherron Watkins", "Bethany McLean", "Cynthia Cooper", "Coleen Rowley"],
+      "answer": 3,
+      "explanation": "Time named Coleen Rowley of the FBI with Cynthia Cooper of WorldCom and Sherron Watkins of Enron as its 2002 Persons of the Year."
+    },
+    {
+      "id": "worldcom-fraud-q30",
+      "difficulty": "hard",
+      "q": "Which former SEC chairman was appointed by a court as WorldCom's corporate monitor in 2002?",
+      "options": ["Harvey Pitt", "Arthur Levitt", "William Donaldson", "Richard Breeden"],
+      "answer": 3,
+      "explanation": "Richard Breeden, who chaired the SEC from 1989 to 1993, oversaw WorldCom's spending and governance during its bankruptcy."
+    }
+  ]
+}

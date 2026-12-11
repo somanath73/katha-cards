@@ -1,0 +1,245 @@
+{
+  "cardId": "jamtara-cyber-fraud",
+  "questions": [
+    {
+      "id": "jamtara-cyber-fraud-q01",
+      "difficulty": "easy",
+      "q": "Jamtara, a district whose police have repeatedly arrested groups running phone fraud on bank customers, is in which state?",
+      "options": ["Odisha", "Bihar", "Jharkhand", "West Bengal"],
+      "answer": 2,
+      "explanation": "Jamtara is a district of Jharkhand; its police have arrested several groups that rang people while posing as bank officials."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q02",
+      "difficulty": "easy",
+      "q": "In the phone fraud cases broken up by Jamtara police, whom did the callers pose as?",
+      "options": ["Bank officials", "Courier company staff", "Income tax officers", "Electricity board staff"],
+      "answer": 0,
+      "explanation": "The callers claimed to be from the person's bank, the kind of fake call the RBI calls vishing."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q03",
+      "difficulty": "easy",
+      "q": "Jamtara is one of seven areas for which which kind of team was set up to tackle cybercrime?",
+      "options": ["A Regional Cyber Response Unit", "A National Cyber Forensic Lab", "A Special Cyber Task Force", "A Joint Cyber Coordination Team"],
+      "answer": 3,
+      "explanation": "The Indian Cyber Crime Coordination Centre (I4C) set up seven Joint Cyber Coordination Teams, and the Home Ministry named Jamtara among their areas."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q04",
+      "difficulty": "easy",
+      "q": "The callers in the Jamtara cases tried to get which details from the people they rang?",
+      "options": ["Card details and OTPs", "Passport and visa details", "Home address and photo", "Aadhaar and PAN numbers"],
+      "answer": 0,
+      "explanation": "They asked for card details and the one-time passwords sent by banks, exactly the details a real bank never asks for on a call."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q05",
+      "difficulty": "easy",
+      "q": "A caller claiming to be from your bank, as in the Jamtara cases, asks for the OTP just sent to you. What should you do?",
+      "options": ["Refuse and end the call", "Share only half of the digits", "Read it out to verify yourself", "Text it to him instead"],
+      "answer": 0,
+      "explanation": "Banks never ask for an OTP, PIN, CVV or password; end the call and contact the bank on the number on its official website or card."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q06",
+      "difficulty": "easy",
+      "q": "Which is the national helpline number for reporting money lost to a phone fraud like those in the Jamtara cases?",
+      "options": ["14422", "1909", "1930", "1098"],
+      "answer": 2,
+      "explanation": "1930, run under the Home Ministry's I4C, lets banks and police try to put a hold on the money before it moves on; 1909 is for spam complaints."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q07",
+      "difficulty": "easy",
+      "q": "OTP, the code the Jamtara callers asked people to read out, stands for what?",
+      "options": ["Online Transfer PIN", "Official Transaction Pass", "One-Time Payment", "One-Time Password"],
+      "answer": 3,
+      "explanation": "A one-time password is sent by the bank to approve a single login or payment, which is why it must never be shared with a caller."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q08",
+      "difficulty": "easy",
+      "q": "Which ministry told Parliament that Jamtara was one of seven areas given special cybercrime teams?",
+      "options": ["Ministry of Communications", "Ministry of Home Affairs", "Ministry of Finance", "Ministry of Electronics and IT"],
+      "answer": 1,
+      "explanation": "Home Ministry replies to Parliament between 2023 and 2025 named Jamtara among the seven areas covered by I4C's Joint Cyber Coordination Teams."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q09",
+      "difficulty": "easy",
+      "q": "On which government website can a victim of a fake bank call, like those in the Jamtara cases, file a cybercrime complaint?",
+      "options": ["incometax.gov.in", "cybercrime.gov.in", "uidai.gov.in", "india.gov.in"],
+      "answer": 1,
+      "explanation": "The National Cyber Crime Reporting Portal, cybercrime.gov.in, is run by I4C and lets complaints be filed and tracked online."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q10",
+      "difficulty": "easy",
+      "q": "After a suspicious call from \"your bank\" like those in the Jamtara cases, how should you check with the bank?",
+      "options": ["Use a number from a search result", "Call the number on its official website", "Reply to the SMS that followed", "Call back the number that rang you"],
+      "answer": 1,
+      "explanation": "The RBI advises contacting the bank only through numbers on its official website or at the branch; numbers from searches or callers may be fake."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q11",
+      "difficulty": "medium",
+      "q": "Which body set up the team that covers Jamtara and six other cybercrime areas?",
+      "options": ["Indian Computer Emergency Response Team", "Serious Fraud Investigation Office", "National Investigation Agency", "Indian Cyber Crime Coordination Centre"],
+      "answer": 3,
+      "explanation": "I4C, an attached office of the Home Ministry inaugurated in January 2020, set up the Joint Cyber Coordination Teams."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q12",
+      "difficulty": "medium",
+      "q": "Besides Jamtara, which region of Haryana was given one of the seven cybercrime teams set up by I4C?",
+      "options": ["Hisar", "Karnal", "Mewat", "Panipat"],
+      "answer": 2,
+      "explanation": "The Home Ministry listed Mewat, in Haryana, alongside Jamtara among the seven areas with Joint Cyber Coordination Teams."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q13",
+      "difficulty": "medium",
+      "q": "Which north-eastern city, like Jamtara, was given one of the seven cybercrime teams set up by I4C?",
+      "options": ["Shillong", "Guwahati", "Agartala", "Imphal"],
+      "answer": 1,
+      "explanation": "Guwahati is the north-eastern city on the list; the others are Mewat, Jamtara, Ahmedabad, Hyderabad, Chandigarh and Visakhapatnam."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q14",
+      "difficulty": "medium",
+      "q": "Which city of Andhra Pradesh was named with Jamtara among the seven areas given I4C cybercrime teams?",
+      "options": ["Vijayawada", "Guntur", "Visakhapatnam", "Tirupati"],
+      "answer": 2,
+      "explanation": "Visakhapatnam is the Andhra Pradesh city in the Home Ministry's list of seven areas with Joint Cyber Coordination Teams."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q15",
+      "difficulty": "medium",
+      "q": "Which of these was NOT one of the seven areas, with Jamtara, given I4C's Joint Cyber Coordination Teams?",
+      "options": ["Bengaluru", "Chandigarh", "Ahmedabad", "Hyderabad"],
+      "answer": 0,
+      "explanation": "The seven areas are Mewat, Jamtara, Ahmedabad, Hyderabad, Chandigarh, Visakhapatnam and Guwahati; Bengaluru is not among them."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q16",
+      "difficulty": "medium",
+      "q": "What does the RBI call fraud phone calls that impersonate bank staff, as in the Jamtara cases?",
+      "options": ["Vishing", "Skimming", "Pharming", "Smishing"],
+      "answer": 0,
+      "explanation": "Vishing, or voice phishing, uses calls posing as bank, e-wallet or telecom staff; smishing is the same trick by SMS."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q17",
+      "difficulty": "medium",
+      "q": "What is the main aim of the Joint Cyber Coordination Teams that cover Jamtara and six other areas?",
+      "options": ["Licensing private cyber security firms", "Running the 1930 helpline call centre", "Helping police of different states work together", "Blocking websites under the IT Act"],
+      "answer": 2,
+      "explanation": "The teams were set up for areas whose cybercrime crosses state lines, to improve coordination among the police forces of the states."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q18",
+      "difficulty": "medium",
+      "q": "You get a fake \"bank\" call like those in the Jamtara cases but lose no money. Where can you report the call?",
+      "options": ["The RBI Ombudsman", "The eMigrate portal", "SEBI's SCORES portal", "Chakshu on Sanchar Saathi"],
+      "answer": 3,
+      "explanation": "Chakshu, on the telecom department's Sanchar Saathi platform, takes reports of suspected fraud calls and messages; money already lost goes to 1930."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q19",
+      "difficulty": "medium",
+      "q": "From 2026, banks must make service calls from which number series, helping people tell them from fake calls like the Jamtara ones?",
+      "options": ["140", "1600", "1909", "1800"],
+      "answer": 1,
+      "explanation": "A TRAI direction of November 2025 moved banks' service and transaction calls to the 1600 series from 1 January 2026; promotional calls use the 140 series."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q20",
+      "difficulty": "medium",
+      "q": "A caller like those in the Jamtara cases says your account will be blocked today unless you act. What does the RBI call this?",
+      "options": ["A standard bank procedure", "A warning sign of fraud", "A routine KYC reminder", "A lawful RBI instruction"],
+      "answer": 1,
+      "explanation": "The RBI lists false urgency and threats to freeze, block or close an account as warning signs; contact the bank yourself on its official number."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q21",
+      "difficulty": "medium",
+      "q": "Why does reporting a Jamtara-style phone fraud on 1930 within the first hour matter so much?",
+      "options": ["Banks refund all early reports in full", "Later complaints are not accepted", "Banks can hold the money before it moves", "Police need an hour to trace a call"],
+      "answer": 2,
+      "explanation": "Quick reports, the so-called golden hour, let banks and police put holds on the money through I4C's reporting system before it is withdrawn."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q22",
+      "difficulty": "medium",
+      "q": "Under the Bharatiya Nyaya Sanhita, posing as a bank official to cheat someone, as in the Jamtara cases, is which offence?",
+      "options": ["Forgery", "Criminal intimidation", "Cheating by personation", "Criminal breach of trust"],
+      "answer": 2,
+      "explanation": "Section 319 of the BNS, in force from July 2024, covers cheating by personation, replacing sections 416 and 419 of the old IPC."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q23",
+      "difficulty": "hard",
+      "q": "If a customer shared an OTP with a fake bank caller, how does the RBI's 2017 liability rule treat the loss until it is reported?",
+      "options": ["The telecom company pays it", "The customer bears it", "The bank refunds it in full", "The government compensates it"],
+      "answer": 1,
+      "explanation": "Under the RBI circular of 6 July 2017, loss caused by the customer's own negligence, such as sharing credentials, falls on the customer until it is reported."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q24",
+      "difficulty": "hard",
+      "q": "Reports to the 1930 helpline about frauds like the Jamtara calls feed which I4C system linking banks and police?",
+      "options": ["CFCFRMS", "CRILC", "CEIR", "CERSAI"],
+      "answer": 0,
+      "explanation": "The Citizen Financial Cyber Fraud Reporting and Management System, started in 2021, lets banks and police act quickly to hold defrauded money."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q25",
+      "difficulty": "hard",
+      "q": "In which year was I4C, which set up the cybercrime team covering Jamtara, inaugurated?",
+      "options": ["2023", "2020", "2017", "2014"],
+      "answer": 1,
+      "explanation": "I4C was approved in October 2018 and inaugurated by Home Minister Amit Shah on 10 January 2020."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q26",
+      "difficulty": "hard",
+      "q": "Which web domain did the RBI require banks to move to by October 2025, so customers can tell real bank sites from copies?",
+      "options": [".bank.in", ".fin.in", ".gov.in", ".rbi.in"],
+      "answer": 0,
+      "explanation": "An RBI circular of April 2025 set 31 October 2025 as the deadline for banks to move their websites to .bank.in, with IDRBT as the registrar."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q27",
+      "difficulty": "hard",
+      "q": "What is the name of I4C's cyber-safety awareness handle on social media?",
+      "options": ["Cyber Mitra", "Cyber Prahari", "Cyber Sakhi", "Cyber Dost"],
+      "answer": 3,
+      "explanation": "Cyber Dost is I4C's awareness handle, posting warnings about frauds such as calls from people posing as bank staff."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q28",
+      "difficulty": "hard",
+      "q": "The 1930 cyber-fraud helpline replaced which earlier number in April 2022?",
+      "options": ["155260", "1915", "1800110420", "14448"],
+      "answer": 0,
+      "explanation": "The helpline began as 155260, soft-launched in April 2021, and moved to the shorter 1930 in April 2022, according to a Home Ministry reply."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q29",
+      "difficulty": "hard",
+      "q": "What is the name of the RBI's 2022 booklet describing common frauds such as fake bank calls?",
+      "options": ["Satark Nagrik", "Suraksha Kavach", "Jaago Grahak Jaago", "BE(A)WARE"],
+      "answer": 3,
+      "explanation": "The RBI released BE(A)WARE on 7 March 2022 to explain common fraud methods and the details a bank will never ask for."
+    },
+    {
+      "id": "jamtara-cyber-fraud-q30",
+      "difficulty": "hard",
+      "q": "Which I4C database, launched in September 2024, shares details of suspected mule accounts with banks?",
+      "options": ["Sachet", "CERSAI", "Central Fraud Registry", "Suspect Registry"],
+      "answer": 3,
+      "explanation": "I4C launched the Suspect Registry on 10 September 2024; the Central Fraud Registry is a separate RBI database."
+    }
+  ]
+}

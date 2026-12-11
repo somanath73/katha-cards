@@ -1,0 +1,245 @@
+{
+  "cardId": "cbi-fraud-investigation",
+  "questions": [
+    {
+      "id": "cbi-fraud-investigation-q01",
+      "difficulty": "easy",
+      "q": "What does the abbreviation CBI stand for?",
+      "options": ["Central Bureau of Investigation", "Criminal Bureau of India", "Central Bank Inspectorate", "Central Board of Inquiry"],
+      "answer": 0,
+      "explanation": "The Central Bureau of Investigation is India's main federal investigating agency, often handed large bank frauds."
+    },
+    {
+      "id": "cbi-fraud-investigation-q02",
+      "difficulty": "easy",
+      "q": "In which year was the CBI set up?",
+      "options": ["1950", "1947", "1975", "1963"],
+      "answer": 3,
+      "explanation": "The CBI was set up by a Home Ministry resolution of 1 April 1963."
+    },
+    {
+      "id": "cbi-fraud-investigation-q03",
+      "difficulty": "easy",
+      "q": "From which 1946 law does the CBI draw its legal powers?",
+      "options": ["Indian Police Act", "Delhi Special Police Establishment Act", "Official Secrets Act", "Government of India Act"],
+      "answer": 1,
+      "explanation": "The CBI has no Act of its own; its powers come from the Delhi Special Police Establishment Act 1946."
+    },
+    {
+      "id": "cbi-fraud-investigation-q04",
+      "difficulty": "easy",
+      "q": "What is the CBI's motto?",
+      "options": ["Industry, Impartiality, Integrity", "Truth Alone Triumphs", "Duty, Honour, Courage", "Service, Security, Justice"],
+      "answer": 0,
+      "explanation": "The three words of the motto appear on the CBI's emblem; Satyameva Jayate is the national motto."
+    },
+    {
+      "id": "cbi-fraud-investigation-q05",
+      "difficulty": "easy",
+      "q": "What does the CBI's Operation Chakra, begun in 2022, target?",
+      "options": ["Wildlife smuggling", "Illegal mining", "Organised cybercrime", "Counterfeit medicines"],
+      "answer": 2,
+      "explanation": "Operation Chakra works with foreign agencies against organised cybercrime networks, and ran several phases in 2024 and 2025."
+    },
+    {
+      "id": "cbi-fraud-investigation-q06",
+      "difficulty": "easy",
+      "q": "Where are the CBI's headquarters?",
+      "options": ["New Delhi", "Mumbai", "Lucknow", "Hyderabad"],
+      "answer": 0,
+      "explanation": "The CBI's headquarters are on Lodhi Road in New Delhi."
+    },
+    {
+      "id": "cbi-fraud-investigation-q07",
+      "difficulty": "easy",
+      "q": "In November 1992, the CBI arrested which stockbroker at the centre of the securities scam?",
+      "options": ["Ketan Parekh", "C. R. Bhansali", "Harshad Mehta", "Rakesh Jhunjhunwala"],
+      "answer": 2,
+      "explanation": "The CBI arrested Harshad Mehta on 9 November 1992; a special court convicted him in 1999 in the Maruti Udyog–UCO Bank case, and he died in custody in 2001."
+    },
+    {
+      "id": "cbi-fraud-investigation-q08",
+      "difficulty": "easy",
+      "q": "In December 2025, the Supreme Court made the CBI the main agency for a pan-India probe into which kind of scam?",
+      "options": ["Pump-and-dump schemes", "Digital arrest scams", "Card skimming", "Fake loan apps"],
+      "answer": 1,
+      "explanation": "On 1 December 2025 the court asked the CBI to investigate digital-arrest scams nationwide, including the role of bank officials."
+    },
+    {
+      "id": "cbi-fraud-investigation-q09",
+      "difficulty": "easy",
+      "q": "In the fodder scam exposed in 1996, which agency investigated the cases?",
+      "options": ["The SFIO", "The RBI", "The CBI", "SEBI"],
+      "answer": 2,
+      "explanation": "The CBI investigated the fodder scam, usually put at about Rs 950 crore; the cases led to convictions from 2013 onward."
+    },
+    {
+      "id": "cbi-fraud-investigation-q10",
+      "difficulty": "easy",
+      "q": "What does the CBI generally need before it can investigate a case inside a state?",
+      "options": ["The state government's consent", "The governor's signature", "A vote in Parliament", "The President's approval"],
+      "answer": 0,
+      "explanation": "Under the DSPE Act the CBI needs a state's consent to act there, unless a court orders an investigation."
+    },
+    {
+      "id": "cbi-fraud-investigation-q11",
+      "difficulty": "medium",
+      "q": "The CBI grew out of the Special Police Establishment, set up in 1941 to probe what?",
+      "options": ["Smuggling across the Khyber Pass", "Theft from princely treasuries", "Forgery of railway tickets", "Bribery in wartime supply deals"],
+      "answer": 3,
+      "explanation": "The SPE was formed during the Second World War to probe bribery and corruption in the War and Supply Department."
+    },
+    {
+      "id": "cbi-fraud-investigation-q12",
+      "difficulty": "medium",
+      "q": "Under which ministry does the CBI work for administrative purposes?",
+      "options": ["Ministry of Defence", "Ministry of Finance", "Ministry of Personnel", "Ministry of Home Affairs"],
+      "answer": 2,
+      "explanation": "The CBI comes under the Department of Personnel and Training, unlike the ED, which sits in the Finance Ministry."
+    },
+    {
+      "id": "cbi-fraud-investigation-q13",
+      "difficulty": "medium",
+      "q": "Which US agency took part with the CBI in the first phase of Operation Chakra in 2022?",
+      "options": ["CIA", "FBI", "DEA", "NSA"],
+      "answer": 1,
+      "explanation": "Phase I in October 2022 involved INTERPOL, the FBI, Canada's RCMP and the Australian Federal Police."
+    },
+    {
+      "id": "cbi-fraud-investigation-q14",
+      "difficulty": "medium",
+      "q": "For which international police body does the CBI act as India's National Central Bureau?",
+      "options": ["AFRIPOL", "EUROPOL", "ASEANAPOL", "INTERPOL"],
+      "answer": 3,
+      "explanation": "As INTERPOL's National Central Bureau for India, the CBI handles Red Notices and requests from foreign police forces."
+    },
+    {
+      "id": "cbi-fraud-investigation-q15",
+      "difficulty": "medium",
+      "q": "In February 2022, the CBI booked which shipbuilding company in a case naming 28 banks?",
+      "options": ["Mazagon Dock", "Cochin Shipyard", "ABG Shipyard", "Garden Reach Shipbuilders"],
+      "answer": 2,
+      "explanation": "The FIR of 7 February 2022 followed SBI's complaint; the CBI arrested former chairman Rishi Agarwal in September 2022."
+    },
+    {
+      "id": "cbi-fraud-investigation-q16",
+      "difficulty": "medium",
+      "q": "The CBI's 2022 case against DHFL was based on a complaint by a consortium of 17 banks led by which bank?",
+      "options": ["Bank of Baroda", "Union Bank of India", "Canara Bank", "State Bank of India"],
+      "answer": 1,
+      "explanation": "The case alleged a loss of about Rs 34,615 crore; the Wadhawan brothers, who are accused, got bail from the Supreme Court in December 2025."
+    },
+    {
+      "id": "cbi-fraud-investigation-q17",
+      "difficulty": "medium",
+      "q": "In February 2024, what did the Bombay High Court hold about the CBI's arrest of Chanda and Deepak Kochhar?",
+      "options": ["That the arrests were illegal", "That a jury must hear the case", "That the case must move abroad", "That the arrests were overdue"],
+      "answer": 0,
+      "explanation": "The CBI appealed, and the Supreme Court issued notice in September 2024; all the accused in the ICICI–Videocon case were on bail."
+    },
+    {
+      "id": "cbi-fraud-investigation-q18",
+      "difficulty": "medium",
+      "q": "In March 2022, the CBI arrested a former chief of which institution in the co-location case?",
+      "options": ["Life Insurance Corporation", "Reserve Bank of India", "State Bank of India", "National Stock Exchange"],
+      "answer": 3,
+      "explanation": "The CBI arrested Chitra Ramkrishna, who is accused, on 6 March 2022; she got default bail in September 2022."
+    },
+    {
+      "id": "cbi-fraud-investigation-q19",
+      "difficulty": "medium",
+      "q": "In May 2014, the Supreme Court transferred the probe into which collapsed deposit group to the CBI?",
+      "options": ["Sahara", "Saradha", "PACL", "Speak Asia"],
+      "answer": 1,
+      "explanation": "The order of 9 May 2014 handed the Saradha cases to the CBI; the group had collapsed in April 2013."
+    },
+    {
+      "id": "cbi-fraud-investigation-q20",
+      "difficulty": "medium",
+      "q": "The CBI took over the probe into the 2019 collapse of IMA, a deposit scheme based in which city?",
+      "options": ["Chennai", "Kochi", "Hyderabad", "Bengaluru"],
+      "answer": 3,
+      "explanation": "The CBI chargesheeted the accused founder and 24 others in September 2019, after the scheme collapsed in June 2019."
+    },
+    {
+      "id": "cbi-fraud-investigation-q21",
+      "difficulty": "medium",
+      "q": "In 2018, the CBI began investigating a fraud of about Rs 13,000 crore disclosed by which bank?",
+      "options": ["Punjab National Bank", "UCO Bank", "Indian Bank", "Bank of India"],
+      "answer": 0,
+      "explanation": "The PNB fraud, disclosed in 2018, was investigated by both the CBI and the ED."
+    },
+    {
+      "id": "cbi-fraud-investigation-q22",
+      "difficulty": "medium",
+      "q": "From which country did the CBI extradite Saurabh Chandrakar, accused in the Mahadev case, in November 2026?",
+      "options": ["Thailand", "Oman", "United Arab Emirates", "United Kingdom"],
+      "answer": 1,
+      "explanation": "The Royal Oman Police had detained him on an Interpol Red Notice; the CBI brought him back on 1 November 2026."
+    },
+    {
+      "id": "cbi-fraud-investigation-q23",
+      "difficulty": "hard",
+      "q": "Who was the first director of the CBI?",
+      "options": ["K. F. Rustamji", "R. N. Kao", "B. N. Mullik", "D. P. Kohli"],
+      "answer": 3,
+      "explanation": "D. P. Kohli headed the CBI from 1963; B. N. Mullik led the Intelligence Bureau and R. N. Kao founded R&AW."
+    },
+    {
+      "id": "cbi-fraud-investigation-q24",
+      "difficulty": "hard",
+      "q": "Which section of the Delhi Special Police Establishment Act requires a state's consent for the CBI to work there?",
+      "options": ["Section 6", "Section 17", "Section 10", "Section 2"],
+      "answer": 0,
+      "explanation": "Section 6 is why several states have at times withdrawn their general consent to CBI probes."
+    },
+    {
+      "id": "cbi-fraud-investigation-q25",
+      "difficulty": "hard",
+      "q": "Which INTERPOL notice asks police worldwide to locate and provisionally arrest a wanted person?",
+      "options": ["Green Notice", "Yellow Notice", "Red Notice", "Blue Notice"],
+      "answer": 2,
+      "explanation": "A Red Notice seeks arrest pending extradition; Blue seeks information, Yellow seeks missing persons and Green gives warnings."
+    },
+    {
+      "id": "cbi-fraud-investigation-q26",
+      "difficulty": "hard",
+      "q": "Who became director of the CBI on 25 May 2023?",
+      "options": ["Rahul Navin", "Subodh Kumar Jaiswal", "Rishi Kumar Shukla", "Praveen Sood"],
+      "answer": 3,
+      "explanation": "Praveen Sood took charge in May 2023 and his term was extended again in May 2026; Rahul Navin headed the ED."
+    },
+    {
+      "id": "cbi-fraud-investigation-q27",
+      "difficulty": "hard",
+      "q": "In December 2023, the Supreme Court moved all FIRs in which cryptocurrency scheme case to the CBI?",
+      "options": ["OneCoin", "GainBitcoin", "FTX", "Bitconnect"],
+      "answer": 1,
+      "explanation": "The court transferred the GainBitcoin cases on 13 December 2023; the CBI made its first arrest in the case in March 2026."
+    },
+    {
+      "id": "cbi-fraud-investigation-q28",
+      "difficulty": "hard",
+      "q": "Under RBI rules, public sector banks report frauds of at least what size to the CBI rather than the state police?",
+      "options": ["Rs 6 crore", "Rs 10,000 crore", "Rs 1 lakh", "Rs 500 crore"],
+      "answer": 0,
+      "explanation": "Frauds below Rs 6 crore at public sector banks go to the state police, under the RBI's 2024 fraud directions."
+    },
+    {
+      "id": "cbi-fraud-investigation-q29",
+      "difficulty": "hard",
+      "q": "Which Canadian police force took part in the first phase of the CBI's Operation Chakra?",
+      "options": ["Canada Border Services Agency", "Royal Canadian Mounted Police", "Toronto Police Service", "Ontario Provincial Police"],
+      "answer": 1,
+      "explanation": "The RCMP joined INTERPOL, the FBI and the Australian Federal Police in Operation Chakra's first phase in October 2022."
+    },
+    {
+      "id": "cbi-fraud-investigation-q30",
+      "difficulty": "hard",
+      "q": "In May 1997, the CBI registered a case alleging that which bank had been cheated by the CRB group?",
+      "options": ["Central Bank of India", "Bank of Baroda", "State Bank of India", "Punjab National Bank"],
+      "answer": 2,
+      "explanation": "The case of 20 May 1997 alleged SBI was cheated of about Rs 57 crore; C. R. Bhansali was brought back from Hong Kong and arrested in June 1997."
+    }
+  ]
+}

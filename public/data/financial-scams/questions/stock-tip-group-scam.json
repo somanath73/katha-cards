@@ -1,0 +1,245 @@
+{
+  "cardId": "stock-tip-group-scam",
+  "questions": [
+    {
+      "id": "stock-tip-group-scam-q01",
+      "difficulty": "easy",
+      "q": "Stock-tip group scams usually draw people into groups on which messaging apps?",
+      "options": ["Zoom and Microsoft Teams", "LinkedIn and Naukri", "Gmail and Outlook", "WhatsApp and Telegram"],
+      "answer": 3,
+      "explanation": "SEBI warned in May 2025 of rising stock-market scams run through WhatsApp and Telegram groups that promise expert tips."
+    },
+    {
+      "id": "stock-tip-group-scam-q02",
+      "difficulty": "easy",
+      "q": "What typically happens when a victim of a stock-tip group scam tries to withdraw the profits shown in the trading app?",
+      "options": ["The shares move to their demat", "The withdrawal is blocked", "The money comes back in a week", "The profits arrive after tax"],
+      "answer": 1,
+      "explanation": "The \"profits\" in a fake trading app are only numbers on a screen; when the victim asks for the money, it cannot be withdrawn."
+    },
+    {
+      "id": "stock-tip-group-scam-q03",
+      "difficulty": "easy",
+      "q": "Before following any adviser's stock tips, with which regulator should you check their registration?",
+      "options": ["TRAI", "RBI", "SEBI", "IRDAI"],
+      "answer": 2,
+      "explanation": "The Securities and Exchange Board of India registers investment advisers, research analysts and brokers, and lists them on its website."
+    },
+    {
+      "id": "stock-tip-group-scam-q04",
+      "difficulty": "easy",
+      "q": "Besides stock tips, what do these chat groups often promise to lure members?",
+      "options": ["Free gold coins", "IPO allotments", "Cheap air tickets", "Government jobs"],
+      "answer": 1,
+      "explanation": "The groups offer tips and supposed IPO allotments from \"experts\", then move members to fake trading apps."
+    },
+    {
+      "id": "stock-tip-group-scam-q05",
+      "difficulty": "easy",
+      "q": "What does the fake trading app in a stock-tip group scam typically show the victim?",
+      "options": ["Only market news headlines", "Large profits that keep growing", "Steady small losses", "An empty account balance"],
+      "answer": 1,
+      "explanation": "Big paper profits persuade victims to put in more money, but the gains are not real and cannot be taken out."
+    },
+    {
+      "id": "stock-tip-group-scam-q06",
+      "difficulty": "easy",
+      "q": "Which apps should an investor use for trading in shares?",
+      "options": ["Apps sent by a group's admin", "Apps linked in a chat message", "Registered stockbrokers' apps", "Apps recommended by a stranger"],
+      "answer": 2,
+      "explanation": "SEBI advises using only apps of registered brokers; a link from a chat group can lead to a fake app that only imitates trading."
+    },
+    {
+      "id": "stock-tip-group-scam-q07",
+      "difficulty": "easy",
+      "q": "You are added to an unknown chat group that posts screenshots of members' huge share profits. What should you do?",
+      "options": ["Invest a small amount to test it", "Ask the admin for references", "Follow the tips for a week first", "Leave the group and invest nothing"],
+      "answer": 3,
+      "explanation": "SEBI's advice is not to join unknown investment groups; screenshots of profits are easy to fake and are part of the lure."
+    },
+    {
+      "id": "stock-tip-group-scam-q08",
+      "difficulty": "easy",
+      "q": "Which national helpline should a person call after losing money to a fake trading app?",
+      "options": ["1930", "1915", "139", "1909"],
+      "answer": 0,
+      "explanation": "1930 is the national cyber-fraud helpline; complaints against SEBI-registered firms go instead to SEBI's SCORES system."
+    },
+    {
+      "id": "stock-tip-group-scam-q09",
+      "difficulty": "easy",
+      "q": "On which website can you check whether an investment intermediary is registered with SEBI?",
+      "options": ["rbi.org.in", "mca.gov.in", "sebi.gov.in", "irdai.gov.in"],
+      "answer": 2,
+      "explanation": "SEBI's website lists registered intermediaries such as brokers, advisers and research analysts, so a claim of registration can be verified."
+    },
+    {
+      "id": "stock-tip-group-scam-q10",
+      "difficulty": "easy",
+      "q": "Which of these is a red flag in an online \"stock tips\" offer?",
+      "options": ["Advice to diversify investments", "Assured high returns from expert tips", "A risk warning in the terms", "A SEBI registration number you can verify"],
+      "answer": 1,
+      "explanation": "Promises of sure, high returns are a classic warning sign; real advice comes with risk warnings and a registration that can be checked."
+    },
+    {
+      "id": "stock-tip-group-scam-q11",
+      "difficulty": "medium",
+      "q": "SEBI's 2025 warnings say fraudsters offer special trading access through what kind of account?",
+      "options": ["Jan Dhan savings accounts", "\"Institutional\" or FPI accounts", "Public Provident Fund accounts", "NRE deposit accounts"],
+      "answer": 1,
+      "explanation": "SEBI warned in May and August 2025 of fake \"institutional accounts\" and offers of market access through foreign portfolio investor routes."
+    },
+    {
+      "id": "stock-tip-group-scam-q12",
+      "difficulty": "medium",
+      "q": "In SEBI's May 2025 warning, whom do the people running these groups often pose as?",
+      "options": ["Company directors", "Income tax officers", "Registered intermediaries", "Stock exchange officials"],
+      "answer": 2,
+      "explanation": "Fraudsters pretend to be, or to be linked with, SEBI-registered brokers and advisers to look trustworthy."
+    },
+    {
+      "id": "stock-tip-group-scam-q13",
+      "difficulty": "medium",
+      "q": "What do SEBI's validated UPI handles, live from 1 October 2025, contain to show the payee is a registered intermediary?",
+      "options": ["@secure", "@sebi", "@nse", "@valid"],
+      "answer": 3,
+      "explanation": "Handles such as abc.brk@validhdfc show a registered broker, and the payment screen shows a green triangle with a thumbs-up icon."
+    },
+    {
+      "id": "stock-tip-group-scam-q14",
+      "difficulty": "medium",
+      "q": "What does SEBI's \"SEBI Check\" tool let an investor verify?",
+      "options": ["A stock's complete dividend history", "An intermediary's UPI ID or bank account", "A listed company's annual report", "An IPO's allotment status online"],
+      "answer": 1,
+      "explanation": "SEBI Check confirms that a UPI ID or bank account and IFSC belong to a registered intermediary before money is sent."
+    },
+    {
+      "id": "stock-tip-group-scam-q15",
+      "difficulty": "medium",
+      "q": "SEBI's rules in force from 29 August 2024 barred regulated entities from associating with whom?",
+      "options": ["Retail investors", "Unregistered finfluencers", "Foreign portfolio investors", "Stock exchanges"],
+      "answer": 1,
+      "explanation": "Brokers and other regulated entities may not tie up with unregistered \"financial influencers\" who give advice or claim returns."
+    },
+    {
+      "id": "stock-tip-group-scam-q16",
+      "difficulty": "medium",
+      "q": "Complaints against a SEBI-registered broker go through which SEBI system?",
+      "options": ["SCORES", "Chakshu", "CEIR", "Sachet"],
+      "answer": 0,
+      "explanation": "SCORES routes complaints to the registered entity; a fraud by an unregistered group is reported on 1930 or cybercrime.gov.in instead."
+    },
+    {
+      "id": "stock-tip-group-scam-q17",
+      "difficulty": "medium",
+      "q": "Why can victims not withdraw the large profits shown in a fake trading app?",
+      "options": ["Tax must be paid on them first", "SEBI freezes gains above a limit", "The profits were never real trades", "Exchange rules hold profits a year"],
+      "answer": 2,
+      "explanation": "The app only displays numbers; no shares were bought, so there is nothing to withdraw, whatever \"tax\" or \"fee\" is demanded."
+    },
+    {
+      "id": "stock-tip-group-scam-q18",
+      "difficulty": "medium",
+      "q": "What does SEBI advise about joining unknown investment groups on WhatsApp or Telegram?",
+      "options": ["Do not join them", "Join after paying a small fee", "Join only if the admin is polite", "Join if the group is large"],
+      "answer": 0,
+      "explanation": "SEBI's May 2025 release tells investors not to join unknown groups and to verify any intermediary before dealing with it."
+    },
+    {
+      "id": "stock-tip-group-scam-q19",
+      "difficulty": "medium",
+      "q": "Unsolicited tips pushing small, thinly traded shares are a warning sign of which market fraud?",
+      "options": ["Pump and dump", "Short selling", "Insider trading", "Index rebalancing"],
+      "answer": 0,
+      "explanation": "In a pump and dump, a share is talked up so its price rises, and those behind it sell to the late buyers."
+    },
+    {
+      "id": "stock-tip-group-scam-q20",
+      "difficulty": "medium",
+      "q": "Which scam on this deck also ends in a fake trading platform, but starts with a long online friendship or romance?",
+      "options": ["QR code scam", "Card skimming", "Pig-butchering scam", "SIM swap fraud"],
+      "answer": 2,
+      "explanation": "Pig-butchering scams build trust over weeks before steering the target to a fake crypto or trading platform."
+    },
+    {
+      "id": "stock-tip-group-scam-q21",
+      "difficulty": "medium",
+      "q": "From October 2024, SEBI worked with platforms to remove what from social media?",
+      "options": ["Misleading posts and handles", "Listed companies' accounts", "All stock-market videos", "Stock exchange pages"],
+      "answer": 0,
+      "explanation": "SEBI said in March 2025 that over 70,000 misleading posts and handles had been taken down since October 2024."
+    },
+    {
+      "id": "stock-tip-group-scam-q22",
+      "difficulty": "medium",
+      "q": "In SEBI's Sadhna Broadcast case, what did SEBI find was used to push up the share price with misleading content?",
+      "options": ["Radio jingles", "Printed pamphlets", "YouTube videos", "Newspaper adverts"],
+      "answer": 2,
+      "explanation": "SEBI's interim order of March 2023 and final order of May 2025 found that misleading YouTube videos were used to push up the share price."
+    },
+    {
+      "id": "stock-tip-group-scam-q23",
+      "difficulty": "hard",
+      "q": "Which SEBI regulations of 2003 prohibit fraudulent and unfair trade practices in the securities market?",
+      "options": ["PFUTP Regulations", "ICDR Regulations", "LODR Regulations", "SAST Regulations"],
+      "answer": 0,
+      "explanation": "The Prohibition of Fraudulent and Unfair Trade Practices Regulations 2003 are SEBI's main rules against market manipulation."
+    },
+    {
+      "id": "stock-tip-group-scam-q24",
+      "difficulty": "hard",
+      "q": "Where do appeals against SEBI orders go first?",
+      "options": ["Income Tax Appellate Tribunal", "National Company Law Tribunal", "Debts Recovery Tribunal", "Securities Appellate Tribunal"],
+      "answer": 3,
+      "explanation": "The Securities Appellate Tribunal hears appeals against SEBI orders; further appeals go to the Supreme Court."
+    },
+    {
+      "id": "stock-tip-group-scam-q25",
+      "difficulty": "hard",
+      "q": "In which city is SEBI's headquarters?",
+      "options": ["Kolkata", "Chennai", "New Delhi", "Mumbai"],
+      "answer": 3,
+      "explanation": "SEBI Bhavan stands in the Bandra-Kurla Complex in Mumbai, near the stock exchanges it oversees."
+    },
+    {
+      "id": "stock-tip-group-scam-q26",
+      "difficulty": "hard",
+      "q": "Which law of 1992 gave SEBI statutory powers?",
+      "options": ["Companies Act 1956", "SEBI Act 1992", "Securities Contracts Act 1956", "Depositories Act 1996"],
+      "answer": 1,
+      "explanation": "SEBI was set up in 1988 and given statutory powers by the SEBI Act of January 1992, the year of the securities scam."
+    },
+    {
+      "id": "stock-tip-group-scam-q27",
+      "difficulty": "hard",
+      "q": "What does a payment screen show when paying through a SEBI-validated UPI handle?",
+      "options": ["A gold star beside the name", "A red circle with a tick mark", "A blue shield with a padlock", "A green triangle with a thumbs-up"],
+      "answer": 3,
+      "explanation": "The thumbs-up in a green triangle tells the investor the UPI handle belongs to a SEBI-registered intermediary."
+    },
+    {
+      "id": "stock-tip-group-scam-q28",
+      "difficulty": "hard",
+      "q": "In a validated handle such as abc.brk@validhdfc, what does the tag \"brk\" indicate?",
+      "options": ["A stockbroker", "A brokerage customer", "A bond issuer", "A bank branch"],
+      "answer": 0,
+      "explanation": "The category tag before @valid shows the kind of intermediary, such as brk for a broker or mf for a mutual fund."
+    },
+    {
+      "id": "stock-tip-group-scam-q29",
+      "difficulty": "hard",
+      "q": "SEBI's final order of 29 May 2025 in the Sadhna Broadcast case told the 59 noticees, together, to give up about how much in unlawful gains?",
+      "options": ["About Rs 5.8 crore", "About Rs 580 crore", "About Rs 5,800 crore", "About Rs 58 crore"],
+      "answer": 3,
+      "explanation": "The order directed the noticees, jointly and severally, to disgorge Rs 58.01 crore with 12% annual interest, besides barring them for one to five years."
+    },
+    {
+      "id": "stock-tip-group-scam-q30",
+      "difficulty": "hard",
+      "q": "A group \"mentor\" asks you to pay for an IPO allotment into a personal bank account. Why is that a warning sign?",
+      "options": ["IPO bids go through your own bank or broker", "IPO money must be paid in cash", "IPO payments go to SEBI's account", "IPO shares are allotted by the mentor"],
+      "answer": 0,
+      "explanation": "Genuine IPO applications are made through your own bank or registered broker; a payment to an individual's account is a classic sign of fraud."
+    }
+  ]
+}

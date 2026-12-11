@@ -1,0 +1,115 @@
+/* =====================================================================
+   Languages — the language picker, and what Telugu and Hindi text needs.
+   Loaded after global.css and dashboard.css. Nothing below changes how
+   the app looks in English, apart from adding the picker itself.
+   ===================================================================== */
+
+/* ---- language picker (first screen, profile menu) ---- */
+.langpick {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  max-width: 100%;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+}
+.langpick-ico {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin: 0 4px 0 9px;
+  font-size: 1.05rem;
+  color: var(--ink-dim);
+}
+.langpick button {
+  flex: 1 1 auto;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-dim);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+}
+.langpick button:hover { color: var(--ink); }
+.langpick button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.langpick button.on { color: #241a05; background: linear-gradient(120deg, #f0c75e, #d99a2b); }
+
+/* On the first screen it is the first thing under the top bar, on a line of its own. */
+.hero2-lang { display: flex; width: fit-content; margin: 0 0 18px; }
+.profile-lang { display: flex; flex-direction: column; gap: 8px; margin: 0 0 14px; }
+.profile-lang .langpick { display: flex; }
+.profile-lang .langpick button { padding: 6px 8px; }
+
+/* ---- Telugu and Hindi ----
+   Cinzel and Manrope (the app's two fonts) have no Telugu or Devanagari
+   letters. They stay first, so "Katha Cards", numbers and email addresses
+   keep their look; the letters of the chosen language then come from a font
+   the device already has. The names below are the ones Android, iOS/macOS and
+   Windows ship; no font file is downloaded or bundled. */
+:root[lang='te'] {
+  --font-display: 'Cinzel', 'Noto Serif Telugu', 'Noto Sans Telugu', 'Kohinoor Telugu', 'Telugu Sangam MN',
+    'Nirmala UI', 'Gautami', serif;
+  --font-ui: 'Manrope', 'Noto Sans Telugu', 'Kohinoor Telugu', 'Telugu Sangam MN', 'Nirmala UI', 'Gautami',
+    system-ui, sans-serif;
+}
+:root[lang='hi'] {
+  --font-display: 'Cinzel', 'Noto Serif Devanagari', 'Noto Sans Devanagari', 'Kohinoor Devanagari',
+    'Devanagari Sangam MN', 'Nirmala UI', 'Mangal', serif;
+  --font-ui: 'Manrope', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI',
+    'Mangal', system-ui, sans-serif;
+}
+
+/* Spacing between letters pulls these scripts apart (it breaks the head-line
+   of Devanagari words), so the small tracked labels lose their tracking. */
+:root:is([lang='te'], [lang='hi']) :is(
+  .nav-tag, .cbar-h, .fan-count, .deckcard-diff, .bnav-tab, .bnav-soon,
+  .tcard-type, .tcard-stars .dim, .diff, .daily-banner b, .premium-corner,
+  .paywall-launch, .pc-head, .cat-cta, .hero-kicker
+) {
+  letter-spacing: 0;
+}
+
+/* These letters are taller and denser than Latin ones: the smallest labels
+   grow a little, and lines that were set tight get room for the marks above
+   and below the letters. */
+:root:is([lang='te'], [lang='hi']) .nav-tag { font-size: 0.68rem; line-height: 1.4; }
+:root:is([lang='te'], [lang='hi']) .fan-name { line-height: 1.4; }
+:root:is([lang='te'], [lang='hi']) .deckcard-diff { font-size: 0.72rem; }
+:root:is([lang='te'], [lang='hi']) .bnav-tab { font-size: 0.68rem; }
+:root:is([lang='te'], [lang='hi']) .bnav-tab span { line-height: 1.35; }
+:root:is([lang='te'], [lang='hi']) .profile-stats span { font-size: 0.7rem; }
+:root:is([lang='te'], [lang='hi']) .tcard-type { font-size: 0.66rem; }
+:root:is([lang='te'], [lang='hi']) .tcard-name { line-height: 1.38; }
+:root:is([lang='te'], [lang='hi']) .tcard-sub { font-size: 0.72rem; line-height: 1.45; }
+:root:is([lang='te'], [lang='hi']) .tcard-stars .dim { font-size: 0.74rem; }
+:root:is([lang='te'], [lang='hi']) .diff { font-size: 0.74rem; }
+:root:is([lang='te'], [lang='hi']) .pc-head { font-size: 0.76rem; }
+
+/* Words run longer than in English. The foot of a deck tile stacks "New" over
+   "100 Cards" beside the play button, so neither breaks in the middle. */
+:root:is([lang='te'], [lang='hi']) .deckcard-foot { display: grid; grid-template-columns: 1fr auto; column-gap: 8px; row-gap: 2px; }
+:root:is([lang='te'], [lang='hi']) .deckcard-acc { grid-column: 1; grid-row: 1; white-space: nowrap; }
+:root:is([lang='te'], [lang='hi']) .deckcard-count { grid-column: 1; grid-row: 2; margin-left: 0; white-space: nowrap; }
+:root:is([lang='te'], [lang='hi']) .deckcard-play { grid-column: 2; grid-row: 1 / span 2; }
+
+/* A deck's three counters each stay on one line; the row wraps between them. */
+:root:is([lang='te'], [lang='hi']) .deck-stats { flex-wrap: wrap; row-gap: 2px; }
+:root:is([lang='te'], [lang='hi']) .deck-stats span { white-space: nowrap; }
+
+/* On a phone the "Continue Playing" button gets a row of its own instead of
+   squeezing the deck's name into a sliver. */
+@media (max-width: 560px) {
+  :root:is([lang='te'], [lang='hi']) .cbar-deck { flex-wrap: wrap; }
+  :root:is([lang='te'], [lang='hi']) .cbar-info { flex: 1 1 60%; }
+  :root:is([lang='te'], [lang='hi']) .cbar-deck > .btn-ghost { flex: 1 1 100%; text-align: center; }
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "debit-card-breach-2016",
+  "questions": [
+    {
+      "id": "debit-card-breach-2016-q01",
+      "difficulty": "easy",
+      "q": "In which year did India's largest reported debit-card recall take place, after malware hit an ATM network?",
+      "options": ["2020", "2016", "2012", "2008"],
+      "answer": 1,
+      "explanation": "In October 2016 banks blocked or replaced cards after malware in an ATM network exposed details of about 32 lakh debit cards."
+    },
+    {
+      "id": "debit-card-breach-2016-q02",
+      "difficulty": "easy",
+      "q": "The 2016 card data breach was traced to malware in the systems of which company?",
+      "options": ["Euronet Worldwide", "National Payments Corporation of India", "Hitachi Payment Services", "Tata Communications Payment Solutions"],
+      "answer": 2,
+      "explanation": "A forensic audit found malware in the systems of Hitachi Payment Services, which ran ATMs for Yes Bank."
+    },
+    {
+      "id": "debit-card-breach-2016-q03",
+      "difficulty": "easy",
+      "q": "Which bank's ATMs were run by Hitachi Payment Services, where the 2016 breach began?",
+      "options": ["Kotak Mahindra Bank", "IndusInd Bank", "Axis Bank", "Yes Bank"],
+      "answer": 3,
+      "explanation": "Hitachi Payment Services ran the Yes Bank ATM network, where malware was active in mid-2016."
+    },
+    {
+      "id": "debit-card-breach-2016-q04",
+      "difficulty": "easy",
+      "q": "What kind of cards were exposed in the 2016 breach?",
+      "options": ["PAN cards", "Aadhaar cards", "Debit cards", "Ration cards"],
+      "answer": 2,
+      "explanation": "Details of about 32 lakh debit cards were exposed, leading banks to block or replace them."
+    },
+    {
+      "id": "debit-card-breach-2016-q05",
+      "difficulty": "easy",
+      "q": "Which bank, the country's largest, blocked or replaced cards after the 2016 breach came to light?",
+      "options": ["Canara Bank", "Bank of Baroda", "State Bank of India", "Punjab National Bank"],
+      "answer": 2,
+      "explanation": "SBI and other banks blocked or replaced affected cards in October 2016."
+    },
+    {
+      "id": "debit-card-breach-2016-q06",
+      "difficulty": "easy",
+      "q": "What caused the 2016 card data breach?",
+      "options": ["Skimmers fitted to ATMs", "A lost bank laptop", "Malware in an ATM network", "A leaked customer list"],
+      "answer": 2,
+      "explanation": "The breach came from malware in the systems that ran an ATM network, not from skimming devices."
+    },
+    {
+      "id": "debit-card-breach-2016-q07",
+      "difficulty": "easy",
+      "q": "What did banks do with many of the affected cards in October 2016?",
+      "options": ["Left them unchanged", "Turned them into credit cards", "Blocked or replaced them", "Raised their limits"],
+      "answer": 2,
+      "explanation": "SBI and other banks blocked or replaced cards, the largest such recall reported in India."
+    },
+    {
+      "id": "debit-card-breach-2016-q08",
+      "difficulty": "easy",
+      "q": "In which month of 2016 did the card breach become public?",
+      "options": ["May", "October", "December", "January"],
+      "answer": 1,
+      "explanation": "The breach became public in October 2016, when banks began blocking and replacing cards."
+    },
+    {
+      "id": "debit-card-breach-2016-q09",
+      "difficulty": "easy",
+      "q": "Hitachi Payment Services belongs to a group from which country?",
+      "options": ["Japan", "China", "South Korea", "Germany"],
+      "answer": 0,
+      "explanation": "Hitachi is a Japanese conglomerate; its Indian payments arm ran ATMs for banks including Yes Bank."
+    },
+    {
+      "id": "debit-card-breach-2016-q10",
+      "difficulty": "easy",
+      "q": "What should you do first if your bank says your debit card may have been compromised?",
+      "options": ["Get it blocked and replaced", "Share its PIN with the bank caller", "Keep using it as usual", "Post the card number online"],
+      "answer": 0,
+      "explanation": "Blocking and replacing a compromised card stops misuse; never share a PIN or OTP with anyone, even someone claiming to be from the bank."
+    },
+    {
+      "id": "debit-card-breach-2016-q11",
+      "difficulty": "medium",
+      "q": "Which firm's forensic audit found the malware behind the 2016 card breach?",
+      "options": ["Ernst & Young", "SISA", "KPMG", "Deloitte"],
+      "answer": 1,
+      "explanation": "The SISA forensic audit found malware in Hitachi Payment Services' systems, active from about May to July 2016."
+    },
+    {
+      "id": "debit-card-breach-2016-q12",
+      "difficulty": "medium",
+      "q": "According to the forensic audit, during which months of 2016 was the malware active?",
+      "options": ["January to March", "November to December", "August to September", "May to July"],
+      "answer": 3,
+      "explanation": "The malware was active from about May to July 2016; the breach became public only in October."
+    },
+    {
+      "id": "debit-card-breach-2016-q13",
+      "difficulty": "medium",
+      "q": "How does the 2016 breach differ from card skimming?",
+      "options": ["It was malware, not a device on an ATM", "It involved stolen cash vans", "It used fake bank branches", "It used a device fitted to ATMs"],
+      "answer": 0,
+      "explanation": "Skimming uses devices that copy card data at the slot; the 2016 breach came from malware inside an ATM network's systems."
+    },
+    {
+      "id": "debit-card-breach-2016-q14",
+      "difficulty": "medium",
+      "q": "Under RBI's 2017 rule, what is a customer's liability for an unauthorised electronic debit due to a third-party breach reported within 3 working days?",
+      "options": ["The whole amount", "Half the amount", "The first Rs 10,000", "Zero"],
+      "answer": 3,
+      "explanation": "RBI's circular of 6 July 2017 gives zero liability where a third-party breach is reported within three working days and the customer was not negligent."
+    },
+    {
+      "id": "debit-card-breach-2016-q15",
+      "difficulty": "medium",
+      "q": "After the 2016 breach, banks that did not replace affected debit cards mostly asked customers to do what?",
+      "options": ["Change their ATM PIN", "Close their accounts", "Switch to cheque payments", "Apply to the RBI for a refund"],
+      "answer": 0,
+      "explanation": "Besides blocking and reissuing cards, banks urged customers to change their PINs and avoid using cards at other banks' ATMs for a time."
+    },
+    {
+      "id": "debit-card-breach-2016-q16",
+      "difficulty": "medium",
+      "q": "What did the 2016 breach and the 2018 Cosmos Bank heist have in common?",
+      "options": ["Insider share trading", "Malware in ATM systems", "Fake UPI requests", "Cloned cheques"],
+      "answer": 1,
+      "explanation": "Both involved malware in ATM-related systems: an ATM network in 2016 and Cosmos Bank's ATM switch in 2018."
+    },
+    {
+      "id": "debit-card-breach-2016-q17",
+      "difficulty": "medium",
+      "q": "Which three details does standard bank advice say you must never share, to protect a card?",
+      "options": ["Bank name, branch and city", "Account type and IFSC", "Card number, CVV and OTP", "Card colour and logo"],
+      "answer": 2,
+      "explanation": "Banks and RBI's BE(A)WARE booklet say never share the card number, CVV, expiry date or OTP with anyone."
+    },
+    {
+      "id": "debit-card-breach-2016-q18",
+      "difficulty": "medium",
+      "q": "Your SMS alerts show an ATM withdrawal you did not make. What should you do first?",
+      "options": ["Reply to the SMS with your PIN", "Tell the bank and block the card", "Call a number found on a search page", "Wait for next month's statement"],
+      "answer": 1,
+      "explanation": "Reporting at once limits the loss; under RBI's 2017 rule, a third-party breach reported within three working days carries zero liability."
+    },
+    {
+      "id": "debit-card-breach-2016-q19",
+      "difficulty": "medium",
+      "q": "Which RBI booklet of 2022 includes a section on ATM card skimming?",
+      "options": ["BE(A)WARE", "MuleHunter", "Daksh", "Sachet"],
+      "answer": 0,
+      "explanation": "RBI's BE(A)WARE booklet of March 2022 describes common fraud methods, including card skimming, and how to stay safe."
+    },
+    {
+      "id": "debit-card-breach-2016-q20",
+      "difficulty": "medium",
+      "q": "Where should a person in India report money lost through a card fraud?",
+      "options": ["A social media post", "1930 or cybercrime.gov.in", "The ATM's guard", "The caller's own number"],
+      "answer": 1,
+      "explanation": "Financial cyber fraud goes to the 1930 helpline or the National Cyber Crime Reporting Portal, and the bank should be told at once."
+    },
+    {
+      "id": "debit-card-breach-2016-q21",
+      "difficulty": "medium",
+      "q": "Which national body, under MeitY, responds to cyber-security incidents such as data breaches?",
+      "options": ["I4C", "NPCI", "SEBI", "CERT-In"],
+      "answer": 3,
+      "explanation": "The Indian Computer Emergency Response Team handles cyber-security incidents; I4C, under the Home Ministry, handles cyber crime."
+    },
+    {
+      "id": "debit-card-breach-2016-q22",
+      "difficulty": "medium",
+      "q": "After news of a card breach, a caller offers to reissue your card if you read out the OTP just sent to you. What should you do?",
+      "options": ["Refuse and call the bank's official number", "Read out the OTP quickly", "Send the OTP by SMS instead", "Share only half of the OTP"],
+      "answer": 0,
+      "explanation": "Banks never ask for an OTP, PIN or CVV; RBI's BE(A)WARE booklet and CERT-In both say to verify through the bank's own official number."
+    },
+    {
+      "id": "debit-card-breach-2016-q23",
+      "difficulty": "hard",
+      "q": "Why were cards of banks such as SBI caught up in malware found in the Yes Bank ATM network?",
+      "options": ["They had been used at those ATMs", "SBI owned Hitachi Payment Services", "SBI shared Yes Bank's card numbers", "SBI's own ATMs ran the malware"],
+      "answer": 0,
+      "explanation": "The malware sat in the network serving Yes Bank ATMs, so cards of other banks used at those machines were exposed too."
+    },
+    {
+      "id": "debit-card-breach-2016-q24",
+      "difficulty": "hard",
+      "q": "Unauthorised uses of the debit cards exposed in 2016 were reported mainly from which two countries?",
+      "options": ["France and Germany", "China and the United States", "Russia and Brazil", "Japan and South Korea"],
+      "answer": 1,
+      "explanation": "Customers found their cards had been used in China and the United States, which helped banks trace the breach to a common ATM network."
+    },
+    {
+      "id": "debit-card-breach-2016-q25",
+      "difficulty": "hard",
+      "q": "Under RBI's 2017 rule, on whom does the burden of proving customer liability in an unauthorised transaction lie?",
+      "options": ["The police", "The card network", "The customer", "The bank"],
+      "answer": 3,
+      "explanation": "The 6 July 2017 circular puts the burden of proof on the bank, which must also give a shadow credit within 10 working days."
+    },
+    {
+      "id": "debit-card-breach-2016-q26",
+      "difficulty": "hard",
+      "q": "From 1 January 2027, how much can an RBI scheme pay a digital-fraud victim for losses up to Rs 50,000?",
+      "options": ["Up to Rs 25,000", "The full Rs 50,000", "Up to Rs 500", "Up to Rs 5 lakh"],
+      "answer": 0,
+      "explanation": "RBI's directions of 24 June 2026 provide up to Rs 25,000, once in a lifetime, for losses up to Rs 50,000."
+    },
+    {
+      "id": "debit-card-breach-2016-q27",
+      "difficulty": "hard",
+      "q": "In which year did the RBI issue its rule limiting customers' liability for unauthorised electronic transactions, the year after the breach?",
+      "options": ["2019", "2014", "2021", "2017"],
+      "answer": 3,
+      "explanation": "The RBI circular of 6 July 2017 sets zero liability for third-party breaches reported within three working days."
+    },
+    {
+      "id": "debit-card-breach-2016-q28",
+      "difficulty": "hard",
+      "q": "What does a card skimmer, a different threat from the 2016 malware, do?",
+      "options": ["Locks the ATM for repairs", "Prints fake bank notes", "Sends SMS alerts to customers", "Copies card data at the ATM slot"],
+      "answer": 3,
+      "explanation": "RBI's BE(A)WARE booklet warns about skimming and advises covering the keypad and checking the card slot."
+    },
+    {
+      "id": "debit-card-breach-2016-q29",
+      "difficulty": "hard",
+      "q": "Besides Visa and Mastercard cards, the debit cards exposed in 2016 included cards on which Indian network?",
+      "options": ["Discover", "JCB", "RuPay", "Diners Club"],
+      "answer": 2,
+      "explanation": "Cards on all three networks used by Indian banks, Visa, Mastercard and the home-grown RuPay, were among the roughly 32 lakh exposed."
+    },
+    {
+      "id": "debit-card-breach-2016-q30",
+      "difficulty": "hard",
+      "q": "Which body, which runs the RuPay network, put out figures in October 2016 on customers who lost money in the card breach?",
+      "options": ["IDRBT", "NPCI", "CERT-In", "IBA"],
+      "answer": 1,
+      "explanation": "The National Payments Corporation of India reported that several hundred customers of 19 banks had lost money through unauthorised use of their cards."
+    }
+  ]
+}

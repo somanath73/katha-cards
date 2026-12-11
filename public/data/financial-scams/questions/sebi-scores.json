@@ -1,0 +1,245 @@
+{
+  "cardId": "sebi-scores",
+  "questions": [
+    {
+      "id": "sebi-scores-q01",
+      "difficulty": "easy",
+      "q": "SCORES is the online complaint system of which regulator?",
+      "options": ["RBI", "IRDAI", "SEBI", "TRAI"],
+      "answer": 2,
+      "explanation": "SCORES is the Securities and Exchange Board of India's system for complaints against brokers, listed companies and other market entities."
+    },
+    {
+      "id": "sebi-scores-q02",
+      "difficulty": "easy",
+      "q": "A complaint against which of these belongs on SEBI SCORES?",
+      "options": ["An insurance company", "A stockbroker", "A bank branch", "A mobile operator"],
+      "answer": 1,
+      "explanation": "SCORES handles complaints against SEBI-regulated entities; banks go to the RBI Ombudsman and insurers to IRDAI."
+    },
+    {
+      "id": "sebi-scores-q03",
+      "difficulty": "easy",
+      "q": "Under SCORES 2.0, how many days does the entity have to respond to a complaint?",
+      "options": ["60 days", "90 days", "7 days", "21 days"],
+      "answer": 3,
+      "explanation": "SCORES 2.0 tightened the time a market entity has to answer an investor's complaint."
+    },
+    {
+      "id": "sebi-scores-q04",
+      "difficulty": "easy",
+      "q": "In which month and year did SCORES 2.0 go live?",
+      "options": ["October 2025", "January 2020", "April 2024", "July 2026"],
+      "answer": 2,
+      "explanation": "SCORES 2.0 went live on 1 April 2024, routing complaints straight to the entity concerned with tighter timelines."
+    },
+    {
+      "id": "sebi-scores-q05",
+      "difficulty": "easy",
+      "q": "What does SCORES 2.0 do with a new complaint first?",
+      "options": ["Sends it straight to the entity", "Publishes it on SEBI's website", "Holds it for a SEBI hearing", "Forwards it to the police"],
+      "answer": 0,
+      "explanation": "Complaints are auto-routed to the broker, company or other entity, which must then report what action it has taken."
+    },
+    {
+      "id": "sebi-scores-q06",
+      "difficulty": "easy",
+      "q": "Where can an investor take a market dispute that SCORES has not resolved?",
+      "options": ["CEIR register", "SMART ODR portal", "Chakshu facility", "Sachet portal"],
+      "answer": 1,
+      "explanation": "The SMART ODR portal takes up disputes between investors and market entities that remain unresolved."
+    },
+    {
+      "id": "sebi-scores-q07",
+      "difficulty": "easy",
+      "q": "You lost money to unregistered people running a fake \"trading\" group online. Where should you report the fraud?",
+      "options": ["1930 or cybercrime.gov.in", "The DICGC", "The RBI Ombudsman", "SEBI SCORES"],
+      "answer": 0,
+      "explanation": "SCORES is for complaints against registered entities; fraud by unregistered people goes to the police through 1930 or cybercrime.gov.in."
+    },
+    {
+      "id": "sebi-scores-q08",
+      "difficulty": "easy",
+      "q": "What does SEBI stand for?",
+      "options": ["Securities and Exchange Board of India", "Stock Exchange Bureau of India", "Stock and Exchange Bank of India", "Securities and Equity Board of India"],
+      "answer": 0,
+      "explanation": "SEBI regulates India's securities markets, and SCORES is its system for investor complaints."
+    },
+    {
+      "id": "sebi-scores-q09",
+      "difficulty": "easy",
+      "q": "In which city is SEBI, which runs SCORES, headquartered?",
+      "options": ["New Delhi", "Kolkata", "Mumbai", "Chennai"],
+      "answer": 2,
+      "explanation": "SEBI's head office, SEBI Bhavan, is in the Bandra-Kurla Complex in Mumbai."
+    },
+    {
+      "id": "sebi-scores-q10",
+      "difficulty": "easy",
+      "q": "A listed company has not paid you a declared dividend. Where can you complain?",
+      "options": ["SEBI SCORES", "Chakshu", "The RBI Ombudsman", "The DICGC"],
+      "answer": 0,
+      "explanation": "SCORES covers complaints against listed companies as well as brokers and other market intermediaries."
+    },
+    {
+      "id": "sebi-scores-q11",
+      "difficulty": "medium",
+      "q": "Before SCORES 2.0, how many days did an entity have to respond to a complaint?",
+      "options": ["180 days", "365 days", "30 days", "3 days"],
+      "answer": 2,
+      "explanation": "SCORES 2.0 shortened this window, giving entities less time to reply to investors."
+    },
+    {
+      "id": "sebi-scores-q12",
+      "difficulty": "medium",
+      "q": "What must an entity file on SCORES in reply to a complaint?",
+      "options": ["A bank guarantee", "A charge sheet", "A show-cause notice", "An Action Taken Report"],
+      "answer": 3,
+      "explanation": "The Action Taken Report sets out how the entity has dealt with the complaint; the investor can then seek a review."
+    },
+    {
+      "id": "sebi-scores-q13",
+      "difficulty": "medium",
+      "q": "If an investor is unhappy with the entity's reply, who does the first review under SCORES 2.0?",
+      "options": ["The Supreme Court", "A designated body such as an exchange", "The RBI Ombudsman", "The local police station"],
+      "answer": 1,
+      "explanation": "A designated body, such as a stock exchange or depository, reviews first; SEBI itself does the second review."
+    },
+    {
+      "id": "sebi-scores-q14",
+      "difficulty": "medium",
+      "q": "Who carries out the second review of a complaint under SCORES 2.0?",
+      "options": ["The Ministry of Finance", "The RBI", "SEBI", "The Securities Appellate Tribunal"],
+      "answer": 2,
+      "explanation": "If the first review does not satisfy the investor, SEBI can be asked to review the complaint itself."
+    },
+    {
+      "id": "sebi-scores-q15",
+      "difficulty": "medium",
+      "q": "Within how many days of the Action Taken Report must the first review be requested?",
+      "options": ["2 days", "90 days", "15 days", "365 days"],
+      "answer": 2,
+      "explanation": "The investor has 15 days to ask for the first review, and another 15 days after that for the second."
+    },
+    {
+      "id": "sebi-scores-q16",
+      "difficulty": "medium",
+      "q": "Within what time of the cause of action must a complaint be filed on SCORES?",
+      "options": ["5 years", "One year", "10 years", "30 days"],
+      "answer": 1,
+      "explanation": "SCORES takes complaints filed within a year of the cause of action."
+    },
+    {
+      "id": "sebi-scores-q17",
+      "difficulty": "medium",
+      "q": "What two steps does the SMART ODR process follow?",
+      "options": ["RBI mediation, then refund", "Conciliation, then arbitration", "Police inquiry, then trial", "SAT hearing, then appeal"],
+      "answer": 1,
+      "explanation": "Online dispute resolution starts with conciliation; if that fails, the dispute goes to online arbitration."
+    },
+    {
+      "id": "sebi-scores-q18",
+      "difficulty": "medium",
+      "q": "In which year did SEBI's online dispute resolution framework begin, with a circular of 31 July?",
+      "options": ["2025", "2011", "2023", "2019"],
+      "answer": 2,
+      "explanation": "The July 2023 circular set up the online dispute resolution framework used through the SMART ODR portal."
+    },
+    {
+      "id": "sebi-scores-q19",
+      "difficulty": "medium",
+      "q": "Which of these complaints suits SEBI SCORES?",
+      "options": ["A lost mobile phone", "A spam marketing SMS", "A bank's ATM failing to pay cash", "A mutual fund delaying a redemption"],
+      "answer": 3,
+      "explanation": "Mutual funds are SEBI-regulated, so redemption delays go to SCORES; ATM problems go to the bank and then the RBI Ombudsman."
+    },
+    {
+      "id": "sebi-scores-q20",
+      "difficulty": "medium",
+      "q": "Appeals against SEBI's own orders, rather than investor complaints, go to which body?",
+      "options": ["Securities Appellate Tribunal", "Debt Recovery Tribunal", "RBI Ombudsman", "National Company Law Tribunal"],
+      "answer": 0,
+      "explanation": "SAT hears appeals against SEBI orders, and a further appeal lies to the Supreme Court."
+    },
+    {
+      "id": "sebi-scores-q21",
+      "difficulty": "medium",
+      "q": "What does ODR stand for in SEBI's SMART ODR portal?",
+      "options": ["Open Document Review", "Official Debt Recovery", "Order and Decree Registry", "Online Dispute Resolution"],
+      "answer": 3,
+      "explanation": "Online Dispute Resolution lets investors settle disputes with market entities without going to court."
+    },
+    {
+      "id": "sebi-scores-q22",
+      "difficulty": "medium",
+      "q": "How can an investor check whether a broker is registered with SEBI before dealing with it?",
+      "options": ["Look for it at the top of search ads", "Ask the admin of a tips group", "Trust the badge on its social media page", "Check SEBI's list of registered intermediaries"],
+      "answer": 3,
+      "explanation": "SEBI publishes registered intermediaries on sebi.gov.in; only registered entities come under SCORES."
+    },
+    {
+      "id": "sebi-scores-q23",
+      "difficulty": "hard",
+      "q": "In which year was SEBI first set up, before it gained statutory powers?",
+      "options": ["1988", "1975", "2000", "1992"],
+      "answer": 0,
+      "explanation": "SEBI was set up in 1988 and given statutory powers by the SEBI Act of 1992."
+    },
+    {
+      "id": "sebi-scores-q24",
+      "difficulty": "hard",
+      "q": "Who took charge as SEBI's 11th chairman on 1 March 2025?",
+      "options": ["Tuhin Kanta Pandey", "U. K. Sinha", "Madhabi Puri Buch", "Ajay Tyagi"],
+      "answer": 0,
+      "explanation": "Tuhin Kanta Pandey succeeded Madhabi Puri Buch, a year after SCORES 2.0 went live."
+    },
+    {
+      "id": "sebi-scores-q25",
+      "difficulty": "hard",
+      "q": "Which SEBI tool, launched in October 2025, lets investors verify a market firm's UPI ID or bank account before paying?",
+      "options": ["Sachet", "SEBI Check", "Daksh", "SCORES"],
+      "answer": 1,
+      "explanation": "SEBI Check works with the \"@valid\" UPI handles; Sachet and Daksh belong to the RBI."
+    },
+    {
+      "id": "sebi-scores-q26",
+      "difficulty": "hard",
+      "q": "The 21-day limit for an Action Taken Report under SCORES 2.0 counts which kind of days?",
+      "options": ["Trading days", "Bank business days", "Working days", "Calendar days"],
+      "answer": 3,
+      "explanation": "SEBI fixed 21 calendar days, so weekends and holidays count towards the deadline."
+    },
+    {
+      "id": "sebi-scores-q27",
+      "difficulty": "hard",
+      "q": "In which part of Mumbai is SEBI Bhavan, the regulator's head office?",
+      "options": ["Lower Parel", "Bandra-Kurla Complex", "Fort", "Nariman Point"],
+      "answer": 1,
+      "explanation": "SEBI Bhavan stands in the Bandra-Kurla Complex, Mumbai's newer business district."
+    },
+    {
+      "id": "sebi-scores-q28",
+      "difficulty": "hard",
+      "q": "A SEBI advisory of August 2025 warned investors against offers of market access through which kind of accounts?",
+      "options": ["Public Provident Fund accounts", "FPI or \"institutional\" accounts", "Post office savings accounts", "Basic savings bank accounts"],
+      "answer": 1,
+      "explanation": "SEBI warned that people posing as registered firms offer such special access; investors should verify any intermediary on sebi.gov.in."
+    },
+    {
+      "id": "sebi-scores-q29",
+      "difficulty": "hard",
+      "q": "From August 2024, SEBI barred regulated entities from associating with whom?",
+      "options": ["Unregistered finfluencers", "Retail investors", "Bank relationship managers", "Foreign portfolio investors"],
+      "answer": 0,
+      "explanation": "The rules, in force from 29 August 2024, stop brokers and others from working with unregistered social-media influencers who give advice."
+    },
+    {
+      "id": "sebi-scores-q30",
+      "difficulty": "hard",
+      "q": "In which month of 2025 did SEBI warn of rising stock-market scams run through WhatsApp and Telegram groups?",
+      "options": ["September", "December", "January", "May"],
+      "answer": 3,
+      "explanation": "SEBI's press release of 21 May 2025 urged investors not to join unknown groups and to deal only through registered intermediaries."
+    }
+  ]
+}

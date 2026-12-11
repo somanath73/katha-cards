@@ -1,0 +1,245 @@
+{
+  "cardId": "libor-scandal",
+  "questions": [
+    {
+      "id": "libor-scandal-q01",
+      "difficulty": "easy",
+      "q": "What does LIBOR, the benchmark at the centre of the 2012 rate-rigging scandal, stand for?",
+      "options": ["London International Borrowing Order Rate", "Lending Index of British Overseas Rates", "London Investment Bond Official Rate", "London Interbank Offered Rate"],
+      "answer": 3,
+      "explanation": "LIBOR was meant to show what big banks paid to borrow from one another in London, and trillions of dollars of loans and derivatives were tied to it."
+    },
+    {
+      "id": "libor-scandal-q02",
+      "difficulty": "easy",
+      "q": "Which British bank was the first to be fined over LIBOR, in June 2012?",
+      "options": ["Barclays", "Lloyds", "Standard Chartered", "HSBC"],
+      "answer": 0,
+      "explanation": "Barclays settled with UK and US regulators in June 2012, and fines on several other big banks followed over the next few years."
+    },
+    {
+      "id": "libor-scandal-q03",
+      "difficulty": "easy",
+      "q": "Which court quashed former trader Tom Hayes's LIBOR conviction in July 2025?",
+      "options": ["The European Court of Human Rights", "The UK Supreme Court", "The US Court of Appeals", "The Old Bailey"],
+      "answer": 1,
+      "explanation": "The ruling of 23 July 2025 came years after Hayes had been released from prison, and the court said there would be no retrial."
+    },
+    {
+      "id": "libor-scandal-q04",
+      "difficulty": "easy",
+      "q": "How was LIBOR set each day before the reforms?",
+      "options": ["By the UK Treasury in its budget", "From actual trades on the London Stock Exchange", "By a vote of the Bank of England's governors", "From banks' own estimates of their borrowing costs"],
+      "answer": 3,
+      "explanation": "A panel of banks submitted estimates every morning, which is why a bank could shade its figure in its own favour."
+    },
+    {
+      "id": "libor-scandal-q05",
+      "difficulty": "easy",
+      "q": "What were banks fined for in the LIBOR scandal, as regulators described it?",
+      "options": ["Attempts to rig a benchmark interest rate", "Running a pyramid of recruiters", "Selling fake certificates of deposit", "Hiding debts in partnerships"],
+      "answer": 0,
+      "explanation": "Regulators found that bank staff had tried to move LIBOR submissions to help their traders' positions or to look stronger."
+    },
+    {
+      "id": "libor-scandal-q06",
+      "difficulty": "easy",
+      "q": "Which Barclays chief executive resigned in July 2012 in the wake of the LIBOR fine?",
+      "options": ["António Horta-Osório", "Stuart Gulliver", "Bob Diamond", "Fred Goodwin"],
+      "answer": 2,
+      "explanation": "Bob Diamond quit days after Barclays' June 2012 settlement, as political and public anger over the bank's conduct grew."
+    },
+    {
+      "id": "libor-scandal-q07",
+      "difficulty": "easy",
+      "q": "Which benchmark replaced LIBOR for sterling loans and contracts?",
+      "options": ["SOFR", "SONIA", "MIBOR", "EURIBOR"],
+      "answer": 1,
+      "explanation": "SONIA, the Sterling Overnight Index Average, is based on real overnight deals rather than banks' estimates."
+    },
+    {
+      "id": "libor-scandal-q08",
+      "difficulty": "easy",
+      "q": "In which year was former trader Tom Hayes jailed in a LIBOR trial, a conviction quashed in 2025?",
+      "options": ["2021", "2012", "2008", "2015"],
+      "answer": 3,
+      "explanation": "Hayes was convicted in August 2015 and sentenced to 14 years; he was released in 2021, years before the conviction was quashed."
+    },
+    {
+      "id": "libor-scandal-q09",
+      "difficulty": "easy",
+      "q": "In which city was LIBOR compiled?",
+      "options": ["Frankfurt", "Zurich", "New York", "London"],
+      "answer": 3,
+      "explanation": "LIBOR was compiled in London, the hub of the global market where banks lend to one another."
+    },
+    {
+      "id": "libor-scandal-q10",
+      "difficulty": "easy",
+      "q": "Why did some banks submit lower LIBOR rates during the 2007 to 2008 financial crisis, according to regulators?",
+      "options": ["To look financially stronger than they were", "To obey a request from the US Treasury", "To cut the taxes they owed", "To help homeowners pay their loans"],
+      "answer": 0,
+      "explanation": "A bank reporting high borrowing costs could look shaky, so low submissions, known as lowballing, made it seem healthier."
+    },
+    {
+      "id": "libor-scandal-q11",
+      "difficulty": "medium",
+      "q": "Which UK agency prosecuted Tom Hayes and other traders over LIBOR?",
+      "options": ["The Crown Prosecution Service", "The Financial Conduct Authority", "The Serious Fraud Office", "The National Crime Agency"],
+      "answer": 2,
+      "explanation": "The Serious Fraud Office, which handles complex fraud cases, brought the LIBOR trials in London."
+    },
+    {
+      "id": "libor-scandal-q12",
+      "difficulty": "medium",
+      "q": "Which benchmark replaced US dollar LIBOR?",
+      "options": ["TONA", "SONIA", "SOFR", "€STR"],
+      "answer": 2,
+      "explanation": "SOFR, the Secured Overnight Financing Rate, is based on overnight loans secured against US Treasury bonds."
+    },
+    {
+      "id": "libor-scandal-q13",
+      "difficulty": "medium",
+      "q": "Which UK regulator fined Barclays over LIBOR in June 2012, before its powers passed to the FCA?",
+      "options": ["The Prudential Regulation Authority", "The Bank of England's Monetary Policy Committee", "The Financial Services Authority", "The Office of Fair Trading"],
+      "answer": 2,
+      "explanation": "The Financial Services Authority was the UK's financial regulator until 2013, when the FCA and PRA took over its work."
+    },
+    {
+      "id": "libor-scandal-q14",
+      "difficulty": "medium",
+      "q": "At which two banks did Tom Hayes work as a trader during the years covered by his LIBOR trial?",
+      "options": ["Deutsche Bank and Goldman Sachs", "UBS and Citigroup", "Barclays and HSBC", "RBS and Lloyds"],
+      "answer": 1,
+      "explanation": "Hayes traded yen interest-rate derivatives first for UBS and then for Citigroup."
+    },
+    {
+      "id": "libor-scandal-q15",
+      "difficulty": "medium",
+      "q": "In which city was Tom Hayes based as a trader of yen interest-rate derivatives?",
+      "options": ["Sydney", "Tokyo", "Hong Kong", "Singapore"],
+      "answer": 1,
+      "explanation": "Hayes's trades were tied to yen LIBOR, which was why his case centred on the Japanese yen rate."
+    },
+    {
+      "id": "libor-scandal-q16",
+      "difficulty": "medium",
+      "q": "Which Swiss bank was fined by regulators over LIBOR in December 2012?",
+      "options": ["UBS", "Credit Suisse", "Julius Baer", "Pictet"],
+      "answer": 0,
+      "explanation": "UBS was fined by US, UK and Swiss regulators in December 2012, months after the Barclays settlement."
+    },
+    {
+      "id": "libor-scandal-q17",
+      "difficulty": "medium",
+      "q": "Which euro-area benchmark interest rate was also the subject of rigging fines on banks?",
+      "options": ["SOFR", "EURIBOR", "MIBOR", "SONIA"],
+      "answer": 1,
+      "explanation": "Regulators fined several banks over attempts to rig EURIBOR, the euro interbank rate, as well as LIBOR."
+    },
+    {
+      "id": "libor-scandal-q18",
+      "difficulty": "medium",
+      "q": "Which UK official led the 2012 review that recommended reforms to LIBOR?",
+      "options": ["Martin Wheatley", "Andrew Bailey", "Mervyn King", "Mark Carney"],
+      "answer": 0,
+      "explanation": "The Wheatley Review of 2012 proposed bringing LIBOR under regulation and making its manipulation a criminal offence."
+    },
+    {
+      "id": "libor-scandal-q19",
+      "difficulty": "medium",
+      "q": "What is the name of India's main interbank benchmark rate, published by Financial Benchmarks India Ltd?",
+      "options": ["LIBOR", "MIBOR", "SONIA", "HIBOR"],
+      "answer": 1,
+      "explanation": "MIBOR, the Mumbai Interbank Outright Rate, is India's overnight benchmark, computed from actual call-money deals rather than banks' estimates."
+    },
+    {
+      "id": "libor-scandal-q20",
+      "difficulty": "medium",
+      "q": "Which British bank, then majority-owned by the state, was fined over LIBOR in February 2013?",
+      "options": ["Royal Bank of Scotland", "Barclays", "Standard Chartered", "Nationwide"],
+      "answer": 0,
+      "explanation": "RBS, rescued by the UK government in 2008, was fined by UK and US regulators over LIBOR in February 2013."
+    },
+    {
+      "id": "libor-scandal-q21",
+      "difficulty": "medium",
+      "q": "To how many years was Tom Hayes's 2015 sentence cut on appeal, years before his conviction was quashed?",
+      "options": ["150 years", "25 years", "11 years", "14 years"],
+      "answer": 2,
+      "explanation": "Hayes was first sentenced to 14 years, cut to 11 on appeal; he was released in January 2021 and his conviction was quashed in July 2025."
+    },
+    {
+      "id": "libor-scandal-q22",
+      "difficulty": "medium",
+      "q": "After which year did most LIBOR settings stop being published?",
+      "options": ["2012", "2015", "2021", "2030"],
+      "answer": 2,
+      "explanation": "Most LIBOR settings ended after December 2021, and the main US dollar settings followed in June 2023."
+    },
+    {
+      "id": "libor-scandal-q23",
+      "difficulty": "hard",
+      "q": "Whose conviction for rigging a benchmark rate was quashed together with Tom Hayes's in July 2025?",
+      "options": ["Nick Leeson", "Jérôme Kerviel", "Carlo Palombo", "Kweku Adoboli"],
+      "answer": 2,
+      "explanation": "The court quashed the convictions of Hayes and Carlo Palombo, the latter from a EURIBOR case, over the way the juries had been directed."
+    },
+    {
+      "id": "libor-scandal-q24",
+      "difficulty": "hard",
+      "q": "On what ground was Tom Hayes's LIBOR conviction quashed in July 2025?",
+      "options": ["Flawed directions to the jury", "An unlawful arrest in Japan", "New evidence of a forged email", "A biased judge"],
+      "answer": 0,
+      "explanation": "The court found that the juries had been wrongly directed on what an honest LIBOR submission meant, and said there would be no retrial."
+    },
+    {
+      "id": "libor-scandal-q25",
+      "difficulty": "hard",
+      "q": "Which book by David Enrich tells the story of Tom Hayes and the LIBOR scandal?",
+      "options": ["Money Men", "The Spider Network", "Bad Blood", "Billion Dollar Whale"],
+      "answer": 1,
+      "explanation": "The Spider Network (2017) followed Hayes and the brokers and traders around him; Bad Blood, Money Men and Billion Dollar Whale cover other scandals."
+    },
+    {
+      "id": "libor-scandal-q26",
+      "difficulty": "hard",
+      "q": "Which trade body oversaw LIBOR until 2014?",
+      "options": ["The Institute of Chartered Accountants", "The British Bankers' Association", "The Bank for International Settlements", "The London Stock Exchange"],
+      "answer": 1,
+      "explanation": "The British Bankers' Association, a banks' lobby group, ran LIBOR until the reforms that followed the scandal moved it to a new administrator."
+    },
+    {
+      "id": "libor-scandal-q27",
+      "difficulty": "hard",
+      "q": "Which company took over the administration of LIBOR in 2014?",
+      "options": ["The London Clearing House", "Deutsche Börse", "Bloomberg", "ICE Benchmark Administration"],
+      "answer": 3,
+      "explanation": "ICE Benchmark Administration, part of Intercontinental Exchange, took over LIBOR under regulation and ran it until its wind-down."
+    },
+    {
+      "id": "libor-scandal-q28",
+      "difficulty": "hard",
+      "q": "Which US regulator fined Barclays over LIBOR in June 2012, alongside the UK authorities?",
+      "options": ["The Consumer Financial Protection Bureau", "The Office of the Comptroller of the Currency", "The Federal Deposit Insurance Corporation", "The Commodity Futures Trading Commission"],
+      "answer": 3,
+      "explanation": "The CFTC, which oversees US derivatives markets, imposed its own penalty on Barclays as part of the June 2012 settlement."
+    },
+    {
+      "id": "libor-scandal-q29",
+      "difficulty": "hard",
+      "q": "What did a US federal appeals court do in January 2022 to the LIBOR convictions of two former Deutsche Bank traders?",
+      "options": ["It reversed them", "It sent them back to the UK", "It doubled their sentences", "It upheld them"],
+      "answer": 0,
+      "explanation": "The Second Circuit reversed the convictions of Matthew Connolly and Gavin Black, holding that the evidence did not show their submissions were false."
+    },
+    {
+      "id": "libor-scandal-q30",
+      "difficulty": "hard",
+      "q": "Which benchmark replaced yen LIBOR, the rate at the centre of Tom Hayes's trades?",
+      "options": ["€STR", "SONIA", "SOFR", "TONA"],
+      "answer": 3,
+      "explanation": "TONA, the Tokyo Overnight Average Rate, is published by the Bank of Japan and is based on actual overnight lending."
+    }
+  ]
+}

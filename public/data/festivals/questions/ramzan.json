@@ -1,0 +1,245 @@
+{
+  "cardId": "ramzan",
+  "questions": [
+    {
+      "id": "ramzan-q01",
+      "difficulty": "easy",
+      "q": "Ramzan is which month of the Islamic calendar?",
+      "options": ["The twelfth", "The ninth", "The eighth", "The first"],
+      "answer": 1,
+      "explanation": "Ramzan, or Ramadan, is the ninth month of the Hijri calendar, following Shaban and followed by Shawwal."
+    },
+    {
+      "id": "ramzan-q02",
+      "difficulty": "easy",
+      "q": "What is the meal that breaks the Ramzan fast at sunset called?",
+      "options": ["Walima", "Dawat", "Sehri", "Iftar"],
+      "answer": 3,
+      "explanation": "Iftar is taken at sunset, often shared with family, neighbours and strangers at homes and mosques."
+    },
+    {
+      "id": "ramzan-q03",
+      "difficulty": "easy",
+      "q": "Which festival marks the end of Ramzan?",
+      "options": ["Shab-e-Barat", "Eid ul-Adha", "Eid ul-Fitr", "Muharram"],
+      "answer": 2,
+      "explanation": "Eid ul-Fitr falls on the first of Shawwal, once the new moon is sighted at the end of Ramzan."
+    },
+    {
+      "id": "ramzan-q04",
+      "difficulty": "easy",
+      "q": "Which slow-cooked dish of meat, wheat and lentils is Hyderabad's best-known Ramzan food?",
+      "options": ["Haleem", "Korma", "Nihari", "Paya"],
+      "answer": 0,
+      "explanation": "Hyderabadi haleem, pounded for hours into a thick porridge, is sold through Ramzan evenings and received a GI tag in 2010."
+    },
+    {
+      "id": "ramzan-q05",
+      "difficulty": "easy",
+      "q": "What is the meal eaten before dawn during Ramzan called in India?",
+      "options": ["Walima", "Dawat", "Sehri", "Iftar"],
+      "answer": 2,
+      "explanation": "Sehri is eaten in the dark before dawn, and the day's fast begins as the time of the dawn prayer arrives."
+    },
+    {
+      "id": "ramzan-q06",
+      "difficulty": "easy",
+      "q": "During Ramzan, Muslims fast between which times of day?",
+      "options": ["From dawn to sunset", "From sunrise to noon", "From sunset to dawn", "From noon to midnight"],
+      "answer": 0,
+      "explanation": "The fast runs from the first light of dawn until sunset, with no food or drink in between."
+    },
+    {
+      "id": "ramzan-q07",
+      "difficulty": "easy",
+      "q": "What are the special night prayers held in mosques during Ramzan called?",
+      "options": ["Taraweeh", "Jumma", "Fajr", "Eid namaz"],
+      "answer": 0,
+      "explanation": "Taraweeh prayers follow the night prayer through Ramzan, and long portions of the Quran are recited in them."
+    },
+    {
+      "id": "ramzan-q08",
+      "difficulty": "easy",
+      "q": "By a widespread custom, with which fruit do many Muslims first break the Ramzan fast?",
+      "options": ["Figs", "Bananas", "Dates", "Apricots"],
+      "answer": 2,
+      "explanation": "Breaking the fast with a date and water follows the practice of the Prophet, and dates fill Indian markets in Ramzan."
+    },
+    {
+      "id": "ramzan-q09",
+      "difficulty": "easy",
+      "q": "Many Muslims aim to read the whole of which book during Ramzan?",
+      "options": ["The Masnavi of Rumi", "The Shahnameh", "The Quran", "The Diwan of Ghalib"],
+      "answer": 2,
+      "explanation": "Muslims hold that the Quran's revelation began in Ramzan, and many read it through over the month."
+    },
+    {
+      "id": "ramzan-q10",
+      "difficulty": "easy",
+      "q": "What is the Ramzan fast commonly called in Urdu?",
+      "options": ["Roza", "Namaz", "Zakat", "Dua"],
+      "answer": 0,
+      "explanation": "Roza is the Urdu and Persian word for the fast, called sawm in Arabic."
+    },
+    {
+      "id": "ramzan-q11",
+      "difficulty": "medium",
+      "q": "In which year did Hyderabadi haleem receive its GI tag?",
+      "options": ["2023", "2010", "2001", "2016"],
+      "answer": 1,
+      "explanation": "Hyderabadi haleem received its geographical indication in 2010, tying the name to the dish as made in Hyderabad."
+    },
+    {
+      "id": "ramzan-q12",
+      "difficulty": "medium",
+      "q": "Which night in the last ten nights of Ramzan is called the Night of Power?",
+      "options": ["Shab-e-Miraj", "Laylat al-Qadr", "Shab-e-Barat", "Ashura"],
+      "answer": 1,
+      "explanation": "Laylat al-Qadr, or Shab-e-Qadr, is held to be the night the Quran's revelation began, and many spend it in prayer."
+    },
+    {
+      "id": "ramzan-q13",
+      "difficulty": "medium",
+      "q": "On which nights of Ramzan's last ten is Laylat al-Qadr most often sought?",
+      "options": ["The Friday nights only", "The even-numbered nights", "The odd-numbered nights", "The full-moon nights"],
+      "answer": 2,
+      "explanation": "Many Muslims pray through the odd nights of the last ten, especially the 27th, seeking the Night of Power."
+    },
+    {
+      "id": "ramzan-q14",
+      "difficulty": "medium",
+      "q": "What is the retreat in a mosque during the last ten days of Ramzan called?",
+      "options": ["Tawaf", "Itikaf", "Hijra", "Umrah"],
+      "answer": 1,
+      "explanation": "In itikaf a person stays in the mosque for prayer and reflection through the last days of the month."
+    },
+    {
+      "id": "ramzan-q15",
+      "difficulty": "medium",
+      "q": "Which Mumbai street near Minara Masjid is famous for its Ramzan night food stalls?",
+      "options": ["Marine Drive", "Colaba Causeway", "Mohammed Ali Road", "Linking Road"],
+      "answer": 2,
+      "explanation": "After iftar, the lanes of Mohammed Ali Road fill with stalls of kebabs, malpua and phirni late into the night."
+    },
+    {
+      "id": "ramzan-q16",
+      "difficulty": "medium",
+      "q": "Around which Hyderabad monument do the old city's Ramzan night markets crowd?",
+      "options": ["Golconda Fort", "Charminar", "Falaknuma Palace", "Qutb Shahi Tombs"],
+      "answer": 1,
+      "explanation": "The bazaars around Charminar stay open late through Ramzan, selling haleem, bangles, attar and clothes for Eid."
+    },
+    {
+      "id": "ramzan-q17",
+      "difficulty": "medium",
+      "q": "Which rose-flavoured syrup drink is a familiar iftar drink in many north Indian homes?",
+      "options": ["Thandai", "Sol kadhi", "Aam panna", "Rooh Afza"],
+      "answer": 3,
+      "explanation": "Rooh Afza, a sweet red syrup of rose and herbs mixed with water or milk, is a common sight on iftar tables."
+    },
+    {
+      "id": "ramzan-q18",
+      "difficulty": "medium",
+      "q": "How many days does Ramzan last?",
+      "options": ["27 or 28", "29 or 30", "Exactly 30", "40"],
+      "answer": 1,
+      "explanation": "Like every lunar month, Ramzan ends when the next new moon is sighted, after 29 or 30 days."
+    },
+    {
+      "id": "ramzan-q19",
+      "difficulty": "medium",
+      "q": "Fasting in Ramzan is counted by Muslims among what?",
+      "options": ["The ninety-nine names of God", "The four schools of law", "The six articles of faith", "The Five Pillars of Islam"],
+      "answer": 3,
+      "explanation": "Sawm, the Ramzan fast, is one of the Five Pillars, with the declaration of faith, prayer, zakat and the Hajj."
+    },
+    {
+      "id": "ramzan-q20",
+      "difficulty": "medium",
+      "q": "Which Islamic month comes just before Ramzan?",
+      "options": ["Shawwal", "Muharram", "Rajab", "Shaban"],
+      "answer": 3,
+      "explanation": "Shaban, the eighth month, precedes Ramzan, and its fifteenth night is kept by many as Shab-e-Barat."
+    },
+    {
+      "id": "ramzan-q21",
+      "difficulty": "medium",
+      "q": "By about how many days does the start of Ramzan move earlier each year in the Gregorian calendar?",
+      "options": ["About one", "About thirty", "About three", "About eleven"],
+      "answer": 3,
+      "explanation": "The lunar Hijri year is about eleven days shorter than the solar year, so Ramzan begins earlier each year."
+    },
+    {
+      "id": "ramzan-q22",
+      "difficulty": "medium",
+      "q": "Which greeting is commonly exchanged at the start of Ramzan in India?",
+      "options": ["Ramzan Mubarak", "Eid Mubarak", "Saal Mubarak", "Navroz Mubarak"],
+      "answer": 0,
+      "explanation": "Ramzan Mubarak, a blessed Ramzan, greets the month's start; Eid Mubarak is kept for the festival at its end."
+    },
+    {
+      "id": "ramzan-q23",
+      "difficulty": "hard",
+      "q": "Which Kolkata street near Nakhoda Masjid is known for its Ramzan food?",
+      "options": ["Zakaria Street", "Free School Street", "College Street", "Park Street"],
+      "answer": 0,
+      "explanation": "Zakaria Street, beside the Nakhoda Masjid, is lined with stalls of kebabs, haleem and sweets through the Ramzan nights."
+    },
+    {
+      "id": "ramzan-q24",
+      "difficulty": "hard",
+      "q": "Which Bengaluru street in Frazer Town is known for its Ramzan food market?",
+      "options": ["Mosque Road", "Brigade Road", "Church Street", "Commercial Street"],
+      "answer": 0,
+      "explanation": "Mosque Road in Frazer Town draws crowds after iftar for kebabs, haleem and sweets through the month."
+    },
+    {
+      "id": "ramzan-q25",
+      "difficulty": "hard",
+      "q": "Hyderabadi haleem is traced to which Arab dish, brought by Arab soldiers of the Nizam's army?",
+      "options": ["Shawarma", "Falafel", "Harees", "Kabsa"],
+      "answer": 2,
+      "explanation": "Harees, a porridge of wheat and meat, is said to have come with Arab soldiers who settled in Hyderabad and to have grown into the spicier haleem."
+    },
+    {
+      "id": "ramzan-q26",
+      "difficulty": "hard",
+      "q": "Completing the recitation of the whole Quran over the Ramzan taraweeh prayers is called what?",
+      "options": ["Hifz", "Khatm", "Tajweed", "Tafsir"],
+      "answer": 1,
+      "explanation": "A khatm completes the Quran; hifz is memorising it, tajweed the rules of recitation and tafsir commentary on it."
+    },
+    {
+      "id": "ramzan-q27",
+      "difficulty": "hard",
+      "q": "Over about how many years does Ramzan move through every season of the solar year?",
+      "options": ["About 60", "About 11", "About 19", "About 33"],
+      "answer": 3,
+      "explanation": "Moving about eleven days earlier each year, Ramzan returns to the same season after about 33 years."
+    },
+    {
+      "id": "ramzan-q28",
+      "difficulty": "hard",
+      "q": "Which Delhi mosque's surrounding lanes, such as Matia Mahal, fill with Ramzan food stalls?",
+      "options": ["Jama Masjid", "Moti Masjid", "Quwwat-ul-Islam Masjid", "Fatehpuri Masjid"],
+      "answer": 0,
+      "explanation": "The lanes around Shah Jahan's Jama Masjid in Old Delhi are a famous Ramzan food walk after iftar."
+    },
+    {
+      "id": "ramzan-q29",
+      "difficulty": "hard",
+      "q": "Which rice porridge is cooked at mosques across Tamil Nadu to break the Ramzan fast?",
+      "options": ["Bisi bele bath", "Ven pongal", "Pazhaya sadam", "Nombu kanji"],
+      "answer": 3,
+      "explanation": "Nombu kanji, a spiced porridge of rice and lentils, is made in large pots at mosques and shared at iftar."
+    },
+    {
+      "id": "ramzan-q30",
+      "difficulty": "hard",
+      "q": "What is someone who has memorised the whole Quran, often leading the taraweeh, called?",
+      "options": ["Qazi", "Hafiz", "Muezzin", "Mufti"],
+      "answer": 1,
+      "explanation": "A hafiz knows the Quran by heart and often leads taraweeh so that the whole book is recited over the month."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "cardId": "deposit-insurance-dicgc",
+  "questions": [
+    {
+      "id": "deposit-insurance-dicgc-q01",
+      "difficulty": "easy",
+      "q": "Up to how much is each depositor's money in a bank insured by the DICGC?",
+      "options": ["Rs 25 lakh", "Rs 50,000", "Rs 1 crore", "Rs 5 lakh"],
+      "answer": 3,
+      "explanation": "The DICGC insures up to Rs 5 lakh per depositor in each bank, covering principal and interest together."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q02",
+      "difficulty": "easy",
+      "q": "The Deposit Insurance and Credit Guarantee Corporation is a subsidiary of which body?",
+      "options": ["LIC", "State Bank of India", "Reserve Bank of India", "SEBI"],
+      "answer": 2,
+      "explanation": "The DICGC is a wholly owned subsidiary of the RBI, so deposit insurance sits within the central bank's family."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q03",
+      "difficulty": "easy",
+      "q": "Before February 2020, up to how much was each depositor insured per bank?",
+      "options": ["Rs 10,000", "Rs 1 lakh", "Rs 10 lakh", "Rs 25 lakh"],
+      "answer": 1,
+      "explanation": "The cover had stood at Rs 1 lakh per depositor per bank before it was raised fivefold."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q04",
+      "difficulty": "easy",
+      "q": "Which of these is covered by DICGC deposit insurance?",
+      "options": ["Money paid into a chit fund", "A deposit in a co-operative bank", "Units of a mutual fund", "Shares of a listed bank"],
+      "answer": 1,
+      "explanation": "The DICGC covers deposits in commercial, small finance, payments, regional rural and co-operative banks; shares and fund units are not deposits."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q05",
+      "difficulty": "easy",
+      "q": "Who pays the premium for DICGC deposit insurance?",
+      "options": ["The depositor", "The stock exchange", "The central government", "The bank"],
+      "answer": 3,
+      "explanation": "Banks pay the premium; depositors do not pay anything for the cover."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q06",
+      "difficulty": "easy",
+      "q": "What does the Rs 5 lakh deposit insurance cover include?",
+      "options": ["Principal and interest together", "Only the principal", "Only the interest", "Principal plus Rs 5 lakh of interest"],
+      "answer": 0,
+      "explanation": "The Rs 5 lakh limit applies to the total of principal and interest held by a depositor in one bank."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q07",
+      "difficulty": "easy",
+      "q": "A depositor has Rs 4 lakh in Bank A and Rs 4 lakh in Bank B. How much is insured in all?",
+      "options": ["Rs 4 lakh", "Nothing", "Rs 5 lakh", "Rs 8 lakh"],
+      "answer": 3,
+      "explanation": "The limit applies per depositor per bank, so deposits in two different banks are insured separately."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q08",
+      "difficulty": "easy",
+      "q": "A depositor has Rs 7 lakh spread across two branches of the same bank. How much is insured?",
+      "options": ["Rs 5 lakh", "Rs 3.5 lakh", "Rs 10 lakh", "Rs 7 lakh"],
+      "answer": 0,
+      "explanation": "Deposits in all branches of one bank are added together, and the total is insured up to Rs 5 lakh."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q09",
+      "difficulty": "easy",
+      "q": "What does DICGC stand for?",
+      "options": ["Debt Insurance and Capital Guarantee Council", "Deposit Indemnity and Cash Guarantee Commission", "Deposit Insurance and Credit Guarantee Corporation", "Deposit Investment and Credit Growth Corporation"],
+      "answer": 2,
+      "explanation": "The DICGC's main task for the public is insuring the deposits people keep in banks."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q10",
+      "difficulty": "easy",
+      "q": "In which year was the deposit insurance limit raised to Rs 5 lakh?",
+      "options": ["2020", "2008", "2014", "2024"],
+      "answer": 0,
+      "explanation": "The higher cover took effect on 4 February 2020, days after it was announced in the Union Budget."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q11",
+      "difficulty": "medium",
+      "q": "Under which Act was the DICGC set up?",
+      "options": ["RBI Act 1934", "Companies Act 2013", "Banking Regulation Act 1949", "DICGC Act 1961"],
+      "answer": 3,
+      "explanation": "The Deposit Insurance and Credit Guarantee Corporation Act of 1961 is the law behind India's deposit insurance."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q12",
+      "difficulty": "medium",
+      "q": "After the 2021 amendment, within how many days are insured depositors paid when a bank is put under restrictions?",
+      "options": ["7 days", "90 days", "1 year", "5 years"],
+      "answer": 1,
+      "explanation": "The 2021 change brought faster payouts for depositors of banks placed under RBI restrictions."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q13",
+      "difficulty": "medium",
+      "q": "Which of these deposits is NOT covered by DICGC insurance?",
+      "options": ["Recurring deposits", "Fixed deposits", "Deposits of the government", "Savings account deposits"],
+      "answer": 2,
+      "explanation": "Deposits of the central and state governments are one of the few kinds excluded from DICGC cover."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q14",
+      "difficulty": "medium",
+      "q": "Which co-operative bank's crisis, with withdrawal limits from September 2019, preceded the 2020 rise in deposit insurance?",
+      "options": ["PMC Bank", "Cosmos Bank", "Saraswat Bank", "Abhyudaya Bank"],
+      "answer": 0,
+      "explanation": "The RBI's curbs on Punjab and Maharashtra Co-operative Bank in September 2019 left depositors able to withdraw only Rs 1,000 at first."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q15",
+      "difficulty": "medium",
+      "q": "Which private bank was placed under an RBI moratorium in March 2020 and rescued with SBI's help?",
+      "options": ["Axis Bank", "IndusInd Bank", "ICICI Bank", "Yes Bank"],
+      "answer": 3,
+      "explanation": "The moratorium on Yes Bank began on 5 March 2020 and was lifted on 18 March after a reconstruction scheme with SBI."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q16",
+      "difficulty": "medium",
+      "q": "Which premium framework did the DICGC apply from 1 April 2026?",
+      "options": ["A premium waived for all banks", "A premium paid by the government", "A risk-based premium", "A premium paid by depositors"],
+      "answer": 2,
+      "explanation": "Under a risk-based premium, banks pay according to their risk profile rather than a single flat rate."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q17",
+      "difficulty": "medium",
+      "q": "Which of these has no DICGC deposit insurance?",
+      "options": ["A fixed deposit with an NBFC", "A deposit at a co-operative bank", "A fixed deposit at a small finance bank", "Savings at a regional rural bank"],
+      "answer": 0,
+      "explanation": "DICGC insures deposits in banks only; deposits with non-banking finance companies are not covered."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q18",
+      "difficulty": "medium",
+      "q": "Are deposits in a primary co-operative credit society insured by the DICGC?",
+      "options": ["Yes, up to Rs 1 lakh", "Only for senior citizens", "No, it is not a bank", "Yes, up to Rs 5 lakh"],
+      "answer": 2,
+      "explanation": "Co-operative banks are covered, but co-operative credit societies are not banks and their deposits are not insured by the DICGC."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q19",
+      "difficulty": "medium",
+      "q": "Which Finance Minister announced the rise in deposit insurance to Rs 5 lakh in the Union Budget of 2020?",
+      "options": ["Nirmala Sitharaman", "Arun Jaitley", "P. Chidambaram", "Piyush Goyal"],
+      "answer": 0,
+      "explanation": "The rise was announced in the Budget speech of 1 February 2020 and took effect days later."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q20",
+      "difficulty": "medium",
+      "q": "Into which bank was PMC Bank merged in January 2022?",
+      "options": ["Unity Small Finance Bank", "Saraswat Co-operative Bank", "Yes Bank", "State Bank of India"],
+      "answer": 0,
+      "explanation": "PMC Bank's business was taken over by the new Unity Small Finance Bank on 25 January 2022."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q21",
+      "difficulty": "medium",
+      "q": "When a bank fails, which body pays depositors their insured amount?",
+      "options": ["SEBI", "The RBI Ombudsman", "The Finance Ministry", "The DICGC"],
+      "answer": 3,
+      "explanation": "The DICGC pays insured depositors up to Rs 5 lakh each, funded by the premiums banks pay."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q22",
+      "difficulty": "medium",
+      "q": "Which of these is a DICGC-insured deposit?",
+      "options": ["Units of an equity mutual fund", "A corporate bond", "A recurring deposit at a payments bank", "Shares bought on an exchange"],
+      "answer": 2,
+      "explanation": "Savings, fixed, recurring and other deposits in insured banks are covered, including payments banks; investments are not."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q23",
+      "difficulty": "hard",
+      "q": "Which of these is excluded from DICGC insurance?",
+      "options": ["A salary account", "A minor's savings account", "Deposits one bank keeps with another", "A senior citizen's fixed deposit"],
+      "answer": 2,
+      "explanation": "Inter-bank deposits are excluded from DICGC cover, which is meant for the bank's own depositors."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q24",
+      "difficulty": "hard",
+      "q": "In which year did deposit insurance begin in India?",
+      "options": ["1935", "1962", "1949", "1978"],
+      "answer": 1,
+      "explanation": "The Deposit Insurance Corporation began work in 1962; it became the DICGC in 1978."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q25",
+      "difficulty": "hard",
+      "q": "The DICGC was formed in 1978 by merging the Deposit Insurance Corporation with which body?",
+      "options": ["Industrial Finance Corporation of India", "Credit Guarantee Corporation of India", "Export Credit Guarantee Corporation", "Unit Trust of India"],
+      "answer": 1,
+      "explanation": "The merger brought deposit insurance and credit guarantees under one corporation, hence the DICGC's name."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q26",
+      "difficulty": "hard",
+      "q": "PMC Bank's troubles centred on loans to which real-estate group?",
+      "options": ["Amrapali", "HDIL", "DHFL", "Unitech"],
+      "answer": 1,
+      "explanation": "Exposure to HDIL was about Rs 6,226 crore, around 73% of the bank's loans."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q27",
+      "difficulty": "hard",
+      "q": "The 2021 DICGC amendment let depositors of a bank under restrictions be paid without waiting for what?",
+      "options": ["A court's criminal verdict", "The bank's liquidation", "The next Union Budget", "A SEBI order"],
+      "answer": 1,
+      "explanation": "Earlier, insured money was paid only after a bank was liquidated or merged, which could take years."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q28",
+      "difficulty": "hard",
+      "q": "Which bank invested to rescue Yes Bank under the reconstruction scheme notified on 13 March 2020?",
+      "options": ["Bank of Baroda", "State Bank of India", "Canara Bank", "Punjab National Bank"],
+      "answer": 1,
+      "explanation": "The scheme, built around SBI, let the moratorium on Yes Bank end on 18 March 2020."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q29",
+      "difficulty": "hard",
+      "q": "In the Yes Bank moratorium of March 2020, up to how much could a depositor withdraw?",
+      "options": ["Rs 50,000", "Rs 1,000", "Rs 25 lakh", "Rs 5 lakh"],
+      "answer": 0,
+      "explanation": "The RBI capped withdrawals at Rs 50,000 during the moratorium, which lasted about two weeks."
+    },
+    {
+      "id": "deposit-insurance-dicgc-q30",
+      "difficulty": "hard",
+      "q": "Which agency arrested Yes Bank's founder Rana Kapoor in March 2020?",
+      "options": ["Serious Fraud Investigation Office", "Central Bureau of Investigation", "National Investigation Agency", "Enforcement Directorate"],
+      "answer": 3,
+      "explanation": "The ED arrested him in March 2020, the month of the moratorium; he was granted bail in his last pending case in April 2024."
+    }
+  ]
+}

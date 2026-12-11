@@ -1,0 +1,245 @@
+{
+  "cardId": "it-act-cyber-fraud",
+  "questions": [
+    {
+      "id": "it-act-cyber-fraud-q01",
+      "difficulty": "easy",
+      "q": "Which section of India's IT Act 2000 punishes identity theft, such as misusing someone else's password?",
+      "options": ["Section 66D", "Section 79", "Section 66C", "Section 69A"],
+      "answer": 2,
+      "explanation": "Section 66C punishes fraudulent use of another person's password, electronic signature or other unique identification."
+    },
+    {
+      "id": "it-act-cyber-fraud-q02",
+      "difficulty": "easy",
+      "q": "A caller poses as a bank official to cheat you. Which IT Act section covers such cheating by personation?",
+      "options": ["Section 66D", "Section 69A", "Section 66C", "Section 66E"],
+      "answer": 0,
+      "explanation": "Section 66D punishes cheating by personation using a computer resource, which includes phones and online messages."
+    },
+    {
+      "id": "it-act-cyber-fraud-q03",
+      "difficulty": "easy",
+      "q": "In which year was India's Information Technology Act passed?",
+      "options": ["2008", "1998", "2005", "2000"],
+      "answer": 3,
+      "explanation": "The IT Act 2000 was India's first cyber law, covering electronic commerce as well as computer-related offences."
+    },
+    {
+      "id": "it-act-cyber-fraud-q04",
+      "difficulty": "easy",
+      "q": "What did the IT Act 2000 give legal force to, for the first time in India?",
+      "options": ["Electronic records", "Oral contracts", "Handwritten wills", "Stamp papers"],
+      "answer": 0,
+      "explanation": "The Act gave electronic records and transactions legal recognition, and created cyber offences."
+    },
+    {
+      "id": "it-act-cyber-fraud-q05",
+      "difficulty": "easy",
+      "q": "Which national portal takes complaints of cyber crime, including offences under the IT Act?",
+      "options": ["sachet.rbi.org.in", "scores.sebi.gov.in", "sancharsaathi.gov.in", "cybercrime.gov.in"],
+      "answer": 3,
+      "explanation": "The National Cyber Crime Reporting Portal, run under the Home Ministry's I4C, takes complaints online."
+    },
+    {
+      "id": "it-act-cyber-fraud-q06",
+      "difficulty": "easy",
+      "q": "In which year was the IT Act amended to add offences such as sections 66C and 66D?",
+      "options": ["2013", "2005", "2008", "2019"],
+      "answer": 2,
+      "explanation": "The IT (Amendment) Act 2008 added several cyber offences, including identity theft and cheating by personation."
+    },
+    {
+      "id": "it-act-cyber-fraud-q07",
+      "difficulty": "easy",
+      "q": "Which section of the IT Act lets the government block apps and websites?",
+      "options": ["Section 79", "Section 69A", "Section 66A", "Section 43"],
+      "answer": 1,
+      "explanation": "Section 69A lets the government order blocking; it has been used against illegal loan apps and task-scam websites."
+    },
+    {
+      "id": "it-act-cyber-fraud-q08",
+      "difficulty": "easy",
+      "q": "Which national agency, with a role under the IT Act, issued the 2024 advisory \"Preventing Online Scams\"?",
+      "options": ["NCIIPC", "CERT-In", "I4C", "FIU-IND"],
+      "answer": 1,
+      "explanation": "The Indian Computer Emergency Response Team issued advisory CIAD-2024-0050 on 24 October 2024, covering phishing, job and digital-arrest scams."
+    },
+    {
+      "id": "it-act-cyber-fraud-q09",
+      "difficulty": "easy",
+      "q": "Which helpline number should a victim of online financial fraud call quickly to report it?",
+      "options": ["14422", "1909", "1930", "1800 11 3090"],
+      "answer": 2,
+      "explanation": "The 1930 helpline, run under I4C, lets banks and police try to hold the money; 1909 is for spam complaints."
+    },
+    {
+      "id": "it-act-cyber-fraud-q10",
+      "difficulty": "easy",
+      "q": "In which 2015 case did the Supreme Court strike down section 66A of the IT Act?",
+      "options": ["K. S. Puttaswamy", "Shreya Singhal", "Vijay Madanlal Choudhary", "Kesavananda Bharati"],
+      "answer": 1,
+      "explanation": "Shreya Singhal v Union of India struck down section 66A, which had punished \"offensive\" online messages."
+    },
+    {
+      "id": "it-act-cyber-fraud-q11",
+      "difficulty": "medium",
+      "q": "In December 2023, the government used the IT Act to block over 100 websites running which kind of fraud?",
+      "options": ["Task-based part-time job scams", "Fake charity appeals", "Fake lottery draws", "ATM card skimming"],
+      "answer": 0,
+      "explanation": "I4C's threat analytics unit flagged the sites, which offered small online tasks and illegal investments; MeitY blocked them."
+    },
+    {
+      "id": "it-act-cyber-fraud-q12",
+      "difficulty": "medium",
+      "q": "The IT Act 2000 drew largely on which international model?",
+      "options": ["OECD Guidelines", "UNCITRAL Model Law", "Budapest Convention", "EU GDPR"],
+      "answer": 1,
+      "explanation": "The Act was based on the UN's UNCITRAL Model Law on Electronic Commerce of 1996."
+    },
+    {
+      "id": "it-act-cyber-fraud-q13",
+      "difficulty": "medium",
+      "q": "Which IT Act section gives intermediaries such as platforms \"safe harbour\" from liability for users' content?",
+      "options": ["Section 66D", "Section 43", "Section 79", "Section 69A"],
+      "answer": 2,
+      "explanation": "Section 79 protects intermediaries that follow due diligence and act on lawful orders to take content down."
+    },
+    {
+      "id": "it-act-cyber-fraud-q14",
+      "difficulty": "medium",
+      "q": "Which IT Act section provides compensation for unauthorised access to, and damage of, a computer system?",
+      "options": ["Section 79", "Section 66C", "Section 69A", "Section 43"],
+      "answer": 3,
+      "explanation": "Section 43 sets civil liability; section 66 turns the same acts into crimes when done dishonestly or fraudulently."
+    },
+    {
+      "id": "it-act-cyber-fraud-q15",
+      "difficulty": "medium",
+      "q": "In February 2026, the IT Rules were amended to require labels on what?",
+      "options": ["Loan app adverts", "Crypto exchange fees", "Online game scores", "AI-generated content"],
+      "answer": 3,
+      "explanation": "The amendment, in force from 20 February 2026, requires labels and provenance data on synthetically generated content."
+    },
+    {
+      "id": "it-act-cyber-fraud-q16",
+      "difficulty": "medium",
+      "q": "The IT Act gave legal recognition to which way of signing documents?",
+      "options": ["Rubber stamps", "Thumb impressions", "Digital signatures", "Notarised seals"],
+      "answer": 2,
+      "explanation": "The Act made electronic and digital signatures valid, alongside electronic records."
+    },
+    {
+      "id": "it-act-cyber-fraud-q17",
+      "difficulty": "medium",
+      "q": "Under which rules, made under the IT Act, did MeitY issue its deepfake advisories in 2023?",
+      "options": ["IT Rules 2021", "Direct Selling Rules 2021", "Digital Lending Directions 2025", "Telecom Cyber Security Rules 2024"],
+      "answer": 0,
+      "explanation": "The November and December 2023 advisories reminded platforms of their duties under the IT (Intermediary Guidelines) Rules 2021."
+    },
+    {
+      "id": "it-act-cyber-fraud-q18",
+      "difficulty": "medium",
+      "q": "Under the IT Act, who decides claims for compensation under section 43?",
+      "options": ["Adjudicating officers", "Cyber Dost officers", "Lok Adalats", "Consumer commissions"],
+      "answer": 0,
+      "explanation": "Section 46 provides adjudicating officers to decide compensation claims for contraventions such as unauthorised access."
+    },
+    {
+      "id": "it-act-cyber-fraud-q19",
+      "difficulty": "medium",
+      "q": "Which ministry issues the blocking orders under IT Act section 69A that have been used against illegal loan apps?",
+      "options": ["Consumer Affairs", "Corporate Affairs", "MeitY", "Home Affairs"],
+      "answer": 2,
+      "explanation": "The Ministry of Electronics and Information Technology issues blocking orders under section 69A of the IT Act."
+    },
+    {
+      "id": "it-act-cyber-fraud-q20",
+      "difficulty": "medium",
+      "q": "Cheating by personation is also an offence under the Bharatiya Nyaya Sanhita; which section?",
+      "options": ["Section 319", "Section 316", "Section 111", "Section 318"],
+      "answer": 0,
+      "explanation": "BNS section 319 covers cheating by personation, while IT Act section 66D covers it when done using a computer resource."
+    },
+    {
+      "id": "it-act-cyber-fraud-q21",
+      "difficulty": "medium",
+      "q": "Which Home Ministry body runs the 1930 helpline and the national cyber-crime portal?",
+      "options": ["NCRB", "NIA", "I4C", "CERT-In"],
+      "answer": 2,
+      "explanation": "The Indian Cyber Crime Coordination Centre, inaugurated in January 2020, runs both and coordinates police action on cyber fraud."
+    },
+    {
+      "id": "it-act-cyber-fraud-q22",
+      "difficulty": "medium",
+      "q": "After the 2008 amendment, police of at least which rank may investigate offences under the IT Act?",
+      "options": ["Director General", "Inspector", "Constable", "Superintendent"],
+      "answer": 1,
+      "explanation": "Section 78 lets an officer of Inspector rank or above investigate; before 2008 the bar was Deputy Superintendent."
+    },
+    {
+      "id": "it-act-cyber-fraud-q23",
+      "difficulty": "hard",
+      "q": "Section 66 of the IT Act makes the acts in section 43 a crime when they are done how?",
+      "options": ["Negligently", "Dishonestly or fraudulently", "Repeatedly", "In public"],
+      "answer": 1,
+      "explanation": "Section 43 gives civil remedies; section 66 adds criminal punishment where the same acts are dishonest or fraudulent."
+    },
+    {
+      "id": "it-act-cyber-fraud-q24",
+      "difficulty": "hard",
+      "q": "Which section of the IT Act names CERT-In as the national agency for responding to cyber incidents?",
+      "options": ["Section 69A", "Section 70B", "Section 87", "Section 66F"],
+      "answer": 1,
+      "explanation": "Section 70B, added in 2008, makes CERT-In the national agency for incident response and security advisories."
+    },
+    {
+      "id": "it-act-cyber-fraud-q25",
+      "difficulty": "hard",
+      "q": "In which month of 2000 was the IT Act notified?",
+      "options": ["October", "January", "December", "June"],
+      "answer": 0,
+      "explanation": "The Act was notified in October 2000, giving India its first law on electronic commerce and cyber crime."
+    },
+    {
+      "id": "it-act-cyber-fraud-q26",
+      "difficulty": "hard",
+      "q": "Which tribunal hears appeals under the IT Act since the Cyber Appellate Tribunal was merged into it in 2017?",
+      "options": ["SAT", "NCLAT", "ITAT", "TDSAT"],
+      "answer": 3,
+      "explanation": "The Finance Act 2017 merged the Cyber Appellate Tribunal into the Telecom Disputes Settlement and Appellate Tribunal."
+    },
+    {
+      "id": "it-act-cyber-fraud-q27",
+      "difficulty": "hard",
+      "q": "MeitY's December 2023 advisory told platforms to inform users of content prohibited under which IT Rule?",
+      "options": ["Rule 4(2)", "Rule 9(3)", "Rule 7", "Rule 3(1)(b)"],
+      "answer": 3,
+      "explanation": "Rule 3(1)(b) of the IT Rules 2021 lists content users must not host; the advisory addressed deepfakes and misinformation."
+    },
+    {
+      "id": "it-act-cyber-fraud-q28",
+      "difficulty": "hard",
+      "q": "Which section, added to the IT Act in 2008, punishes cyber terrorism?",
+      "options": ["Section 66E", "Section 66F", "Section 66D", "Section 66C"],
+      "answer": 1,
+      "explanation": "Section 66F covers cyber terrorism, while 66C is identity theft, 66D cheating by personation and 66E privacy violation."
+    },
+    {
+      "id": "it-act-cyber-fraud-q29",
+      "difficulty": "hard",
+      "q": "Which section of the IT Act punishes tampering with computer source documents?",
+      "options": ["Section 43", "Section 79", "Section 72", "Section 65"],
+      "answer": 3,
+      "explanation": "Section 65 punishes knowingly concealing, destroying or altering source code that must be kept by law."
+    },
+    {
+      "id": "it-act-cyber-fraud-q30",
+      "difficulty": "hard",
+      "q": "Which IT Act authority licenses the certifying authorities that issue digital signature certificates?",
+      "options": ["Controller of Certifying Authorities", "Registrar of Companies", "Telecom Regulatory Authority", "Reserve Bank of India"],
+      "answer": 0,
+      "explanation": "The Controller of Certifying Authorities, under MeitY, licenses and supervises the bodies that issue digital signatures."
+    }
+  ]
+}

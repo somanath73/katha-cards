@@ -1,0 +1,245 @@
+{
+  "cardId": "kullu-dussehra",
+  "questions": [
+    {
+      "id": "kullu-dussehra-q01",
+      "difficulty": "easy",
+      "q": "In which state is Kullu Dussehra celebrated?",
+      "options": ["Sikkim", "Himachal Pradesh", "Uttarakhand", "Jammu and Kashmir"],
+      "answer": 1,
+      "explanation": "Kullu Dussehra is held in the Kullu valley of Himachal Pradesh, on the Dhalpur Maidan of Kullu town."
+    },
+    {
+      "id": "kullu-dussehra-q02",
+      "difficulty": "easy",
+      "q": "On which day does Kullu Dussehra begin?",
+      "options": ["Sharad Purnima", "Diwali", "Mahalaya Amavasya", "Vijayadashami"],
+      "answer": 3,
+      "explanation": "Kullu Dussehra opens on Vijayadashami, the very day Dussehra ends in most of India, and then runs on for a week."
+    },
+    {
+      "id": "kullu-dussehra-q03",
+      "difficulty": "easy",
+      "q": "At Kullu Dussehra, village deities from across the valley gather to attend which presiding deity?",
+      "options": ["Raghunath", "Kedarnath", "Jagannath", "Narasimha"],
+      "answer": 0,
+      "explanation": "Hundreds of village deities are carried to Kullu to pay court to Raghunath, the valley's presiding deity, during the festival."
+    },
+    {
+      "id": "kullu-dussehra-q04",
+      "difficulty": "easy",
+      "q": "For how many days does Kullu Dussehra last?",
+      "options": ["Ten", "Fifteen", "Three", "Seven"],
+      "answer": 3,
+      "explanation": "The festival begins on Vijayadashami and lasts seven days, ending with the Lanka Dahan rite by the Beas."
+    },
+    {
+      "id": "kullu-dussehra-q05",
+      "difficulty": "easy",
+      "q": "On which ground in Kullu town is Kullu Dussehra held?",
+      "options": ["The Ridge", "Ramlila Maidan", "Paddal Ground", "Dhalpur Maidan"],
+      "answer": 3,
+      "explanation": "The deities camp around the Dhalpur Maidan in Kullu; the Paddal Ground hosts Mandi's fair and the Ridge is in Shimla."
+    },
+    {
+      "id": "kullu-dussehra-q06",
+      "difficulty": "easy",
+      "q": "How are the village deities traditionally brought to Kullu Dussehra?",
+      "options": ["Floated down on rafts", "Carried in palanquins on shoulders", "Carried on elephants", "Pulled on bullock carts"],
+      "answer": 1,
+      "explanation": "Each village deity travels in a decorated palanquin borne on its devotees' shoulders, often over mountain paths, with music ahead of it."
+    },
+    {
+      "id": "kullu-dussehra-q07",
+      "difficulty": "easy",
+      "q": "Raghunath, honoured at Kullu Dussehra, is a name of which hero of the Ramayana?",
+      "options": ["Hanuman", "Rama", "Lakshmana", "Bharata"],
+      "answer": 1,
+      "explanation": "Raghunath means lord of the Raghu clan, a name of Rama, and Kullu Dussehra centres on his image."
+    },
+    {
+      "id": "kullu-dussehra-q08",
+      "difficulty": "easy",
+      "q": "By what name is the Kullu valley, home of Kullu Dussehra, often known?",
+      "options": ["Valley of Kings", "Valley of the Gods", "Valley of Lakes", "Valley of Flowers"],
+      "answer": 1,
+      "explanation": "With a deity in almost every village, Kullu is called the Valley of the Gods; the Valley of Flowers is in Uttarakhand."
+    },
+    {
+      "id": "kullu-dussehra-q09",
+      "difficulty": "easy",
+      "q": "Which river flows past Kullu town, where the last rite of Kullu Dussehra takes place?",
+      "options": ["Sutlej", "Chenab", "Ravi", "Beas"],
+      "answer": 3,
+      "explanation": "The Beas runs through the Kullu valley, and the closing Lanka Dahan of the festival is held on its bank."
+    },
+    {
+      "id": "kullu-dussehra-q10",
+      "difficulty": "easy",
+      "q": "In the Ramayana tradition that Kullu Dussehra follows, Dussehra marks Rama's victory over whom?",
+      "options": ["Ravana", "Bakasura", "Hiranyakashipu", "Kamsa"],
+      "answer": 0,
+      "explanation": "Dussehra celebrates Rama's victory over Ravana in the Ramayana tradition, and Kullu's celebration of Raghunath begins on that day."
+    },
+    {
+      "id": "kullu-dussehra-q11",
+      "difficulty": "medium",
+      "q": "Which goddess from Manali must arrive before Kullu Dussehra can begin?",
+      "options": ["Bhima Kali", "Chamunda", "Naina Devi", "Hadimba"],
+      "answer": 3,
+      "explanation": "By tradition the festival does not start until Hadimba arrives in her palanquin from her temple at Manali."
+    },
+    {
+      "id": "kullu-dussehra-q12",
+      "difficulty": "medium",
+      "q": "In the Mahabharata, Hadimba, whose arrival opens Kullu Dussehra, is the wife of which Pandava?",
+      "options": ["Nakula", "Yudhishthira", "Bhima", "Arjuna"],
+      "answer": 2,
+      "explanation": "Hidimba, or Hadimba, married Bhima in the Mahabharata, and their son was Ghatotkacha."
+    },
+    {
+      "id": "kullu-dussehra-q13",
+      "difficulty": "medium",
+      "q": "Which raja of Kullu brought the image of Raghunath to the valley?",
+      "options": ["Bahadur Singh", "Jagat Singh", "Sansar Chand", "Ranjit Singh"],
+      "answer": 1,
+      "explanation": "Raghunath's image was brought to Kullu in the 17th century under Raja Jagat Singh, and the festival grew around it."
+    },
+    {
+      "id": "kullu-dussehra-q14",
+      "difficulty": "medium",
+      "q": "From which town, by tradition, was Raghunath's image brought to Kullu?",
+      "options": ["Mathura", "Nashik", "Ayodhya", "Chitrakoot"],
+      "answer": 2,
+      "explanation": "By tradition the image came from Ayodhya, the city of Rama, and was installed in Kullu as the ruling deity of the kingdom."
+    },
+    {
+      "id": "kullu-dussehra-q15",
+      "difficulty": "medium",
+      "q": "In which century was Raghunath's image brought to Kullu?",
+      "options": ["13th century", "15th century", "17th century", "19th century"],
+      "answer": 2,
+      "explanation": "The image arrived in the 17th century under Raja Jagat Singh, and Kullu Dussehra has been tied to it ever since."
+    },
+    {
+      "id": "kullu-dussehra-q16",
+      "difficulty": "medium",
+      "q": "What is the closing rite of Kullu Dussehra, held by the Beas on the last day, called?",
+      "options": ["Rajyabhishek", "Kanya Daan", "Lanka Dahan", "Bharat Milap"],
+      "answer": 2,
+      "explanation": "On the last day a symbolic Lanka is burnt by the river in the Lanka Dahan, and Raghunath returns to his temple."
+    },
+    {
+      "id": "kullu-dussehra-q17",
+      "difficulty": "medium",
+      "q": "How is Raghunath's chariot moved at Kullu Dussehra?",
+      "options": ["Devotees pull it with ropes", "Horses draw it", "It is towed by a tractor", "Bullocks draw it"],
+      "answer": 0,
+      "explanation": "Crowds of devotees haul Raghunath's chariot across the Dhalpur Maidan by ropes, with the village deities in attendance."
+    },
+    {
+      "id": "kullu-dussehra-q18",
+      "difficulty": "medium",
+      "q": "Which folk dance of the Kullu valley is performed in groups during Kullu Dussehra?",
+      "options": ["Garba", "Bihu", "Nati", "Giddha"],
+      "answer": 2,
+      "explanation": "Nati, the circle dance of Himachal, is danced at the festival; Giddha belongs to Punjab, Bihu to Assam and Garba to Gujarat."
+    },
+    {
+      "id": "kullu-dussehra-q19",
+      "difficulty": "medium",
+      "q": "Which long curved brass horn heralds the village deities at Kullu Dussehra?",
+      "options": ["Narsingha", "Nadaswaram", "Pungi", "Algoza"],
+      "answer": 0,
+      "explanation": "The narsingha, a long S-shaped horn, sounds with drums before the deities' palanquins in Himachal's processions."
+    },
+    {
+      "id": "kullu-dussehra-q20",
+      "difficulty": "medium",
+      "q": "Which woollen craft of the valley, with bright geometric borders and a GI tag, sells briskly at Kullu Dussehra?",
+      "options": ["Ikat", "Phulkari", "Kullu shawl", "Kantha"],
+      "answer": 2,
+      "explanation": "The Kullu shawl, woven with geometric bands, holds a GI tag and is a staple of the fair stalls at Dhalpur."
+    },
+    {
+      "id": "kullu-dussehra-q21",
+      "difficulty": "medium",
+      "q": "In which lunar month does Kullu Dussehra begin?",
+      "options": ["Shravana", "Kartika", "Chaitra", "Ashvin"],
+      "answer": 3,
+      "explanation": "It begins on the tenth day of the bright half of Ashvin, which usually falls in September or October."
+    },
+    {
+      "id": "kullu-dussehra-q22",
+      "difficulty": "medium",
+      "q": "In which other Himachal town does a Shivaratri fair also gather village deities?",
+      "options": ["Mandi", "Solan", "Shimla", "Dharamshala"],
+      "answer": 0,
+      "explanation": "Mandi's Shivaratri fair, held in February or March, likewise brings village deities to the town to pay court to Madhav Rai, Mandi's presiding deity."
+    },
+    {
+      "id": "kullu-dussehra-q23",
+      "difficulty": "hard",
+      "q": "According to legend, why did Raja Jagat Singh bring Raghunath's image to Kullu?",
+      "options": ["To atone for a Brahmin's death", "To end a long drought", "To celebrate a war victory", "To mark his coronation"],
+      "answer": 0,
+      "explanation": "By legend the raja was cursed after a Brahmin took his own life over the king's demand, and was told to bring Raghunath from Ayodhya to be freed."
+    },
+    {
+      "id": "kullu-dussehra-q24",
+      "difficulty": "hard",
+      "q": "After installing Raghunath, what role did Raja Jagat Singh take in the kingdom of Kullu?",
+      "options": ["The deity's regent and servant", "A monk at Ayodhya", "Priest of Hadimba", "Commander of the army"],
+      "answer": 0,
+      "explanation": "Jagat Singh declared Raghunath the ruler of Kullu and governed as his servant, which is why the deity heads the festival."
+    },
+    {
+      "id": "kullu-dussehra-q25",
+      "difficulty": "hard",
+      "q": "In which part of Kullu town does the Raghunath temple stand?",
+      "options": ["Banjar", "Sultanpur", "Manikaran", "Naggar"],
+      "answer": 1,
+      "explanation": "The Raghunath temple is in Sultanpur, Kullu, and the deity is carried from there to the Dhalpur Maidan for the festival."
+    },
+    {
+      "id": "kullu-dussehra-q26",
+      "difficulty": "hard",
+      "q": "In Kullu tradition, how is the goddess Hadimba regarded by the old royal family?",
+      "options": ["As their bride", "As their sister", "As their daughter", "As their grandmother"],
+      "answer": 3,
+      "explanation": "Hadimba is revered as the grandmother goddess of the Kullu royal house, which is why her presence is needed to open the festival."
+    },
+    {
+      "id": "kullu-dussehra-q27",
+      "difficulty": "hard",
+      "q": "In what style is the Hadimba temple at Manali, home of the goddess who opens Kullu Dussehra, built?",
+      "options": ["Domed Mughal tomb", "Nagara stone shikhara", "Tiered wooden pagoda", "Dravidian gopuram"],
+      "answer": 2,
+      "explanation": "The Hadimba temple is a wooden shrine with tiered timber roofs, set in a cedar forest above Manali."
+    },
+    {
+      "id": "kullu-dussehra-q28",
+      "difficulty": "hard",
+      "q": "Which raja of Kullu built the Hadimba temple at Manali in 1553?",
+      "options": ["Bahadur Singh", "Man Singh", "Sidh Singh", "Jagat Singh"],
+      "answer": 0,
+      "explanation": "An inscription credits Raja Bahadur Singh with the temple in 1553, about a century before Raghunath came to Kullu."
+    },
+    {
+      "id": "kullu-dussehra-q29",
+      "difficulty": "hard",
+      "q": "In Himachal's deity tradition seen at Kullu Dussehra, what is the oracle who speaks for a village god called?",
+      "options": ["Velichappad", "Gur", "Bhopa", "Oja"],
+      "answer": 1,
+      "explanation": "A gur goes into trance and speaks for the devta; the bhopa, oja and velichappad are oracles or ritual specialists of other regions."
+    },
+    {
+      "id": "kullu-dussehra-q30",
+      "difficulty": "hard",
+      "q": "Who by tradition serves as Raghunath's chief attendant at Kullu Dussehra?",
+      "options": ["The chief priest of Ayodhya", "The head of the Kullu royal family", "The governor of Himachal", "The eldest village headman"],
+      "answer": 1,
+      "explanation": "Following Jagat Singh's example, the head of the former royal family of Kullu attends Raghunath as his chief servant during the festival."
+    }
+  ]
+}

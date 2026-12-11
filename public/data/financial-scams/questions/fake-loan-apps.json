@@ -1,0 +1,245 @@
+{
+  "cardId": "fake-loan-apps",
+  "questions": [
+    {
+      "id": "fake-loan-apps-q01",
+      "difficulty": "easy",
+      "q": "After lending a small sum, what do fake loan apps typically demand?",
+      "options": ["Nothing until a year later", "Far more than was lent", "Exactly the amount lent", "Only a small processing fee"],
+      "answer": 1,
+      "explanation": "Unregistered apps pile on hidden charges and demand repayments far larger than the loan, backed by threats."
+    },
+    {
+      "id": "fake-loan-apps-q02",
+      "difficulty": "easy",
+      "q": "Which phone permissions do fake loan apps typically grab?",
+      "options": ["Access to contacts and photos", "Only the phone's microphone", "No permissions at all", "Only the phone's location"],
+      "answer": 0,
+      "explanation": "Access to contacts and photos lets the app's agents threaten to shame the borrower before friends and family."
+    },
+    {
+      "id": "fake-loan-apps-q03",
+      "difficulty": "easy",
+      "q": "Where can you check whether a lending app is linked to a lender RBI regulates?",
+      "options": ["A messaging group of borrowers", "The app's own advertisement", "RBI's directory of lending apps", "The app store's ratings page"],
+      "answer": 2,
+      "explanation": "Since July 2025 RBI has published a directory of lending apps declared by the banks and NBFCs it regulates."
+    },
+    {
+      "id": "fake-loan-apps-q04",
+      "difficulty": "easy",
+      "q": "Which helpline should a borrower call to report harassment by an illegal loan app?",
+      "options": ["1915", "1930", "1909", "14422"],
+      "answer": 1,
+      "explanation": "Harassment and extortion by fake lenders are cyber crimes and can be reported on 1930 or cybercrime.gov.in."
+    },
+    {
+      "id": "fake-loan-apps-q05",
+      "difficulty": "easy",
+      "q": "Besides the borrower, whom do fake loan-app agents often harass?",
+      "options": ["The borrower's relatives and contacts", "Other loan companies", "The app store's staff", "The borrower's bank manager"],
+      "answer": 0,
+      "explanation": "Agents use the contact list they copied to call or message relatives and friends, pressuring the borrower through shame."
+    },
+    {
+      "id": "fake-loan-apps-q06",
+      "difficulty": "easy",
+      "q": "An app asks for an \"upfront processing fee\" before it will release your loan. What does CERT-In say this suggests?",
+      "options": ["A government subsidy", "A fast approval", "A low interest rate", "A fake lender"],
+      "answer": 3,
+      "explanation": "CERT-In warns that fake lenders offer attractive loans and then ask for upfront fees or personal data."
+    },
+    {
+      "id": "fake-loan-apps-q07",
+      "difficulty": "easy",
+      "q": "Which regulator oversees the banks and NBFCs that lend through apps in India?",
+      "options": ["TRAI", "SEBI", "RBI", "IRDAI"],
+      "answer": 2,
+      "explanation": "Only RBI-regulated banks and NBFCs, or firms lawfully allowed to lend, may give loans through digital apps."
+    },
+    {
+      "id": "fake-loan-apps-q08",
+      "difficulty": "easy",
+      "q": "An app promises a loan in five minutes with no documents and no checks. What should this make you do?",
+      "options": ["Apply at once before it ends", "Check the lender before going ahead", "Give it every permission it asks", "Recommend it to friends"],
+      "answer": 1,
+      "explanation": "Instant, no-questions loans are the bait fake apps use; verify that the lender is regulated before sharing anything."
+    },
+    {
+      "id": "fake-loan-apps-q09",
+      "difficulty": "easy",
+      "q": "On which national portal can you complain about extortion by a loan app?",
+      "options": ["cybercrime.gov.in", "consumerhelpline.gov.in", "scores.sebi.gov.in", "emigrate.gov.in"],
+      "answer": 0,
+      "explanation": "The National Cyber Crime Reporting Portal takes complaints of online harassment and extortion, alongside the 1930 helpline."
+    },
+    {
+      "id": "fake-loan-apps-q10",
+      "difficulty": "easy",
+      "q": "In which year did RBI put its directory of digital lending apps on its website?",
+      "options": ["2022", "2016", "2019", "2025"],
+      "answer": 3,
+      "explanation": "The directory went online on 1 July 2025, listing apps that regulated lenders had declared to RBI."
+    },
+    {
+      "id": "fake-loan-apps-q11",
+      "difficulty": "medium",
+      "q": "How is RBI's directory of digital lending apps compiled?",
+      "options": ["From app-store ratings", "From police complaints", "From lenders' own submissions", "From RBI tests of every app"],
+      "answer": 2,
+      "explanation": "RBI says the list is built from what regulated lenders report, without further validation, so it shows links rather than guarantees."
+    },
+    {
+      "id": "fake-loan-apps-q12",
+      "difficulty": "medium",
+      "q": "A lending app is not linked to any lender in RBI's directory. What does that signal?",
+      "options": ["A warning sign of an illegal app", "It charges no interest", "It is a government app", "It is too new to be listed"],
+      "answer": 0,
+      "explanation": "Every lawful digital loan comes from a regulated bank or NBFC, so an app with no such link is a red flag."
+    },
+    {
+      "id": "fake-loan-apps-q13",
+      "difficulty": "medium",
+      "q": "Under RBI's digital lending rules, where must the loan money be paid?",
+      "options": ["To a third party's account", "In cash through an agent", "Into the borrower's bank account", "Into the app's own wallet"],
+      "answer": 2,
+      "explanation": "RBI requires loans to flow straight between the lender and the borrower's bank account, not through the app's pool."
+    },
+    {
+      "id": "fake-loan-apps-q14",
+      "difficulty": "medium",
+      "q": "What standard document must a lender give before a digital loan, listing all its costs?",
+      "options": ["A Key Fact Statement", "A Sanction Memo", "A Credit Information Report", "An Annual Report"],
+      "answer": 0,
+      "explanation": "The Key Fact Statement sets out the loan's full cost and terms in a standard format before the borrower signs."
+    },
+    {
+      "id": "fake-loan-apps-q15",
+      "difficulty": "medium",
+      "q": "RBI's digital lending rules give borrowers a \"cooling-off\" period to do what?",
+      "options": ["Raise the loan amount", "Exit the loan without a penalty", "Change their lender's app", "Delay the first repayment"],
+      "answer": 1,
+      "explanation": "During the cooling-off period a borrower can repay the principal and proportionate cost and leave without a prepayment penalty."
+    },
+    {
+      "id": "fake-loan-apps-q16",
+      "difficulty": "medium",
+      "q": "What do RBI's rules say about lending apps reading your phone's contact list?",
+      "options": ["They may for loans above Rs 1 lakh", "They must not access it", "They may if they charge a fee", "They must, to verify identity"],
+      "answer": 1,
+      "explanation": "RBI's rules bar lending apps from accessing contacts, files and call logs, the very data fake apps exploit."
+    },
+    {
+      "id": "fake-loan-apps-q17",
+      "difficulty": "medium",
+      "q": "Which RBI portal takes complaints about unregulated lending and deposit-taking?",
+      "options": ["SCORES", "Daksh", "Chakshu", "Sachet"],
+      "answer": 3,
+      "explanation": "Sachet, at sachet.rbi.org.in, lets the public report entities lending or taking deposits without authorisation."
+    },
+    {
+      "id": "fake-loan-apps-q18",
+      "difficulty": "medium",
+      "q": "Which ministry has blocked illegal loan apps under the IT Act?",
+      "options": ["Home Affairs", "Corporate Affairs", "Consumer Affairs", "Electronics and Information Technology"],
+      "answer": 3,
+      "explanation": "MeitY blocks apps under the IT Act on the advice of agencies, and had blocked dozens of illegal loan apps by July 2026."
+    },
+    {
+      "id": "fake-loan-apps-q19",
+      "difficulty": "medium",
+      "q": "What do fake loan-app agents commonly threaten to do if a borrower does not pay?",
+      "options": ["Report them to SEBI", "Close their bank account", "Cancel their passport", "Shame them before their contacts"],
+      "answer": 3,
+      "explanation": "Using the copied contact list and photos, agents threaten to message relatives and friends, which is extortion."
+    },
+    {
+      "id": "fake-loan-apps-q20",
+      "difficulty": "medium",
+      "q": "A borrower is being harassed by an illegal loan app. What is the best step?",
+      "options": ["Borrow from another app to pay", "Give the agents more contacts", "Pay whatever extra is demanded", "Keep the evidence and report it"],
+      "answer": 3,
+      "explanation": "Paying only invites more demands; save screenshots and numbers and report to police, 1930 or cybercrime.gov.in."
+    },
+    {
+      "id": "fake-loan-apps-q21",
+      "difficulty": "medium",
+      "q": "Does being listed on a major app store mean a loan app is RBI-regulated?",
+      "options": ["Yes, app stores check RBI licences", "Yes, if it has many downloads", "Yes, if it has high ratings", "No, check RBI's directory instead"],
+      "answer": 3,
+      "explanation": "Illegal lending apps have appeared on app stores; only the link to a regulated bank or NBFC shows a lender is lawful."
+    },
+    {
+      "id": "fake-loan-apps-q22",
+      "difficulty": "medium",
+      "q": "What size of loans do fake loan apps typically offer?",
+      "options": ["Big business loans", "Long-term education loans", "Small, short-term loans", "Large home loans"],
+      "answer": 2,
+      "explanation": "Fake apps offer small, quick loans to people in urgent need, then pile on charges far beyond the sum lent."
+    },
+    {
+      "id": "fake-loan-apps-q23",
+      "difficulty": "hard",
+      "q": "What is the all-in yearly cost of a loan, shown in the Key Fact Statement, called?",
+      "options": ["Cash reserve ratio", "Annual percentage rate", "Marginal cost of funds rate", "Repo rate"],
+      "answer": 1,
+      "explanation": "The annual percentage rate includes interest and fees, so borrowers can compare what a loan really costs."
+    },
+    {
+      "id": "fake-loan-apps-q24",
+      "difficulty": "hard",
+      "q": "Through which RBI portal, opened in May 2025, do lenders report their lending apps for the directory?",
+      "options": ["CIMS", "Sachet", "SCORES", "Daksh"],
+      "answer": 0,
+      "explanation": "Regulated lenders declare their apps on RBI's CIMS portal, opened on 13 May 2025, and the public directory draws on it."
+    },
+    {
+      "id": "fake-loan-apps-q25",
+      "difficulty": "hard",
+      "q": "Under which section of the IT Act has the government blocked illegal loan apps?",
+      "options": ["Section 66A", "Section 69A", "Section 79", "Section 43A"],
+      "answer": 1,
+      "explanation": "Section 69A lets the government block apps and websites; MeitY has used it against illegal loan apps and task-scam sites."
+    },
+    {
+      "id": "fake-loan-apps-q26",
+      "difficulty": "hard",
+      "q": "In which year did RBI's Working Group on digital lending, which shaped its later rules, submit its report?",
+      "options": ["2024", "2014", "2021", "2017"],
+      "answer": 2,
+      "explanation": "The Working Group was set up in January 2021 amid complaints about illegal loan apps and reported later that year."
+    },
+    {
+      "id": "fake-loan-apps-q27",
+      "difficulty": "hard",
+      "q": "RBI's Guidelines on Digital Lending, which followed its Working Group's report, were issued in which year?",
+      "options": ["2022", "2015", "2025", "2018"],
+      "answer": 0,
+      "explanation": "RBI's guidelines of September 2022 required direct payments, a Key Fact Statement and curbs on apps' data access."
+    },
+    {
+      "id": "fake-loan-apps-q28",
+      "difficulty": "hard",
+      "q": "What did RBI's Digital Lending Directions of May 2025 do?",
+      "options": ["Moved oversight to SEBI", "Brought its digital lending rules together", "Capped loan apps at Rs 10,000", "Banned all lending apps"],
+      "answer": 1,
+      "explanation": "The Reserve Bank of India (Digital Lending) Directions, 2025, issued on 8 May 2025, consolidated its earlier rules."
+    },
+    {
+      "id": "fake-loan-apps-q29",
+      "difficulty": "hard",
+      "q": "In RBI's rules, what is a firm called that runs a lending app or collects payments on behalf of a bank or NBFC?",
+      "options": ["Lending service provider", "Credit information company", "Asset reconstruction company", "Payment aggregator"],
+      "answer": 0,
+      "explanation": "A lending service provider acts for a regulated lender, which remains responsible for its conduct under RBI's rules."
+    },
+    {
+      "id": "fake-loan-apps-q30",
+      "difficulty": "hard",
+      "q": "A regulated lender's app mistreats you and the lender does not resolve your complaint. Where can you escalate it?",
+      "options": ["Chakshu", "The NCLT", "The RBI Ombudsman", "SEBI's SCORES portal"],
+      "answer": 2,
+      "explanation": "Complaints against RBI-regulated lenders go first to the lender, then to the RBI Ombudsman, free of charge, at cms.rbi.org.in."
+    }
+  ]
+}

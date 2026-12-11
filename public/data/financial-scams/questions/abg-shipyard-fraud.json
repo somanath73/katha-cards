@@ -1,0 +1,245 @@
+{
+  "cardId": "abg-shipyard-fraud",
+  "questions": [
+    {
+      "id": "abg-shipyard-fraud-q01",
+      "difficulty": "easy",
+      "q": "In which state was ABG Shipyard based?",
+      "options": ["Gujarat", "Andhra Pradesh", "Maharashtra", "Kerala"],
+      "answer": 0,
+      "explanation": "ABG Shipyard was a Gujarat shipbuilder of the ABG group, whose business collapsed under its debts in the 2010s."
+    },
+    {
+      "id": "abg-shipyard-fraud-q02",
+      "difficulty": "easy",
+      "q": "Which agency registered the ABG Shipyard bank-fraud case in February 2022?",
+      "options": ["National Investigation Agency", "Serious Fraud Investigation Office", "Central Bureau of Investigation", "Directorate of Revenue Intelligence"],
+      "answer": 2,
+      "explanation": "The CBI's case accused the company and its former chairman of cheating a consortium of 28 banks of about Rs 22,842 crore."
+    },
+    {
+      "id": "abg-shipyard-fraud-q03",
+      "difficulty": "easy",
+      "q": "Which former chairman of ABG Shipyard did the CBI accuse in its 2022 case?",
+      "options": ["Kapil Wadhawan", "Rana Kapoor", "Anil Sharma", "Rishi Agarwal"],
+      "answer": 3,
+      "explanation": "Rishi Agarwal was named in the CBI case and arrested in 2022; he was accused, not convicted."
+    },
+    {
+      "id": "abg-shipyard-fraud-q04",
+      "difficulty": "easy",
+      "q": "On whose complaint did the CBI register the ABG Shipyard case?",
+      "options": ["The Gujarat government", "State Bank of India", "The Indian Navy", "Reserve Bank of India"],
+      "answer": 1,
+      "explanation": "SBI, one of the lenders, filed the complaint on which the CBI registered its case in February 2022."
+    },
+    {
+      "id": "abg-shipyard-fraud-q05",
+      "difficulty": "easy",
+      "q": "What did ABG Shipyard do as a business?",
+      "options": ["Made steel", "Broke up old ships", "Ran ports", "Built ships"],
+      "answer": 3,
+      "explanation": "ABG Shipyard built commercial vessels at its Gujarat yards; ship-breaking is a different trade, centred on Alang."
+    },
+    {
+      "id": "abg-shipyard-fraud-q06",
+      "difficulty": "easy",
+      "q": "What does FIR, as in the CBI's ABG Shipyard FIR, stand for?",
+      "options": ["First Information Report", "Formal Investigation Request", "Final Inquiry Record", "Fraud Incident Register"],
+      "answer": 0,
+      "explanation": "An FIR is the first formal record of a complaint of a crime, which starts a police or CBI investigation."
+    },
+    {
+      "id": "abg-shipyard-fraud-q07",
+      "difficulty": "easy",
+      "q": "What did a forensic audit report about ABG Shipyard's bank loans?",
+      "options": ["They were never paid out", "They were repaid early", "They had been diverted", "They became company shares"],
+      "answer": 2,
+      "explanation": "A forensic audit reported that loans had been diverted to purposes other than those the banks lent them for."
+    },
+    {
+      "id": "abg-shipyard-fraud-q08",
+      "difficulty": "easy",
+      "q": "How many banks were in the consortium named in the CBI's ABG Shipyard case?",
+      "options": ["100", "17", "3", "28"],
+      "answer": 3,
+      "explanation": "The CBI case names a consortium of 28 banks; the DHFL case later the same year involved 17."
+    },
+    {
+      "id": "abg-shipyard-fraud-q09",
+      "difficulty": "easy",
+      "q": "What is a consortium loan, like the one given to ABG Shipyard?",
+      "options": ["A loan backed by gold", "A loan from a foreign bank", "A loan given in instalments", "Several banks lending together"],
+      "answer": 3,
+      "explanation": "In consortium lending, many banks share one large loan to one borrower, usually under common terms."
+    },
+    {
+      "id": "abg-shipyard-fraud-q10",
+      "difficulty": "easy",
+      "q": "What does NPA, the label given to ABG Shipyard's unpaid loans, stand for?",
+      "options": ["National pending account", "Non-performing asset", "Net payable amount", "Non-priority advance"],
+      "answer": 1,
+      "explanation": "A loan becomes a non-performing asset when payments stop for 90 days; a fraud classification is a separate, later step."
+    },
+    {
+      "id": "abg-shipyard-fraud-q11",
+      "difficulty": "medium",
+      "q": "Which firm carried out the forensic audit that reported ABG Shipyard's loans had been diverted?",
+      "options": ["KPMG", "Ernst & Young", "Grant Thornton", "Deloitte"],
+      "answer": 1,
+      "explanation": "The EY forensic audit, dated January 2019, reported the diversion of loans and formed the basis of the complaint."
+    },
+    {
+      "id": "abg-shipyard-fraud-q12",
+      "difficulty": "medium",
+      "q": "ABG Shipyard had yards at Surat and which other place in Gujarat?",
+      "options": ["Kandla", "Alang", "Mundra", "Dahej"],
+      "answer": 3,
+      "explanation": "The company built ships at Magdalla near Surat and at Dahej, on the Gulf of Khambhat."
+    },
+    {
+      "id": "abg-shipyard-fraud-q13",
+      "difficulty": "medium",
+      "q": "What did the CBI file in November 2022 against Rishi Agarwal and others?",
+      "options": ["A chargesheet", "A closure report", "An insolvency petition", "An extradition request"],
+      "answer": 0,
+      "explanation": "The chargesheet set out the CBI's case in court; it is an accusation to be tested at trial."
+    },
+    {
+      "id": "abg-shipyard-fraud-q14",
+      "difficulty": "medium",
+      "q": "Which agency attached about Rs 2,748 crore of assets in the ABG Shipyard case?",
+      "options": ["Directorate of Revenue Intelligence", "Serious Fraud Investigation Office", "Income Tax Department", "Enforcement Directorate"],
+      "answer": 3,
+      "explanation": "The ED attached about Rs 2,747.69 crore of assets under the money-laundering law."
+    },
+    {
+      "id": "abg-shipyard-fraud-q15",
+      "difficulty": "medium",
+      "q": "SBI's complaint on which the CBI registered the ABG case in 2022 was dated August of which year?",
+      "options": ["2015", "2021", "2020", "2017"],
+      "answer": 2,
+      "explanation": "The FIR of February 2022 was based on SBI's complaint of 25 August 2020; an earlier complaint went in during November 2019."
+    },
+    {
+      "id": "abg-shipyard-fraud-q16",
+      "difficulty": "medium",
+      "q": "Which case, registered later in 2022, overtook ABG Shipyard as the CBI's largest bank fraud?",
+      "options": ["PNB fraud", "Kingfisher Airlines", "DHFL", "Amrapali"],
+      "answer": 2,
+      "explanation": "The DHFL case, about Rs 34,615 crore, overtook ABG's about Rs 22,842 crore as the largest the CBI had registered."
+    },
+    {
+      "id": "abg-shipyard-fraud-q17",
+      "difficulty": "medium",
+      "q": "Besides cheating and conspiracy, which anti-graft law did the CBI's ABG Shipyard case invoke?",
+      "options": ["Benami Transactions Act", "Prevention of Corruption Act", "Official Secrets Act", "Foreign Contribution Act"],
+      "answer": 1,
+      "explanation": "Cases of bank fraud often add the Prevention of Corruption Act, since bank officials may be accused of abusing their posts."
+    },
+    {
+      "id": "abg-shipyard-fraud-q18",
+      "difficulty": "medium",
+      "q": "In 2019 which tribunal ordered ABG Shipyard to be liquidated?",
+      "options": ["Competition Appellate Tribunal", "National Company Law Tribunal", "Debts Recovery Tribunal", "Securities Appellate Tribunal"],
+      "answer": 1,
+      "explanation": "After the insolvency process found no buyer, the NCLT in Ahmedabad ordered the company's liquidation."
+    },
+    {
+      "id": "abg-shipyard-fraud-q19",
+      "difficulty": "medium",
+      "q": "Under RBI's 2024 directions, public sector banks report frauds of at least what size to the CBI?",
+      "options": ["Rs 6 crore", "Rs 500 crore", "Rs 1 lakh", "Rs 50 crore"],
+      "answer": 0,
+      "explanation": "Smaller frauds at public sector banks go to the state police; those of Rs 6 crore and above go to the CBI."
+    },
+    {
+      "id": "abg-shipyard-fraud-q20",
+      "difficulty": "medium",
+      "q": "Since 2023, before declaring a borrower's account a fraud, what must a bank give the borrower?",
+      "options": ["A notice from the CBI", "A cash settlement offer", "A new repayment schedule", "A show-cause notice and hearing"],
+      "answer": 3,
+      "explanation": "After the Supreme Court's 2023 ruling, RBI rules require a notice with at least 21 days to reply and a reasoned order."
+    },
+    {
+      "id": "abg-shipyard-fraud-q21",
+      "difficulty": "medium",
+      "q": "In which city was the CBI's FIR in the ABG Shipyard case registered?",
+      "options": ["New Delhi", "Mumbai", "Ahmedabad", "Surat"],
+      "answer": 0,
+      "explanation": "The CBI registered the FIR in Delhi on 7 February 2022, though the company and its yards were in Gujarat."
+    },
+    {
+      "id": "abg-shipyard-fraud-q22",
+      "difficulty": "medium",
+      "q": "The 2022 ABG FIR used the Indian Penal Code; which law replaced the IPC from 1 July 2024?",
+      "options": ["Bharatiya Nagarik Suraksha Sanhita", "Bharatiya Nyaya Sanhita", "Bharatiya Sakshya Adhiniyam", "Information Technology Act"],
+      "answer": 1,
+      "explanation": "The Bharatiya Nyaya Sanhita replaced the IPC; the Sakshya Adhiniyam replaced the Evidence Act and the BNSS the CrPC."
+    },
+    {
+      "id": "abg-shipyard-fraud-q23",
+      "difficulty": "hard",
+      "q": "In which month of 2022 did the CBI arrest ABG's former chairman Rishi Agarwal?",
+      "options": ["September", "May", "December", "February"],
+      "answer": 0,
+      "explanation": "The arrest came on 21 September 2022, seven months after the FIR; the chargesheet followed in November."
+    },
+    {
+      "id": "abg-shipyard-fraud-q24",
+      "difficulty": "hard",
+      "q": "In which year did SBI file its first complaint about ABG Shipyard with the CBI?",
+      "options": ["2021", "2019", "2017", "2014"],
+      "answer": 1,
+      "explanation": "SBI first complained in November 2019 and filed a fresh complaint in August 2020; the FIR came in February 2022."
+    },
+    {
+      "id": "abg-shipyard-fraud-q25",
+      "difficulty": "hard",
+      "q": "In which decade was ABG Shipyard founded?",
+      "options": ["1950s", "1970s", "1980s", "2000s"],
+      "answer": 2,
+      "explanation": "ABG Shipyard was incorporated in 1985 and grew into a major private shipbuilder before its debts mounted."
+    },
+    {
+      "id": "abg-shipyard-fraud-q26",
+      "difficulty": "hard",
+      "q": "Under RBI rules, a borrower classified as a fraud is barred from new credit for how long after full repayment?",
+      "options": ["One year", "Six months", "Five years", "Twenty years"],
+      "answer": 2,
+      "explanation": "A borrower classified as fraud cannot get fresh credit from regulated lenders for five years from the date of full repayment."
+    },
+    {
+      "id": "abg-shipyard-fraud-q27",
+      "difficulty": "hard",
+      "q": "Under RBI's 2024 directions, red-flagged accounts must be reported to which central database within 7 days?",
+      "options": ["CERSAI", "CRILC", "EDGAR", "CIBIL"],
+      "answer": 1,
+      "explanation": "The Central Repository of Information on Large Credits (CRILC) lets banks see each other's big exposures and early warning flags."
+    },
+    {
+      "id": "abg-shipyard-fraud-q28",
+      "difficulty": "hard",
+      "q": "In 2014 ABG Shipyard's bank debt was recast under which lenders' mechanism?",
+      "options": ["One-time settlement", "Strategic debt restructuring", "Corporate debt restructuring", "Asset reconstruction"],
+      "answer": 2,
+      "explanation": "Lenders restructured ABG's loans under the corporate debt restructuring (CDR) scheme, but the company failed to recover."
+    },
+    {
+      "id": "abg-shipyard-fraud-q29",
+      "difficulty": "hard",
+      "q": "Which IPC section, a byword for cheating, was among those in the CBI's ABG Shipyard FIR?",
+      "options": ["Section 420", "Section 144", "Section 377", "Section 302"],
+      "answer": 0,
+      "explanation": "Section 420 of the IPC punished cheating and dishonestly inducing delivery of property; the BNS carries it in Section 318(4)."
+    },
+    {
+      "id": "abg-shipyard-fraud-q30",
+      "difficulty": "hard",
+      "q": "What did the CBI issue in 2022 to stop those accused in the ABG case from leaving India?",
+      "options": ["A Look Out Circular", "An Interpol Red Notice", "A garnishee order", "A fugitive offender order"],
+      "answer": 0,
+      "explanation": "A Look Out Circular alerts immigration officers to stop or report a person trying to leave the country."
+    }
+  ]
+}

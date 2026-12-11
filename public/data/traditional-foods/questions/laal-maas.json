@@ -4,8 +4,8 @@
     {
       "id": "laal-maas-q01",
       "difficulty": "easy",
-      "q": "Laal maas is traditionally coloured and heated by chillies named for which Rajasthan village?",
-      "options": ["Guntur", "Mathania", "Byadgi", "Kashmiri"],
+      "q": "Laal maas is traditionally coloured and heated by chillies named after which place?",
+      "options": ["Guntur", "Mathania", "Byadgi", "Sankeshwar"],
       "answer": 1,
       "explanation": "The Mathania chilli, from near Jodhpur, gives Laal Maas its deep red colour and fiery heat."
     },
@@ -133,7 +133,7 @@
       "id": "laal-maas-q17",
       "difficulty": "medium",
       "q": "Which chilli is prized more for its colour than its heat?",
-      "options": ["Ghost chilli", "Naga chilli", "Bird's eye chilli", "Kashmiri chilli"],
+      "options": ["Ghost chilli", "Guntur chilli", "Bird's eye chilli", "Kashmiri chilli"],
       "answer": 3,
       "explanation": "Kashmiri chilli gives curries a deep red colour with only mild heat, so cooks sometimes mix it with hotter ones."
     },
@@ -165,7 +165,7 @@
       "id": "laal-maas-q21",
       "difficulty": "medium",
       "q": "Which Andhra mutton curry gets its sour edge from sorrel leaves?",
-      "options": ["Mutton stew", "Chettinad mutton", "Kori gassi", "Gongura mutton"],
+      "options": ["Mutton stew", "Chettinad mutton", "Kosha mangsho", "Gongura mutton"],
       "answer": 3,
       "explanation": "Gongura, red sorrel, gives this Andhra curry a distinctive tang alongside plenty of chilli."
     },

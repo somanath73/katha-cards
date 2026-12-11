@@ -1,0 +1,245 @@
+{
+  "cardId": "muharram",
+  "questions": [
+    {
+      "id": "muharram-q01",
+      "difficulty": "easy",
+      "q": "Ashura, the most solemn day of Muharram, falls on which day of the month?",
+      "options": ["The seventh", "The first", "The twelfth", "The tenth"],
+      "answer": 3,
+      "explanation": "Ashura is the tenth of Muharram, the day on which Imam Husain was killed at Karbala in 680 CE."
+    },
+    {
+      "id": "muharram-q02",
+      "difficulty": "easy",
+      "q": "Karbala, where Imam Husain was killed in the battle mourned at Muharram, is in which present-day country?",
+      "options": ["Syria", "Saudi Arabia", "Iraq", "Iran"],
+      "answer": 2,
+      "explanation": "Karbala lies in central Iraq, and Imam Husain's shrine there is one of the holiest places for Shia Muslims."
+    },
+    {
+      "id": "muharram-q03",
+      "difficulty": "easy",
+      "q": "The tazias carried in Muharram processions are replicas of what?",
+      "options": ["The tomb of Imam Husain", "The Dome of the Rock", "The Prophet's Mosque", "The Kaaba at Mecca"],
+      "answer": 0,
+      "explanation": "A tazia is a model of Imam Husain's tomb at Karbala, often built of bamboo, paper and tinsel and carried through the streets."
+    },
+    {
+      "id": "muharram-q04",
+      "difficulty": "easy",
+      "q": "Muharram is which month of the Islamic calendar?",
+      "options": ["The first", "The third", "The twelfth", "The ninth"],
+      "answer": 0,
+      "explanation": "Muharram opens the Islamic year, so its first day is the Islamic New Year, while its tenth day is Ashura."
+    },
+    {
+      "id": "muharram-q05",
+      "difficulty": "easy",
+      "q": "Imam Husain, remembered in Muharram, was the grandson of whom?",
+      "options": ["Abu Bakr", "The Prophet Muhammad", "Uthman", "Umar"],
+      "answer": 1,
+      "explanation": "Husain was the son of Ali and Fatima, the Prophet Muhammad's daughter, and so the Prophet's grandson."
+    },
+    {
+      "id": "muharram-q06",
+      "difficulty": "easy",
+      "q": "Which Uttar Pradesh city, home of the Bara Imambara, is famous for its Muharram observances?",
+      "options": ["Varanasi", "Agra", "Kanpur", "Lucknow"],
+      "answer": 3,
+      "explanation": "Lucknow, the old capital of the Shia Nawabs of Awadh, is known for its imambaras, majlis gatherings and Muharram processions."
+    },
+    {
+      "id": "muharram-q07",
+      "difficulty": "easy",
+      "q": "In which year CE was the Battle of Karbala fought?",
+      "options": ["622", "632", "711", "680"],
+      "answer": 3,
+      "explanation": "Karbala was fought in 680 CE; 622 is the year of the Hijra and 632 the year of the Prophet's death."
+    },
+    {
+      "id": "muharram-q08",
+      "difficulty": "easy",
+      "q": "What is a majlis, held by Shia Muslims during Muharram?",
+      "options": ["A night of kite flying", "A fair with wrestling bouts", "A feast to open the new year", "A gathering to mourn Karbala"],
+      "answer": 3,
+      "explanation": "At a majlis, speakers recount the events of Karbala and the gathering mourns Imam Husain and his companions."
+    },
+    {
+      "id": "muharram-q09",
+      "difficulty": "easy",
+      "q": "Muharram opens the year of which calendar?",
+      "options": ["The Saka calendar", "The Hijri calendar", "The Vikram Samvat", "The Nanakshahi calendar"],
+      "answer": 1,
+      "explanation": "The Hijri calendar is lunar, so Muharram moves about eleven days earlier each year against the Gregorian calendar."
+    },
+    {
+      "id": "muharram-q10",
+      "difficulty": "easy",
+      "q": "Who was the father of Imam Husain?",
+      "options": ["Jafar", "Abbas", "Ali", "Hamza"],
+      "answer": 2,
+      "explanation": "Husain was the younger son of Ali and Fatima; his elder brother was Hasan."
+    },
+    {
+      "id": "muharram-q11",
+      "difficulty": "medium",
+      "q": "Which Urdu poetic form, perfected by Mir Anis and Mirza Dabeer, laments the events of Karbala?",
+      "options": ["Rubai", "Qawwali", "Marsiya", "Ghazal"],
+      "answer": 2,
+      "explanation": "The marsiya is an elegy for Imam Husain and the martyrs of Karbala, and Lucknow's Mir Anis and Mirza Dabeer are its great masters."
+    },
+    {
+      "id": "muharram-q12",
+      "difficulty": "medium",
+      "q": "What is the rhythmic beating of the chest by mourners during Muharram called?",
+      "options": ["Sama", "Zikr", "Matam", "Dhamal"],
+      "answer": 2,
+      "explanation": "Matam is the mourners' beating of the chest in grief for Imam Husain, seen at majlis gatherings and in processions."
+    },
+    {
+      "id": "muharram-q13",
+      "difficulty": "medium",
+      "q": "What is an alam, carried in Muharram processions?",
+      "options": ["A brass oil lamp", "A covered palanquin", "A standard or banner", "A large drum"],
+      "answer": 2,
+      "explanation": "An alam is a standard, often topped with a metal hand or crest, recalling the banner carried at Karbala."
+    },
+    {
+      "id": "muharram-q14",
+      "difficulty": "medium",
+      "q": "Which Nawab of Awadh built the Bara Imambara in the 1780s?",
+      "options": ["Asaf-ud-Daula", "Shuja-ud-Daula", "Wajid Ali Shah", "Saadat Ali Khan II"],
+      "answer": 0,
+      "explanation": "Asaf-ud-Daula built the Bara Imambara around 1784, partly as a work to give employment in a time of famine."
+    },
+    {
+      "id": "muharram-q15",
+      "difficulty": "medium",
+      "q": "On what animal is Hyderabad's revered Bibi-ka-Alam carried in the Ashura procession?",
+      "options": ["A bullock cart", "A white horse", "An elephant", "A camel"],
+      "answer": 2,
+      "explanation": "The Bibi-ka-Alam, honouring Fatima, is carried on an elephant through the old city of Hyderabad on Ashura."
+    },
+    {
+      "id": "muharram-q16",
+      "difficulty": "medium",
+      "q": "What is the name of Imam Husain's horse, whose decorated likeness is led in some Muharram processions?",
+      "options": ["Rakhsh", "Zuljanah", "Buraq", "Qaswa"],
+      "answer": 1,
+      "explanation": "Zuljanah was Husain's horse at Karbala; Buraq is the steed of the Prophet's Night Journey and Rakhsh the horse of Rustam in the Shahnameh."
+    },
+    {
+      "id": "muharram-q17",
+      "difficulty": "medium",
+      "q": "According to the Karbala story, Husain's camp was cut off from the water of which river?",
+      "options": ["Jordan", "Euphrates", "Tigris", "Nile"],
+      "answer": 1,
+      "explanation": "Husain's party suffered thirst after being kept from the Euphrates, which is why water is shared freely in Muharram."
+    },
+    {
+      "id": "muharram-q18",
+      "difficulty": "medium",
+      "q": "Which half-brother of Imam Husain is remembered as the standard-bearer at Karbala?",
+      "options": ["Abbas ibn Ali", "Hasan ibn Ali", "Muslim ibn Aqil", "Ali Akbar"],
+      "answer": 0,
+      "explanation": "Abbas, known as Alamdar, the standard-bearer, was killed while trying to bring water for Husain's camp."
+    },
+    {
+      "id": "muharram-q19",
+      "difficulty": "medium",
+      "q": "Imam Husain refused allegiance to which Umayyad caliph before Karbala?",
+      "options": ["Abd al-Malik", "Harun al-Rashid", "Marwan I", "Yazid I"],
+      "answer": 3,
+      "explanation": "Husain refused to pledge allegiance to Yazid, son of Muawiya, which led to the confrontation at Karbala."
+    },
+    {
+      "id": "muharram-q20",
+      "difficulty": "medium",
+      "q": "The fortieth day after Ashura, also kept by Shia Muslims, is known in India as what?",
+      "options": ["Urs", "Shab-e-Barat", "Chehlum", "Nauroz"],
+      "answer": 2,
+      "explanation": "Chehlum, called Arbaeen in Arabic, marks forty days after Ashura and is kept with majlis gatherings and processions."
+    },
+    {
+      "id": "muharram-q21",
+      "difficulty": "medium",
+      "q": "The Hijri calendar, which Muharram opens, counts its years from the Prophet's migration to which city?",
+      "options": ["Medina", "Taif", "Kufa", "Jerusalem"],
+      "answer": 0,
+      "explanation": "The Hijri era begins with the Prophet's migration from Mecca to Medina in 622 CE."
+    },
+    {
+      "id": "muharram-q22",
+      "difficulty": "medium",
+      "q": "Why do many people set up sabils, stalls giving out water and sharbat, during Muharram?",
+      "options": ["To honour a local saint's birth", "To mark the end of a fast", "To welcome the monsoon", "To recall the thirst at Karbala"],
+      "answer": 3,
+      "explanation": "Sabils recall the thirst of Husain's family and companions at Karbala, so water is offered freely to passers-by."
+    },
+    {
+      "id": "muharram-q23",
+      "difficulty": "hard",
+      "q": "Which sister of Imam Husain is remembered for her speeches after Karbala?",
+      "options": ["Zainab", "Khadija", "Maryam", "Sakina"],
+      "answer": 0,
+      "explanation": "Zainab, daughter of Ali and Fatima, spoke out in the courts of Kufa and Damascus after the battle; Sakina was Husain's young daughter."
+    },
+    {
+      "id": "muharram-q24",
+      "difficulty": "hard",
+      "q": "Which infant son of Imam Husain is mourned as the youngest martyr of Karbala?",
+      "options": ["Ali Asghar", "Zain al-Abidin", "Qasim", "Ali Akbar"],
+      "answer": 0,
+      "explanation": "The infant Ali Asghar was killed at Karbala; Ali Akbar was Husain's grown son, and Zain al-Abidin survived the battle."
+    },
+    {
+      "id": "muharram-q25",
+      "difficulty": "hard",
+      "q": "Which son of Imam Husain survived Karbala and is revered by Shia Muslims as the fourth Imam?",
+      "options": ["Jafar al-Sadiq", "Musa al-Kazim", "Muhammad al-Baqir", "Ali Zain al-Abidin"],
+      "answer": 3,
+      "explanation": "Ali Zain al-Abidin, too ill to fight, survived Karbala; al-Baqir, al-Sadiq and al-Kazim were the fifth, sixth and seventh Imams."
+    },
+    {
+      "id": "muharram-q26",
+      "difficulty": "hard",
+      "q": "In Shia tradition Imam Husain was the third Imam; who was the second?",
+      "options": ["Muhammad al-Baqir", "Hasan ibn Ali", "Abbas ibn Ali", "Muslim ibn Aqil"],
+      "answer": 1,
+      "explanation": "Hasan, Husain's elder brother, was the second Imam after their father Ali, the first."
+    },
+    {
+      "id": "muharram-q27",
+      "difficulty": "hard",
+      "q": "The Husainabad or Chhota Imambara, brightly lit for Muharram, was built by which Nawab of Awadh?",
+      "options": ["Asaf-ud-Daula", "Muhammad Ali Shah", "Wajid Ali Shah", "Shuja-ud-Daula"],
+      "answer": 1,
+      "explanation": "Muhammad Ali Shah built the Husainabad or Chhota Imambara in the 1830s, and he lies buried there."
+    },
+    {
+      "id": "muharram-q28",
+      "difficulty": "hard",
+      "q": "Hyderabad's Badshahi Ashurkhana, a house for Muharram mourning, was built by which ruler?",
+      "options": ["Nizam Mir Osman Ali Khan", "Muhammad Quli Qutb Shah", "Ibrahim Qutb Shah", "Aurangzeb"],
+      "answer": 1,
+      "explanation": "Muhammad Quli Qutb Shah, founder of Hyderabad, built the Badshahi Ashurkhana in the 1590s, near the Charminar."
+    },
+    {
+      "id": "muharram-q29",
+      "difficulty": "hard",
+      "q": "What do the Dawoodi Bohras call their sermons and gatherings over the first ten days of Muharram?",
+      "options": ["Mehfil-e-Sama", "Ashara Mubaraka", "Urs Mubarak", "Milad Sharif"],
+      "answer": 1,
+      "explanation": "Ashara Mubaraka, the blessed ten days, is the Bohra community's annual gathering of sermons recalling Karbala."
+    },
+    {
+      "id": "muharram-q30",
+      "difficulty": "hard",
+      "q": "Imam Husain was travelling at the invitation of the people of which city when he was stopped at Karbala?",
+      "options": ["Kufa", "Baghdad", "Damascus", "Basra"],
+      "answer": 0,
+      "explanation": "Letters from Kufa invited Husain to come, but his party was intercepted and stopped on the plain of Karbala."
+    }
+  ]
+}

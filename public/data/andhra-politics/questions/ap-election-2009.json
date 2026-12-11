@@ -1,0 +1,245 @@
+{
+  "cardId": "ap-election-2009",
+  "questions": [
+    {
+      "id": "ap-election-2009-q01",
+      "difficulty": "easy",
+      "q": "Which party won the April 2009 assembly election in united Andhra Pradesh?",
+      "options": ["Congress", "Telugu Desam Party", "Telangana Rashtra Samithi", "Praja Rajyam Party"],
+      "answer": 0,
+      "explanation": "The Congress won 156 of 294 seats and stayed in power under Y. S. Rajasekhara Reddy."
+    },
+    {
+      "id": "ap-election-2009-q02",
+      "difficulty": "easy",
+      "q": "Who was sworn in as chief minister on 20 May 2009, after the Congress won the 2009 election?",
+      "options": ["K. Rosaiah", "Y. S. Rajasekhara Reddy", "N. Chandrababu Naidu", "N. Kiran Kumar Reddy"],
+      "answer": 1,
+      "explanation": "Y. S. Rajasekhara Reddy began a second term on 20 May 2009, five years after first taking office in 2004."
+    },
+    {
+      "id": "ap-election-2009-q03",
+      "difficulty": "easy",
+      "q": "Which new party, founded by the film actor Chiranjeevi, fought its first assembly election in 2009?",
+      "options": ["Jai Samaikyandhra Party", "Lok Satta Party", "Jana Sena Party", "Praja Rajyam Party"],
+      "answer": 3,
+      "explanation": "The Praja Rajyam Party, launched in August 2008, won 18 seats in its first and only assembly election."
+    },
+    {
+      "id": "ap-election-2009-q04",
+      "difficulty": "easy",
+      "q": "How many seats did the united Andhra Pradesh assembly have at the 2009 election?",
+      "options": ["294", "119", "230", "175"],
+      "answer": 0,
+      "explanation": "United Andhra Pradesh had 294 assembly seats; after 2014 the new Andhra Pradesh had 175 and Telangana 119."
+    },
+    {
+      "id": "ap-election-2009-q05",
+      "difficulty": "easy",
+      "q": "How many of the 294 assembly seats did the Congress win in 2009?",
+      "options": ["185", "177", "92", "156"],
+      "answer": 3,
+      "explanation": "The Congress won 156 seats in 2009, fewer than the 185 it had won in 2004."
+    },
+    {
+      "id": "ap-election-2009-q06",
+      "difficulty": "easy",
+      "q": "Who led the Telugu Desam Party and its Grand Alliance in the 2009 election?",
+      "options": ["Nadendla Bhaskara Rao", "N. T. Rama Rao", "Nara Lokesh", "N. Chandrababu Naidu"],
+      "answer": 3,
+      "explanation": "N. Chandrababu Naidu led the TDP-led Grand Alliance, which finished second to the Congress."
+    },
+    {
+      "id": "ap-election-2009-q07",
+      "difficulty": "easy",
+      "q": "What was the TDP-led front in the 2009 election called?",
+      "options": ["The National Front", "The Grand Alliance", "The Left Front", "The United Front"],
+      "answer": 1,
+      "explanation": "The Grand Alliance, or Mahakutami, brought together the TDP, the TRS, the CPI and the CPI(M) against the Congress."
+    },
+    {
+      "id": "ap-election-2009-q08",
+      "difficulty": "easy",
+      "q": "In which month of 2009 was polling held for the united Andhra Pradesh assembly?",
+      "options": ["February", "December", "April", "September"],
+      "answer": 2,
+      "explanation": "Polling was held on 16 and 23 April 2009 and the votes were counted on 16 May."
+    },
+    {
+      "id": "ap-election-2009-q09",
+      "difficulty": "easy",
+      "q": "How many of the 294 seats did the Praja Rajyam Party win in 2009?",
+      "options": ["10", "18", "26", "47"],
+      "answer": 1,
+      "explanation": "The Praja Rajyam Party won 18 seats with about 16 per cent of the vote in its first election."
+    },
+    {
+      "id": "ap-election-2009-q10",
+      "difficulty": "easy",
+      "q": "The 2009 Andhra Pradesh assembly election was held together with which other election?",
+      "options": ["The panchayat elections", "The Lok Sabha general election", "The presidential election", "The Rajya Sabha election"],
+      "answer": 1,
+      "explanation": "Andhra Pradesh voted for its assembly and its Lok Sabha seats at the same time in April 2009."
+    },
+    {
+      "id": "ap-election-2009-q11",
+      "difficulty": "medium",
+      "q": "How many of the 294 seats did the Telugu Desam Party win in 2009?",
+      "options": ["102", "47", "156", "92"],
+      "answer": 3,
+      "explanation": "The TDP won 92 seats in 2009, up from 47 in 2004, and its leader sat as Leader of Opposition."
+    },
+    {
+      "id": "ap-election-2009-q12",
+      "difficulty": "medium",
+      "q": "Which party did the Telangana Rashtra Samithi ally with in the 2009 election?",
+      "options": ["Congress", "Telugu Desam Party", "Bharatiya Janata Party", "Praja Rajyam Party"],
+      "answer": 1,
+      "explanation": "The TRS, which had allied with the Congress in 2004, joined the TDP-led Grand Alliance in 2009."
+    },
+    {
+      "id": "ap-election-2009-q13",
+      "difficulty": "medium",
+      "q": "How many of the 294 seats did the Telangana Rashtra Samithi win in 2009?",
+      "options": ["26", "18", "4", "10"],
+      "answer": 3,
+      "explanation": "The TRS won 10 seats in 2009, down from 26 in 2004."
+    },
+    {
+      "id": "ap-election-2009-q14",
+      "difficulty": "medium",
+      "q": "Besides the TDP and the TRS, which parties made up the Grand Alliance of 2009?",
+      "options": ["AIMIM and BSP", "BJP and Shiv Sena", "CPI and CPI(M)", "PRP and Lok Satta"],
+      "answer": 2,
+      "explanation": "The two communist parties joined the TDP and the TRS in the Grand Alliance, or Mahakutami."
+    },
+    {
+      "id": "ap-election-2009-q15",
+      "difficulty": "medium",
+      "q": "On which date were the votes of the 2009 assembly election counted?",
+      "options": ["20 May 2009", "16 May 2009", "2 June 2009", "23 April 2009"],
+      "answer": 1,
+      "explanation": "Counting took place on 16 May 2009, and the new government was sworn in four days later."
+    },
+    {
+      "id": "ap-election-2009-q16",
+      "difficulty": "medium",
+      "q": "In how many phases was polling held for the 2009 assembly election?",
+      "options": ["Two", "One", "Five", "Three"],
+      "answer": 0,
+      "explanation": "The state voted in two phases, on 16 April and 23 April 2009."
+    },
+    {
+      "id": "ap-election-2009-q17",
+      "difficulty": "medium",
+      "q": "In 2009, the Lok Satta Party founder Jayaprakash Narayan was elected MLA for which Hyderabad seat?",
+      "options": ["Secunderabad", "Kukatpally", "Jubilee Hills", "Malakpet"],
+      "answer": 1,
+      "explanation": "Jayaprakash Narayan, a former IAS officer, won Kukatpally in 2009."
+    },
+    {
+      "id": "ap-election-2009-q18",
+      "difficulty": "medium",
+      "q": "Which of his two seats did Chiranjeevi win in the 2009 assembly election?",
+      "options": ["Palakollu", "Hindupur", "Tirupati", "Gudivada"],
+      "answer": 2,
+      "explanation": "Chiranjeevi contested two seats in 2009, winning Tirupati and losing Palakollu in West Godavari."
+    },
+    {
+      "id": "ap-election-2009-q19",
+      "difficulty": "medium",
+      "q": "Who was elected Speaker of the assembly formed after the 2009 election?",
+      "options": ["K. Rosaiah", "N. Kiran Kumar Reddy", "Nadendla Manohar", "Botcha Satyanarayana"],
+      "answer": 1,
+      "explanation": "N. Kiran Kumar Reddy became Speaker in 2009 and left the chair to become chief minister in November 2010."
+    },
+    {
+      "id": "ap-election-2009-q20",
+      "difficulty": "medium",
+      "q": "N. Chandrababu Naidu won which assembly seat in 2009, as he had in every election since 1989?",
+      "options": ["Kuppam", "Pulivendula", "Mangalagiri", "Chandragiri"],
+      "answer": 0,
+      "explanation": "Naidu first won Kuppam in Chittoor district in 1989 and was returned from it again in 1994, 1999, 2004 and 2009."
+    },
+    {
+      "id": "ap-election-2009-q21",
+      "difficulty": "medium",
+      "q": "Which party finished third in seats in the 2009 assembly election?",
+      "options": ["Praja Rajyam Party", "Telugu Desam Party", "Telangana Rashtra Samithi", "Lok Satta Party"],
+      "answer": 0,
+      "explanation": "After the Congress with 156 and the TDP with 92 came the Praja Rajyam Party with 18 and the TRS with 10."
+    },
+    {
+      "id": "ap-election-2009-q22",
+      "difficulty": "medium",
+      "q": "Who was sworn in as chief minister on 3 September 2009, after the death of the chief minister elected that year?",
+      "options": ["N. Chandrababu Naidu", "Y. S. Jagan Mohan Reddy", "K. Rosaiah", "N. Kiran Kumar Reddy"],
+      "answer": 2,
+      "explanation": "Y. S. Rajasekhara Reddy died in a helicopter crash on 2 September 2009, and K. Rosaiah was sworn in the next day."
+    },
+    {
+      "id": "ap-election-2009-q23",
+      "difficulty": "hard",
+      "q": "In the 2009 Lok Sabha election held alongside the assembly poll, Y. S. Jagan Mohan Reddy was elected from which seat?",
+      "options": ["Kadapa", "Rajampet", "Ongole", "Nandyal"],
+      "answer": 0,
+      "explanation": "Y. S. Jagan Mohan Reddy entered the Lok Sabha in 2009 as the Congress member for Kadapa."
+    },
+    {
+      "id": "ap-election-2009-q24",
+      "difficulty": "hard",
+      "q": "In the Lok Sabha election held with the 2009 assembly poll, which party won the most of united Andhra Pradesh's 42 seats?",
+      "options": ["Telugu Desam Party", "Telangana Rashtra Samithi", "Praja Rajyam Party", "Congress"],
+      "answer": 3,
+      "explanation": "The Congress won the largest share of the state's 42 Lok Sabha seats in 2009, as it did in the assembly."
+    },
+    {
+      "id": "ap-election-2009-q25",
+      "difficulty": "hard",
+      "q": "The 2009 election was the first in Andhra Pradesh fought on constituency boundaries drawn in which exercise?",
+      "options": ["The 1956 reorganisation", "The 2014 reorganisation", "The 2008 delimitation", "The 1976 delimitation"],
+      "answer": 2,
+      "explanation": "New boundaries drawn by the Delimitation Commission set up in 2002, notified in 2008, were first used in 2009."
+    },
+    {
+      "id": "ap-election-2009-q26",
+      "difficulty": "hard",
+      "q": "In the 2004 election, before the 2009 contest, how many of 294 seats had the Congress won?",
+      "options": ["226", "156", "185", "181"],
+      "answer": 2,
+      "explanation": "The Congress won 185 in 2004; with its allies the total was 226. In 2009 it won 156 on its own."
+    },
+    {
+      "id": "ap-election-2009-q27",
+      "difficulty": "hard",
+      "q": "In which forest did the helicopter carrying the newly re-elected chief minister crash in September 2009?",
+      "options": ["Nallamala", "Horsley Hills", "Seshachalam", "Papikondalu"],
+      "answer": 0,
+      "explanation": "Y. S. Rajasekhara Reddy died when his helicopter came down in the Nallamala forest on 2 September 2009."
+    },
+    {
+      "id": "ap-election-2009-q28",
+      "difficulty": "hard",
+      "q": "Who served as Leader of Opposition in the assembly elected in 2009?",
+      "options": ["Chiranjeevi", "Y. S. Jagan Mohan Reddy", "N. Chandrababu Naidu", "K. Chandrashekar Rao"],
+      "answer": 2,
+      "explanation": "As leader of the TDP, the largest party after the Congress, Naidu was Leader of Opposition from 2009 to 2014."
+    },
+    {
+      "id": "ap-election-2009-q29",
+      "difficulty": "hard",
+      "q": "Which leader's fast for Telangana, begun in November 2009, came months after the 2009 election?",
+      "options": ["K. Chandrashekar Rao", "Marri Chenna Reddy", "M. Kodandaram", "Konda Laxman Bapuji"],
+      "answer": 0,
+      "explanation": "K. Chandrashekar Rao's fast led to the Centre's statement of 9 December 2009 on forming Telangana."
+    },
+    {
+      "id": "ap-election-2009-q30",
+      "difficulty": "hard",
+      "q": "Which Union Home Minister made the statement of 9 December 2009 on Telangana, after the 2009 election?",
+      "options": ["Shivraj Patil", "Pranab Mukherjee", "Sushilkumar Shinde", "P. Chidambaram"],
+      "answer": 3,
+      "explanation": "P. Chidambaram announced that the process of forming Telangana state would be initiated."
+    }
+  ]
+}

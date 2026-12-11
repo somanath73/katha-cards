@@ -1,0 +1,245 @@
+{
+  "cardId": "deepfake-scams",
+  "questions": [
+    {
+      "id": "deepfake-scams-q01",
+      "difficulty": "easy",
+      "q": "What is a deepfake?",
+      "options": ["A fake website address", "A forged paper share certificate", "A cloned bank debit card", "AI-made fake video, image or voice"],
+      "answer": 3,
+      "explanation": "Deepfakes are made with artificial intelligence to show real people saying or doing things they never did."
+    },
+    {
+      "id": "deepfake-scams-q02",
+      "difficulty": "easy",
+      "q": "You get a video call from a relative's face and voice urgently asking for money. What should you do before paying?",
+      "options": ["Ask them to send a selfie first", "Call them back on a number you know", "Pay half now and half later", "Pay quickly, it is an emergency"],
+      "answer": 1,
+      "explanation": "CERT-In advises checking any voice or video request for money with a call-back on a known number, since faces and voices can be faked."
+    },
+    {
+      "id": "deepfake-scams-q03",
+      "difficulty": "easy",
+      "q": "A video shows a famous film star promising guaranteed returns from a new investment app. What is the safest view?",
+      "options": ["Treat it as a likely deepfake scam", "Invest, since a star backs it", "Invest a small amount to test it", "Share it with friends to help them"],
+      "answer": 0,
+      "explanation": "Distrust any famous face apparently promising guaranteed returns; AI-made celebrity endorsements are a common bait."
+    },
+    {
+      "id": "deepfake-scams-q04",
+      "difficulty": "easy",
+      "q": "The word 'deepfake' joins 'fake' with which term from artificial intelligence?",
+      "options": ["Deep learning", "Deep web", "Deep linking", "Deep freeze"],
+      "answer": 0,
+      "explanation": "Deepfakes are produced with deep learning, a type of machine learning built on many-layered neural networks."
+    },
+    {
+      "id": "deepfake-scams-q05",
+      "difficulty": "easy",
+      "q": "Besides faces in videos, what else can AI copy to make a deepfake phone call?",
+      "options": ["A person's voice", "A person's fingerprint", "A person's handwriting", "A person's blood group"],
+      "answer": 0,
+      "explanation": "Voice cloning lets fraudsters sound like a boss, a relative or a public figure on an ordinary phone call."
+    },
+    {
+      "id": "deepfake-scams-q06",
+      "difficulty": "easy",
+      "q": "Which kinds of people do deepfake scams often impersonate to ask for urgent money?",
+      "options": ["Weather forecasters", "Bank auditors and judges", "Bosses and relatives", "Election officers"],
+      "answer": 2,
+      "explanation": "CERT-In says deepfakes are used to impersonate company executives or family members so that a request for money feels genuine."
+    },
+    {
+      "id": "deepfake-scams-q07",
+      "difficulty": "easy",
+      "q": "Deepfake videos of celebrities and business leaders are often used to promote what?",
+      "options": ["Fake investment schemes", "Blood donation camps", "Government census forms", "Railway timetables"],
+      "answer": 0,
+      "explanation": "Fake videos of well-known faces apparently backing trading apps or schemes are a common route into investment fraud."
+    },
+    {
+      "id": "deepfake-scams-q08",
+      "difficulty": "easy",
+      "q": "Which helpline should you call if you lose money after a deepfake call or video?",
+      "options": ["104", "1930", "101", "1077"],
+      "answer": 1,
+      "explanation": "The 1930 helpline, run under the I4C, takes reports of financial cyber fraud; quick reporting improves the chance of holding the money."
+    },
+    {
+      "id": "deepfake-scams-q09",
+      "difficulty": "easy",
+      "q": "Which is a common sign that a video may be a deepfake?",
+      "options": ["A speaker who refuses to ask for money", "A known, verified channel", "A clear, steady picture", "Lips that do not match the words"],
+      "answer": 3,
+      "explanation": "Mismatched lip movement, odd blinking, blurred edges around the face and flat-sounding speech can all betray a fake."
+    },
+    {
+      "id": "deepfake-scams-q10",
+      "difficulty": "easy",
+      "q": "A deepfake 'boss' on a video call tells an employee to transfer company money secretly and fast. What is the warning sign?",
+      "options": ["The call coming from the office", "Urgency and secrecy about a payment", "The call being on a weekday", "The boss using the employee's name"],
+      "answer": 1,
+      "explanation": "Pressure to pay quickly and tell no one is the classic mark of impersonation fraud, whether or not the face looks real."
+    },
+    {
+      "id": "deepfake-scams-q11",
+      "difficulty": "medium",
+      "q": "In November 2023, MeitY told platforms to remove reported deepfakes within how many hours?",
+      "options": ["6 hours", "7 days", "36 hours", "30 days"],
+      "answer": 2,
+      "explanation": "The advisory of 7 November 2023 reminded social-media platforms of their duty to take down reported deepfakes within 36 hours."
+    },
+    {
+      "id": "deepfake-scams-q12",
+      "difficulty": "medium",
+      "q": "Which government body issued the advisory 'Deepfakes – Threats and Countermeasures' in November 2024?",
+      "options": ["SEBI", "CERT-In", "NITI Aayog", "Press Council of India"],
+      "answer": 1,
+      "explanation": "CERT-In, India's computer emergency response team, issued it on 27 November 2024 with advice on spotting and checking deepfakes."
+    },
+    {
+      "id": "deepfake-scams-q13",
+      "difficulty": "medium",
+      "q": "Which ministry issued India's 2023 advisories to social-media platforms on deepfakes?",
+      "options": ["Ministry of Electronics and IT", "Ministry of Information and Broadcasting", "Ministry of Finance", "Ministry of Home Affairs"],
+      "answer": 0,
+      "explanation": "MeitY issued advisories on 7 November and 26 December 2023 reminding platforms of their duties under the IT Rules 2021."
+    },
+    {
+      "id": "deepfake-scams-q14",
+      "difficulty": "medium",
+      "q": "In February 2026, India's IT Rules were amended to regulate what?",
+      "options": ["Cryptocurrency mining", "Online gaming taxes", "Synthetically generated information", "Satellite internet licences"],
+      "answer": 2,
+      "explanation": "The amendment, notified on 10 February 2026 and in force from 20 February, covers AI-generated content, including deepfakes."
+    },
+    {
+      "id": "deepfake-scams-q15",
+      "difficulty": "medium",
+      "q": "Under the IT Rules amendment of February 2026, AI-generated content must carry what?",
+      "options": ["A government stamp duty", "Labels and provenance metadata", "The creator's home address", "A watermark of the user's bank"],
+      "answer": 1,
+      "explanation": "The rules require AI-made content to be labelled and to carry metadata showing its origin, with faster takedowns of unlawful posts."
+    },
+    {
+      "id": "deepfake-scams-q16",
+      "difficulty": "medium",
+      "q": "In 2024, which Indian stock exchange warned investors about deepfake videos of its chief executive giving stock tips?",
+      "options": ["Multi Commodity Exchange", "India International Exchange", "National Stock Exchange", "Metropolitan Stock Exchange"],
+      "answer": 2,
+      "explanation": "The NSE cautioned in April 2024 that fake videos showing its MD and CEO recommending shares were circulating, and that he gave no such tips."
+    },
+    {
+      "id": "deepfake-scams-q17",
+      "difficulty": "medium",
+      "q": "In 2024 an employee of the engineering firm Arup was tricked by a deepfake video conference in which city?",
+      "options": ["Dubai", "London", "Hong Kong", "Singapore"],
+      "answer": 2,
+      "explanation": "Staff in Arup's Hong Kong office joined a call on which every other face was faked, and transferred company money."
+    },
+    {
+      "id": "deepfake-scams-q18",
+      "difficulty": "medium",
+      "q": "In the Arup deepfake case of 2024, whom did the fraudsters impersonate on the video call?",
+      "options": ["The company's finance chief", "A Hong Kong police officer", "A tax inspector", "A rival firm's chairman"],
+      "answer": 0,
+      "explanation": "The employee saw what looked like the chief financial officer and other colleagues on screen, all of them faked."
+    },
+    {
+      "id": "deepfake-scams-q19",
+      "difficulty": "medium",
+      "q": "What simple step can families agree on in advance to defeat voice-clone calls?",
+      "options": ["A shared email password", "A common UPI PIN", "A private code word", "A joint bank account"],
+      "answer": 2,
+      "explanation": "A word known only to the family lets a real relative prove who they are; sharing passwords or PINs would create a new risk."
+    },
+    {
+      "id": "deepfake-scams-q20",
+      "difficulty": "medium",
+      "q": "Which Indian law's rules were amended in 2026 to deal with AI-generated content?",
+      "options": ["Information Technology Act 2000", "Cinematograph Act 1952", "Copyright Act 1957", "Indian Telegraph Act 1885"],
+      "answer": 0,
+      "explanation": "The amendment was made to the IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021, framed under the IT Act 2000."
+    },
+    {
+      "id": "deepfake-scams-q21",
+      "difficulty": "medium",
+      "q": "According to CERT-In's 2026 advisory on AI-enabled fraud, what should you do with any voice or video request for money?",
+      "options": ["Reply with your OTP to confirm", "Pay it if the face is familiar", "Forward it to your contacts", "Verify it through another channel"],
+      "answer": 3,
+      "explanation": "CERT-In's advisory CIAD-2026-0020 on AI-enabled phishing and deepfake fraud asks people to verify every such request independently."
+    },
+    {
+      "id": "deepfake-scams-q22",
+      "difficulty": "medium",
+      "q": "Where can you report a deepfake used to cheat you, besides the 1930 helpline?",
+      "options": ["SCORES", "cybercrime.gov.in", "eMigrate", "DigiLocker"],
+      "answer": 1,
+      "explanation": "The National Cyber Crime Reporting Portal takes online complaints and lets you upload screenshots and links as evidence."
+    },
+    {
+      "id": "deepfake-scams-q23",
+      "difficulty": "hard",
+      "q": "The term 'deepfake' is generally traced to the username of a poster on which website in 2017?",
+      "options": ["Wikipedia", "YouTube", "Twitter", "Reddit"],
+      "answer": 3,
+      "explanation": "A Reddit user called 'deepfakes' shared face-swapped videos in 2017, and the name came to cover all such AI fakes."
+    },
+    {
+      "id": "deepfake-scams-q24",
+      "difficulty": "hard",
+      "q": "Which rule of the IT Rules 2021 did MeitY's December 2023 advisory ask platforms to explain clearly to users?",
+      "options": ["Rule 7", "Rule 3(1)(b)", "Rule 4(2)", "Rule 14(1)"],
+      "answer": 1,
+      "explanation": "The 26 December 2023 advisory asked intermediaries to tell users plainly what content Rule 3(1)(b) prohibits, including impersonation."
+    },
+    {
+      "id": "deepfake-scams-q25",
+      "difficulty": "hard",
+      "q": "A video shows a well-known investor recommending a share-tips adviser. Where can you check that the adviser is genuinely registered?",
+      "options": ["The adviser's own social media page", "SEBI's list of registered intermediaries", "The comments under the video", "The number of views the video has"],
+      "answer": 1,
+      "explanation": "A famous face in a video proves nothing, since it may be a deepfake; SEBI's website lists registered advisers, analysts and brokers."
+    },
+    {
+      "id": "deepfake-scams-q26",
+      "difficulty": "hard",
+      "q": "On which date did India's IT Rules amendment on synthetically generated information come into force?",
+      "options": ["1 July 2024", "1 January 2027", "7 November 2023", "20 February 2026"],
+      "answer": 3,
+      "explanation": "It was notified on 10 February 2026 and took effect ten days later, on 20 February 2026."
+    },
+    {
+      "id": "deepfake-scams-q27",
+      "difficulty": "hard",
+      "q": "Which kind of AI model is widely used to make deepfakes, pitting a generator against a detector?",
+      "options": ["Expert system", "Linear regression", "Generative adversarial network", "Decision tree"],
+      "answer": 2,
+      "explanation": "In a GAN, one network creates fakes and another tries to spot them, and each improves until the fakes look real."
+    },
+    {
+      "id": "deepfake-scams-q28",
+      "difficulty": "hard",
+      "q": "In deepfake fraud against companies, an impersonated top executive is the hallmark of which older fraud?",
+      "options": ["Card skimming", "Ponzi scheme", "Pump and dump", "CEO fraud"],
+      "answer": 3,
+      "explanation": "CEO fraud, a form of business email compromise, tricks staff into paying on a fake boss's orders; deepfakes add a face and voice to it."
+    },
+    {
+      "id": "deepfake-scams-q29",
+      "difficulty": "hard",
+      "q": "CERT-In's 2024 deepfake advisory recommends checking a suspicious request by calling back on what?",
+      "options": ["A number the caller gives you", "A number found by web search", "The number shown on the call", "A number you already know"],
+      "answer": 3,
+      "explanation": "Call-backs only help on a known number; numbers supplied by the caller or found online may lead straight back to the caller."
+    },
+    {
+      "id": "deepfake-scams-q30",
+      "difficulty": "hard",
+      "q": "Using a cloned voice to pose as a relative and take money falls under which offence in the Bharatiya Nyaya Sanhita?",
+      "options": ["Cheating by personation", "Defamation", "Rioting", "Criminal trespass"],
+      "answer": 0,
+      "explanation": "Section 319 of the BNS, in force since 1 July 2024, punishes cheating by pretending to be someone else, with up to five years."
+    }
+  ]
+}

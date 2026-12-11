@@ -1,0 +1,245 @@
+{
+  "cardId": "ima-ponzi-case",
+  "questions": [
+    {
+      "id": "ima-ponzi-case-q01",
+      "difficulty": "easy",
+      "q": "In which city was I Monetary Advisory, the firm at the centre of the IMA case, based?",
+      "options": ["Chennai", "Kochi", "Hyderabad", "Bengaluru"],
+      "answer": 3,
+      "explanation": "IMA was a Bengaluru firm; its collapse left tens of thousands of depositors unpaid."
+    },
+    {
+      "id": "ima-ponzi-case-q02",
+      "difficulty": "easy",
+      "q": "Who ran I Monetary Advisory, the Bengaluru deposit firm at the centre of the IMA case?",
+      "options": ["Sanjay Bhati", "Mansoor Khan", "Amit Bhardwaj", "Nowhera Shaikh"],
+      "answer": 1,
+      "explanation": "Mansoor Khan ran IMA; Nowhera Shaikh led Heera, Sanjay Bhati the Bike Bot firm and Amit Bhardwaj GainBitcoin."
+    },
+    {
+      "id": "ima-ponzi-case-q03",
+      "difficulty": "easy",
+      "q": "In which year did the IMA deposit scheme collapse?",
+      "options": ["2019", "2011", "2022", "2014"],
+      "answer": 0,
+      "explanation": "IMA collapsed in June 2019, owing money to tens of thousands of depositors."
+    },
+    {
+      "id": "ima-ponzi-case-q04",
+      "difficulty": "easy",
+      "q": "What do the letters IMA stand for in the Bengaluru deposit case?",
+      "options": ["Indian Mutual Assets", "I Monetary Advisory", "Islamic Money Account", "International Mint Agency"],
+      "answer": 1,
+      "explanation": "The firm was called I Monetary Advisory and was run by Mansoor Khan."
+    },
+    {
+      "id": "ima-ponzi-case-q05",
+      "difficulty": "easy",
+      "q": "From which city did Mansoor Khan return to India before his arrest in July 2019?",
+      "options": ["Dubai", "London", "Singapore", "Kuala Lumpur"],
+      "answer": 0,
+      "explanation": "Mansoor Khan came back from Dubai and was arrested in July 2019, a month after IMA collapsed."
+    },
+    {
+      "id": "ima-ponzi-case-q06",
+      "difficulty": "easy",
+      "q": "Which central agency took over the IMA case and filed charges against Mansoor Khan and others in 2019?",
+      "options": ["SFIO", "NIA", "CBI", "NCB"],
+      "answer": 2,
+      "explanation": "The Central Bureau of Investigation took over the case and chargesheeted Khan and 24 others the same year."
+    },
+    {
+      "id": "ima-ponzi-case-q07",
+      "difficulty": "easy",
+      "q": "The IMA case unfolded in which state?",
+      "options": ["Telangana", "Karnataka", "Tamil Nadu", "Kerala"],
+      "answer": 1,
+      "explanation": "IMA was based in Bengaluru, the capital of Karnataka, and its depositors' claims were handled by a competent authority there."
+    },
+    {
+      "id": "ima-ponzi-case-q08",
+      "difficulty": "easy",
+      "q": "Which official body received about 65,000 claims from IMA's depositors?",
+      "options": ["A competent authority", "The RBI Ombudsman", "The DICGC", "SEBI's SCORES desk"],
+      "answer": 0,
+      "explanation": "A competent authority received 65,258 claims worth about Rs 2,695 crore from people who had put money into IMA."
+    },
+    {
+      "id": "ima-ponzi-case-q09",
+      "difficulty": "easy",
+      "q": "A Ponzi scheme, the kind alleged in the IMA case, usually collapses when what happens?",
+      "options": ["Gold prices fall", "New money stops coming in", "Interest rates rise", "Its auditor resigns"],
+      "answer": 1,
+      "explanation": "The US SEC explains that a Ponzi scheme pays old investors from new investors' money, so it fails once fresh money dries up."
+    },
+    {
+      "id": "ima-ponzi-case-q10",
+      "difficulty": "easy",
+      "q": "Why could IMA's depositors not claim DICGC deposit insurance?",
+      "options": ["The cover ended in 2019", "Only senior citizens are covered", "Bengaluru is outside the scheme", "IMA was not a bank"],
+      "answer": 3,
+      "explanation": "The DICGC insures deposits only in banks, up to Rs 5 lakh per depositor per bank."
+    },
+    {
+      "id": "ima-ponzi-case-q11",
+      "difficulty": "medium",
+      "q": "In which month of 2019 did IMA collapse?",
+      "options": ["January", "March", "June", "November"],
+      "answer": 2,
+      "explanation": "IMA collapsed in June 2019; Mansoor Khan was arrested the next month, in July."
+    },
+    {
+      "id": "ima-ponzi-case-q12",
+      "difficulty": "medium",
+      "q": "In the IMA case, what does the figure of about Rs 2,695 crore represent?",
+      "options": ["Money recovered by the CBI", "Assets returned by Khan", "A fine imposed by SEBI", "Claims filed by depositors"],
+      "answer": 3,
+      "explanation": "The competent authority received 65,258 claims for about Rs 2,695.13 crore; estimates of IMA's total vary widely."
+    },
+    {
+      "id": "ima-ponzi-case-q13",
+      "difficulty": "medium",
+      "q": "Which court granted Mansoor Khan bail in the ED's money-laundering case in October 2020?",
+      "options": ["Supreme Court of India", "Bombay High Court", "Kerala High Court", "Karnataka High Court"],
+      "answer": 3,
+      "explanation": "The Karnataka High Court granted him bail in the ED case on 19 October 2020."
+    },
+    {
+      "id": "ima-ponzi-case-q14",
+      "difficulty": "medium",
+      "q": "Why did Mansoor Khan stay in custody after getting bail in the ED case in 2020?",
+      "options": ["He was extradited abroad", "He chose to stay in jail", "He had been convicted", "The CBI case was still pending"],
+      "answer": 3,
+      "explanation": "A CBI court had refused him bail earlier that year, so he remained in custody in the CBI case despite bail in the ED case."
+    },
+    {
+      "id": "ima-ponzi-case-q15",
+      "difficulty": "medium",
+      "q": "Which law against unregulated deposit schemes was enacted in July 2019, the month IMA's head was arrested?",
+      "options": ["RERA", "BUDS Act", "FEMA", "SARFAESI Act"],
+      "answer": 1,
+      "explanation": "The Banning of Unregulated Deposit Schemes Act was enacted on 31 July 2019, weeks after IMA's collapse."
+    },
+    {
+      "id": "ima-ponzi-case-q16",
+      "difficulty": "medium",
+      "q": "When the CBI filed a chargesheet against Mansoor Khan in 2019, what did it do?",
+      "options": ["Closed the case", "Laid formal charges for trial", "Convicted him of fraud", "Granted him bail"],
+      "answer": 1,
+      "explanation": "A chargesheet sets out the charges and evidence for trial; it is not a verdict, and only a court can convict."
+    },
+    {
+      "id": "ima-ponzi-case-q17",
+      "difficulty": "medium",
+      "q": "In which month of 2019 did the CBI file its chargesheet in the IMA case?",
+      "options": ["January", "April", "September", "December"],
+      "answer": 2,
+      "explanation": "The CBI took over the case and chargesheeted Mansoor Khan and 24 others in September 2019."
+    },
+    {
+      "id": "ima-ponzi-case-q18",
+      "difficulty": "medium",
+      "q": "Which RBI portal takes complaints about unregulated deposit-taking like that alleged in the IMA case?",
+      "options": ["eMigrate", "Chakshu", "SCORES", "Sachet"],
+      "answer": 3,
+      "explanation": "Sachet (sachet.rbi.org.in) takes public complaints about unregulated deposits and lending."
+    },
+    {
+      "id": "ima-ponzi-case-q19",
+      "difficulty": "medium",
+      "q": "Which warning sign does the US SEC list for Ponzi schemes of the kind alleged in the IMA case?",
+      "options": ["Open, audited accounts", "Problems with payouts", "Returns that track the market", "A licensed, registered seller"],
+      "answer": 1,
+      "explanation": "The SEC's red flags include trouble receiving payments, high returns with little risk and unregistered sellers."
+    },
+    {
+      "id": "ima-ponzi-case-q20",
+      "difficulty": "medium",
+      "q": "Which Hyderabad case, led by Nowhera Shaikh, also involved deposits promising high returns?",
+      "options": ["Heera Gold", "PACL", "Speak Asia", "Rose Valley"],
+      "answer": 0,
+      "explanation": "The Heera group of Hyderabad promised high monthly returns from gold trading; Nowhera Shaikh was arrested in October 2018."
+    },
+    {
+      "id": "ima-ponzi-case-q21",
+      "difficulty": "medium",
+      "q": "Besides the CBI case, which agency ran a money-laundering case against Mansoor Khan?",
+      "options": ["Enforcement Directorate", "National Investigation Agency", "Narcotics Control Bureau", "Income Tax Appellate Tribunal"],
+      "answer": 0,
+      "explanation": "The ED pursued Khan under the PMLA; the Karnataka High Court granted him bail in that case in October 2020."
+    },
+    {
+      "id": "ima-ponzi-case-q22",
+      "difficulty": "medium",
+      "q": "Who decides whether a person accused in a case like IMA's is guilty?",
+      "options": ["The CBI", "The competent authority", "A trial court", "The ED"],
+      "answer": 2,
+      "explanation": "Agencies investigate and file charges, and a competent authority handles claims and assets, but only a court can convict."
+    },
+    {
+      "id": "ima-ponzi-case-q23",
+      "difficulty": "hard",
+      "q": "On what date did a CBI court refuse Mansoor Khan bail in the IMA case?",
+      "options": ["18 August 2020", "1 January 2022", "19 October 2020", "10 June 2019"],
+      "answer": 0,
+      "explanation": "The CBI court refused him bail on 18 August 2020; the Karnataka High Court's bail in the ED case came on 19 October 2020."
+    },
+    {
+      "id": "ima-ponzi-case-q24",
+      "difficulty": "hard",
+      "q": "Under which 1946 Act does the CBI, which took over the IMA case, draw its powers?",
+      "options": ["Delhi Special Police Establishment Act", "Indian Evidence Act", "Police Act", "Official Secrets Act"],
+      "answer": 0,
+      "explanation": "The CBI was set up in 1963 and draws its powers from the Delhi Special Police Establishment Act 1946; the Police Act is of 1861."
+    },
+    {
+      "id": "ima-ponzi-case-q25",
+      "difficulty": "hard",
+      "q": "Before the CBI took over, what kind of team did the Karnataka government first set up to probe the IMA collapse in 2019?",
+      "options": ["A Lokpal inquiry bench", "A Joint Parliamentary Committee", "A SEBI investigation panel", "A Special Investigation Team"],
+      "answer": 3,
+      "explanation": "Karnataka formed a Special Investigation Team after IMA collapsed in June 2019; the case was later handed to the CBI, which filed charges that year."
+    },
+    {
+      "id": "ima-ponzi-case-q26",
+      "difficulty": "hard",
+      "q": "Under the PMLA, which body confirms an ED attachment of property in cases such as IMA's?",
+      "options": ["The Central Vigilance Commission", "The Adjudicating Authority", "The Karnataka Lokayukta", "The Company Law Board"],
+      "answer": 1,
+      "explanation": "The PMLA's Adjudicating Authority confirms attachments, and special courts try money-laundering cases."
+    },
+    {
+      "id": "ima-ponzi-case-q27",
+      "difficulty": "hard",
+      "q": "The BUDS Act of 31 July 2019 is deemed in force from which earlier date, before IMA's collapse?",
+      "options": ["15 August 2018", "1 January 2019", "21 February 2019", "1 April 2020"],
+      "answer": 2,
+      "explanation": "The Act replaced an ordinance of 21 February 2019 and is treated as in force from that date."
+    },
+    {
+      "id": "ima-ponzi-case-q28",
+      "difficulty": "hard",
+      "q": "Which body keeps the online database of deposit-takers under the BUDS Act?",
+      "options": ["CIBIL", "CDSL", "CERSAI", "NPCI"],
+      "answer": 2,
+      "explanation": "Section 9 of the BUDS Act provides for an online database of deposit-takers, maintained by CERSAI."
+    },
+    {
+      "id": "ima-ponzi-case-q29",
+      "difficulty": "hard",
+      "q": "Which courts try offences under the BUDS Act, the 2019 law against unregulated deposit schemes like IMA's?",
+      "options": ["Family Courts", "Consumer Commissions", "Designated Courts", "Gram Nyayalayas"],
+      "answer": 2,
+      "explanation": "The BUDS Act provides Designated Courts, presided over by a judge of at least District and Sessions Judge rank."
+    },
+    {
+      "id": "ima-ponzi-case-q30",
+      "difficulty": "hard",
+      "q": "The IMA group's best-known shop in Bengaluru's Shivajinagar sold what?",
+      "options": ["Jewellery", "Medicines", "Textiles", "Electronics"],
+      "answer": 0,
+      "explanation": "The group ran IMA Jewels in Shivajinagar, and depositors gathered outside it when payments stopped in June 2019."
+    }
+  ]
+}

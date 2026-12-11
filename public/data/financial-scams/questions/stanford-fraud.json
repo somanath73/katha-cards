@@ -1,0 +1,245 @@
+{
+  "cardId": "stanford-fraud",
+  "questions": [
+    {
+      "id": "stanford-fraud-q01",
+      "difficulty": "easy",
+      "q": "In which Caribbean country was Allen Stanford's Stanford International Bank based?",
+      "options": ["The Bahamas", "Barbados", "Antigua and Barbuda", "Jamaica"],
+      "answer": 2,
+      "explanation": "Stanford International Bank operated from Antigua, where its certificates of deposit were issued to investors from many countries."
+    },
+    {
+      "id": "stanford-fraud-q02",
+      "difficulty": "easy",
+      "q": "What did Stanford International Bank sell to investors, promising high and steady returns?",
+      "options": ["Lottery tickets", "Certificates of deposit", "Gold coins", "Shares in a cricket league"],
+      "answer": 1,
+      "explanation": "The bank's certificates of deposit paid rates well above what ordinary banks offered, which drew in thousands of savers."
+    },
+    {
+      "id": "stanford-fraud-q03",
+      "difficulty": "easy",
+      "q": "To how many years in prison was Allen Stanford sentenced in June 2012?",
+      "options": ["25 years", "14 years", "150 years", "110 years"],
+      "answer": 3,
+      "explanation": "Stanford was sentenced on 14 June 2012 to 110 years, effectively a life term."
+    },
+    {
+      "id": "stanford-fraud-q04",
+      "difficulty": "easy",
+      "q": "Which US regulator charged Allen Stanford in February 2009?",
+      "options": ["The Federal Trade Commission", "The Commodity Futures Trading Commission", "The Securities and Exchange Commission", "The Federal Reserve"],
+      "answer": 2,
+      "explanation": "The SEC charged Stanford and his companies in February 2009 over a scheme of about $7 billion built on the bank's certificates of deposit."
+    },
+    {
+      "id": "stanford-fraud-q05",
+      "difficulty": "easy",
+      "q": "Which sport did Allen Stanford famously bankroll in the Caribbean and England before his fall?",
+      "options": ["Football", "Cricket", "Baseball", "Golf"],
+      "answer": 1,
+      "explanation": "Stanford poured money into Twenty20 cricket, staging tournaments and a big-money international match in Antigua in 2008."
+    },
+    {
+      "id": "stanford-fraud-q06",
+      "difficulty": "easy",
+      "q": "What kind of scheme did US prosecutors say Allen Stanford's bank was running?",
+      "options": ["A pump-and-dump scheme", "An insider-trading ring", "A lottery scam", "A Ponzi scheme"],
+      "answer": 3,
+      "explanation": "Prosecutors said Stanford used new depositors' money to pay earlier ones and to fund his lavish lifestyle, while claiming safe, steady returns."
+    },
+    {
+      "id": "stanford-fraud-q07",
+      "difficulty": "easy",
+      "q": "In which year was Allen Stanford convicted over the Stanford International Bank fraud?",
+      "options": ["2009", "2019", "2012", "2005"],
+      "answer": 2,
+      "explanation": "A jury convicted Stanford on 6 March 2012, three years after the SEC first charged him."
+    },
+    {
+      "id": "stanford-fraud-q08",
+      "difficulty": "easy",
+      "q": "In which US state was Allen Stanford's Stanford Financial Group based?",
+      "options": ["Florida", "California", "New York", "Texas"],
+      "answer": 3,
+      "explanation": "Stanford was a Texan, and his Stanford Financial Group ran its US business from Texas while the bank itself was offshore."
+    },
+    {
+      "id": "stanford-fraud-q09",
+      "difficulty": "easy",
+      "q": "Stanford's certificates of deposit promised returns that were high and unusually steady. Why is that a warning sign?",
+      "options": ["High returns are always illegal", "Real investments rise and fall", "Steady returns mean higher taxes", "Banks are not allowed to pay interest"],
+      "answer": 1,
+      "explanation": "The SEC lists high returns with little risk and overly consistent returns as red flags of investment fraud."
+    },
+    {
+      "id": "stanford-fraud-q10",
+      "difficulty": "easy",
+      "q": "In which cricket format did Allen Stanford stage his big-money tournaments and matches?",
+      "options": ["Twenty20", "One-day 50 overs", "Test cricket", "The Hundred"],
+      "answer": 0,
+      "explanation": "Stanford backed Twenty20, the short format then booming, and offered prize money far beyond what West Indian cricket was used to."
+    },
+    {
+      "id": "stanford-fraud-q11",
+      "difficulty": "medium",
+      "q": "At which London cricket ground did Allen Stanford land in a helicopter in June 2008 to announce his England deal?",
+      "options": ["Headingley", "The Oval", "Edgbaston", "Lord's"],
+      "answer": 3,
+      "explanation": "Stanford's arrival at Lord's with a display case of cash became a symbol of his showmanship once the fraud came out."
+    },
+    {
+      "id": "stanford-fraud-q12",
+      "difficulty": "medium",
+      "q": "Who won the winner-takes-all Twenty20 match between the Stanford Superstars and England in November 2008?",
+      "options": ["The Stanford Superstars", "It was a tie", "It was abandoned for rain", "England"],
+      "answer": 0,
+      "explanation": "Stanford's side beat England easily, by ten wickets, and the night was later remembered as an embarrassment for English cricket."
+    },
+    {
+      "id": "stanford-fraud-q13",
+      "difficulty": "medium",
+      "q": "What is a certificate of deposit, the product Stanford International Bank sold?",
+      "options": ["A deposit locked in for a fixed term at a set interest", "A government savings bond", "An insurance policy on a deposit", "A share in a bank's profits"],
+      "answer": 0,
+      "explanation": "A certificate of deposit pays a fixed rate for a fixed period; Stanford's paid rates far above what ordinary banks offered."
+    },
+    {
+      "id": "stanford-fraud-q14",
+      "difficulty": "medium",
+      "q": "How did prosecutors say Stanford International Bank paid investors who wanted their money back?",
+      "options": ["From loans by the US government", "With money from newer investors", "From profits on cricket", "From the sale of its Antigua land"],
+      "answer": 1,
+      "explanation": "Much of the money was not invested as promised, prosecutors said, and old investors were paid from new deposits."
+    },
+    {
+      "id": "stanford-fraud-q15",
+      "difficulty": "medium",
+      "q": "From which region did many of Stanford International Bank's investors come, besides the United States?",
+      "options": ["South Asia", "East Africa", "Scandinavia", "Latin America"],
+      "answer": 3,
+      "explanation": "Many depositors came from Venezuela and other Latin American countries, drawn by the high rates."
+    },
+    {
+      "id": "stanford-fraud-q16",
+      "difficulty": "medium",
+      "q": "Why were Stanford's certificates of deposit not protected like ordinary US bank deposits?",
+      "options": ["They were issued by an offshore bank in Antigua", "They were bought with foreign currency", "Their buyers had signed away their rights", "The bank had closed before 2001"],
+      "answer": 0,
+      "explanation": "US deposit insurance covers deposits at US-insured banks, not certificates of deposit issued by a bank based in Antigua."
+    },
+    {
+      "id": "stanford-fraud-q17",
+      "difficulty": "medium",
+      "q": "What did the England and Wales Cricket Board do after the SEC charged Allen Stanford in February 2009?",
+      "options": ["It bought his Antigua ground", "It renamed a trophy after him", "It cut its ties with Stanford", "It sued the SEC"],
+      "answer": 2,
+      "explanation": "The ECB ended its agreement with Stanford days after the charges, and other cricket boards distanced themselves too."
+    },
+    {
+      "id": "stanford-fraud-q18",
+      "difficulty": "medium",
+      "q": "What honour did Antigua and Barbuda give Allen Stanford in 2006?",
+      "options": ["An honorary doctorate", "Its citizenship by birth", "A seat in its parliament", "A knighthood"],
+      "answer": 3,
+      "explanation": "Antigua knighted Stanford, then a major investor and employer on the island, and he styled himself Sir Allen."
+    },
+    {
+      "id": "stanford-fraud-q19",
+      "difficulty": "medium",
+      "q": "Which players made up the Stanford Superstars team?",
+      "options": ["American baseball stars", "West Indian cricketers", "Indian Premier League players", "Retired English county players"],
+      "answer": 1,
+      "explanation": "Stanford's team was drawn from the best players of the Caribbean, where his Stanford 20/20 tournament had been held since 2006."
+    },
+    {
+      "id": "stanford-fraud-q20",
+      "difficulty": "medium",
+      "q": "Allen Stanford was charged in February 2009, about two months after which other famous fraud arrest?",
+      "options": ["Bernie Madoff's", "Charles Ponzi's", "Nick Leeson's", "Ivar Kreuger's"],
+      "answer": 0,
+      "explanation": "Madoff was arrested in December 2008, and the two cases put the SEC's record of missing Ponzi schemes under heavy scrutiny."
+    },
+    {
+      "id": "stanford-fraud-q21",
+      "difficulty": "medium",
+      "q": "Through whom were Stanford International Bank's certificates of deposit mainly sold?",
+      "options": ["Post offices in Antigua", "Advisers at Stanford's own financial firms", "Cricket clubs in the Caribbean", "Large US retail banks"],
+      "answer": 1,
+      "explanation": "Advisers at Stanford Financial Group sold the certificates of deposit to clients, earning generous commissions on each sale."
+    },
+    {
+      "id": "stanford-fraud-q22",
+      "difficulty": "medium",
+      "q": "How did Allen Stanford's 110-year sentence of 2012 compare with Bernie Madoff's of 2009?",
+      "options": ["It was 40 years shorter", "It was twice as long", "It was the same", "It was 40 years longer"],
+      "answer": 0,
+      "explanation": "Madoff received 150 years in 2009 and Stanford 110 years in 2012, both effectively life terms."
+    },
+    {
+      "id": "stanford-fraud-q23",
+      "difficulty": "hard",
+      "q": "Which court-appointed receiver took charge of the Stanford companies in 2009 to recover money for investors?",
+      "options": ["Irving Picard", "Richard Breeden", "Ralph Janvey", "Kenneth Feinberg"],
+      "answer": 2,
+      "explanation": "Ralph Janvey, a Dallas lawyer, was appointed receiver in February 2009; Irving Picard did the same job for Madoff's firm."
+    },
+    {
+      "id": "stanford-fraud-q24",
+      "difficulty": "hard",
+      "q": "What was the name of the Twenty20 tournament for Caribbean teams that Allen Stanford launched in 2006?",
+      "options": ["Red Stripe Bowl", "Caribbean Premier League", "Shell Shield", "Stanford 20/20"],
+      "answer": 3,
+      "explanation": "The Stanford 20/20 brought big prize money to West Indian domestic cricket before his empire collapsed."
+    },
+    {
+      "id": "stanford-fraud-q25",
+      "difficulty": "hard",
+      "q": "In which city's federal court was Allen Stanford convicted in March 2012?",
+      "options": ["Dallas", "New York", "Houston", "Miami"],
+      "answer": 2,
+      "explanation": "A Houston jury convicted Stanford on 6 March 2012, and he was sentenced there to 110 years that June."
+    },
+    {
+      "id": "stanford-fraud-q26",
+      "difficulty": "hard",
+      "q": "In which month and year did the SEC obtain final judgments in its long-running case against Allen Stanford and others?",
+      "options": ["February 2009", "January 2025", "June 2019", "March 2012"],
+      "answer": 1,
+      "explanation": "Final judgments were entered on 29 January 2025, nearly 16 years after the SEC first charged Stanford."
+    },
+    {
+      "id": "stanford-fraud-q27",
+      "difficulty": "hard",
+      "q": "In which town, the capital of Antigua and Barbuda, did Stanford International Bank have its headquarters?",
+      "options": ["Castries", "Bridgetown", "St John's", "Basseterre"],
+      "answer": 2,
+      "explanation": "The bank operated from St John's, the capital of Antigua; Bridgetown, Castries and Basseterre are capitals of nearby islands."
+    },
+    {
+      "id": "stanford-fraud-q28",
+      "difficulty": "hard",
+      "q": "Which federal judge sentenced Allen Stanford to 110 years in June 2012?",
+      "options": ["Jed Rakoff", "David Hittner", "Denny Chin", "Lewis Kaplan"],
+      "answer": 1,
+      "explanation": "Judge David Hittner imposed the sentence; Denny Chin had sentenced Madoff in 2009."
+    },
+    {
+      "id": "stanford-fraud-q29",
+      "difficulty": "hard",
+      "q": "Which SEC office was found by the agency's Inspector General in 2010 to have suspected Stanford of a Ponzi scheme years earlier?",
+      "options": ["Fort Worth", "Chicago", "Miami", "Atlanta"],
+      "answer": 0,
+      "explanation": "The Inspector General's report found that examiners in the SEC's Fort Worth office had suspected a Ponzi scheme as early as 1997."
+    },
+    {
+      "id": "stanford-fraud-q30",
+      "difficulty": "hard",
+      "q": "Which US agency insures ordinary bank deposits, a protection that Stanford's offshore certificates of deposit did not have?",
+      "options": ["The FDIC", "The SIPC", "The FINRA", "The OCC"],
+      "answer": 0,
+      "explanation": "The Federal Deposit Insurance Corporation insures deposits at US banks; India's equivalent is the DICGC."
+    }
+  ]
+}

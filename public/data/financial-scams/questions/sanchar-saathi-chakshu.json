@@ -1,0 +1,245 @@
+{
+  "cardId": "sanchar-saathi-chakshu",
+  "questions": [
+    {
+      "id": "sanchar-saathi-chakshu-q01",
+      "difficulty": "easy",
+      "q": "What is the Chakshu facility on Sanchar Saathi used for?",
+      "options": ["Reporting suspected fraud calls and messages", "Paying mobile and broadband bills", "Blocking a lost or stolen phone", "Porting a number to a new operator"],
+      "answer": 0,
+      "explanation": "Chakshu takes citizens' reports of suspected fraud communication; blocking lost phones is a separate Sanchar Saathi service."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q02",
+      "difficulty": "easy",
+      "q": "Which government department runs the Sanchar Saathi portal and app?",
+      "options": ["Department of Posts", "Department of Telecommunications", "Department of Consumer Affairs", "Department of Financial Services"],
+      "answer": 1,
+      "explanation": "Sanchar Saathi is the Department of Telecommunications' citizen platform for mobile safety and fraud reporting."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q03",
+      "difficulty": "easy",
+      "q": "What can you check on Sanchar Saathi about your own identity?",
+      "options": ["Your income-tax refunds", "Balances in your bank accounts", "Your credit score", "Mobile connections taken in your name"],
+      "answer": 3,
+      "explanation": "A Sanchar Saathi facility shows every mobile connection registered against your identity, so you can spot ones you never took."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q04",
+      "difficulty": "easy",
+      "q": "In which year was the Chakshu facility added to Sanchar Saathi?",
+      "options": ["2024", "2023", "2019", "2021"],
+      "answer": 0,
+      "explanation": "Chakshu was launched on 4 March 2024 as a new facility on the telecom department's Sanchar Saathi platform."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q05",
+      "difficulty": "easy",
+      "q": "What does the Sanskrit-derived word Chakshu mean?",
+      "options": ["Ear", "Eye", "Voice", "Shield"],
+      "answer": 1,
+      "explanation": "Chakshu means eye, fitting a facility through which citizens watch for and report suspected fraud calls and messages."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q06",
+      "difficulty": "easy",
+      "q": "You have lost money after a fraud call. Where should you report it, rather than on Chakshu?",
+      "options": ["1909", "14422", "1963", "1930"],
+      "answer": 3,
+      "explanation": "Chakshu is not for money already lost; financial fraud goes to the 1930 helpline or cybercrime.gov.in so the money can be traced."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q07",
+      "difficulty": "easy",
+      "q": "In which month and year was the Sanchar Saathi mobile app launched?",
+      "options": ["May 2023", "March 2024", "January 2025", "October 2022"],
+      "answer": 2,
+      "explanation": "The app was launched on 17 January 2025, bringing the portal's services, including Chakshu, to phones."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q08",
+      "difficulty": "easy",
+      "q": "What does the name Sanchar Saathi roughly mean?",
+      "options": ["Communication companion", "Network inspector", "Mobile protector", "Telecom watchdog"],
+      "answer": 0,
+      "explanation": "Sanchar means communication and saathi means companion, for a platform meant to help citizens use phones safely."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q09",
+      "difficulty": "easy",
+      "q": "You find a mobile number registered in your name that you never took. What should you do on Sanchar Saathi?",
+      "options": ["Pay its pending bill", "Call the number to ask", "Report it as not yours", "Ignore it as harmless"],
+      "answer": 2,
+      "explanation": "A connection taken in your name could be used for fraud, so Sanchar Saathi lets you flag it as not yours or not required."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q10",
+      "difficulty": "easy",
+      "q": "A caller claims your mobile number will be cut off in two hours unless you share your Aadhaar details. What should you do?",
+      "options": ["Pay the \"reconnection fee\" quickly", "Share Aadhaar to keep the number", "Hang up and report it on Chakshu", "Press a key to speak to an officer"],
+      "answer": 2,
+      "explanation": "Threats and urgency are classic signs of fraud; suspected fraud calls can be reported on Chakshu even when no money is lost."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q11",
+      "difficulty": "medium",
+      "q": "Which minister launched the Chakshu facility on 4 March 2024?",
+      "options": ["Amit Shah", "Jyotiraditya Scindia", "Ashwini Vaishnaw", "Nirmala Sitharaman"],
+      "answer": 2,
+      "explanation": "Ashwini Vaishnaw, then communications minister, launched Chakshu to let citizens report suspected fraud calls and messages."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q12",
+      "difficulty": "medium",
+      "q": "Which minister launched the Sanchar Saathi app on 17 January 2025?",
+      "options": ["Piyush Goyal", "Ashwini Vaishnaw", "Ravi Shankar Prasad", "Jyotiraditya Scindia"],
+      "answer": 3,
+      "explanation": "Jyotiraditya Scindia launched the app as communications minister, bringing Chakshu and the other services to smartphones."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q13",
+      "difficulty": "medium",
+      "q": "In most of India, how many mobile connections may one person hold at most?",
+      "options": ["Fifteen", "Nine", "Three", "Five"],
+      "answer": 1,
+      "explanation": "The limit is nine connections per person, which is why checking the connections in your name on Sanchar Saathi matters."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q14",
+      "difficulty": "medium",
+      "q": "Where is the limit on mobile connections per person lower, at six?",
+      "options": ["Kerala and Tamil Nadu", "Goa and Puducherry", "Delhi and Mumbai", "Jammu and Kashmir, Assam and the North-East"],
+      "answer": 3,
+      "explanation": "A lower limit of six applies in Jammu and Kashmir, Assam and the north-eastern states."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q15",
+      "difficulty": "medium",
+      "q": "Which code, dialled on a mobile phone, shows its IMEI number?",
+      "options": ["*123#", "*#06#", "*99#", "*#21#"],
+      "answer": 1,
+      "explanation": "The IMEI is the handset's unique number, needed to block a lost phone or check if a handset is genuine."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q16",
+      "difficulty": "medium",
+      "q": "To check whether a handset is genuine, the message \"KYM\" with its IMEI is sent to which number?",
+      "options": ["1909", "1963", "14422", "1930"],
+      "answer": 2,
+      "explanation": "KYM stands for Know Your Mobile, a check of the handset's IMEI against the central register; 1930 is for financial fraud."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q17",
+      "difficulty": "medium",
+      "q": "Which number takes reports of incoming international calls that show an Indian number?",
+      "options": ["1963", "1930", "1909", "14422"],
+      "answer": 0,
+      "explanation": "Such calls are often frauds disguised as local calls; Sanchar Saathi also has a module to report them."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q18",
+      "difficulty": "medium",
+      "q": "What happened to the late-November 2025 order to pre-install the Sanchar Saathi app on new phones?",
+      "options": ["It was extended to landline phones", "It was passed into law by Parliament", "It was upheld by the Supreme Court", "It was withdrawn in December 2025"],
+      "answer": 3,
+      "explanation": "The government withdrew the pre-installation mandate on 3 December 2025 after a public backlash."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q19",
+      "difficulty": "medium",
+      "q": "Which number takes complaints about unwanted promotional calls and SMS, separately from Chakshu?",
+      "options": ["1909", "14422", "1963", "1930"],
+      "answer": 0,
+      "explanation": "1909 handles spam and Do-Not-Disturb complaints; Chakshu is for suspected fraud rather than marketing."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q20",
+      "difficulty": "medium",
+      "q": "Which of these is also a facility on Sanchar Saathi?",
+      "options": ["File an income-tax return", "Check your bank's KYC status", "Know your wireline internet provider", "Book a passport appointment"],
+      "answer": 2,
+      "explanation": "Sanchar Saathi's modules include Chakshu, blocking lost phones, checking connections and handsets, reporting international calls, and finding your wireline ISP."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q21",
+      "difficulty": "medium",
+      "q": "In which year was the Sanchar Saathi portal first launched?",
+      "options": ["2020", "2025", "2016", "2023"],
+      "answer": 3,
+      "explanation": "The portal went live in May 2023; Chakshu followed in 2024 and the app in January 2025."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q22",
+      "difficulty": "medium",
+      "q": "Which Sanchar Saathi facility, known as CEIR, should you use after your phone is stolen?",
+      "options": ["Reporting a fraud message", "Blocking the lost or stolen handset", "Checking connections in your name", "Finding your internet provider"],
+      "answer": 1,
+      "explanation": "CEIR, the Central Equipment Identity Register, blocks a lost or stolen phone by its IMEI so it cannot be used on Indian networks."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q23",
+      "difficulty": "hard",
+      "q": "After a SIM swap or replacement, for how long must telecom operators bar SMS on the new SIM under DoT instructions?",
+      "options": ["24 hours", "1 hour", "30 days", "7 days"],
+      "answer": 0,
+      "explanation": "The 24-hour bar on SMS stops one-time passwords reaching a SIM that a fraudster may have obtained."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q24",
+      "difficulty": "hard",
+      "q": "Why does the 24-hour SMS bar after a SIM swap protect bank customers?",
+      "options": ["Phone bills are frozen meanwhile", "Spam calls are cut by half", "The old SIM can be reused", "OTPs cannot reach a fraudulent SIM"],
+      "answer": 3,
+      "explanation": "Without SMS for a day, a fraudster who gets a new SIM in your name cannot receive the one-time passwords needed to move money."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q25",
+      "difficulty": "hard",
+      "q": "Under which Act were the Telecommunications (Telecom Cyber Security) Rules 2024 notified?",
+      "options": ["Indian Telegraph Act 1885", "Telecommunications Act 2023", "TRAI Act 1997", "Information Technology Act 2000"],
+      "answer": 1,
+      "explanation": "The rules were notified on 21 November 2024 under the new Telecommunications Act, which replaced the colonial-era Telegraph Act."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q26",
+      "difficulty": "hard",
+      "q": "Which identifier does Sanchar Saathi use to check whether a handset is genuine?",
+      "options": ["IMEI number", "PUK code", "SIM serial number", "Wi-Fi MAC address"],
+      "answer": 0,
+      "explanation": "The IMEI is the 15-digit identity of a handset, shown by dialling *#06#, and is checked against the central register."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q27",
+      "difficulty": "hard",
+      "q": "Promotional calls in India come from numbers in which series?",
+      "options": ["1600", "14422", "140", "1909"],
+      "answer": 2,
+      "explanation": "Marketing calls use the 140 series, while banks' service and transaction calls moved to the 1600 series in early 2026."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q28",
+      "difficulty": "hard",
+      "q": "Since October 2024, promotional 140-series calls are run on a DLT platform. What does DLT stand for?",
+      "options": ["Digital Licence Tracking", "Distributed Ledger Technology", "Direct Line Telephony", "Dial-Linked Transfer"],
+      "answer": 1,
+      "explanation": "TRAI's DLT system records registered senders, helping cut unsolicited and fake commercial messages and calls."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q29",
+      "difficulty": "hard",
+      "q": "In 2025, which Sanchar Saathi service was credited by DoT with tracing over 26 lakh lost or stolen handsets?",
+      "options": ["International call reporting", "Lost and stolen handset blocking", "Wireline ISP lookup", "Chakshu fraud reporting"],
+      "answer": 1,
+      "explanation": "The Department of Telecommunications said 26.35 lakh lost or stolen handsets were traced in 2025 through the blocking and tracing system."
+    },
+    {
+      "id": "sanchar-saathi-chakshu-q30",
+      "difficulty": "hard",
+      "q": "By which abbreviation is the Sanchar Saathi facility for checking mobile connections in your name known?",
+      "options": ["TAFCOP", "KYM", "DLT", "CEIR"],
+      "answer": 0,
+      "explanation": "TAFCOP lists the connections against your identity; CEIR blocks lost phones, KYM checks handsets and DLT records registered senders."
+    }
+  ]
+}

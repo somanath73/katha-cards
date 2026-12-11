@@ -1,0 +1,245 @@
+{
+  "cardId": "ambubachi-mela",
+  "questions": [
+    {
+      "id": "ambubachi-mela-q01",
+      "difficulty": "easy",
+      "q": "At which temple is the Ambubachi Mela held?",
+      "options": ["Kamakhya", "Kalighat", "Meenakshi", "Vaishno Devi"],
+      "answer": 0,
+      "explanation": "The Ambubachi Mela is the great yearly fair of the Kamakhya temple, a revered shrine of the goddess."
+    },
+    {
+      "id": "ambubachi-mela-q02",
+      "difficulty": "easy",
+      "q": "In which city is the Kamakhya temple, site of the Ambubachi Mela?",
+      "options": ["Agartala", "Shillong", "Guwahati", "Imphal"],
+      "answer": 2,
+      "explanation": "Kamakhya crowns Nilachal hill on the western side of Guwahati, overlooking the Brahmaputra."
+    },
+    {
+      "id": "ambubachi-mela-q03",
+      "difficulty": "easy",
+      "q": "In which month of the Gregorian year is the Ambubachi Mela held?",
+      "options": ["January", "June", "October", "December"],
+      "answer": 1,
+      "explanation": "The mela comes in the month of Ashadha, in June, as the monsoon rains set in over Assam."
+    },
+    {
+      "id": "ambubachi-mela-q04",
+      "difficulty": "easy",
+      "q": "According to belief, what does the Ambubachi Mela mark for the goddess Kamakhya?",
+      "options": ["Her victory over a demon", "Her birth on the hill", "Her yearly menstruation", "Her wedding to Shiva"],
+      "answer": 2,
+      "explanation": "Devotees hold that the goddess goes through her annual menstrual course in these days, a sign of the creative power of the earth."
+    },
+    {
+      "id": "ambubachi-mela-q05",
+      "difficulty": "easy",
+      "q": "On which day of the Ambubachi Mela does the Kamakhya temple reopen?",
+      "options": ["The tenth day", "The seventh day", "The fourth day", "The first day"],
+      "answer": 2,
+      "explanation": "The temple doors stay shut for three days and open again on the fourth, when the crowds go in for darshan."
+    },
+    {
+      "id": "ambubachi-mela-q06",
+      "difficulty": "easy",
+      "q": "Which river flows below Nilachal hill, home of the Ambubachi Mela?",
+      "options": ["The Teesta", "The Brahmaputra", "The Barak", "The Ganga"],
+      "answer": 1,
+      "explanation": "The Brahmaputra sweeps past Guwahati at the foot of Nilachal hill."
+    },
+    {
+      "id": "ambubachi-mela-q07",
+      "difficulty": "easy",
+      "q": "On which hill does the Kamakhya temple, site of the Ambubachi Mela, stand?",
+      "options": ["Tirumala", "Chamundi", "Nilachal", "Trikuta"],
+      "answer": 2,
+      "explanation": "Kamakhya stands on Nilachal hill; Chamundi is at Mysuru, Tirumala in Andhra Pradesh and Trikuta in Jammu."
+    },
+    {
+      "id": "ambubachi-mela-q08",
+      "difficulty": "easy",
+      "q": "Kamakhya, site of the Ambubachi Mela, is counted among which group of goddess shrines?",
+      "options": ["The Divya Desams", "The Char Dham", "The Shakti Peethas", "The Jyotirlingas"],
+      "answer": 2,
+      "explanation": "Kamakhya is one of the most revered Shakti Peethas, shrines linked by legend to the body of Sati."
+    },
+    {
+      "id": "ambubachi-mela-q09",
+      "difficulty": "easy",
+      "q": "In which state is the Ambubachi Mela held?",
+      "options": ["Nagaland", "Meghalaya", "Tripura", "Assam"],
+      "answer": 3,
+      "explanation": "The mela is held at Kamakhya in Guwahati, Assam's largest city."
+    },
+    {
+      "id": "ambubachi-mela-q10",
+      "difficulty": "easy",
+      "q": "Kamakhya, home of the Ambubachi Mela, is a renowned centre of which tradition of worship?",
+      "options": ["Ramanandi bhakti", "Tantra", "Pushtimarg", "Varkari bhakti"],
+      "answer": 1,
+      "explanation": "Kamakhya is a great centre of Shakta Tantra, the goddess-centred tantric tradition of worship."
+    },
+    {
+      "id": "ambubachi-mela-q11",
+      "difficulty": "medium",
+      "q": "In which Hindu month does the Ambubachi Mela fall?",
+      "options": ["Magha", "Chaitra", "Kartika", "Ashadha"],
+      "answer": 3,
+      "explanation": "The mela falls in Ashadha, the month that brings the monsoon to Assam."
+    },
+    {
+      "id": "ambubachi-mela-q12",
+      "difficulty": "medium",
+      "q": "According to the Shakti Peetha legend, whose body's parts fell across the land, one of them at Kamakhya?",
+      "options": ["Sita", "Sati", "Radha", "Draupadi"],
+      "answer": 1,
+      "explanation": "By legend, Sati's body was divided as Shiva carried it in grief, and the places where its parts fell became Shakti Peethas."
+    },
+    {
+      "id": "ambubachi-mela-q13",
+      "difficulty": "medium",
+      "q": "According to the Shakti Peetha legend, which god's discus divided the body of Sati?",
+      "options": ["Brahma", "Vishnu", "Indra", "Kartikeya"],
+      "answer": 1,
+      "explanation": "By legend Vishnu used his Sudarshana chakra to divide Sati's body and calm Shiva's grief."
+    },
+    {
+      "id": "ambubachi-mela-q14",
+      "difficulty": "medium",
+      "q": "What is worshipped in the Kamakhya sanctum, which stays closed during the Ambubachi Mela?",
+      "options": ["A bronze image of Durga", "A silver mask of the goddess", "A painted cloth of Kali", "A yoni-shaped stone fed by a spring"],
+      "answer": 3,
+      "explanation": "The sanctum, in a cave below the temple, holds no sculpted image but a yoni-shaped rock kept moist by a natural spring."
+    },
+    {
+      "id": "ambubachi-mela-q15",
+      "difficulty": "medium",
+      "q": "Which part of Sati is held to have fallen at Kamakhya, the shrine of the Ambubachi Mela?",
+      "options": ["The yoni", "The eyes", "The tongue", "The right toe"],
+      "answer": 0,
+      "explanation": "By the Shakti Peetha legend the yoni of Sati fell at Kamakhya, which is why the goddess is worshipped there in that form."
+    },
+    {
+      "id": "ambubachi-mela-q16",
+      "difficulty": "medium",
+      "q": "What is the prasad, much sought after, given to pilgrims when Kamakhya reopens after Ambubachi?",
+      "options": ["Pieces of red cloth", "Coconut halves", "Sacred threads of yellow", "Laddus of gram flour"],
+      "answer": 0,
+      "explanation": "Pilgrims receive bits of the red cloth said to have covered the sanctum stone during the closure, prized as a blessing."
+    },
+    {
+      "id": "ambubachi-mela-q17",
+      "difficulty": "medium",
+      "q": "During Ambubachi, which work do many Assamese farmers traditionally avoid?",
+      "options": ["Fishing in ponds", "Feeding cattle", "Selling vegetables", "Ploughing the land"],
+      "answer": 3,
+      "explanation": "By custom, the earth is held to be resting in these days, so many farmers do not plough, dig or sow."
+    },
+    {
+      "id": "ambubachi-mela-q18",
+      "difficulty": "medium",
+      "q": "Which Odisha festival, also in mid-June, celebrates the earth's menstruation?",
+      "options": ["Dola Purnima", "Raja Parba", "Bali Jatra", "Nuakhai"],
+      "answer": 1,
+      "explanation": "Raja Parba in Odisha honours the earth as a woman in her menstrual days, close in idea and season to Ambubachi."
+    },
+    {
+      "id": "ambubachi-mela-q19",
+      "difficulty": "medium",
+      "q": "Ambubachi coincides with the onset of which season in Assam?",
+      "options": ["The monsoon", "Winter", "Spring", "Autumn"],
+      "answer": 0,
+      "explanation": "The mela comes as the rains arrive, and the season's fertility is linked in belief with the goddess's menstrual course."
+    },
+    {
+      "id": "ambubachi-mela-q20",
+      "difficulty": "medium",
+      "q": "What is the old name of Guwahati, the city of the Ambubachi Mela?",
+      "options": ["Pataliputra", "Kamatapur", "Manipura", "Pragjyotishpur"],
+      "answer": 3,
+      "explanation": "Guwahati was known in old texts as Pragjyotishpur, the city of eastern light."
+    },
+    {
+      "id": "ambubachi-mela-q21",
+      "difficulty": "medium",
+      "q": "Which ancient kingdom of Assam, whose name recalls Kama, had Kamakhya as its great shrine?",
+      "options": ["Kalinga", "Vanga", "Kamarupa", "Magadha"],
+      "answer": 2,
+      "explanation": "Kamarupa, the ancient name for much of Assam, is linked by legend with Kama regaining his form, and Kamakhya was its chief shrine."
+    },
+    {
+      "id": "ambubachi-mela-q22",
+      "difficulty": "medium",
+      "q": "In the name Ambubachi, what does the Sanskrit word ambu mean?",
+      "options": ["Water", "Earth", "Mother", "Fire"],
+      "answer": 0,
+      "explanation": "Ambu means water, and the name ties the festival to the rains and the flow of the earth's waters."
+    },
+    {
+      "id": "ambubachi-mela-q23",
+      "difficulty": "hard",
+      "q": "Which Koch king rebuilt the Kamakhya temple, home of the Ambubachi Mela, in the sixteenth century?",
+      "options": ["Sukaphaa", "Rudra Singha", "Bhaskaravarman", "Naranarayan"],
+      "answer": 3,
+      "explanation": "The Koch king Naranarayan had the temple rebuilt in 1565; Rudra Singha was an Ahom king and Sukaphaa the Ahom founder."
+    },
+    {
+      "id": "ambubachi-mela-q24",
+      "difficulty": "hard",
+      "q": "Which Purana, important in Assam, describes Kamakhya and its worship?",
+      "options": ["The Vayu Purana", "The Kalika Purana", "The Garuda Purana", "The Bhagavata Purana"],
+      "answer": 1,
+      "explanation": "The Kalika Purana, composed in the Kamarupa region, is a key text on Kamakhya and the goddess's worship there."
+    },
+    {
+      "id": "ambubachi-mela-q25",
+      "difficulty": "hard",
+      "q": "Temples of which group of ten goddesses stand on Nilachal hill around Kamakhya?",
+      "options": ["The Saptamatrikas", "The Dasa Mahavidyas", "The Ashta Lakshmis", "The Navadurgas"],
+      "answer": 1,
+      "explanation": "Shrines of the Mahavidyas, such as Tara, Bhuvaneshvari and Bagalamukhi, stand around the main Kamakhya temple."
+    },
+    {
+      "id": "ambubachi-mela-q26",
+      "difficulty": "hard",
+      "q": "What does the name Nilachal, the hill of the Ambubachi Mela, mean?",
+      "options": ["Blue hill", "Red hill", "Snow hill", "Sacred grove"],
+      "answer": 0,
+      "explanation": "Nila means blue and achala a mountain, so Nilachal is the blue hill rising beside the Brahmaputra."
+    },
+    {
+      "id": "ambubachi-mela-q27",
+      "difficulty": "hard",
+      "q": "What is the closing of the Kamakhya temple at the start of Ambubachi traditionally called?",
+      "options": ["Nivritti", "Visarjan", "Pravritti", "Pratishtha"],
+      "answer": 2,
+      "explanation": "The temple closes at the hour called pravritti and reopens at nivritti, when the goddess is held to be purified."
+    },
+    {
+      "id": "ambubachi-mela-q28",
+      "difficulty": "hard",
+      "q": "Which Shiva temple stands on a river island in the Brahmaputra at Guwahati, the city of the Ambubachi Mela?",
+      "options": ["Majuli", "Sivsagar", "Hajo", "Umananda"],
+      "answer": 3,
+      "explanation": "Umananda temple sits on Peacock Island in the Brahmaputra at Guwahati; Majuli is a far larger island upstream."
+    },
+    {
+      "id": "ambubachi-mela-q29",
+      "difficulty": "hard",
+      "q": "By which kind of calendar month are the Ambubachi Mela's dates reckoned in Assam?",
+      "options": ["A solar month", "An Islamic lunar month", "A lunar month ending at full moon", "A lunar month ending at new moon"],
+      "answer": 0,
+      "explanation": "Ambubachi falls on the seventh to tenth days of the solar month of Ashadha, which keeps it in mid to late June."
+    },
+    {
+      "id": "ambubachi-mela-q30",
+      "difficulty": "hard",
+      "q": "Which famed Koch general is remembered with his royal brother for the rebuilding of Kamakhya?",
+      "options": ["Chilarai", "Badan Chandra", "Momai Tamuli", "Lachit Borphukan"],
+      "answer": 0,
+      "explanation": "Chilarai, the Koch general known for the speed of his campaigns, is remembered with his brother the king for raising the temple again."
+    }
+  ]
+}

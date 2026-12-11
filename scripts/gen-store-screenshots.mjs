@@ -40,9 +40,9 @@ const SHOTS = [
     answers: ['Marry or take the throne', 'Leave Hastinapur', 'Lift a weapon again'], correct: 0,
   },
   {
-    file: '02-six-decks.png',
+    file: '02-sixteen-decks.png',
     deck: 'mythology', img: 'shiva',
-    head: ['600 cards.', 'Six decks.'],
+    head: ['1,600 cards.', '16 decks.'],
     sub: "All of India's great stories.",
     title: 'Shiva', titleSub: 'The Auspicious Destroyer',
     q: ["Shiva's cosmic dance is", 'called the…'],
@@ -74,6 +74,16 @@ const SHOTS = [
     title: 'Ganga', titleSub: 'The River Mother',
     q: ['Ganga came to earth to', 'free the…'],
     answers: ['Ancestors of Bhagiratha', 'Trapped monsoon', 'Captured sages'], correct: 0,
+  },
+  {
+    // The first question of the Diwali card, as it is in the app.
+    file: '06-festivals.png',
+    deck: 'festivals', img: 'diwali',
+    head: ['Festivals, temples,', 'food and more.'],
+    sub: 'In English, Telugu and Hindi.',
+    title: 'Diwali', titleSub: 'The Festival of Lights',
+    q: ['For many Hindus, Diwali marks', "Rama's return to which city?"],
+    answers: ['Ayodhya', 'Mathura', 'Lanka'], correct: 0,
   },
 ]
 
@@ -164,4 +174,4 @@ for (const s of SHOTS) {
     .toFile(`${OUT}/${s.file}`)
   console.log('wrote', `${OUT}/${s.file}`)
 }
-console.log('Done — 5 screenshots at 1290x2796 in', OUT)
+console.log(`Done — ${SHOTS.length} screenshots at 1290x2796 in`, OUT)

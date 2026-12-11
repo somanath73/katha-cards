@@ -1,0 +1,245 @@
+{
+  "cardId": "holi",
+  "questions": [
+    {
+      "id": "holi-q01",
+      "difficulty": "easy",
+      "q": "Holi is celebrated on the full moon of which Hindu month?",
+      "options": ["Ashvin", "Shravana", "Phalguna", "Kartika"],
+      "answer": 2,
+      "explanation": "Holi falls on the Phalguna full moon, which comes in February or March and most often in March."
+    },
+    {
+      "id": "holi-q02",
+      "difficulty": "easy",
+      "q": "According to the legend behind the bonfire on the eve of Holi, which demoness was burnt in the fire?",
+      "options": ["Holika", "Tataka", "Surpanakha", "Putana"],
+      "answer": 0,
+      "explanation": "By the Prahlad legend, Holika sat in a fire with Prahlad in her lap, but she burnt while he came out unharmed, and the bonfire bears her name."
+    },
+    {
+      "id": "holi-q03",
+      "difficulty": "easy",
+      "q": "What is the dry coloured powder thrown and smeared at Holi commonly called?",
+      "options": ["Chandan", "Vibhuti", "Multani mitti", "Gulal"],
+      "answer": 3,
+      "explanation": "Gulal, a coloured powder, is smeared on faces and thrown in the air on the day of colours."
+    },
+    {
+      "id": "holi-q04",
+      "difficulty": "easy",
+      "q": "In the legend behind the Holi bonfire, which young devotee of Vishnu came out of the fire unharmed?",
+      "options": ["Markandeya", "Nachiketa", "Prahlad", "Dhruva"],
+      "answer": 2,
+      "explanation": "Prahlad, son of the demon king Hiranyakashipu, is said to have been saved by his devotion to Vishnu while Holika burnt."
+    },
+    {
+      "id": "holi-q05",
+      "difficulty": "easy",
+      "q": "Which chilled drink of milk, almonds, fennel and spices is a classic Holi treat?",
+      "options": ["Aam panna", "Sol kadhi", "Thandai", "Panakam"],
+      "answer": 2,
+      "explanation": "Thandai, a cooling milk drink flavoured with nuts, fennel, pepper and rose, is the drink most linked with Holi in the north."
+    },
+    {
+      "id": "holi-q06",
+      "difficulty": "easy",
+      "q": "What is the hand-held water squirter used to spray coloured water at Holi called?",
+      "options": ["Pichkari", "Kalash", "Surahi", "Lota"],
+      "answer": 0,
+      "explanation": "The pichkari, made of brass, bamboo or plastic, is used to spray coloured water at friends on Holi."
+    },
+    {
+      "id": "holi-q07",
+      "difficulty": "easy",
+      "q": "Holi greets the arrival of which season?",
+      "options": ["Autumn", "Winter", "Spring", "Monsoon"],
+      "answer": 2,
+      "explanation": "Coming at the end of winter on the Phalguna full moon, Holi is kept as a festival of spring."
+    },
+    {
+      "id": "holi-q08",
+      "difficulty": "easy",
+      "q": "Which crescent-shaped fried pastry, filled with khoya and dry fruit, is a classic Holi sweet?",
+      "options": ["Gujiya", "Modak", "Rasgulla", "Jalebi"],
+      "answer": 0,
+      "explanation": "Gujiya, a fried pastry stuffed with sweetened khoya and nuts, is made in great batches in north Indian homes before Holi."
+    },
+    {
+      "id": "holi-q09",
+      "difficulty": "easy",
+      "q": "In the Braj tradition, the colour play of Holi is linked with Krishna and which beloved companion?",
+      "options": ["Satyabhama", "Radha", "Rukmini", "Meera"],
+      "answer": 1,
+      "explanation": "Braj songs and stories tell of Krishna playing Holi with Radha and the gopis, and Mathura, Vrindavan and Barsana are famed for it."
+    },
+    {
+      "id": "holi-q10",
+      "difficulty": "easy",
+      "q": "In Bengal and Odisha, the Holi full moon is celebrated under which name?",
+      "options": ["Bahuda Yatra", "Snana Yatra", "Dol Jatra", "Chandan Yatra"],
+      "answer": 2,
+      "explanation": "Dol Jatra, also called Dol Purnima, carries an image of Krishna in procession and is the Holi of Bengal and Odisha."
+    },
+    {
+      "id": "holi-q11",
+      "difficulty": "medium",
+      "q": "By what name is Holi celebrated in Goa?",
+      "options": ["Bihu", "Shigmo", "Yaosang", "Phagwah"],
+      "answer": 1,
+      "explanation": "Goa's spring festival Shigmo is known for its folk dances and colourful parades of floats through its towns."
+    },
+    {
+      "id": "holi-q12",
+      "difficulty": "medium",
+      "q": "Which five-day spring festival is Manipur's Holi?",
+      "options": ["Lai Haraoba", "Yaosang", "Ningol Chakouba", "Cheiraoba"],
+      "answer": 1,
+      "explanation": "Yaosang begins on the Phalguna full moon in Manipur, with sports, folk dances and the play of colours."
+    },
+    {
+      "id": "holi-q13",
+      "difficulty": "medium",
+      "q": "What is the bonfire lit on the eve of the day of colours called?",
+      "options": ["Bhogi Mantalu", "Lohri", "Ravan Dahan", "Holika Dahan"],
+      "answer": 3,
+      "explanation": "Holika Dahan, the burning of Holika, is lit on the full-moon evening before the colours are played."
+    },
+    {
+      "id": "holi-q14",
+      "difficulty": "medium",
+      "q": "In the legend behind Holika Dahan, which avatar of Vishnu later killed Hiranyakashipu?",
+      "options": ["Narasimha", "Varaha", "Vamana", "Parashurama"],
+      "answer": 0,
+      "explanation": "In the Prahlad story, Vishnu appears as Narasimha, the man-lion, and slays Hiranyakashipu at dusk on a threshold."
+    },
+    {
+      "id": "holi-q15",
+      "difficulty": "medium",
+      "q": "In the legend behind the Holi bonfire, the demoness burnt in it was the sister of which demon king?",
+      "options": ["Mahishasura", "Hiranyakashipu", "Ravana", "Bali"],
+      "answer": 1,
+      "explanation": "Hiranyakashipu asked his sister Holika, said to be shielded from fire, to sit in a pyre with his son Prahlad."
+    },
+    {
+      "id": "holi-q16",
+      "difficulty": "medium",
+      "q": "Which Sikh festival of martial displays is held at Anandpur Sahib the day after Holi?",
+      "options": ["Gurpurab", "Hola Mohalla", "Baisakhi", "Bandi Chhor Divas"],
+      "answer": 1,
+      "explanation": "Hola Mohalla, begun by Guru Gobind Singh, brings Nihang Sikhs to Anandpur Sahib for mock battles, horse riding and swordplay."
+    },
+    {
+      "id": "holi-q17",
+      "difficulty": "medium",
+      "q": "In Maharashtra and Madhya Pradesh, colours are also played on which day, five days after Holi?",
+      "options": ["Rishi Panchami", "Rang Panchami", "Nag Panchami", "Vasant Panchami"],
+      "answer": 1,
+      "explanation": "Rang Panchami falls on the fifth day of the dark fortnight after Holi, and Indore in particular is known for its colourful processions."
+    },
+    {
+      "id": "holi-q18",
+      "difficulty": "medium",
+      "q": "In which Braj town do women playfully beat men with sticks in the famous Lathmar Holi?",
+      "options": ["Barsana", "Pushkar", "Ujjain", "Ayodhya"],
+      "answer": 0,
+      "explanation": "Barsana, held by tradition to be Radha's town, hosts Lathmar Holi, where women wield sticks and men shield themselves."
+    },
+    {
+      "id": "holi-q19",
+      "difficulty": "medium",
+      "q": "What are the semi-classical songs of Hindustani music about Krishna's Holi play called?",
+      "options": ["Lavani", "Baul", "Tappa", "Hori"],
+      "answer": 3,
+      "explanation": "Hori is a light classical song form, often in Braj Bhasha, that describes Radha and Krishna playing with colours."
+    },
+    {
+      "id": "holi-q20",
+      "difficulty": "medium",
+      "q": "According to a popular Braj tale, who suggested that young Krishna colour Radha's face?",
+      "options": ["Rohini", "Yashoda", "Balarama", "Devaki"],
+      "answer": 1,
+      "explanation": "The tale says Krishna fretted that his skin was dark and Radha's fair, and his foster mother Yashoda told him to colour her face."
+    },
+    {
+      "id": "holi-q21",
+      "difficulty": "medium",
+      "q": "In Haryana and Delhi, what is the day of colour play after the Holi bonfire commonly called?",
+      "options": ["Govardhan", "Bhai Dooj", "Dhulandi", "Dhanteras"],
+      "answer": 2,
+      "explanation": "Dhulandi, also called Rangwali Holi, is the day of colour and water play that follows Holika Dahan."
+    },
+    {
+      "id": "holi-q22",
+      "difficulty": "medium",
+      "q": "Holi comes as which rabi crop of north India nears its harvest?",
+      "options": ["Rice", "Wheat", "Jute", "Cotton"],
+      "answer": 1,
+      "explanation": "Holi falls in the season when wheat ripens in the north, and in many villages new ears are roasted in the Holika fire."
+    },
+    {
+      "id": "holi-q23",
+      "difficulty": "hard",
+      "q": "What is Holi called at Santiniketan, where Rabindranath Tagore's institution keeps it as a spring festival?",
+      "options": ["Jamai Shashthi", "Poush Mela", "Nabanna", "Basanta Utsav"],
+      "answer": 3,
+      "explanation": "Basanta Utsav, the spring festival, is celebrated at Santiniketan with songs, dances and colours in the tradition Tagore began."
+    },
+    {
+      "id": "holi-q24",
+      "difficulty": "hard",
+      "q": "By what name is Holi known among Indian-origin communities of the Caribbean, such as in Guyana and Trinidad?",
+      "options": ["Shigmo", "Yaosang", "Dhulandi", "Phagwah"],
+      "answer": 3,
+      "explanation": "Phagwah, from the month of Phagun, is the name Holi carries among the descendants of Indian indentured workers in the Caribbean."
+    },
+    {
+      "id": "holi-q25",
+      "difficulty": "hard",
+      "q": "In Bengal, Dol Purnima is also kept as the birth anniversary of which saint?",
+      "options": ["Chaitanya Mahaprabhu", "Lalon Fakir", "Ramakrishna", "Ramprasad Sen"],
+      "answer": 0,
+      "explanation": "Chaitanya Mahaprabhu is held to have been born on the Phalguna full moon, so the day is also Gaura Purnima for his followers."
+    },
+    {
+      "id": "holi-q26",
+      "difficulty": "hard",
+      "q": "In parts of south India, the Holi full moon is linked with which god burnt by Shiva's third eye?",
+      "options": ["Kamadeva", "Surya", "Agni", "Indra"],
+      "answer": 0,
+      "explanation": "In parts of the south the day recalls Kama Dahanam, when Shiva burnt Kamadeva, the god of love, with the fire of his third eye."
+    },
+    {
+      "id": "holi-q27",
+      "difficulty": "hard",
+      "q": "Huranga, played the day after Holi, is a custom of which Braj town named after Krishna's brother?",
+      "options": ["Gokul", "Nandgaon", "Govardhan", "Baldeo"],
+      "answer": 3,
+      "explanation": "In the boisterous Huranga at the Dauji temple of Baldeo, named for Balarama, women playfully drench the men and lash them with twisted cloth."
+    },
+    {
+      "id": "holi-q28",
+      "difficulty": "hard",
+      "q": "Phoolon wali Holi, played with flower petals instead of colours, is famously held in which town?",
+      "options": ["Nashik", "Pushkar", "Haridwar", "Vrindavan"],
+      "answer": 3,
+      "explanation": "Vrindavan's temples shower devotees with flower petals in Phoolon wali Holi in the days before the festival."
+    },
+    {
+      "id": "holi-q29",
+      "difficulty": "hard",
+      "q": "Which Manipuri moonlight folk dance, with young people holding hands in a circle, is a highlight of Yaosang?",
+      "options": ["Thabal Chongba", "Bihu", "Cheraw", "Nongkrem"],
+      "answer": 0,
+      "explanation": "Thabal Chongba, literally dancing in the moonlight, is danced on the nights of Yaosang across Manipur."
+    },
+    {
+      "id": "holi-q30",
+      "difficulty": "hard",
+      "q": "The traditional orange Holi colour was made from the flowers of which tree, the flame of the forest?",
+      "options": ["Kadamba", "Amaltas", "Palash", "Gulmohar"],
+      "answer": 2,
+      "explanation": "The bright orange flowers of the palash, also called tesu, were soaked and boiled to make the old natural colour of Holi."
+    }
+  ]
+}
